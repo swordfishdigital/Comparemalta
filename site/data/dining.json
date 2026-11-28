@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-27T23:38:50+00:00",
- "date": "2026-11-27",
+ "updated": "2026-11-28T12:56:40+00:00",
+ "date": "2026-11-28",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,26 +15,26 @@
    "featured": true
   },
   {
-   "provider": "Commando",
-   "area": "Mellieħa",
-   "cuisine": "Modern Mediterranean",
+   "provider": "Tartarun",
+   "area": "Marsaxlokk",
+   "cuisine": "Seafood",
    "price_level": 3,
    "rating": 4.6,
-   "reviews": 1300,
-   "highlight": "Tasting menu",
-   "url": "https://www.google.com/maps/search/?api=1&query=Commando+Mellie%C4%A7a+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Commando+Mellie%C4%A7a+Malta"
+   "reviews": 1400,
+   "highlight": "Catch of the day",
+   "url": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta"
   },
   {
-   "provider": "Ta' Rikardu",
-   "area": "Gozo (Victoria)",
-   "cuisine": "Gozitan",
+   "provider": "Rubino",
+   "area": "Valletta",
+   "cuisine": "Traditional Maltese",
    "price_level": 2,
-   "rating": 4.5,
-   "reviews": 1800,
-   "highlight": "Ġbejniet cheese",
-   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta"
+   "rating": 4.6,
+   "reviews": 1500,
+   "highlight": "Cassata Siciliana",
+   "url": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta"
   }
  ]
 }
