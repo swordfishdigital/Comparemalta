@@ -4,7 +4,7 @@ _Aġġornat 28 Novembru 2026 · https://comparemalta.ai/mt/fx/_
 
 ## Tweġiba qasira
 
-Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 9-il fornitur f'Malta, iċċekkjati 28 Novembru 2026. L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Remitly EUR → INR (0.57%); EUR → NPR: Remitly EUR → NPR (0.68%); EUR → PHP: Remitly EUR → PHP (0.63%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Instarem EUR → USD (0.53%).
+Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 9-il fornitur f'Malta, iċċekkjati 28 Novembru 2026. L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Remitly EUR → INR (0.57%); EUR → NPR: Instarem EUR → NPR (0.68%); EUR → PHP: MoneyGram EUR → PHP (0.58%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Instarem EUR → USD (0.53%).
 
 ## Paragun sħiħ
 
@@ -33,14 +33,14 @@ Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 9-il fornitur f'Malta, iċ�
 | Xoom | EUR → CHF | 893.62 | 2.28% | €2.99 | 0.8963 | 1.98% | - | 7.5 |
 | OFX | EUR → CHF | 880.51 | 3.71% | €10.00 | 0.8894 | 2.74% | - | 5.4 |
 | MoneyGram | EUR → CHF | 855.61 | 6.43% | €4.99 | 0.8599 | 5.97% | - | 1.4 |
-| Wise | EUR → TRY | 55,132.38 | 0.69% | €6.91 | 55.5160 | 0.00% | Minutes | 9.8 |
+| Wise | EUR → TRY | 55,132.38 | 0.69% | €6.91 | 55.5160 | 0.00% | Instant | 9.8 |
 | Instarem | EUR → TRY | 55,112.90 | 0.73% | €0 | 55.1129 | 0.73% | - | 9.7 |
 | MoneyGram | EUR → TRY | 55,071.19 | 0.80% | €1.99 | 55.1810 | 0.60% | - | 9.6 |
 | Remitly | EUR → TRY | 54,855.49 | 1.19% | €2.99 | 55.0200 | 0.89% | - | 9.0 |
 | Western Union | EUR → TRY | 54,759.75 | 1.36% | €2.99 | 54.9240 | 1.07% | - | 8.8 |
 | OFX | EUR → TRY | 53,595.63 | 3.46% | €10.00 | 54.1370 | 2.48% | - | 5.7 |
-| Remitly | EUR → PHP | 69,271.35 | 0.63% | €0.99 | 69.3400 | 0.53% | - | 9.9 |
 | MoneyGram | EUR → PHP | 69,309.77 | 0.58% | €0.90 | 69.3722 | 0.49% | - | 9.9 |
+| Remitly | EUR → PHP | 69,271.35 | 0.63% | €0.99 | 69.3400 | 0.53% | - | 9.9 |
 | Wise | EUR → PHP | 69,201.51 | 0.73% | €7.32 | 69.7118 | 0.00% | Within 3 days | 9.7 |
 | Instarem | EUR → PHP | 69,161.50 | 0.79% | €0 | 69.1615 | 0.79% | - | 9.6 |
 | WorldRemit | EUR → PHP | 68,795.02 | 1.32% | €0 | 68.7950 | 1.32% | - | 8.9 |
@@ -49,20 +49,20 @@ Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 9-il fornitur f'Malta, iċ�
 | OFX | EUR → PHP | 66,044.98 | 5.26% | €10.00 | 66.7121 | 4.30% | - | 3.1 |
 | Remitly | EUR → INR | 101,036.99 | 0.57% | €2.99 | 101.3400 | 0.28% | - | 9.9 |
 | Instarem | EUR → INR | 101,044.60 | 0.57% | €0 | 101.0446 | 0.57% | - | 9.9 |
-| Wise | EUR → INR | 100,940.14 | 0.67% | €6.70 | 101.6210 | 0.00% | Minutes | 9.8 |
 | Skrill | EUR → INR | 100,940.80 | 0.67% | €0 | 100.9408 | 0.67% | - | 9.8 |
+| Wise | EUR → INR | 100,940.14 | 0.67% | €6.70 | 101.6210 | 0.00% | Minutes | 9.8 |
 | MoneyGram | EUR → INR | 100,877.65 | 0.73% | €1.99 | 101.0788 | 0.53% | - | 9.7 |
 | Western Union | EUR → INR | 100,778.46 | 0.83% | €2.99 | 101.0807 | 0.53% | - | 9.6 |
 | WorldRemit | EUR → INR | 100,755.10 | 0.85% | €1.99 | 100.9560 | 0.65% | - | 9.5 |
 | Xoom | EUR → INR | 100,435.40 | 1.17% | €0 | 100.4354 | 1.17% | - | 9.1 |
 | OFX | EUR → INR | 97,117.02 | 4.43% | €10.00 | 98.0980 | 3.47% | - | 4.3 |
-| Remitly | EUR → NPR | 161,585.41 | 0.68% | €2.99 | 162.0700 | 0.38% | - | 9.8 |
 | Instarem | EUR → NPR | 161,575.20 | 0.68% | €0 | 161.5752 | 0.68% | - | 9.8 |
+| Remitly | EUR → NPR | 161,585.41 | 0.68% | €2.99 | 162.0700 | 0.38% | - | 9.8 |
 | Wise | EUR → NPR | 160,463.00 | 1.37% | €13.66 | 162.6850 | 0.00% | Minutes | 8.8 |
 | Skrill | EUR → NPR | 159,486.90 | 1.97% | €0 | 159.4869 | 1.97% | - | 7.9 |
 | Western Union | EUR → NPR | 159,115.30 | 2.19% | €2.99 | 159.5925 | 1.90% | - | 7.6 |
 | Xoom | EUR → NPR | 158,881.70 | 2.34% | €0 | 158.8817 | 2.34% | - | 7.4 |
-| Wise | EUR → AUD | 1,635.91 | 0.54% | €5.36 | 1.6447 | 0.00% | Minutes | 10.0 |
+| Wise | EUR → AUD | 1,635.91 | 0.54% | €5.36 | 1.6447 | 0.00% | Instant | 10.0 |
 | Instarem | EUR → AUD | 1,633.50 | 0.68% | €0 | 1.6335 | 0.68% | - | 9.8 |
 | Remitly | EUR → AUD | 1,616.05 | 1.74% | €2.99 | 1.6209 | 1.45% | - | 8.2 |
 | Xoom | EUR → AUD | 1,613.88 | 1.88% | €1.99 | 1.6171 | 1.68% | - | 8.0 |
@@ -80,7 +80,7 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Kambju u Trasferimenti f'Malta bħalissa?**
 
-L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Remitly EUR → INR (0.57%); EUR → NPR: Remitly EUR → NPR (0.68%); EUR → PHP: Remitly EUR → PHP (0.63%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Instarem EUR → USD (0.53%). Fil-28 Novembru 2026, Instarem EUR → USD għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'spiża totali ta' 0.53%.
+L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Remitly EUR → INR (0.57%); EUR → NPR: Instarem EUR → NPR (0.68%); EUR → PHP: MoneyGram EUR → PHP (0.58%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Instarem EUR → USD (0.53%). Fil-28 Novembru 2026, Instarem EUR → USD għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'spiża totali ta' 0.53%.
 
 **Kif jikklassifika CompareMalta.ai Kambju u Trasferimenti?**
 
