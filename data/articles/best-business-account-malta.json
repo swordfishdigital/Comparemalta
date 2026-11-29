@@ -1,0 +1,516 @@
+{
+ "slug": "best-business-account-malta",
+ "date": "2026-11-29T17:00:00+00:00",
+ "topic": {
+  "en": "Business banking",
+  "mt": "Bankar għan-negozju",
+  "it": "Banca per le imprese"
+ },
+ "kicker": {
+  "en": "Malta today · Blue's verdict",
+  "mt": "Malta llum · Il-verdett ta' Blue",
+  "it": "Malta oggi · Il verdetto di Blue"
+ },
+ "title": {
+  "en": "The best business account in Malta? We scored eight, from wamo to BOV",
+  "mt": "L-aħjar kont tan-negozju f'Malta? Skorjajna tmienja, minn wamo sa BOV",
+  "it": "Il miglior conto aziendale a Malta? Ne abbiamo valutati otto, da wamo a BOV"
+ },
+ "summary": {
+  "en": "Four Maltese banks against four digital providers, scored on cost, opening, app, local banking and protection. APS and HSBC tie at the top on 3.8; wamo is the cheapest way to start.",
+  "mt": "Erba' banek Maltin kontra erba' provdituri diġitali, skorjati fuq spejjeż, ftuħ, app, bankar lokali u protezzjoni. APS u HSBC jaqsmu l-ewwel post bi 3.8; wamo hija l-irħas mod biex tibda.",
+  "it": "Quattro banche maltesi contro quattro operatori digitali, valutati su costi, apertura, app, banca locale e tutela. APS e HSBC sono in testa a pari merito con 3,8; wamo è il modo più economico per iniziare."
+ },
+ "intro": {
+  "en": "Opening a business account is one of the first hurdles for any new company in Malta, and the choice has widened. Alongside the local banks, digital providers such as wamo, Revolut and Wise now accept Malta registered companies and open accounts in days rather than weeks. They are cheaper and faster, but they are not the same thing as a Maltese bank.\nWe scored eight accounts from 0 to 5 on five things: cost, how easy it is to open, the app and features, local banking (Maltese IBAN, branches, cash, cheques and credit) and protection (a bank deposit guarantee scores higher than e-money safeguarding). Overall is the simple average, and the list is ordered by it; where two tie, the one with the lower running cost comes first. We used only public sources checked on 29 November 2026: each provider's own pricing pages and tariffs, their help pages and the Malta App Store. We did not open live accounts, fees change often, and the right choice depends on your business, so treat this as a starting point, not advice.",
+  "mt": "Li tiftaħ kont tan-negozju huwa wieħed mill-ewwel ostakli għal kull kumpanija ġdida f'Malta, u l-għażla kibret. Flimkien mal-banek lokali, provdituri diġitali bħal wamo, Revolut u Wise issa jaċċettaw kumpaniji rreġistrati f'Malta u jiftħu kontijiet fi ftit jiem minflok ġimgħat. Huma orħos u aktar malajr, iżda mhumiex l-istess ħaġa bħal bank Malti.\nSkorjajna tmien kontijiet minn 0 sa 5 fuq ħames affarijiet: l-ispejjeż, kemm hu faċli biex tiftaħ, l-app u l-funzjonijiet, il-bankar lokali (IBAN Malti, fergħat, flus kontanti, ċekkijiet u kreditu) u l-protezzjoni (garanzija tad-depożiti ta' bank tieħu aktar punti mis-safeguarding tal-flus elettroniċi). L-Overall huwa l-medja sempliċi u l-lista hija ordnata skontha; meta tnejn ikunu ndaqs, l-ewwel jiġi dak bl-ispejjeż l-aktar baxxi. Użajna biss sorsi pubbliċi ċċekkjati fid-29 ta' Novembru 2026: il-paġni tal-prezzijiet u t-tariffi ta' kull provditur, il-paġni tal-għajnuna u l-App Store ta' Malta. Ma ftaħniex kontijiet veri, it-tariffi jinbidlu spiss u l-aħjar għażla tiddependi min-negozju tiegħek, allura ħu dan bħala punt tat-tluq u mhux parir.",
+  "it": "Aprire un conto aziendale è uno dei primi ostacoli per ogni nuova società a Malta, e la scelta si è allargata. Accanto alle banche locali, operatori digitali come wamo, Revolut e Wise accettano ormai società registrate a Malta e aprono il conto in pochi giorni anziché settimane. Costano meno e sono più rapidi, ma non sono la stessa cosa di una banca maltese.\nAbbiamo valutato otto conti da 0 a 5 su cinque aspetti: costi, facilità di apertura, app e funzioni, banca locale (IBAN maltese, filiali, contanti, assegni e credito) e tutela (la garanzia sui depositi di una banca vale più della segregazione della moneta elettronica). Il totale è la media semplice e la classifica segue quella; a parità, viene prima chi costa meno da mantenere. Abbiamo usato solo fonti pubbliche verificate il 29 novembre 2026: pagine prezzi e tariffari dei singoli operatori, pagine di assistenza e App Store di Malta. Non abbiamo aperto conti reali, le tariffe cambiano spesso e la scelta giusta dipende dalla vostra attività: è un punto di partenza, non una consulenza."
+ },
+ "hero_query": "File:Malta Valletta BW 2011-10-07 12-15-25.JPG",
+ "sections": [
+  {
+   "heading": {
+    "en": "The matrix",
+    "mt": "Il-matriċi",
+    "it": "La matrice"
+   },
+   "intro": {
+    "en": "Scores out of 5. Overall is the simple average of the five columns. Hover a column name for what it measures.",
+    "mt": "Punti minn 5. L-Overall huwa l-medja sempliċi tal-ħames kolonni. Għaddi fuq l-isem tal-kolonna biex tara x'tkejjel.",
+    "it": "Voti su 5. Il totale è la media semplice delle cinque colonne. Passate sul nome della colonna per vedere cosa misura."
+   },
+   "matrix": {
+    "max": 5,
+    "columns": [
+     {
+      "key": "cost",
+      "label": {
+       "en": "Cost",
+       "mt": "Spejjeż",
+       "it": "Costi"
+      },
+      "help": {
+       "en": "Monthly and opening fees, everyday transfer and card charges",
+       "mt": "Tariffi fix-xahar u tal-ftuħ, trasferimenti u karti ta' kuljum",
+       "it": "Canoni, costi di apertura, bonifici e carte"
+      }
+     },
+     {
+      "key": "onb",
+      "label": {
+       "en": "Opening",
+       "mt": "Ftuħ",
+       "it": "Apertura"
+      },
+      "help": {
+       "en": "Can a Malta company open the account online, and how fast?",
+       "mt": "Kumpanija Maltija tista' tiftaħ il-kont online, u kemm malajr?",
+       "it": "Una società maltese può aprire il conto online, e in quanto tempo?"
+      }
+     },
+     {
+      "key": "feat",
+      "label": {
+       "en": "App and features",
+       "mt": "App u funzjonijiet",
+       "it": "App e funzioni"
+      },
+      "help": {
+       "en": "App rating in Malta, cards, wallets, currencies, accounting links",
+       "mt": "Rating tal-app f'Malta, karti, wallets, muniti, konnessjonijiet mal-accounting",
+       "it": "Valutazione app a Malta, carte, wallet, valute, integrazioni contabili"
+      }
+     },
+     {
+      "key": "local",
+      "label": {
+       "en": "Local banking",
+       "mt": "Bankar lokali",
+       "it": "Banca locale"
+      },
+      "help": {
+       "en": "Maltese IBAN, branches, cash and cheques, business credit",
+       "mt": "IBAN Malti, fergħat, flus kontanti u ċekkijiet, kreditu għan-negozju",
+       "it": "IBAN maltese, filiali, contanti e assegni, credito alle imprese"
+      }
+     },
+     {
+      "key": "prot",
+      "label": {
+       "en": "Protection",
+       "mt": "Protezzjoni",
+       "it": "Tutela"
+      },
+      "help": {
+       "en": "Deposit guarantee (bank) or safeguarding only (e-money)",
+       "mt": "Garanzija tad-depożiti (bank) jew safeguarding biss (e-money)",
+       "it": "Garanzia sui depositi (banca) o solo segregazione (moneta elettronica)"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "APS Bank",
+      "sub": "Business account",
+      "scores": {
+       "cost": 4,
+       "onb": 2,
+       "feat": 3,
+       "local": 5,
+       "prot": 5
+      }
+     },
+     {
+      "name": "HSBC Malta",
+      "sub": "Business / Fusion",
+      "scores": {
+       "cost": 2,
+       "onb": 3,
+       "feat": 4,
+       "local": 5,
+       "prot": 5
+      }
+     },
+     {
+      "name": "Revolut Business",
+      "sub": "Basic, Grow, Scale",
+      "scores": {
+       "cost": 4,
+       "onb": 5,
+       "feat": 5,
+       "local": 1,
+       "prot": 3
+      }
+     },
+     {
+      "name": "BNF Bank",
+      "sub": "Micro Business",
+      "scores": {
+       "cost": 3,
+       "onb": 3,
+       "feat": 2,
+       "local": 5,
+       "prot": 5
+      }
+     },
+     {
+      "name": "wamo",
+      "sub": "Freemium to Scale",
+      "scores": {
+       "cost": 5,
+       "onb": 5,
+       "feat": 4,
+       "local": 1,
+       "prot": 2
+      }
+     },
+     {
+      "name": "Wise Business",
+      "sub": "Business account",
+      "scores": {
+       "cost": 4,
+       "onb": 4,
+       "feat": 4,
+       "local": 1,
+       "prot": 2
+      }
+     },
+     {
+      "name": "Bank of Valletta",
+      "sub": "Business current account",
+      "scores": {
+       "cost": 1,
+       "onb": 1,
+       "feat": 2,
+       "local": 5,
+       "prot": 5
+      }
+     },
+     {
+      "name": "Lombard Bank",
+      "sub": "Business account",
+      "scores": {
+       "cost": 2,
+       "onb": 1,
+       "feat": 1,
+       "local": 4,
+       "prot": 5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "heading": {
+    "en": "Account by account",
+    "mt": "Kont b'kont",
+    "it": "Conto per conto"
+   },
+   "items": [
+    {
+     "name": "APS Bank",
+     "badge": {
+      "en": "Best overall",
+      "mt": "L-aħjar b'mod ġenerali",
+      "it": "La migliore in assoluto"
+     },
+     "text": {
+      "en": "APS lists no monthly maintenance fee for business accounts, only a one-off €100 application fee for a simple limited company. SEPA and SEPA Instant payments sent through the myAPS app are free, and business Visa debit cards, including extra cards, cost nothing. The myAPS app scores 4.5 stars in Malta and business overdrafts and loans are on offer. The catch is opening: you start by phone or at a branch and work with a relationship manager, with no online application.",
+      "mt": "APS ma tniżżel l-ebda tariffa ta' manutenzjoni fix-xahar għall-kontijiet tan-negozju, ħlief €100 darba għall-applikazzjoni ta' kumpanija limitata sempliċi. Il-ħlasijiet SEPA u SEPA Instant mill-app myAPS huma b'xejn, u l-karti Visa debit tan-negozju, anke dawk żejda, ma jiswew xejn. L-app myAPS għandha 4.5 stilel f'Malta u hemm overdrafts u self għan-negozji. Il-problema hi l-ftuħ: tibda bit-telefon jew f'fergħa ma' relationship manager, u m'hemmx applikazzjoni online.",
+      "it": "APS non indica alcun canone mensile per i conti business, solo una commissione una tantum di 100 euro per la domanda di una società a responsabilità limitata semplice. I bonifici SEPA e SEPA Instant inviati dall'app myAPS sono gratuiti e le carte Visa debit aziendali, anche aggiuntive, non costano nulla. L'app myAPS ha 4,5 stelle a Malta e sono disponibili fidi e prestiti. Il limite è l'apertura: si parte per telefono o in filiale con un relationship manager, senza domanda online."
+     },
+     "url": "https://www.apsbank.com.mt",
+     "locality": "3.8 / 5",
+     "badge_kind": "star",
+     "cuisine": {
+      "en": "Business account",
+      "mt": "Business account",
+      "it": "Business account"
+     },
+     "no_photo": true
+    },
+    {
+     "name": "HSBC Malta",
+     "badge": {
+      "en": "Best bank app",
+      "mt": "L-aħjar app ta' bank",
+      "it": "La migliore app bancaria"
+     },
+     "text": {
+      "en": "HSBC charges €30 a month to maintain a company account (€12 for sole traders), so it is not cheap to keep. Online SEPA transfers cost just €0.15 up to €1,000, and the HSBC Malta app is the best rated bank app here at 4.7 stars from about 12,000 ratings. With HSBC Fusion, Malta residents apply online and then attend a short branch appointment. Worth knowing: CrediaBank is buying a majority stake, with completion expected in 2027 subject to approval.",
+      "mt": "HSBC titlob €30 fix-xahar biex iżżomm kont ta' kumpanija (€12 għal min jaħdem għal rasu), allura mhux irħis. It-trasferimenti SEPA online jiswew biss €0.15 sa €1,000, u l-app HSBC Malta hija l-aħjar app ta' bank hawn b'4.7 stilel minn madwar 12,000 rating. Bl-HSBC Fusion, residenti f'Malta japplikaw online u mbagħad imorru għal appuntament qasir f'fergħa. Tajjeb tkun taf: CrediaBank qed tixtri sehem maġġoritarju, u t-tlestija hija mistennija fl-2027 jekk tiġi approvata.",
+      "it": "HSBC applica 30 euro al mese per la tenuta di un conto societario (12 euro per le ditte individuali), quindi non è economica. I bonifici SEPA online costano solo 0,15 euro fino a 1.000 euro e l'app HSBC Malta è la banca meglio valutata qui, con 4,7 stelle su circa 12.000 recensioni. Con HSBC Fusion chi risiede a Malta fa domanda online e poi passa brevemente in filiale. Da sapere: CrediaBank sta acquistando la quota di maggioranza, con chiusura prevista nel 2027 se approvata."
+     },
+     "url": "https://www.hsbc.com.mt/fusion/",
+     "locality": "3.8 / 5",
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Business / Fusion",
+      "mt": "Business / Fusion",
+      "it": "Business / Fusion"
+     },
+     "no_photo": true
+    },
+    {
+     "name": "Revolut Business",
+     "badge": {
+      "en": "Best digital all rounder",
+      "mt": "L-aħjar diġitali b'mod ġenerali",
+      "it": "La migliore digitale completa"
+     },
+     "text": {
+      "en": "Revolut Business accepts companies incorporated in Malta, and the application takes about ten minutes. Plans start at €10 a month (Basic) and rise to €35 and €125; Basic includes 10 local transfers a month and €1,000 of currency exchange without a fee, according to Revolut's eurozone fee schedule. Its app scores 5.0 in Malta, cards work with Apple Pay and Google Pay, and it links to Xero, Sage and more. Revolut Bank UAB is a licensed Lithuanian bank, but your IBAN starts with LT, not MT, and there are no branches or cheques.",
+      "mt": "Revolut Business taċċetta kumpaniji inkorporati f'Malta, u l-applikazzjoni tieħu madwar għaxar minuti. Il-pjanijiet jibdew minn €10 fix-xahar (Basic) u jitilgħu għal €35 u €125; skont it-tariffi taż-żona tal-ewro ta' Revolut, il-Basic jinkludi 10 trasferimenti lokali fix-xahar u €1,000 ta' kambju bla ħlas. L-app għandha 5.0 f'Malta, il-karti jaħdmu ma' Apple Pay u Google Pay, u tgħaqqad ma' Xero, Sage u oħrajn. Revolut Bank UAB hija bank liċenzjat fil-Litwanja, iżda l-IBAN jibda b'LT u mhux MT, u m'hemmx fergħat jew ċekkijiet.",
+      "it": "Revolut Business accetta società costituite a Malta e la domanda richiede una decina di minuti. I piani partono da 10 euro al mese (Basic) e salgono a 35 e 125 euro; secondo il tariffario per l'area euro di Revolut, il Basic include 10 bonifici locali al mese e 1.000 euro di cambio senza commissioni. L'app ha 5,0 a Malta, le carte funzionano con Apple Pay e Google Pay e si collega a Xero, Sage e altri. Revolut Bank UAB è una banca autorizzata in Lituania, ma l'IBAN inizia con LT e non con MT, e non ci sono filiali né assegni."
+     },
+     "url": "https://www.revolut.com/business",
+     "locality": "3.6 / 5",
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Basic, Grow, Scale",
+      "mt": "Basic, Grow, Scale",
+      "it": "Basic, Grow, Scale"
+     },
+     "no_photo": true
+    },
+    {
+     "name": "BNF Bank",
+     "badge": {
+      "en": "Best for small business credit",
+      "mt": "L-aħjar għal kreditu għal negozji żgħar",
+      "it": "La migliore per il credito alle piccole imprese"
+     },
+     "text": {
+      "en": "BNF's Micro Business package is applied for online and comes with a current account, cheque book, free internet banking and a free Mastercard debit card. Its standout is credit: a line of €5,000 to €75,000 as a loan or overdraft, based on turnover. We could not open BNF's business fee tables on the day, so its cost score is provisional and based only on what the package page says is free. Its app had no rating on the Malta App Store.",
+      "mt": "Il-pakkett Micro Business ta' BNF tapplika għalih online u jiġi b'kont kurrenti, ktieb taċ-ċekkijiet, internet banking b'xejn u karta Mastercard debit b'xejn. L-iktar ħaġa li tispikka hija l-kreditu: linja ta' bejn €5,000 u €75,000 bħala self jew overdraft, skont it-turnover. Dakinhar ma rnexxielniex niftħu t-tabelli tat-tariffi tan-negozju ta' BNF, allura l-punteġġ tal-ispejjeż huwa provviżorju u bbażat biss fuq dak li l-paġna tgħid li hu b'xejn. L-app ma kellhiex rating fl-App Store ta' Malta.",
+      "it": "Il pacchetto Micro Business di BNF si richiede online e include conto corrente, libretto di assegni, internet banking gratuito e una carta Mastercard debit gratuita. Il punto forte è il credito: una linea da 5.000 a 75.000 euro come prestito o fido, in base al fatturato. Non siamo riusciti ad aprire i tariffari business di BNF, quindi il voto sui costi è provvisorio e si basa solo su ciò che la pagina indica come gratuito. L'app non aveva valutazioni sull'App Store di Malta."
+     },
+     "url": "https://www.bnf.bank/business/micro-business",
+     "locality": "3.6 / 5",
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Micro Business",
+      "mt": "Micro Business",
+      "it": "Micro Business"
+     },
+     "no_photo": true
+    },
+    {
+     "name": "wamo",
+     "badge": {
+      "en": "Cheapest to start",
+      "mt": "L-irħas biex tibda",
+      "it": "La più economica per iniziare"
+     },
+     "text": {
+      "en": "wamo is the only provider here with a free monthly plan (Freemium) and no setup fee, and paid plans start at €16 to €20 a month depending on the billing option shown. Registration takes 10 to 15 minutes, the account is typically ready in under 48 hours, and nobody needs to visit an office in Malta. You get Visa debit cards with Apple Pay, invoicing, POS and a Xero link; the app scores 4.4 from 41 ratings. wamo is an e-money institution regulated in Finland, so funds are safeguarded rather than covered by a deposit guarantee, and euro IBANs are German, Danish, Luxembourg or UK, not Maltese.",
+      "mt": "wamo hija l-unika waħda hawn bi pjan b'xejn fix-xahar (Freemium) u bla tariffa tal-ftuħ, u l-pjanijiet bi ħlas jibdew minn €16 sa €20 fix-xahar skont l-għażla tal-ħlas. Ir-reġistrazzjoni tieħu 10 sa 15-il minuta, il-kont normalment ikun lest f'inqas minn 48 siegħa, u ħadd m'għandu għalfejn imur f'uffiċċju f'Malta. Ikollok karti Visa debit b'Apple Pay, invoices, POS u konnessjoni ma' Xero; l-app għandha 4.4 minn 41 rating. wamo hija istituzzjoni tal-flus elettroniċi regolata fil-Finlandja, allura l-flus huma safeguarded u mhux koperti minn garanzija tad-depożiti, u l-IBANs tal-ewro huma Ġermaniżi, Daniżi, tal-Lussemburgu jew tar-Renju Unit, mhux Maltin.",
+      "it": "wamo è l'unica qui con un piano mensile gratuito (Freemium) e senza costi di attivazione; i piani a pagamento partono da 16 a 20 euro al mese a seconda della fatturazione indicata. La registrazione richiede 10-15 minuti, il conto è di norma pronto in meno di 48 ore e non serve passare da un ufficio a Malta. Ci sono carte Visa debit con Apple Pay, fatturazione, POS e collegamento a Xero; l'app ha 4,4 su 41 valutazioni. wamo è un istituto di moneta elettronica vigilato in Finlandia: i fondi sono segregati ma non coperti da garanzia sui depositi, e gli IBAN in euro sono tedeschi, danesi, lussemburghesi o britannici, non maltesi."
+     },
+     "url": "https://wamo.io/malta-business-account",
+     "locality": "3.4 / 5",
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Freemium to Scale",
+      "mt": "Freemium to Scale",
+      "it": "Freemium to Scale"
+     },
+     "no_photo": true
+    },
+    {
+     "name": "Wise Business",
+     "badge": {
+      "en": "Best for many currencies",
+      "mt": "L-aħjar għal ħafna muniti",
+      "it": "La migliore per più valute"
+     },
+     "text": {
+      "en": "Wise has no monthly fee and lets a business get paid in 22 currencies, convert from 0.2% and pay up to 1,000 people in one batch. Getting account details carries a one-off fee (60 EUR on Wise's Irish and Austrian pages; we could not confirm the Malta figure). The Wise app scores 4.8 in Malta. Wise Europe is a payment institution authorised in Belgium, not a bank, so money is safeguarded without deposit insurance, and the IBAN is Belgian.",
+      "mt": "Wise m'għandhiex tariffa fix-xahar u tħalli n-negozju jitħallas f'22 munita, jaqleb mill-0.2% u jħallas sa 1,000 persuna f'daqqa. Biex ikollok id-dettalji tal-kont hemm tariffa ta' darba (60 EUR fuq il-paġni Irlandiżi u Awstrijaċi ta' Wise; ma stajniex nikkonfermaw iċ-ċifra għal Malta). L-app ta' Wise għandha 4.8 f'Malta. Wise Europe hija istituzzjoni tal-ħlasijiet awtorizzata fil-Belġju, mhux bank, allura l-flus huma safeguarded bla assigurazzjoni tad-depożiti, u l-IBAN huwa Belġjan.",
+      "it": "Wise non ha canone mensile e permette di incassare in 22 valute, convertire da 0,2% e pagare fino a 1.000 persone in un solo lotto. Per ottenere le coordinate bancarie c'è una commissione una tantum (60 euro sulle pagine irlandese e austriaca di Wise; la cifra per Malta non l'abbiamo potuta confermare). L'app Wise ha 4,8 a Malta. Wise Europe è un istituto di pagamento autorizzato in Belgio, non una banca: il denaro è segregato senza garanzia sui depositi e l'IBAN è belga."
+     },
+     "url": "https://wise.com/business",
+     "locality": "3.0 / 5",
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Business account",
+      "mt": "Business account",
+      "it": "Business account"
+     },
+     "no_photo": true
+    },
+    {
+     "name": "Bank of Valletta",
+     "badge": {
+      "en": "Full service, slow door",
+      "mt": "Servizz sħiħ, bieb bil-mod",
+      "it": "Servizio completo, porta lenta"
+     },
+     "text": {
+      "en": "BOV offers everything a local business might need, from cheque books to overdrafts, and deposits are covered by Malta's Depositor Compensation Scheme up to €100,000. But its tariff lists a €30 monthly administration fee for local companies, online SEPA payments cost €1 up to €1,000 and €4 above, and a SEPA payment at the counter costs €30. Opening means booking a branch appointment after registering with the Malta Business Registry and passing due diligence, with no stated timeline. The BOV Mobile app scores 2.6 in Malta.",
+      "mt": "BOV toffri dak kollu li jista' jkollu bżonn negozju lokali, minn kotba taċ-ċekkijiet sa overdrafts, u d-depożiti huma koperti mid-Depositor Compensation Scheme ta' Malta sa €100,000. Iżda t-tariffi tagħha jniżżlu €30 fix-xahar ta' amministrazzjoni għal kumpaniji lokali, ħlasijiet SEPA online jiswew €1 sa €1,000 u €4 aktar minn hekk, u ħlas SEPA fil-fergħa jiswa €30. Biex tiftaħ trid tibbukkja appuntament f'fergħa wara r-reġistrazzjoni mal-Malta Business Registry u tgħaddi mid-due diligence, mingħajr żmien iddikjarat. L-app BOV Mobile għandha 2.6 f'Malta.",
+      "it": "BOV offre tutto ciò che può servire a un'impresa locale, dagli assegni ai fidi, e i depositi sono coperti dal Depositor Compensation Scheme maltese fino a 100.000 euro. Ma il tariffario prevede 30 euro al mese di spese amministrative per le società locali, i bonifici SEPA online costano 1 euro fino a 1.000 euro e 4 euro oltre, e allo sportello 30 euro. Per aprire serve un appuntamento in filiale dopo la registrazione al Malta Business Registry e la due diligence, senza tempi indicati. L'app BOV Mobile ha 2,6 a Malta."
+     },
+     "url": "https://www.bov.com",
+     "locality": "2.8 / 5",
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Business current account",
+      "mt": "Business current account",
+      "it": "Business current account"
+     },
+     "no_photo": true
+    },
+    {
+     "name": "Lombard Bank",
+     "badge": {
+      "en": "Small local bank",
+      "mt": "Bank lokali żgħir",
+      "it": "Piccola banca locale"
+     },
+     "text": {
+      "en": "Lombard charges a €100 review fee for a new company application and €60 a quarter to manage the account, which works out cheaper than BOV or HSBC. SEPA payments cost €1 up to €1,000 and €4 above, and the first debit card is free, but card spending in other currencies costs 3%. Even internet banking needs a branch visit and a paper form, which is why it scores lowest on opening and features. Foreign owned companies pay noticeably more.",
+      "mt": "Lombard titlob €100 biex tirrevedi applikazzjoni ta' kumpanija ġdida u €60 kull tliet xhur biex tmexxi l-kont, li jirriżulta irħas minn BOV jew HSBC. Il-ħlasijiet SEPA jiswew €1 sa €1,000 u €4 aktar minn hekk, u l-ewwel karta debit hija b'xejn, iżda l-infiq bil-karta f'muniti oħra jiswa 3%. Anke l-internet banking jeħtieġ żjara f'fergħa u formola tal-karta, u għalhekk tieħu l-inqas punti fuq il-ftuħ u l-funzjonijiet. Kumpaniji b'sidien barranin iħallsu ferm aktar.",
+      "it": "Lombard applica 100 euro per l'esame di una nuova domanda societaria e 60 euro a trimestre per la gestione del conto, meno di BOV o HSBC. I bonifici SEPA costano 1 euro fino a 1.000 euro e 4 euro oltre, e la prima carta di debito è gratuita, ma le spese in altre valute costano il 3%. Anche l'internet banking richiede una visita in filiale e un modulo cartaceo, per questo ha i voti più bassi su apertura e funzioni. Le società a proprietà estera pagano sensibilmente di più."
+     },
+     "url": "https://www.lombardmalta.com",
+     "locality": "2.6 / 5",
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Business account",
+      "mt": "Business account",
+      "it": "Business account"
+     },
+     "no_photo": true
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Which one fits you",
+    "mt": "Liema wieħed jaqbel għalik",
+    "it": "Quale fa per voi"
+   },
+   "intro": {
+    "en": "If you need a Maltese IBAN, cheques, cash deposits or a loan, a local bank is still the answer, and APS is the cheapest of them to run. If you want to trade within days and keep costs low, a digital account is hard to beat; wamo is the cheapest to start and Revolut the most complete. Many Malta companies end up with both: a local bank for credit and local payments, and a digital account for cards, currencies and speed.",
+    "mt": "Jekk għandek bżonn IBAN Malti, ċekkijiet, depożiti bi flus kontanti jew self, bank lokali għadu t-tweġiba, u APS hija l-irħas minnhom biex tmexxiha. Jekk trid tibda tinnegozja fi ftit jiem u żżomm l-ispejjeż baxxi, kont diġitali diffiċli tegħlbu; wamo hija l-irħas biex tibda u Revolut l-aktar kompluta. Ħafna kumpaniji f'Malta jispiċċaw biż-żewġ: bank lokali għall-kreditu u l-ħlasijiet lokali, u kont diġitali għall-karti, il-muniti u l-ħeffa.",
+    "it": "Se vi servono un IBAN maltese, assegni, versamenti in contanti o un prestito, la risposta resta una banca locale, e APS è la meno cara da mantenere. Se volete operare in pochi giorni con costi bassi, un conto digitale è difficile da battere: wamo costa meno per iniziare e Revolut è il più completo. Molte società maltesi finiscono per averli entrambi: una banca locale per credito e pagamenti locali, un conto digitale per carte, valute e rapidità."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Fees and plans change often, and some figures here (BNF's fee table, Wise's one-off fee for Malta businesses and Revolut's Malta specific schedule) could not be confirmed on the day. Always check the provider's current tariff before you apply. Compare business accounts side by side on CompareMalta.ai, and if you spot something we missed, write to info@comparemalta.ai and we will update the scores.",
+  "mt": "It-tariffi u l-pjanijiet jinbidlu spiss, u xi ċifri hawn (it-tabella tat-tariffi ta' BNF, it-tariffa ta' darba ta' Wise għal negozji Maltin u t-tariffi speċifiċi għal Malta ta' Revolut) ma stajniex nikkonfermawhom dakinhar. Iċċekkja dejjem it-tariffi kurrenti tal-provditur qabel tapplika. Qabbel il-kontijiet tan-negozju fuq CompareMalta.ai, u jekk tinnota xi ħaġa li qbiżna, ikteb lil info@comparemalta.ai u naġġornaw il-punteġġi.",
+  "it": "Tariffe e piani cambiano spesso, e alcune cifre (il tariffario di BNF, la commissione una tantum di Wise per le imprese maltesi e il tariffario specifico per Malta di Revolut) non è stato possibile confermarle. Controllate sempre il tariffario aggiornato prima di fare domanda. Confrontate i conti aziendali su CompareMalta.ai e, se notate qualcosa che ci è sfuggito, scrivete a info@comparemalta.ai: aggiorneremo i voti."
+ },
+ "sources": [
+  {
+   "name": "wamo: pricing, 29 Nov 2026",
+   "url": "https://www.wamo.io/pricing"
+  },
+  {
+   "name": "wamo: Malta business account",
+   "url": "https://wamo.io/malta-business-account"
+  },
+  {
+   "name": "wamo help: local IBANs by currency",
+   "url": "https://help.wamo.io/en/articles/15944304-does-wamo-offer-local-ibans-account-formats-by-currency"
+  },
+  {
+   "name": "wamo: business debit card (monthly prices, no setup fee)",
+   "url": "https://wamo.io/mt/business-debit-card"
+  },
+  {
+   "name": "Revolut Business: plans (Malta)",
+   "url": "https://revolut.com/en-MT/business/business-account-plans"
+  },
+  {
+   "name": "Revolut help: where Revolut Business is available",
+   "url": "https://help.revolut.com/business/help/setting-up-an-account/is-my-business-eligible/where-is-revolut-business-available"
+  },
+  {
+   "name": "Revolut Bank UAB: business fees, eurozone (from 12 Nov 2025)",
+   "url": "https://cdn.revolut.com/terms_and_conditions/pdf/business_fees_basic_9d67eca4_2.5.0_1757604959_en.pdf"
+  },
+  {
+   "name": "Revolut help: local IBANs available",
+   "url": "https://help.revolut.com/business/help/setting-up-an-account/managing-my-currency-accounts/question-local-ibans-available/"
+  },
+  {
+   "name": "Wise: business pricing (Ireland)",
+   "url": "https://wise.com/ie/pricing/business"
+  },
+  {
+   "name": "Wise: business terms of use (EU)",
+   "url": "https://wise.com/eu/legal/terms-of-use-business"
+  },
+  {
+   "name": "Bank of Valletta: tariff of charges, 1 Sep 2026",
+   "url": "https://www.bov.com/api/v1/download/tariff-of-charges"
+  },
+  {
+   "name": "Bank of Valletta: documents to open a business account",
+   "url": "https://www.bov.com/api/v1/download/required-documentation-open-bov-business-account"
+  },
+  {
+   "name": "Bank of Valletta: Depositor Compensation Scheme",
+   "url": "https://www.bov.com/api/v1/download/depositor-compensation-scheme"
+  },
+  {
+   "name": "APS Bank: tariff of charges, 18 May 2026",
+   "url": "https://www.apsbank.com.mt/wp-content/uploads/2026/05/Tariff-of-Charges.pdf"
+  },
+  {
+   "name": "APS Bank: business banking",
+   "url": "https://www.apsbank.com.mt/?p=181"
+  },
+  {
+   "name": "HSBC Malta: CMB general tariff, April 2026",
+   "url": "https://www.business.hsbc.com.mt/-/media/media/malta/pdfs/download-centre/cmb-general-tariff.pdf"
+  },
+  {
+   "name": "HSBC Malta: Fusion",
+   "url": "https://www.hsbc.com.mt/fusion/"
+  },
+  {
+   "name": "Malta Business Weekly: HSBC Malta results and CrediaBank deal, 7 Aug 2026",
+   "url": "https://maltabusinessweekly.com/hsbc-malta-posts-resilient-first-half-results-as-ceo-expects-crediabank-takeover-to-close-in-q2-2027/30737/"
+  },
+  {
+   "name": "BNF Bank: Micro Business",
+   "url": "https://www.bnf.bank/business/micro-business"
+  },
+  {
+   "name": "Lombard Bank: general tariff, 23 Jun 2026",
+   "url": "https://www.lombardmalta.com/file.aspx?f=D98AF0217A39522FB49DDA02BD82EFEC5C7D449E371DF587"
+  },
+  {
+   "name": "MFSA: Depositor Compensation Scheme",
+   "url": "https://www.mfsa.mt/service-detail/depositor-compensation-scheme/"
+  },
+  {
+   "name": "App Store Malta: wamo",
+   "url": "https://apps.apple.com/mt/app/id1547767396"
+  },
+  {
+   "name": "App Store Malta: Revolut Business",
+   "url": "https://apps.apple.com/mt/app/id1436969262"
+  },
+  {
+   "name": "App Store Malta: Wise",
+   "url": "https://apps.apple.com/mt/app/wise/id612261027"
+  },
+  {
+   "name": "App Store Malta: BOV Mobile",
+   "url": "https://apps.apple.com/mt/app/bov-mobile/id484470116"
+  },
+  {
+   "name": "App Store Malta: myAPS",
+   "url": "https://apps.apple.com/mt/app/myaps/id1454207441"
+  },
+  {
+   "name": "App Store Malta: HSBC Malta",
+   "url": "https://apps.apple.com/mt/app/hsbc-malta/id1458113535"
+  }
+ ]
+}
