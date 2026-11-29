@@ -19,7 +19,7 @@ We compare 60 FX & currency exchange from 9 providers in Malta, checked 29 Novem
 | OFX | EUR → USD | 1,057.91 | 3.25% | €10.00 | 1.0686 | 2.28% | - | 6.0 |
 | Xoom | EUR → USD | 1,043.02 | 4.62% | €1.99 | 1.0451 | 4.43% | - | 4.0 |
 | Skrill | EUR → USD | 1,041.60 | 4.75% | €0 | 1.0416 | 4.75% | - | 3.9 |
-| Wise | EUR → GBP | 830.04 | 0.58% | €5.76 | 0.8348 | 0.00% | Instant | 9.9 |
+| Wise | EUR → GBP | 830.04 | 0.58% | €5.76 | 0.8348 | 0.00% | Minutes | 9.9 |
 | Instarem | EUR → GBP | 829.50 | 0.64% | €0 | 0.8295 | 0.64% | - | 9.8 |
 | Remitly | EUR → GBP | 826.95 | 0.95% | €1.99 | 0.8286 | 0.75% | - | 9.4 |
 | Western Union | EUR → GBP | 822.16 | 1.52% | €3.99 | 0.8255 | 1.13% | - | 8.6 |
@@ -33,7 +33,7 @@ We compare 60 FX & currency exchange from 9 providers in Malta, checked 29 Novem
 | Xoom | EUR → CHF | 893.62 | 2.28% | €2.99 | 0.8963 | 1.98% | - | 7.5 |
 | OFX | EUR → CHF | 880.51 | 3.71% | €10.00 | 0.8894 | 2.74% | - | 5.4 |
 | MoneyGram | EUR → CHF | 855.61 | 6.43% | €4.99 | 0.8599 | 5.97% | - | 1.4 |
-| Wise | EUR → TRY | 55,132.38 | 0.69% | €6.91 | 55.5160 | 0.00% | Minutes | 9.8 |
+| Wise | EUR → TRY | 55,132.38 | 0.69% | €6.91 | 55.5160 | 0.00% | Instant | 9.8 |
 | Instarem | EUR → TRY | 55,112.90 | 0.73% | €0 | 55.1129 | 0.73% | - | 9.7 |
 | MoneyGram | EUR → TRY | 55,071.19 | 0.80% | €1.99 | 55.1810 | 0.60% | - | 9.6 |
 | Remitly | EUR → TRY | 54,865.46 | 1.17% | €2.99 | 55.0300 | 0.88% | - | 9.1 |

@@ -1,6 +1,39 @@
 {
- "updated": "2026-11-29T13:19:32+00:00",
+ "updated": "2026-11-29T13:56:58+00:00",
  "items": [
+  {
+   "id": "a5bcee907e52",
+   "title": "Teenager reported missing",
+   "url": "https://timesofmalta.com/article/teenager-reported-missing.1137869",
+   "source": "Times of Malta",
+   "published": "2026-11-29T13:50:00+00:00",
+   "summary": "Has you seen this teenager?",
+   "image": "news-img/a5bcee907e52.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0d971d49795a5f082e690f4b8bf6c85936640e5b-1795960366-641c70cf-1920x1280.png"
+  },
+  {
+   "id": "e57d8ca75ac7",
+   "title": "16-Year-Old Asma Suleman Kule Reported Missing As Police Appeal For Information",
+   "url": "https://lovinmalta.com/news/local/16-year-old-asma-reported-missing-as-police-appeal-for-information/",
+   "source": "Lovin Malta",
+   "published": "2026-11-29T13:49:07+00:00",
+   "summary": "Police have issued an appeal for information after 16-year-old Asma Suleman Kule was reported missing. The teenager was last seen in Birżebbuġa. Anyone with information about her whereabouts is urged to contact the polic",
+   "image": "news-img/e57d8ca75ac7.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/GABE-FB-COVER-11-1-1024x536.jpg"
+  },
+  {
+   "id": "c4d094cc9825",
+   "title": "Clyde Caruana To Hold Three-Hour Livestream Explaining Unpublished 2018 Population Study",
+   "url": "https://lovinmalta.com/news/local/clyde-caruana-to-hold-three-hour-livestream-explaining-unpublished-2018-population-study/",
+   "source": "Lovin Malta",
+   "published": "2026-11-29T13:22:15+00:00",
+   "summary": "Finance Minister Clyde Caruana is set to hold a three-hour livestream on Monday explaining the contents of a population study he authored in 2018 while serving as JobsPlus executive chair. The study examined the potentia",
+   "image": "news-img/c4d094cc9825.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/GABE-FB-COVER-10-1-1024x536.jpg"
+  },
   {
    "id": "2b9f4307ab00",
    "title": "‘What is all this fuss about?’: Toddler’s reaction after dramatic rescue in Żejtun",
@@ -134,6 +167,17 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/03101623/Alex-Borg-Business-Breakfast-Flimkien-Ahna-Malta-21.jpeg"
   },
   {
+   "id": "31d5f74d178a",
+   "title": "Going from rural life to the world’s most powerful capital",
+   "url": "https://timesofmalta.com/article/going-rural-life-world-powerful-capital.1137833",
+   "source": "Times of Malta",
+   "published": "2026-11-29T10:34:00+00:00",
+   "summary": "Diplomat George Saliba",
+   "image": "news-img/31d5f74d178a.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/f3b4e513d72b6ca5bd9fed18afc83cf37079ea98-1795873036-21fb652e-1920x1280.jpg"
+  },
+  {
    "id": "d0699f125b6f",
    "title": "Momentum says Nigret development exposes failure of planning reforms",
    "url": "https://newsbook.com.mt/en/momentum-says-nigret-development-exposes-failure-of-planning-reforms/",
@@ -245,7 +289,7 @@
   },
   {
    "id": "18719189e9c2",
-   "title": "Israel leadership rivals start coalition talks",
+   "title": "Israel leadership rivals find deep divide at coalition talks",
    "url": "https://timesofmalta.com/article/israel-leadership-rivals-start-coalition-talks.1137863",
    "source": "Times of Malta",
    "published": "2026-11-29T08:23:00+00:00",
@@ -343,17 +387,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/b8e0288d23e8d72fbd48cdbe78d1620674e1f9a0-1795702874-d0f7dc8e-1920x1280.jpg"
   },
   {
-   "id": "ed1fa2e74202",
-   "title": "Fr Hilary Tagliaferro Receives Lifetime Achievement Award",
-   "url": "https://lovinmalta.com/news/local/fr-hilary-tagliaferro-receives-lifetime-achievement-award/",
-   "source": "Lovin Malta",
-   "published": "2026-11-29T07:11:16+00:00",
-   "summary": "Fr Hilary Tagliaferro received the Lifetime Achievement Award at last friday’s Premju Nazzjonali Ħaddiema tas-Sena 2026, where he was honoured for decades of service to Maltese football and the wider community. The award",
-   "image": "news-img/ed1fa2e74202.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/GABE-FB-COVER-3-1-1024x536.jpg"
-  },
-  {
    "id": "ef28c79790d3",
    "title": "November 29: The front page of Times of Malta 10, 25 and 50 years ago",
    "url": "https://timesofmalta.com/article/november-29-front-page-times-malta-10-25-50-years-ago.1137277",
@@ -376,17 +409,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
   },
   {
-   "id": "7b0e57af1e62",
-   "title": "Two-Year-Old Elias Found Safe And Sound Following Urgent Search In Żejtun",
-   "url": "https://lovinmalta.com/news/local/two-year-old-elias-found-safe-and-sound-following-urgent-search-in-zejtun/",
-   "source": "Lovin Malta",
-   "published": "2026-11-29T06:48:32+00:00",
-   "summary": "Wonderful news! Two-year-old Elias Kasem has been found safe and sound following an urgent search operation in Żejtun. Glenn Bedingfield confirmed the heartwarming news in a Facebook post at around 1am this morning, brin",
-   "image": "news-img/7b0e57af1e62.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/GABE-FB-COVER-2-1-1024x536.jpg"
-  },
-  {
    "id": "25347454bef6",
    "title": "Maltese man held without charge in Libya released after 28 months",
    "url": "https://timesofmalta.com/article/maltese-man-held-charge-libya-released-28-months.1137861",
@@ -407,28 +429,6 @@
    "image": "news-img/1f5ee5acfba8.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/e5e50b3be6802d2583dbd4f46a68471237539254-1795933041-a4cf7837-1920x1280.jpg"
-  },
-  {
-   "id": "5738b1bf6626",
-   "title": "US musician and Beach Boys co-founder Mike Love dies aged 85",
-   "url": "https://timesofmalta.com/article/us-musician-beach-boys-cofounder-mike-love-dies-aged-85.1137859",
-   "source": "Times of Malta",
-   "published": "2026-11-29T06:10:00+00:00",
-   "summary": "Members of The Beach Boys, (front L to R) guitarist David Marks, singer Mike Love, guitarist Al Jardine and keyboardist Bruce Johnston perform at the band's gig at the Hong Kong and Exhibition Centre on August 25, 2012.",
-   "image": "news-img/5738b1bf6626.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/3ef4e95962b990917e196dcc500abca58b4e258f-1795932738-ad4f6e62-1920x1280.jpg"
-  },
-  {
-   "id": "89aaf96f9888",
-   "title": "Appreciation: Eddie Darmanin",
-   "url": "https://timesofmalta.com/article/appreciation-eddie-darmanin.1137838",
-   "source": "Times of Malta",
-   "published": "2026-11-29T06:00:00+00:00",
-   "summary": "Eddie Darmanin",
-   "image": "news-img/89aaf96f9888.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/0b39bb61bd5f8dba3d1677294f31b2d6e79dc79b-1795880871-f5865801-1920x1280.jpeg"
   },
   {
    "id": "afc20276c423",
