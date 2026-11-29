@@ -1,31 +1,31 @@
 # The best business account in Malta? We scored eight, from wamo to BOV
 
-Four Maltese banks against four digital providers, scored on cost, opening, app and features, and local banking with protection. Revolut tops the table, wamo is second and the cheapest and quickest to start, and APS is the best local bank.
+Four Maltese banks against four EU licensed digital providers, scored on cost, opening, app and features, and local banking with protection. Revolut tops the table, wamo is second and the cheapest and quickest to start, and HSBC and APS lead the local banks.
 
 ## The matrix
 
 | | Cost | Opening | App and features | Local banking and protection | Overall |
 |---|---|---|---|---|---|
-| Revolut Business | 4 | 5 | 5 | 2 | 4.0 |
-| wamo | 5 | 5 | 4 | 1 | 3.8 |
-| APS Bank | 4 | 2 | 3 | 5 | 3.5 |
+| Revolut Business | 4 | 5 | 5 | 3 | 4.2 |
+| wamo | 5 | 5 | 4 | 3 | 4.2 |
+| Wise Business | 4 | 4 | 4 | 3 | 3.8 |
 | HSBC Malta | 2 | 3 | 4 | 5 | 3.5 |
-| Wise Business | 4 | 4 | 4 | 1 | 3.2 |
+| APS Bank | 4 | 2 | 3 | 5 | 3.5 |
 | BNF Bank | 3 | 3 | 2 | 5 | 3.2 |
 | Bank of Valletta | 1 | 1 | 2 | 5 | 2.2 |
 | Lombard Bank | 2 | 1 | 1 | 4 | 2.0 |
 
 ## Account by account
 
-1. **Revolut Business** (Best overall), 4.0 / 5: Revolut Business accepts companies incorporated in Malta, and the application takes about ten minutes. Plans start at €10 a month (Basic) and rise to €35 and €125; Basic includes 10 local transfers a month and €1,000 of currency exchange without a fee, according to Revolut's eurozone fee schedule. Its app scores 5.0 in Malta, cards work with Apple Pay and Google Pay, and it links to Xero, Sage and more. Revolut Bank UAB is a licensed Lithuanian bank, but your IBAN starts with LT, not MT, and there are no branches or cheques.
+1. **Revolut Business** (Best overall), 4.2 / 5: Revolut Business accepts companies incorporated in Malta, and the application takes about ten minutes. Plans start at €10 a month (Basic) and rise to €35 and €125; Basic includes 10 local transfers a month and €1,000 of currency exchange without a fee, according to Revolut's eurozone fee schedule. Its app scores 5.0 in Malta, cards work with Apple Pay and Google Pay, and it links to Xero, Sage and more. Revolut Bank UAB is a bank licensed in Lithuania and supervised under EU rules, which let it serve Malta, but your IBAN starts with LT, not MT, and there are no branches or cheques.
 
-2. **wamo** (Cheapest and quickest to start), 3.8 / 5: wamo is the only provider here with a free monthly plan (Freemium) and no setup fee, and paid plans start at €16 to €20 a month depending on the billing option shown. Registration takes 10 to 15 minutes, the account is typically ready in under 48 hours, and nobody needs to visit an office in Malta. Few providers here are as quick to get going. You get Visa debit cards with Apple Pay, invoicing, a POS option for taking card payments and a Xero link; the app scores 4.4 from 41 ratings. In our own day to day use, wamo's app is the easiest and most pleasant to work with after Revolut's. wamo is an e-money institution regulated in Finland, so funds are safeguarded rather than covered by a deposit guarantee, and euro IBANs are German, Danish, Luxembourg or UK, not Maltese.
+2. **wamo** (Cheapest and quickest to start), 4.2 / 5: wamo is the only provider here with a free monthly plan (Freemium) and no setup fee, and paid plans start at €16 to €20 a month depending on the billing option shown. Registration takes 10 to 15 minutes, the account is typically ready in under 48 hours, and nobody needs to visit an office in Malta. Few providers here are as quick to get going. You get Visa debit cards with Apple Pay, invoicing, a POS option for taking card payments and a Xero link; the app scores 4.4 from 41 ratings. In our own day to day use, wamo's app is the easiest and most pleasant to work with after Revolut's. wamo is an e-money institution authorised and supervised by Finland's financial regulator under an EU licence that lets it serve businesses across the EU, Malta included. EU rules require it to safeguard client money, keeping it separate from its own funds; as it is not a bank, the deposit guarantee for banks does not apply. Its euro IBANs are German, Danish, Luxembourg or UK, not Maltese.
 
-3. **APS Bank** (Best local bank), 3.5 / 5: APS lists no monthly maintenance fee for business accounts, only a one-off €100 application fee for a simple limited company. SEPA and SEPA Instant payments sent through the myAPS app are free, and business Visa debit cards, including extra cards, cost nothing. The myAPS app scores 4.5 stars in Malta and business overdrafts and loans are on offer. The catch is opening: you start by phone or at a branch and work with a relationship manager, with no online application.
+3. **Wise Business** (Best for many currencies), 3.8 / 5: Wise has no monthly fee and lets a business get paid in 22 currencies, convert from 0.2% and pay up to 1,000 people in one batch. Getting account details carries a one-off fee (60 EUR on Wise's Irish and Austrian pages; we could not confirm the Malta figure). The Wise app scores 4.8 in Malta. Wise Europe is a payment institution authorised in Belgium under an EU licence that lets it serve Malta. It is not a bank, so EU safeguarding rules protect client money rather than a deposit guarantee, and the IBAN is Belgian.
 
-4. **HSBC Malta** (Best bank app), 3.5 / 5: HSBC charges €30 a month to maintain a company account (€12 for sole traders), so it is not cheap to keep. Online SEPA transfers cost just €0.15 up to €1,000, and the HSBC Malta app is the best rated bank app here at 4.7 stars from about 12,000 ratings. With HSBC Fusion, Malta residents apply online and then attend a short branch appointment. Worth knowing: CrediaBank is buying a majority stake, with completion expected in 2027 subject to approval.
+4. **HSBC Malta** (Best local bank), 3.5 / 5: HSBC charges €30 a month to maintain a company account (€12 for sole traders), so it is not cheap to keep. Online SEPA transfers cost just €0.15 up to €1,000, and the HSBC Malta app is the best rated bank app here at 4.7 stars from about 12,000 ratings. With HSBC Fusion, Malta residents apply online and then attend a short branch appointment. Worth knowing: CrediaBank is buying a majority stake, with completion expected in 2027 subject to approval.
 
-5. **Wise Business** (Best for many currencies), 3.2 / 5: Wise has no monthly fee and lets a business get paid in 22 currencies, convert from 0.2% and pay up to 1,000 people in one batch. Getting account details carries a one-off fee (60 EUR on Wise's Irish and Austrian pages; we could not confirm the Malta figure). The Wise app scores 4.8 in Malta. Wise Europe is a payment institution authorised in Belgium, not a bank, so money is safeguarded without deposit insurance, and the IBAN is Belgian.
+5. **APS Bank** (Cheapest local bank to run), 3.5 / 5: APS lists no monthly maintenance fee for business accounts, only a one-off €100 application fee for a simple limited company. SEPA and SEPA Instant payments sent through the myAPS app are free, and business Visa debit cards, including extra cards, cost nothing. The myAPS app scores 4.5 stars in Malta and business overdrafts and loans are on offer. The catch is opening: you start by phone or at a branch and work with a relationship manager, with no online application.
 
 6. **BNF Bank** (Best for small business credit), 3.2 / 5: BNF's Micro Business package is applied for online and comes with a current account, cheque book, free internet banking and a free Mastercard debit card. Its standout is credit: a line of €5,000 to €75,000 as a loan or overdraft, based on turnover. We could not open BNF's business fee tables on the day, so its cost score is provisional and based only on what the package page says is free. Its app had no rating on the Malta App Store.
 
