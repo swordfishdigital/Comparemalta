@@ -1,37 +1,37 @@
 # L-aħjar kont tan-negozju f'Malta? Skorjajna tmienja, minn wamo sa BOV
 
-Erba' banek Maltin kontra erba' provdituri diġitali, skorjati fuq spejjeż, ftuħ, app, bankar lokali u protezzjoni. APS u HSBC jaqsmu l-ewwel post bi 3.8; wamo hija l-irħas mod biex tibda.
+Erba' banek Maltin kontra erba' provdituri diġitali, skorjati fuq l-ispejjeż, il-ftuħ, l-app u l-funzjonijiet, u l-bankar lokali bil-protezzjoni. Revolut tiġi l-ewwel, wamo t-tieni u l-irħas u l-aktar malajr biex tibda, u APS hija l-aħjar bank lokali.
 
 ## Il-matriċi
 
-| | Spejjeż | Ftuħ | App u funzjonijiet | Bankar lokali | Protezzjoni | Overall |
-|---|---|---|---|---|---|---|
-| APS Bank | 4 | 2 | 3 | 5 | 5 | 3.8 |
-| HSBC Malta | 2 | 3 | 4 | 5 | 5 | 3.8 |
-| Revolut Business | 4 | 5 | 5 | 1 | 3 | 3.6 |
-| BNF Bank | 3 | 3 | 2 | 5 | 5 | 3.6 |
-| wamo | 5 | 5 | 4 | 1 | 2 | 3.4 |
-| Wise Business | 4 | 4 | 4 | 1 | 2 | 3.0 |
-| Bank of Valletta | 1 | 1 | 2 | 5 | 5 | 2.8 |
-| Lombard Bank | 2 | 1 | 1 | 4 | 5 | 2.6 |
+| | Spejjeż | Ftuħ | App u funzjonijiet | Bankar lokali u protezzjoni | Overall |
+|---|---|---|---|---|---|
+| Revolut Business | 4 | 5 | 5 | 2 | 4.0 |
+| wamo | 5 | 5 | 4 | 1 | 3.8 |
+| APS Bank | 4 | 2 | 3 | 5 | 3.5 |
+| HSBC Malta | 2 | 3 | 4 | 5 | 3.5 |
+| Wise Business | 4 | 4 | 4 | 1 | 3.2 |
+| BNF Bank | 3 | 3 | 2 | 5 | 3.2 |
+| Bank of Valletta | 1 | 1 | 2 | 5 | 2.2 |
+| Lombard Bank | 2 | 1 | 1 | 4 | 2.0 |
 
 ## Kont b'kont
 
-1. **APS Bank** (L-aħjar b'mod ġenerali), 3.8 / 5: APS ma tniżżel l-ebda tariffa ta' manutenzjoni fix-xahar għall-kontijiet tan-negozju, ħlief €100 darba għall-applikazzjoni ta' kumpanija limitata sempliċi. Il-ħlasijiet SEPA u SEPA Instant mill-app myAPS huma b'xejn, u l-karti Visa debit tan-negozju, anke dawk żejda, ma jiswew xejn. L-app myAPS għandha 4.5 stilel f'Malta u hemm overdrafts u self għan-negozji. Il-problema hi l-ftuħ: tibda bit-telefon jew f'fergħa ma' relationship manager, u m'hemmx applikazzjoni online.
+1. **Revolut Business** (L-aħjar b'mod ġenerali), 4.0 / 5: Revolut Business taċċetta kumpaniji inkorporati f'Malta, u l-applikazzjoni tieħu madwar għaxar minuti. Il-pjanijiet jibdew minn €10 fix-xahar (Basic) u jitilgħu għal €35 u €125; skont it-tariffi taż-żona tal-ewro ta' Revolut, il-Basic jinkludi 10 trasferimenti lokali fix-xahar u €1,000 ta' kambju bla ħlas. L-app għandha 5.0 f'Malta, il-karti jaħdmu ma' Apple Pay u Google Pay, u tgħaqqad ma' Xero, Sage u oħrajn. Revolut Bank UAB hija bank liċenzjat fil-Litwanja, iżda l-IBAN jibda b'LT u mhux MT, u m'hemmx fergħat jew ċekkijiet.
 
-2. **HSBC Malta** (L-aħjar app ta' bank), 3.8 / 5: HSBC titlob €30 fix-xahar biex iżżomm kont ta' kumpanija (€12 għal min jaħdem għal rasu), allura mhux irħis. It-trasferimenti SEPA online jiswew biss €0.15 sa €1,000, u l-app HSBC Malta hija l-aħjar app ta' bank hawn b'4.7 stilel minn madwar 12,000 rating. Bl-HSBC Fusion, residenti f'Malta japplikaw online u mbagħad imorru għal appuntament qasir f'fergħa. Tajjeb tkun taf: CrediaBank qed tixtri sehem maġġoritarju, u t-tlestija hija mistennija fl-2027 jekk tiġi approvata.
+2. **wamo** (L-irħas u l-aktar malajr biex tibda), 3.8 / 5: wamo hija l-unika waħda hawn bi pjan b'xejn fix-xahar (Freemium) u bla tariffa tal-ftuħ, u l-pjanijiet bi ħlas jibdew minn €16 sa €20 fix-xahar skont l-għażla tal-ħlas. Ir-reġistrazzjoni tieħu 10 sa 15-il minuta, il-kont normalment ikun lest f'inqas minn 48 siegħa, u ħadd m'għandu għalfejn imur f'uffiċċju f'Malta. Ftit huma dawk hawn li jibdew daqshekk malajr. Ikollok karti Visa debit b'Apple Pay, invoices, għażla ta' POS biex tilqa' ħlasijiet bil-karta u konnessjoni ma' Xero; l-app għandha 4.4 minn 41 rating. wamo hija istituzzjoni tal-flus elettroniċi regolata fil-Finlandja, allura l-flus huma safeguarded u mhux koperti minn garanzija tad-depożiti, u l-IBANs tal-ewro huma Ġermaniżi, Daniżi, tal-Lussemburgu jew tar-Renju Unit, mhux Maltin.
 
-3. **Revolut Business** (L-aħjar diġitali b'mod ġenerali), 3.6 / 5: Revolut Business taċċetta kumpaniji inkorporati f'Malta, u l-applikazzjoni tieħu madwar għaxar minuti. Il-pjanijiet jibdew minn €10 fix-xahar (Basic) u jitilgħu għal €35 u €125; skont it-tariffi taż-żona tal-ewro ta' Revolut, il-Basic jinkludi 10 trasferimenti lokali fix-xahar u €1,000 ta' kambju bla ħlas. L-app għandha 5.0 f'Malta, il-karti jaħdmu ma' Apple Pay u Google Pay, u tgħaqqad ma' Xero, Sage u oħrajn. Revolut Bank UAB hija bank liċenzjat fil-Litwanja, iżda l-IBAN jibda b'LT u mhux MT, u m'hemmx fergħat jew ċekkijiet.
+3. **APS Bank** (L-aħjar bank lokali), 3.5 / 5: APS ma tniżżel l-ebda tariffa ta' manutenzjoni fix-xahar għall-kontijiet tan-negozju, ħlief €100 darba għall-applikazzjoni ta' kumpanija limitata sempliċi. Il-ħlasijiet SEPA u SEPA Instant mill-app myAPS huma b'xejn, u l-karti Visa debit tan-negozju, anke dawk żejda, ma jiswew xejn. L-app myAPS għandha 4.5 stilel f'Malta u hemm overdrafts u self għan-negozji. Il-problema hi l-ftuħ: tibda bit-telefon jew f'fergħa ma' relationship manager, u m'hemmx applikazzjoni online.
 
-4. **BNF Bank** (L-aħjar għal kreditu għal negozji żgħar), 3.6 / 5: Il-pakkett Micro Business ta' BNF tapplika għalih online u jiġi b'kont kurrenti, ktieb taċ-ċekkijiet, internet banking b'xejn u karta Mastercard debit b'xejn. L-iktar ħaġa li tispikka hija l-kreditu: linja ta' bejn €5,000 u €75,000 bħala self jew overdraft, skont it-turnover. Dakinhar ma rnexxielniex niftħu t-tabelli tat-tariffi tan-negozju ta' BNF, allura l-punteġġ tal-ispejjeż huwa provviżorju u bbażat biss fuq dak li l-paġna tgħid li hu b'xejn. L-app ma kellhiex rating fl-App Store ta' Malta.
+4. **HSBC Malta** (L-aħjar app ta' bank), 3.5 / 5: HSBC titlob €30 fix-xahar biex iżżomm kont ta' kumpanija (€12 għal min jaħdem għal rasu), allura mhux irħis. It-trasferimenti SEPA online jiswew biss €0.15 sa €1,000, u l-app HSBC Malta hija l-aħjar app ta' bank hawn b'4.7 stilel minn madwar 12,000 rating. Bl-HSBC Fusion, residenti f'Malta japplikaw online u mbagħad imorru għal appuntament qasir f'fergħa. Tajjeb tkun taf: CrediaBank qed tixtri sehem maġġoritarju, u t-tlestija hija mistennija fl-2027 jekk tiġi approvata.
 
-5. **wamo** (L-irħas biex tibda), 3.4 / 5: wamo hija l-unika waħda hawn bi pjan b'xejn fix-xahar (Freemium) u bla tariffa tal-ftuħ, u l-pjanijiet bi ħlas jibdew minn €16 sa €20 fix-xahar skont l-għażla tal-ħlas. Ir-reġistrazzjoni tieħu 10 sa 15-il minuta, il-kont normalment ikun lest f'inqas minn 48 siegħa, u ħadd m'għandu għalfejn imur f'uffiċċju f'Malta. Ikollok karti Visa debit b'Apple Pay, invoices, POS u konnessjoni ma' Xero; l-app għandha 4.4 minn 41 rating. wamo hija istituzzjoni tal-flus elettroniċi regolata fil-Finlandja, allura l-flus huma safeguarded u mhux koperti minn garanzija tad-depożiti, u l-IBANs tal-ewro huma Ġermaniżi, Daniżi, tal-Lussemburgu jew tar-Renju Unit, mhux Maltin.
+5. **Wise Business** (L-aħjar għal ħafna muniti), 3.2 / 5: Wise m'għandhiex tariffa fix-xahar u tħalli n-negozju jitħallas f'22 munita, jaqleb mill-0.2% u jħallas sa 1,000 persuna f'daqqa. Biex ikollok id-dettalji tal-kont hemm tariffa ta' darba (60 EUR fuq il-paġni Irlandiżi u Awstrijaċi ta' Wise; ma stajniex nikkonfermaw iċ-ċifra għal Malta). L-app ta' Wise għandha 4.8 f'Malta. Wise Europe hija istituzzjoni tal-ħlasijiet awtorizzata fil-Belġju, mhux bank, allura l-flus huma safeguarded bla assigurazzjoni tad-depożiti, u l-IBAN huwa Belġjan.
 
-6. **Wise Business** (L-aħjar għal ħafna muniti), 3.0 / 5: Wise m'għandhiex tariffa fix-xahar u tħalli n-negozju jitħallas f'22 munita, jaqleb mill-0.2% u jħallas sa 1,000 persuna f'daqqa. Biex ikollok id-dettalji tal-kont hemm tariffa ta' darba (60 EUR fuq il-paġni Irlandiżi u Awstrijaċi ta' Wise; ma stajniex nikkonfermaw iċ-ċifra għal Malta). L-app ta' Wise għandha 4.8 f'Malta. Wise Europe hija istituzzjoni tal-ħlasijiet awtorizzata fil-Belġju, mhux bank, allura l-flus huma safeguarded bla assigurazzjoni tad-depożiti, u l-IBAN huwa Belġjan.
+6. **BNF Bank** (L-aħjar għal kreditu għal negozji żgħar), 3.2 / 5: Il-pakkett Micro Business ta' BNF tapplika għalih online u jiġi b'kont kurrenti, ktieb taċ-ċekkijiet, internet banking b'xejn u karta Mastercard debit b'xejn. L-iktar ħaġa li tispikka hija l-kreditu: linja ta' bejn €5,000 u €75,000 bħala self jew overdraft, skont it-turnover. Dakinhar ma rnexxielniex niftħu t-tabelli tat-tariffi tan-negozju ta' BNF, allura l-punteġġ tal-ispejjeż huwa provviżorju u bbażat biss fuq dak li l-paġna tgħid li hu b'xejn. L-app ma kellhiex rating fl-App Store ta' Malta.
 
-7. **Bank of Valletta** (Servizz sħiħ, bieb bil-mod), 2.8 / 5: BOV toffri dak kollu li jista' jkollu bżonn negozju lokali, minn kotba taċ-ċekkijiet sa overdrafts, u d-depożiti huma koperti mid-Depositor Compensation Scheme ta' Malta sa €100,000. Iżda t-tariffi tagħha jniżżlu €30 fix-xahar ta' amministrazzjoni għal kumpaniji lokali, ħlasijiet SEPA online jiswew €1 sa €1,000 u €4 aktar minn hekk, u ħlas SEPA fil-fergħa jiswa €30. Biex tiftaħ trid tibbukkja appuntament f'fergħa wara r-reġistrazzjoni mal-Malta Business Registry u tgħaddi mid-due diligence, mingħajr żmien iddikjarat. L-app BOV Mobile għandha 2.6 f'Malta.
+7. **Bank of Valletta** (Servizz sħiħ, bieb bil-mod), 2.2 / 5: BOV toffri dak kollu li jista' jkollu bżonn negozju lokali, minn kotba taċ-ċekkijiet sa overdrafts, u d-depożiti huma koperti mid-Depositor Compensation Scheme ta' Malta sa €100,000. Iżda t-tariffi tagħha jniżżlu €30 fix-xahar ta' amministrazzjoni għal kumpaniji lokali, ħlasijiet SEPA online jiswew €1 sa €1,000 u €4 aktar minn hekk, u ħlas SEPA fil-fergħa jiswa €30. Biex tiftaħ trid tibbukkja appuntament f'fergħa wara r-reġistrazzjoni mal-Malta Business Registry u tgħaddi mid-due diligence, mingħajr żmien iddikjarat. L-app BOV Mobile għandha 2.6 f'Malta.
 
-8. **Lombard Bank** (Bank lokali żgħir), 2.6 / 5: Lombard titlob €100 biex tirrevedi applikazzjoni ta' kumpanija ġdida u €60 kull tliet xhur biex tmexxi l-kont, li jirriżulta irħas minn BOV jew HSBC. Il-ħlasijiet SEPA jiswew €1 sa €1,000 u €4 aktar minn hekk, u l-ewwel karta debit hija b'xejn, iżda l-infiq bil-karta f'muniti oħra jiswa 3%. Anke l-internet banking jeħtieġ żjara f'fergħa u formola tal-karta, u għalhekk tieħu l-inqas punti fuq il-ftuħ u l-funzjonijiet. Kumpaniji b'sidien barranin iħallsu ferm aktar.
+8. **Lombard Bank** (Bank lokali żgħir), 2.0 / 5: Lombard titlob €100 biex tirrevedi applikazzjoni ta' kumpanija ġdida u €60 kull tliet xhur biex tmexxi l-kont, li jirriżulta irħas minn BOV jew HSBC. Il-ħlasijiet SEPA jiswew €1 sa €1,000 u €4 aktar minn hekk, u l-ewwel karta debit hija b'xejn, iżda l-infiq bil-karta f'muniti oħra jiswa 3%. Anke l-internet banking jeħtieġ żjara f'fergħa u formola tal-karta, u għalhekk tieħu l-inqas punti fuq il-ftuħ u l-funzjonijiet. Kumpaniji b'sidien barranin iħallsu ferm aktar.
 
 ## Liema wieħed jaqbel għalik
 

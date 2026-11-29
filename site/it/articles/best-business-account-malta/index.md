@@ -1,37 +1,37 @@
 # Il miglior conto aziendale a Malta? Ne abbiamo valutati otto, da wamo a BOV
 
-Quattro banche maltesi contro quattro operatori digitali, valutati su costi, apertura, app, banca locale e tutela. APS e HSBC sono in testa a pari merito con 3,8; wamo è il modo più economico per iniziare.
+Quattro banche maltesi contro quattro operatori digitali, valutati su costi, apertura, app e funzioni, banca locale e tutela. Revolut è prima, wamo seconda e la più economica e rapida per iniziare, APS la migliore banca locale.
 
 ## La matrice
 
-| | Costi | Apertura | App e funzioni | Banca locale | Tutela | Overall |
-|---|---|---|---|---|---|---|
-| APS Bank | 4 | 2 | 3 | 5 | 5 | 3.8 |
-| HSBC Malta | 2 | 3 | 4 | 5 | 5 | 3.8 |
-| Revolut Business | 4 | 5 | 5 | 1 | 3 | 3.6 |
-| BNF Bank | 3 | 3 | 2 | 5 | 5 | 3.6 |
-| wamo | 5 | 5 | 4 | 1 | 2 | 3.4 |
-| Wise Business | 4 | 4 | 4 | 1 | 2 | 3.0 |
-| Bank of Valletta | 1 | 1 | 2 | 5 | 5 | 2.8 |
-| Lombard Bank | 2 | 1 | 1 | 4 | 5 | 2.6 |
+| | Costi | Apertura | App e funzioni | Banca locale e tutela | Overall |
+|---|---|---|---|---|---|
+| Revolut Business | 4 | 5 | 5 | 2 | 4.0 |
+| wamo | 5 | 5 | 4 | 1 | 3.8 |
+| APS Bank | 4 | 2 | 3 | 5 | 3.5 |
+| HSBC Malta | 2 | 3 | 4 | 5 | 3.5 |
+| Wise Business | 4 | 4 | 4 | 1 | 3.2 |
+| BNF Bank | 3 | 3 | 2 | 5 | 3.2 |
+| Bank of Valletta | 1 | 1 | 2 | 5 | 2.2 |
+| Lombard Bank | 2 | 1 | 1 | 4 | 2.0 |
 
 ## Conto per conto
 
-1. **APS Bank** (La migliore in assoluto), 3.8 / 5: APS non indica alcun canone mensile per i conti business, solo una commissione una tantum di 100 euro per la domanda di una società a responsabilità limitata semplice. I bonifici SEPA e SEPA Instant inviati dall'app myAPS sono gratuiti e le carte Visa debit aziendali, anche aggiuntive, non costano nulla. L'app myAPS ha 4,5 stelle a Malta e sono disponibili fidi e prestiti. Il limite è l'apertura: si parte per telefono o in filiale con un relationship manager, senza domanda online.
+1. **Revolut Business** (La migliore in assoluto), 4.0 / 5: Revolut Business accetta società costituite a Malta e la domanda richiede una decina di minuti. I piani partono da 10 euro al mese (Basic) e salgono a 35 e 125 euro; secondo il tariffario per l'area euro di Revolut, il Basic include 10 bonifici locali al mese e 1.000 euro di cambio senza commissioni. L'app ha 5,0 a Malta, le carte funzionano con Apple Pay e Google Pay e si collega a Xero, Sage e altri. Revolut Bank UAB è una banca autorizzata in Lituania, ma l'IBAN inizia con LT e non con MT, e non ci sono filiali né assegni.
 
-2. **HSBC Malta** (La migliore app bancaria), 3.8 / 5: HSBC applica 30 euro al mese per la tenuta di un conto societario (12 euro per le ditte individuali), quindi non è economica. I bonifici SEPA online costano solo 0,15 euro fino a 1.000 euro e l'app HSBC Malta è la banca meglio valutata qui, con 4,7 stelle su circa 12.000 recensioni. Con HSBC Fusion chi risiede a Malta fa domanda online e poi passa brevemente in filiale. Da sapere: CrediaBank sta acquistando la quota di maggioranza, con chiusura prevista nel 2027 se approvata.
+2. **wamo** (La più economica e rapida per iniziare), 3.8 / 5: wamo è l'unica qui con un piano mensile gratuito (Freemium) e senza costi di attivazione; i piani a pagamento partono da 16 a 20 euro al mese a seconda della fatturazione indicata. La registrazione richiede 10-15 minuti, il conto è di norma pronto in meno di 48 ore e non serve passare da un ufficio a Malta. Pochi qui partono così in fretta. Ci sono carte Visa debit con Apple Pay, fatturazione, un POS per accettare pagamenti con carta e collegamento a Xero; l'app ha 4,4 su 41 valutazioni. wamo è un istituto di moneta elettronica vigilato in Finlandia: i fondi sono segregati ma non coperti da garanzia sui depositi, e gli IBAN in euro sono tedeschi, danesi, lussemburghesi o britannici, non maltesi.
 
-3. **Revolut Business** (La migliore digitale completa), 3.6 / 5: Revolut Business accetta società costituite a Malta e la domanda richiede una decina di minuti. I piani partono da 10 euro al mese (Basic) e salgono a 35 e 125 euro; secondo il tariffario per l'area euro di Revolut, il Basic include 10 bonifici locali al mese e 1.000 euro di cambio senza commissioni. L'app ha 5,0 a Malta, le carte funzionano con Apple Pay e Google Pay e si collega a Xero, Sage e altri. Revolut Bank UAB è una banca autorizzata in Lituania, ma l'IBAN inizia con LT e non con MT, e non ci sono filiali né assegni.
+3. **APS Bank** (La migliore banca locale), 3.5 / 5: APS non indica alcun canone mensile per i conti business, solo una commissione una tantum di 100 euro per la domanda di una società a responsabilità limitata semplice. I bonifici SEPA e SEPA Instant inviati dall'app myAPS sono gratuiti e le carte Visa debit aziendali, anche aggiuntive, non costano nulla. L'app myAPS ha 4,5 stelle a Malta e sono disponibili fidi e prestiti. Il limite è l'apertura: si parte per telefono o in filiale con un relationship manager, senza domanda online.
 
-4. **BNF Bank** (La migliore per il credito alle piccole imprese), 3.6 / 5: Il pacchetto Micro Business di BNF si richiede online e include conto corrente, libretto di assegni, internet banking gratuito e una carta Mastercard debit gratuita. Il punto forte è il credito: una linea da 5.000 a 75.000 euro come prestito o fido, in base al fatturato. Non siamo riusciti ad aprire i tariffari business di BNF, quindi il voto sui costi è provvisorio e si basa solo su ciò che la pagina indica come gratuito. L'app non aveva valutazioni sull'App Store di Malta.
+4. **HSBC Malta** (La migliore app bancaria), 3.5 / 5: HSBC applica 30 euro al mese per la tenuta di un conto societario (12 euro per le ditte individuali), quindi non è economica. I bonifici SEPA online costano solo 0,15 euro fino a 1.000 euro e l'app HSBC Malta è la banca meglio valutata qui, con 4,7 stelle su circa 12.000 recensioni. Con HSBC Fusion chi risiede a Malta fa domanda online e poi passa brevemente in filiale. Da sapere: CrediaBank sta acquistando la quota di maggioranza, con chiusura prevista nel 2027 se approvata.
 
-5. **wamo** (La più economica per iniziare), 3.4 / 5: wamo è l'unica qui con un piano mensile gratuito (Freemium) e senza costi di attivazione; i piani a pagamento partono da 16 a 20 euro al mese a seconda della fatturazione indicata. La registrazione richiede 10-15 minuti, il conto è di norma pronto in meno di 48 ore e non serve passare da un ufficio a Malta. Ci sono carte Visa debit con Apple Pay, fatturazione, POS e collegamento a Xero; l'app ha 4,4 su 41 valutazioni. wamo è un istituto di moneta elettronica vigilato in Finlandia: i fondi sono segregati ma non coperti da garanzia sui depositi, e gli IBAN in euro sono tedeschi, danesi, lussemburghesi o britannici, non maltesi.
+5. **Wise Business** (La migliore per più valute), 3.2 / 5: Wise non ha canone mensile e permette di incassare in 22 valute, convertire da 0,2% e pagare fino a 1.000 persone in un solo lotto. Per ottenere le coordinate bancarie c'è una commissione una tantum (60 euro sulle pagine irlandese e austriaca di Wise; la cifra per Malta non l'abbiamo potuta confermare). L'app Wise ha 4,8 a Malta. Wise Europe è un istituto di pagamento autorizzato in Belgio, non una banca: il denaro è segregato senza garanzia sui depositi e l'IBAN è belga.
 
-6. **Wise Business** (La migliore per più valute), 3.0 / 5: Wise non ha canone mensile e permette di incassare in 22 valute, convertire da 0,2% e pagare fino a 1.000 persone in un solo lotto. Per ottenere le coordinate bancarie c'è una commissione una tantum (60 euro sulle pagine irlandese e austriaca di Wise; la cifra per Malta non l'abbiamo potuta confermare). L'app Wise ha 4,8 a Malta. Wise Europe è un istituto di pagamento autorizzato in Belgio, non una banca: il denaro è segregato senza garanzia sui depositi e l'IBAN è belga.
+6. **BNF Bank** (La migliore per il credito alle piccole imprese), 3.2 / 5: Il pacchetto Micro Business di BNF si richiede online e include conto corrente, libretto di assegni, internet banking gratuito e una carta Mastercard debit gratuita. Il punto forte è il credito: una linea da 5.000 a 75.000 euro come prestito o fido, in base al fatturato. Non siamo riusciti ad aprire i tariffari business di BNF, quindi il voto sui costi è provvisorio e si basa solo su ciò che la pagina indica come gratuito. L'app non aveva valutazioni sull'App Store di Malta.
 
-7. **Bank of Valletta** (Servizio completo, porta lenta), 2.8 / 5: BOV offre tutto ciò che può servire a un'impresa locale, dagli assegni ai fidi, e i depositi sono coperti dal Depositor Compensation Scheme maltese fino a 100.000 euro. Ma il tariffario prevede 30 euro al mese di spese amministrative per le società locali, i bonifici SEPA online costano 1 euro fino a 1.000 euro e 4 euro oltre, e allo sportello 30 euro. Per aprire serve un appuntamento in filiale dopo la registrazione al Malta Business Registry e la due diligence, senza tempi indicati. L'app BOV Mobile ha 2,6 a Malta.
+7. **Bank of Valletta** (Servizio completo, porta lenta), 2.2 / 5: BOV offre tutto ciò che può servire a un'impresa locale, dagli assegni ai fidi, e i depositi sono coperti dal Depositor Compensation Scheme maltese fino a 100.000 euro. Ma il tariffario prevede 30 euro al mese di spese amministrative per le società locali, i bonifici SEPA online costano 1 euro fino a 1.000 euro e 4 euro oltre, e allo sportello 30 euro. Per aprire serve un appuntamento in filiale dopo la registrazione al Malta Business Registry e la due diligence, senza tempi indicati. L'app BOV Mobile ha 2,6 a Malta.
 
-8. **Lombard Bank** (Piccola banca locale), 2.6 / 5: Lombard applica 100 euro per l'esame di una nuova domanda societaria e 60 euro a trimestre per la gestione del conto, meno di BOV o HSBC. I bonifici SEPA costano 1 euro fino a 1.000 euro e 4 euro oltre, e la prima carta di debito è gratuita, ma le spese in altre valute costano il 3%. Anche l'internet banking richiede una visita in filiale e un modulo cartaceo, per questo ha i voti più bassi su apertura e funzioni. Le società a proprietà estera pagano sensibilmente di più.
+8. **Lombard Bank** (Piccola banca locale), 2.0 / 5: Lombard applica 100 euro per l'esame di una nuova domanda societaria e 60 euro a trimestre per la gestione del conto, meno di BOV o HSBC. I bonifici SEPA costano 1 euro fino a 1.000 euro e 4 euro oltre, e la prima carta di debito è gratuita, ma le spese in altre valute costano il 3%. Anche l'internet banking richiede una visita in filiale e un modulo cartaceo, per questo ha i voti più bassi su apertura e funzioni. Le società a proprietà estera pagano sensibilmente di più.
 
 ## Quale fa per voi
 
