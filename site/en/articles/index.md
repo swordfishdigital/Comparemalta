@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [The best business account in Malta? We scored eight, from wamo to BOV](https://comparemalta.ai/en/articles/best-business-account-malta/) (2026-11-29): Four Maltese banks against four digital providers, scored on cost, opening, app, local banking and protection. APS and HSBC tie at the top on 3.8; wamo is the cheapest way to start.
 - [Malta's eight best rooftops, from Valletta to Mellieħa](https://comparemalta.ai/en/articles/best-rooftops-malta/) (2026-11-27): Harbour sunsets, infinity pools and the island's highest views: eight rooftop bars and terraces worth the lift ride, in order of a trip from Valletta up the coast.
 - [Lahmacun: what it is, where it comes from and three places to eat it in Malta](https://comparemalta.ai/en/articles/lahmacun-history-where-to-eat-malta/) (2026-11-25): A paper-thin flatbread with spiced minced meat, rolled up with parsley and lemon. Its story runs from medieval Aleppo to Gaziantep, and these are three places that serve it in Malta.
 - [Malta's three best supermarket experiences](https://comparemalta.ai/en/articles/best-supermarket-experiences-malta/) (2026-11-23): Late hours and calm aisles, the cheapest big weekly shop, or the lowest prices on own brands: the three supermarkets that get the experience right, and who each one suits.

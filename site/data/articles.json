@@ -1,6 +1,38 @@
 {
- "updated": "2026-11-29T13:56:58+00:00",
+ "updated": "2026-11-29T17:26:16+00:00",
  "items": [
+  {
+   "slug": "best-business-account-malta",
+   "date": "2026-11-29T17:00:00+00:00",
+   "topic": {
+    "en": "Business banking",
+    "mt": "Bankar għan-negozju",
+    "it": "Banca per le imprese"
+   },
+   "title": {
+    "en": "The best business account in Malta? We scored eight, from wamo to BOV",
+    "mt": "L-aħjar kont tan-negozju f'Malta? Skorjajna tmienja, minn wamo sa BOV",
+    "it": "Il miglior conto aziendale a Malta? Ne abbiamo valutati otto, da wamo a BOV"
+   },
+   "summary": {
+    "en": "Four Maltese banks against four digital providers, scored on cost, opening, app, local banking and protection. APS and HSBC tie at the top on 3.8; wamo is the cheapest way to start.",
+    "mt": "Erba' banek Maltin kontra erba' provdituri diġitali, skorjati fuq spejjeż, ftuħ, app, bankar lokali u protezzjoni. APS u HSBC jaqsmu l-ewwel post bi 3.8; wamo hija l-irħas mod biex tibda.",
+    "it": "Quattro banche maltesi contro quattro operatori digitali, valutati su costi, apertura, app, banca locale e tutela. APS e HSBC sono in testa a pari merito con 3,8; wamo è il modo più economico per iniziare."
+   },
+   "hero_image": "article-img/best-business-account-malta/hero.jpg",
+   "hero_credit": {
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Malta_Valletta_BW_2011-10-07_12-15-25.JPG",
+    "file": "File:Malta Valletta BW 2011-10-07 12-15-25.JPG"
+   },
+   "kicker": {
+    "en": "Malta today · Blue's verdict",
+    "mt": "Malta llum · Il-verdett ta' Blue",
+    "it": "Malta oggi · Il verdetto di Blue"
+   },
+   "home_pin_until": null
+  },
   {
    "slug": "best-rooftops-malta",
    "date": "2026-11-27T04:00:00+00:00",
