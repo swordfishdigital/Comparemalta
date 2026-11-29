@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T12:56:40+00:00",
- "date": "2026-11-28",
+ "updated": "2026-11-29T13:19:32+00:00",
+ "date": "2026-11-29",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,26 +15,26 @@
    "featured": true
   },
   {
-   "provider": "Tartarun",
-   "area": "Marsaxlokk",
-   "cuisine": "Seafood",
-   "price_level": 3,
-   "rating": 4.6,
-   "reviews": 1400,
-   "highlight": "Catch of the day",
-   "url": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta"
-  },
-  {
-   "provider": "Rubino",
-   "area": "Valletta",
+   "provider": "Ta' Kris",
+   "area": "Sliema",
    "cuisine": "Traditional Maltese",
    "price_level": 2,
-   "rating": 4.6,
-   "reviews": 1500,
-   "highlight": "Cassata Siciliana",
-   "url": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta"
+   "rating": 4.5,
+   "reviews": 3500,
+   "highlight": "Rabbit stew (stuffat tal-fenek)",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Kris+Sliema+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Kris+Sliema+Malta"
+  },
+  {
+   "provider": "ION Harbour",
+   "area": "Valletta",
+   "cuisine": "Fine dining",
+   "price_level": 4,
+   "rating": 4.8,
+   "reviews": 600,
+   "highlight": "Two Michelin stars, harbour view",
+   "url": "https://www.google.com/maps/search/?api=1&query=ION+Harbour+Valletta+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=ION+Harbour+Valletta+Malta"
   }
  ]
 }
