@@ -1,6 +1,105 @@
 {
- "updated": "2026-11-30T15:20:37+00:00",
+ "updated": "2026-11-30T16:32:50+00:00",
  "items": [
+  {
+   "id": "b7da6f325597",
+   "title": "Nationalist Polish president vetoes liberalising abortion",
+   "url": "https://timesofmalta.com/article/nationalist-polish-president-vetoes-liberalising-abortion.1137913",
+   "source": "Times of Malta",
+   "published": "2026-11-30T16:30:00+00:00",
+   "summary": "A photograph taken on November 29, 2026 shows badges featuring pictures of Poland's president Karol Nawrocki among patriotic and historical images for sale outside the headquarters of Poland's Constitutional Court in War",
+   "image": "news-img/b7da6f325597.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/bc2315402f491e87465a97ba601d7584722d1c2f-1796055727-08ceb96d-1920x1280.jpg"
+  },
+  {
+   "id": "7468a82d42a5",
+   "title": "Caruana says PM never pressured him to implement policies he disagreed with",
+   "url": "https://timesofmalta.com/article/caruana-says-pm-never-pressured-implement-policies-disagreed.1137912",
+   "source": "Times of Malta",
+   "published": "2026-11-30T16:20:00+00:00",
+   "summary": "Finance Minister Clyde Caruana said Prime Minister Robert Abela never forced him to agree on budget measures. Photo: Chris Sant Fournier",
+   "image": "news-img/7468a82d42a5.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/6e6ff8663d59b5df73ebc4f892c4c28d1a939b39-1796055312-31f8cca4-1920x1280.jpg"
+  },
+  {
+   "id": "efce99c18a04",
+   "title": "Gaza authorities say Israeli strikes kill three including girl",
+   "url": "https://timesofmalta.com/article/gaza-authorities-say-israeli-strikes-kill-three-including-girl.1137911",
+   "source": "Times of Malta",
+   "published": "2026-11-30T16:00:00+00:00",
+   "summary": "AFP photo showing family mourning over the shrouded body of Ibrahim al-Mashhal, who was killed in an Israeli air strike at his home in Gaza City.",
+   "image": "news-img/efce99c18a04.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/807e01414ba028cd5385f390811a5c723eb3493b-1796055247-0dee2a55-1920x1280.jpg"
+  },
+  {
+   "id": "16a8511a20a1",
+   "title": "Watch: Renovation Project On Social Housing Block In Ħal Farruġ Completed",
+   "url": "https://lovinmalta.com/news/watch-renovation-project-on-social-housing-block-in-hal-farrug-completed/",
+   "source": "Lovin Malta",
+   "published": "2026-11-30T15:55:20+00:00",
+   "summary": "Renovation works on a social housing block comprising six residential apartments in Triq il-Masgar, Ħal Farruġ, limits of Luqa, have been completed following an estimated investment of €64,000. Housing and Lands Minister",
+   "image": "news-img/16a8511a20a1.jpg",
+   "topic": "Property",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/FB-COVER-CHAR-6-4-1024x536.jpg"
+  },
+  {
+   "id": "c733f6ee17b7",
+   "title": "eCabs Technologies platform powers London’s Ride Nuff",
+   "url": "https://businessnow.mt/ecabs-technologies-platform-powers-londons-ride-nuff/",
+   "source": "Business Now",
+   "published": "2026-11-30T15:49:41+00:00",
+   "summary": "Nuff has more than 5,000 drivers onboarded\nThe post eCabs Technologies platform powers London’s Ride Nuff appeared first on BusinessNow.mt.",
+   "image": "news-img/c733f6ee17b7.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/11/nuff-scaled.jpeg"
+  },
+  {
+   "id": "f87995bffd3c",
+   "title": "Watch: ‘We Don’t Need More Studies, We React With Facts’ – Robert Abela On Eight-Year-Old Population Report",
+   "url": "https://lovinmalta.com/news/news-politics/watch-we-dont-need-more-studies-we-react-with-facts-robert-abela-on-eight-year-old-population-report/",
+   "source": "Lovin Malta",
+   "published": "2026-11-30T15:42:01+00:00",
+   "summary": "Prime Minister Robert Abela has offered his initial comments on today’s hours-long release presentation of an eight-year-old report on Malta’s population and workforce, explaining the decade-long differences the country ",
+   "image": "news-img/f87995bffd3c.jpg",
+   "topic": "Politics",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/LOVIN-MALTA-ROBERT-ABELA-POPULATION-REPORT-CLYDE-CARUANA-1024x536.jpg"
+  },
+  {
+   "id": "8f4833d3f510",
+   "title": "Start-Ups And SMEs Can Explore New EU Funding Opportunities At Xjenza Malta Webinar",
+   "url": "https://lovinmalta.com/news/start-ups-and-smes-can-explore-new-eu-funding-opportunities-at-xjenza-malta-webinar/",
+   "source": "Lovin Malta",
+   "published": "2026-11-30T15:25:20+00:00",
+   "summary": "Researchers, start-ups and businesses in Malta are invited to explore a new wave of European funding opportunities as the European Innovation Council (EIC) unveils its 2027 Work Programme, making more than €1.8 billion a",
+   "image": "news-img/8f4833d3f510.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/mariam-fb-covers-4-42-1024x577.jpg"
+  },
+  {
+   "id": "53e68ce0ed34",
+   "title": "No consultation before public land transferred to Mellieħa developer - NAO",
+   "url": "https://timesofmalta.com/article/mellieha-salib-lands-authority-nao-price-consulted.1137907",
+   "source": "Times of Malta",
+   "published": "2026-11-30T15:25:00+00:00",
+   "summary": "An aerial view of the site, which is outlined in yellow. Photo: Google Earth",
+   "image": "news-img/53e68ce0ed34.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/3e6260d83299109e25381303fbb0d4e5f4f64055-1796050691-faa3107d-1920x1280.png"
+  },
+  {
+   "id": "6db47c3a7038",
+   "title": "Cleansing and Maintenance Division to get a spring clean",
+   "url": "https://timesofmalta.com/article/cleansing-maintenance-division-undergo-organisational-reform.1137909",
+   "source": "Times of Malta",
+   "published": "2026-11-30T15:20:00+00:00",
+   "summary": "Malta will be divided into four sections and sixteen operational zones Zerafa Civelli said. Photo: Alison Zerafa Civelli",
+   "image": "news-img/6db47c3a7038.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/7e111b15dbabce41554caad1b697ca8acd5bf640-1796050184-642ee3ac-1920x1280.jpeg"
+  },
   {
    "id": "ce6140e71372",
    "title": "Watch: Maltese Weightlifter Tenishia Thornton Smashes National Records And Claims First Place",
@@ -277,17 +376,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/1-29-1024x577.jpg"
   },
   {
-   "id": "cdd6b0452a4f",
-   "title": "Watch: Ta’ Qali National Park Transforms Into Magical Christmas Wonderland",
-   "url": "https://lovinmalta.com/news/local/watch-ta-qali-national-park-transforms-into-magical-christmas-wonderland/",
-   "source": "Lovin Malta",
-   "published": "2026-11-30T10:25:24+00:00",
-   "summary": "Christmas magic has officially arrived at Ta’ Qali National Park, with dazzling festive lights and decorations transforming the popular outdoor space into a winter wonderland.   View this post on Instagram   A post share",
-   "image": "news-img/cdd6b0452a4f.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/Dylan-Covers-3-52-1024x536.jpg"
-  },
-  {
    "id": "68e587f7032a",
    "title": "PN says Abela rushed reforms to pre-empt Opposition’s rule-of-law bill",
    "url": "https://newsbook.com.mt/en/pn-says-abela-rushed-reforms-to-pre-empt-oppositions-rule-of-law-bill/",
@@ -308,17 +396,6 @@
    "image": "news-img/89516a4ae9e2.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/2861872b2a26b42f414a8f24dfb2c197c1bbbe75-1796036310-fa007c5a-1920x1280.jpg"
-  },
-  {
-   "id": "888ddcfad53f",
-   "title": "KM Malta Airlines Announces New Direct Flights To Bilbao For Summer 2027 | Lovin Malta",
-   "url": "https://lovinmalta.com/lifestyle/travel/km-malta-airlines-announces-new-direct-flights-to-bilbao-for-summer-2027/",
-   "source": "Lovin Malta",
-   "published": "2026-11-30T10:14:59+00:00",
-   "summary": "KM Malta Airlines has announced the launch of a new direct route connecting Malta to Bilbao, in the Basque Country in northern Spain, starting on 8th June 2027. The new route will operate twice weekly, every Tuesday and ",
-   "image": "news-img/888ddcfad53f.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/FB-COVER-CHAR-4-3-1024x536.jpg"
   },
   {
    "id": "97cec5f57770",
@@ -354,39 +431,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/6be792ff852a5801a70a4bb6107495b17031a2db-1796033090-5b489200-1920x1280.jpg"
   },
   {
-   "id": "273483ad10d3",
-   "title": "Centenary screening of ‘Prince Achmed’ to feature live score by Renzo Spiteri",
-   "url": "https://timesofmalta.com/article/centenary-screening-prince-achmed-feature-live-score-renzo-spiteri.1137893",
-   "source": "Times of Malta",
-   "published": "2026-11-30T09:50:00+00:00",
-   "summary": "A still from 'The Adventures of Prince Achmed' (1926).",
-   "image": "news-img/273483ad10d3.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/3a92e351bac1ac3fc8ab37f33d6c10bbee9b6ff9-1796032814-df10783e-1920x1280.jpg"
-  },
-  {
-   "id": "2406e59310cd",
-   "title": "Malta Braces For Chilly December Start As Temperatures Drop To 10°C | Lovin Malta",
-   "url": "https://lovinmalta.com/news/local/malta-braces-for-chilly-december-start-as-temperatures-drop-to-10c/",
-   "source": "Lovin Malta",
-   "published": "2026-11-30T09:36:52+00:00",
-   "summary": "It might finally be time to bring out those winter jackets and extra blankets, as Malta is set to experience a noticeable drop in temperatures this week. According to the Malta Met Office’s seven-day forecast, daytime te",
-   "image": "news-img/2406e59310cd.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/Dylan-Covers-3-51-1024x536.jpg"
-  },
-  {
-   "id": "445c2a1d330a",
-   "title": "'My life was turned upside down' - boating accident survivor",
-   "url": "https://timesofmalta.com/article/my-life-turned-upside-down-boating-accident-survivor.1137891",
-   "source": "Times of Malta",
-   "published": "2026-11-30T09:30:00+00:00",
-   "summary": "Daniel Buttigieg has thanked all those who supported him after a boating accident three weeks ago.",
-   "image": "news-img/445c2a1d330a.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/22f27764c6c982982df91fbe121b195d3aa78cd0-1796031492-7649c9e4-1920x1280.jpg"
-  },
-  {
    "id": "81030098f2dc",
    "title": "Watch: ‘Why should Maltese workers subsidise foreign workers?’ Caruana asks",
    "url": "https://newsbook.com.mt/en/watch-clyde-caruana-explains-2018-population-study-in-three-hour-presentation/",
@@ -409,17 +453,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/11/17180504/mcast.jpg"
   },
   {
-   "id": "13150c02f346",
-   "title": "What the first Malta Skills Championships showcased",
-   "url": "https://timesofmalta.com/article/first-malta-skills-championships-showcased-a2.1137889",
-   "source": "Times of Malta",
-   "published": "2026-11-30T08:21:00+00:00",
-   "summary": "For the National Skills Council, MCAST, ITS and the partners involved, the priority now is to build on the foundation established through this first edition.",
-   "image": "news-img/13150c02f346.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/d3476c1fc6cc73b9a8e9dd675354542e15bf4165-1796026912-6c3e9daf-1920x1280.jpg"
-  },
-  {
    "id": "c8a2b108d1eb",
    "title": "Spain’s rightward shift puts neo-Francoist Vox at the heart of power",
    "url": "https://newsbook.com.mt/en/spains-rightward-shift-puts-neo-francoist-vox-at-the-heart-of-power/",
@@ -429,28 +462,6 @@
    "image": "news-img/c8a2b108d1eb.jpg",
    "topic": "Politics",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/30073838/933500594_1878959736543776_2015318909095589067_n.jpeg"
-  },
-  {
-   "id": "92163a0b9388",
-   "title": "This Christmas, make every gift special with The Master Cellar",
-   "url": "https://timesofmalta.com/article/christmas-make-every-gift-special-master-cellar-a2.1137887",
-   "source": "Times of Malta",
-   "published": "2026-11-30T07:49:00+00:00",
-   "summary": "This Christmas, The Master Cellar presents a vast selection of ready-made hampers and gift packs, thoughtfully curated to suit a wide range of tastes, occasions and budgets.",
-   "image": "news-img/92163a0b9388.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/fd047bc857c68c16c970f430541e18192f0d456a-1796024985-89615427-1920x1280.png"
-  },
-  {
-   "id": "c730b5246df9",
-   "title": "November 30: The front page of Times of Malta 10, 25 and 50 years ago",
-   "url": "https://timesofmalta.com/article/november-30-front-page-times-malta-10-25-50-years-ago.1137340",
-   "source": "Times of Malta",
-   "published": "2026-11-30T07:04:00+00:00",
-   "summary": "Times of Malta through the years.",
-   "image": "news-img/c730b5246df9.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/616fcd1dbb61251ec1916c20e73d3178440989bf-1795081036-c37d0f34-1920x1280.jpg"
   },
   {
    "id": "40cce9fc4f77",
@@ -583,17 +594,6 @@
    "image": "news-img/7339ec805cbf.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/01/tourism-valletta-pexels-pham-ngoc-anh-170983008-14237616-social.jpg"
-  },
-  {
-   "id": "3fb3edfe581d",
-   "title": "Gozo operators report cancellations following eco-tax hike announcement, GTA says",
-   "url": "https://businessnow.mt/gozo-operators-report-cancellations-following-eco-tax-hike-announcement-gta-says/",
-   "source": "Business Now",
-   "published": "2026-11-26T10:21:09+00:00",
-   "summary": "Association calls for a flat eco-contribution rate of €4.00 per person per night across all accommodation establishments in Gozo\nThe post Gozo operators report cancellations following eco-tax hike announcement, GTA says ",
-   "image": "news-img/3fb3edfe581d.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2022/08/petar-avramoski-1HyUPVBHHQs-unsplash.jpg"
   },
   {
    "id": "1a59bdbc1872",
