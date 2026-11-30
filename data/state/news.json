@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:13:39+00:00",
+ "updated": "2026-11-30T07:32:58+00:00",
  "items": [
   {
    "id": "c730b5246df9",
@@ -132,6 +132,28 @@
    "image": "news-img/e75dc85aad91.jpg",
    "topic": "Business",
    "image_src": "https://cdn-attachments.timesofmalta.com/245f1baab31b62c4d210830618cea930e4eb3975-1795779583-e1b9cce4-1920x1280.jpg"
+  },
+  {
+   "id": "af26c1d846c3",
+   "title": "In pictures: Postcards – before the gendus miracle",
+   "url": "https://timesofmalta.com/article/pictures-postcards-gendus-miracle.1137647",
+   "source": "Times of Malta",
+   "published": "2026-11-30T05:30:00+00:00",
+   "summary": "Maltese ploughman, postcard used in 1911. Photos: All postcards from the author’s collection",
+   "image": "news-img/af26c1d846c3.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/b7eeb5dc3d852dbccd5a7e8c4363dbf3a8851e16-1795608740-1fa2b49d-1920x1280.jpg"
+  },
+  {
+   "id": "e9349b1410aa",
+   "title": "Burlò – November 30, 2026",
+   "url": "https://timesofmalta.com/article/burlo-november-30-2026.1137878",
+   "source": "Times of Malta",
+   "published": "2026-11-30T05:29:00+00:00",
+   "summary": "Malta in Motion",
+   "image": "news-img/e9349b1410aa.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/8603588286dc3be3d337d27a2a049fa8665933d3-1795968450-37ae312d-1920x1280.jpg"
   },
   {
    "id": "c39094d54744",
@@ -277,17 +299,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/096e2b89ab07728dc4312aa08e58bac1c22e82ae-1795969374-a6b5cc85-1920x1280.jpg"
   },
   {
-   "id": "a8d24c883f15",
-   "title": "Capsized tanker expected in Spanish port on Wednesday",
-   "url": "https://timesofmalta.com/article/capsized-tanker-expected-spanish-port-wednesday.1137871",
-   "source": "Times of Malta",
-   "published": "2026-11-29T14:59:00+00:00",
-   "summary": "The Maltese-flagged Med Emre overturned early on Thursday.",
-   "image": "news-img/a8d24c883f15.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795964491-90a42dd3-1920x1280.jpg"
-  },
-  {
    "id": "2dafa52ff40f",
    "title": "Gozo Charity Music Night To Raise Funds For Puttinu Cares",
    "url": "https://lovinmalta.com/lifestyle/things-to-do/gozo-charity-music-night-to-raise-funds-for-puttinu-cares/",
@@ -297,17 +308,6 @@
    "image": "news-img/2dafa52ff40f.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/11/FB-COVER-CHAR-4-1-1024x536.jpg"
-  },
-  {
-   "id": "508f9e8c7c9e",
-   "title": "Doctors' union claims intimidation as its vice-president resigns",
-   "url": "https://timesofmalta.com/article/doctors-union-claims-intimidation-vicepresident-resigns.1137870",
-   "source": "Times of Malta",
-   "published": "2026-11-29T14:27:00+00:00",
-   "summary": "The doctors' union has claimed its vice president resigned after an attempt at intimidation.",
-   "image": "news-img/508f9e8c7c9e.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/64f4e7f3bfa7674d7acf7729fb7fdc2d8b9eaa70-1795963991-50278e20-1920x1280.jpg"
   },
   {
    "id": "7699be0f406a",

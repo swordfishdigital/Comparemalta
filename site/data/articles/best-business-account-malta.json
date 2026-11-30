@@ -104,7 +104,8 @@
        "onb": 5,
        "feat": 5,
        "local": 3
-      }
+      },
+      "url": "https://www.revolut.com/en-MT/business/business-account-plans"
      },
      {
       "name": "wamo",
@@ -114,7 +115,8 @@
        "onb": 5,
        "feat": 4,
        "local": 3
-      }
+      },
+      "url": "https://wamo.io/malta-business-account"
      },
      {
       "name": "Wise Business",
@@ -124,7 +126,8 @@
        "onb": 4,
        "feat": 4,
        "local": 3
-      }
+      },
+      "url": "https://wise.com/mt/pricing/business"
      },
      {
       "name": "HSBC Malta",
@@ -134,7 +137,8 @@
        "onb": 3,
        "feat": 4,
        "local": 5
-      }
+      },
+      "url": "https://www.hsbc.com.mt/fusion/"
      },
      {
       "name": "APS Bank",
@@ -144,7 +148,8 @@
        "onb": 2,
        "feat": 3,
        "local": 5
-      }
+      },
+      "url": "https://www.apsbank.com.mt"
      },
      {
       "name": "BNF Bank",
@@ -154,7 +159,8 @@
        "onb": 3,
        "feat": 2,
        "local": 5
-      }
+      },
+      "url": "https://www.bnf.bank/business/micro-business"
      },
      {
       "name": "Bank of Valletta",
@@ -164,7 +170,8 @@
        "onb": 1,
        "feat": 2,
        "local": 5
-      }
+      },
+      "url": "https://www.bov.com"
      },
      {
       "name": "Lombard Bank",
@@ -174,7 +181,8 @@
        "onb": 1,
        "feat": 1,
        "local": 4
-      }
+      },
+      "url": "https://www.lombardmalta.com"
      }
     ]
    }
@@ -198,15 +206,16 @@
       "mt": "Revolut Business taċċetta kumpaniji inkorporati f'Malta, u l-applikazzjoni tieħu madwar għaxar minuti. Il-pjanijiet jibdew minn €10 fix-xahar (Basic) u jitilgħu għal €35 u €125; skont it-tariffi taż-żona tal-ewro ta' Revolut, il-Basic jinkludi 10 trasferimenti lokali fix-xahar u €1,000 ta' kambju bla ħlas. L-app għandha 5.0 f'Malta, il-karti jaħdmu ma' Apple Pay u Google Pay, u tgħaqqad ma' Xero, Sage u oħrajn. Revolut Bank UAB hija bank liċenzjat fil-Litwanja u sorveljat taħt ir-regoli tal-UE, li jħalluha taqdi lil Malta, iżda l-IBAN jibda b'LT u mhux MT, u m'hemmx fergħat jew ċekkijiet.",
       "it": "Revolut Business accetta società costituite a Malta e la domanda richiede una decina di minuti. I piani partono da 10 euro al mese (Basic) e salgono a 35 e 125 euro; secondo il tariffario per l'area euro di Revolut, il Basic include 10 bonifici locali al mese e 1.000 euro di cambio senza commissioni. L'app ha 5,0 a Malta, le carte funzionano con Apple Pay e Google Pay e si collega a Xero, Sage e altri. Revolut Bank UAB è una banca autorizzata in Lituania e vigilata secondo le regole UE, che le consentono di operare a Malta, ma l'IBAN inizia con LT e non con MT, e non ci sono filiali né assegni."
      },
-     "url": "https://www.revolut.com/business",
-     "locality": "4.2 / 5",
+     "url": "https://www.revolut.com/en-MT/business/business-account-plans",
+     "locality": "4.3 / 5",
      "badge_kind": "star",
      "cuisine": {
       "en": "Basic, Grow, Scale",
       "mt": "Basic, Grow, Scale",
       "it": "Basic, Grow, Scale"
      },
-     "no_photo": true
+     "no_photo": true,
+     "no_map": true
     },
     {
      "name": "wamo",
@@ -221,14 +230,15 @@
       "it": "wamo è l'unica qui con un piano mensile gratuito (Freemium) e senza costi di attivazione; i piani a pagamento partono da 16 a 20 euro al mese a seconda della fatturazione indicata. La registrazione richiede 10-15 minuti, il conto è di norma pronto in meno di 48 ore e non serve passare da un ufficio a Malta. Pochi qui partono così in fretta. Ci sono carte Visa debit con Apple Pay, fatturazione, un POS per accettare pagamenti con carta e collegamento a Xero; l'app ha 4,4 su 41 valutazioni. Nel nostro uso quotidiano, l'app di wamo è la più semplice e piacevole da usare dopo quella di Revolut. wamo è un istituto di moneta elettronica autorizzato e vigilato dall'autorità finanziaria finlandese con una licenza UE che le consente di servire imprese in tutta l'UE, Malta compresa. Le regole UE la obbligano a tutelare il denaro dei clienti tenendolo separato dai propri fondi; non essendo una banca, la garanzia sui depositi bancari non si applica. Gli IBAN in euro sono disponibili in diversi paesi, tra cui Finlandia, Germania, Danimarca e Lussemburgo."
      },
      "url": "https://wamo.io/malta-business-account",
-     "locality": "4.2 / 5",
+     "locality": "4.3 / 5",
      "badge_kind": "other",
      "cuisine": {
       "en": "Freemium to Scale",
       "mt": "Freemium to Scale",
       "it": "Freemium to Scale"
      },
-     "no_photo": true
+     "no_photo": true,
+     "no_map": true
     },
     {
      "name": "Wise Business",
@@ -242,7 +252,7 @@
       "mt": "Wise m'għandhiex tariffa fix-xahar u tħalli n-negozju jitħallas f'22 munita, jaqleb mill-0.2% u jħallas sa 1,000 persuna f'daqqa. Biex ikollok id-dettalji tal-kont hemm tariffa ta' darba (60 EUR fuq il-paġni Irlandiżi u Awstrijaċi ta' Wise; ma stajniex nikkonfermaw iċ-ċifra għal Malta). L-app ta' Wise għandha 4.8 f'Malta. Wise Europe hija istituzzjoni tal-ħlasijiet awtorizzata fil-Belġju taħt liċenzja tal-UE li tħalliha taqdi lil Malta. Mhix bank, allura l-flus tal-klijenti huma protetti mir-regoli tal-UE dwar is-safeguarding u mhux minn garanzija tad-depożiti, u l-IBAN huwa Belġjan.",
       "it": "Wise non ha canone mensile e permette di incassare in 22 valute, convertire da 0,2% e pagare fino a 1.000 persone in un solo lotto. Per ottenere le coordinate bancarie c'è una commissione una tantum (60 euro sulle pagine irlandese e austriaca di Wise; la cifra per Malta non l'abbiamo potuta confermare). L'app Wise ha 4,8 a Malta. Wise Europe è un istituto di pagamento autorizzato in Belgio con una licenza UE che le consente di operare a Malta. Non è una banca: il denaro dei clienti è tutelato dalle regole UE di segregazione anziché da una garanzia sui depositi, e l'IBAN è belga."
      },
-     "url": "https://wise.com/business",
+     "url": "https://wise.com/mt/pricing/business",
      "locality": "3.8 / 5",
      "badge_kind": "other",
      "cuisine": {
@@ -250,7 +260,8 @@
       "mt": "Business account",
       "it": "Business account"
      },
-     "no_photo": true
+     "no_photo": true,
+     "no_map": true
     },
     {
      "name": "HSBC Malta",
@@ -272,7 +283,8 @@
       "mt": "Business / Fusion",
       "it": "Business / Fusion"
      },
-     "no_photo": true
+     "no_photo": true,
+     "no_map": true
     },
     {
      "name": "APS Bank",
@@ -294,7 +306,8 @@
       "mt": "Business account",
       "it": "Business account"
      },
-     "no_photo": true
+     "no_photo": true,
+     "no_map": true
     },
     {
      "name": "BNF Bank",
@@ -309,14 +322,15 @@
       "it": "Il pacchetto Micro Business di BNF si richiede online e include conto corrente, libretto di assegni, internet banking gratuito e una carta Mastercard debit gratuita. Il punto forte è il credito: una linea da 5.000 a 75.000 euro come prestito o fido, in base al fatturato. Non siamo riusciti ad aprire i tariffari business di BNF, quindi il voto sui costi è provvisorio e si basa solo su ciò che la pagina indica come gratuito. L'app non aveva valutazioni sull'App Store di Malta."
      },
      "url": "https://www.bnf.bank/business/micro-business",
-     "locality": "3.2 / 5",
+     "locality": "3.3 / 5",
      "badge_kind": "other",
      "cuisine": {
       "en": "Micro Business",
       "mt": "Micro Business",
       "it": "Micro Business"
      },
-     "no_photo": true
+     "no_photo": true,
+     "no_map": true
     },
     {
      "name": "Bank of Valletta",
@@ -331,14 +345,15 @@
       "it": "BOV offre tutto ciò che può servire a un'impresa locale, dagli assegni ai fidi, e i depositi sono coperti dal Depositor Compensation Scheme maltese fino a 100.000 euro. Ma il tariffario prevede 30 euro al mese di spese amministrative per le società locali, i bonifici SEPA online costano 1 euro fino a 1.000 euro e 4 euro oltre, e allo sportello 30 euro. Per aprire serve un appuntamento in filiale dopo la registrazione al Malta Business Registry e la due diligence, senza tempi indicati. L'app BOV Mobile ha 2,6 a Malta."
      },
      "url": "https://www.bov.com",
-     "locality": "2.2 / 5",
+     "locality": "2.3 / 5",
      "badge_kind": "other",
      "cuisine": {
       "en": "Business current account",
       "mt": "Business current account",
       "it": "Business current account"
      },
-     "no_photo": true
+     "no_photo": true,
+     "no_map": true
     },
     {
      "name": "Lombard Bank",
@@ -360,7 +375,8 @@
       "mt": "Business account",
       "it": "Business account"
      },
-     "no_photo": true
+     "no_photo": true,
+     "no_map": true
     }
    ]
   },
