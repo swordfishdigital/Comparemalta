@@ -1,91 +1,91 @@
 {
- "updated": "2026-11-30T07:32:52+00:00",
+ "updated": "2026-11-30T15:20:29+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7297.49,
-   "change_pct": 1.7
+   "price": 7326.38,
+   "change_pct": 6.02
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50774.94,
-   "change_pct": 3.42
+   "price": 50904.16,
+   "change_pct": 5.73
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 26726.389,
-   "change_pct": 0.79
+   "price": 26938.143,
+   "change_pct": 7.63
   },
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25441.24,
-   "change_pct": 2.57
+   "price": 25447.1,
+   "change_pct": 0.43
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10698.81,
-   "change_pct": 3.41
+   "price": 10727.14,
+   "change_pct": 2.35
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8156.09,
-   "change_pct": 1.38
+   "price": 8168.65,
+   "change_pct": 1.59
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6089.2,
-   "change_pct": 0.24
+   "price": 6109.46,
+   "change_pct": 1.76
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 11046.88,
-   "change_pct": 0.74
+   "price": 10944.88,
+   "change_pct": -0.19
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3690.8,
-   "change_pct": 3.62
+   "price": 3666.6,
+   "change_pct": 2.94
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 91.83,
-   "change_pct": 0.47
+   "price": 89.05,
+   "change_pct": -2.57
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0919,
-   "change_pct": 0.1
+   "price": 1.0892,
+   "change_pct": -0.15
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 54788,
-   "change_pct": 0.72
+   "price": 54108,
+   "change_pct": -1.09
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1526.4,
-   "change_pct": 1.07
+   "price": 1502.99,
+   "change_pct": -0.73
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 65.8,
-   "change_pct": 1.37
+   "price": 64.97,
+   "change_pct": -1.17
   }
  ],
  "mse": [
@@ -93,7 +93,7 @@
    "symbol": "APS",
    "name": "APS Bank plc",
    "price": 0.63,
-   "change_pct": 0.8
+   "change_pct": 0.0
   },
   {
    "symbol": "AXR",
@@ -111,13 +111,13 @@
    "symbol": "BOV",
    "name": "Bank of Valletta plc",
    "price": 2.37,
-   "change_pct": -0.42
+   "change_pct": 0.0
   },
   {
    "symbol": "CPT",
    "name": "CPT",
    "price": 0.565,
-   "change_pct": 6.6
+   "change_pct": 0.0
   },
   {
    "symbol": "CVS",
@@ -129,19 +129,19 @@
    "symbol": "FIM",
    "name": "FIMBank plc",
    "price": 0.318,
-   "change_pct": -3.05
+   "change_pct": 0.0
   },
   {
    "symbol": "GHM",
    "name": "Grand Harbour Marina plc",
    "price": 1.04,
-   "change_pct": 12.43
+   "change_pct": 0.0
   },
   {
    "symbol": "GO",
    "name": "GO plc",
-   "price": 2.54,
-   "change_pct": 2.42
+   "price": 2.48,
+   "change_pct": -2.36
   },
   {
    "symbol": "HRV",
@@ -152,14 +152,14 @@
   {
    "symbol": "HSB",
    "name": "HSBC Bank Malta plc",
-   "price": 1.55,
-   "change_pct": -1.27
+   "price": 1.56,
+   "change_pct": 0.65
   },
   {
    "symbol": "IHI",
    "name": "International Hotel Investments plc",
    "price": 0.62,
-   "change_pct": 10.71
+   "change_pct": 0.0
   },
   {
    "symbol": "LOM",
@@ -171,7 +171,7 @@
    "symbol": "LQS",
    "name": "Loqus Holdings plc",
    "price": 0.45,
-   "change_pct": 27.84
+   "change_pct": 0.0
   },
   {
    "symbol": "LSI",
@@ -195,19 +195,19 @@
    "symbol": "MDI",
    "name": "Malta Properties Company plc",
    "price": 0.24,
-   "change_pct": 14.29
+   "change_pct": 0.0
   },
   {
    "symbol": "MDS",
    "name": "MedservRegis plc",
-   "price": 0.65,
-   "change_pct": 0.0
+   "price": 0.64,
+   "change_pct": -1.54
   },
   {
    "symbol": "MIA",
    "name": "Malta International Airport plc",
    "price": 6.45,
-   "change_pct": -0.77
+   "change_pct": 0.0
   },
   {
    "symbol": "MLT",
@@ -261,7 +261,7 @@
    "symbol": "RS2",
    "name": "RS2 plc",
    "price": 0.43,
-   "change_pct": -1.38
+   "change_pct": 0.0
   },
   {
    "symbol": "RS2P",
@@ -273,7 +273,7 @@
    "symbol": "SFC",
    "name": "Simonds Farsons Cisk plc",
    "price": 6.35,
-   "change_pct": -0.78
+   "change_pct": 0.0
   },
   {
    "symbol": "STS",
@@ -296,7 +296,7 @@
  ],
  "mse_index": {
   "name": "MSE Equity Total Return Index",
-  "value": 10804.191,
-  "change_pct": null
+  "value": 10796.872,
+  "change_pct": -0.068
  }
 }
