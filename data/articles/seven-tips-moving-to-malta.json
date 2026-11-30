@@ -54,7 +54,8 @@
       "it": "Se pensate di vivere o lavorare a Malta per più di tre mesi dovete registrare la residenza presso Identità, anche da cittadini UE. I lavoratori UE fanno domanda online sul portale dell'Expatriates Unit, prenotano l'appuntamento per i dati biometrici e presentano iscrizione a Jobsplus, documento o passaporto e contratto; secondo Identità servono circa 30 giorni lavorativi. Chi arriva da fuori UE di solito ha bisogno del Single Permit, che può richiedere solo il datore di lavoro (600 euro il primo), e da marzo 2026 i nuovi richiedenti devono aver completato anche un corso pre-partenza."
      },
      "no_photo": true,
-     "url": "https://identita.gov.mt/expatriates-unit-main-page/eu-nationals/eresidence-document-application/employment/"
+     "url": "https://identita.gov.mt/expatriates-unit-main-page/eu-nationals/eresidence-document-application/employment/",
+     "no_map": true
     },
     {
      "name": "Get your social security and tax numbers",
@@ -75,7 +76,8 @@
       "it": "Quando iniziate a lavorare, il datore di lavoro invia a Jobsplus il modulo di assunzione e il Dipartimento della sicurezza sociale di norma assegna il numero automaticamente; se non succede, o se siete cittadini UE ancora senza carta di residenza maltese, lo richiedete online o in un ufficio Servizz.gov. Gli stranieri con redditi a Malta hanno bisogno anche di un codice fiscale, da chiedere online con il modulo Expatriates Taxpayer Registration: il governo indica circa 19 giorni."
      },
      "no_photo": true,
-     "url": "https://socialsecurity.gov.mt/en/information-and-applications-for-benefits-and-services/registration-for-a-social-security-number"
+     "url": "https://socialsecurity.gov.mt/en/information-and-applications-for-benefits-and-services/registration-for-a-social-security-number",
+     "no_map": true
     },
     {
      "name": "Prepare for bank paperwork",
@@ -96,7 +98,8 @@
       "it": "Le banche maltesi di solito chiedono documento o passaporto, una prova di indirizzo come una bolletta recente, la vostra occupazione e, per le norme antiriciclaggio, la prova della provenienza del reddito. Chi risiede legalmente nell'UE ha diritto a un conto di pagamento con funzioni di base: secondo l'MFSA la banca deve decidere entro 10 giorni e motivare un eventuale rifiuto per iscritto, gratis. Molti nuovi arrivati tengono anche un conto digitale mentre aprono quello locale."
      },
      "no_photo": true,
-     "url": "https://www.mfsa.mt/consumers/banking/accounts/"
+     "url": "https://www.mfsa.mt/consumers/banking/accounts/",
+     "no_map": true
     },
     {
      "name": "Order a personalised tallinja card",
@@ -122,7 +125,8 @@
       "mt": "Karozza tal-linja ta' Malta Public Transport",
       "it": "Un autobus di Malta Public Transport"
      },
-     "url": "https://www.publictransport.com.mt/en/free-travel"
+     "url": "https://www.publictransport.com.mt/en/free-travel",
+     "no_map": true
     },
     {
      "name": "Know your rights as a tenant",
@@ -148,7 +152,8 @@
       "mt": "Triq il-Belt b'gallariji Maltin tradizzjonali",
       "it": "Una strada di La Valletta con i tipici balconi maltesi"
      },
-     "url": "https://housingauthority.gov.mt"
+     "url": "https://housingauthority.gov.mt",
+     "no_map": true
     },
     {
      "name": "Register as a resident on your water and electricity bill",
@@ -169,7 +174,8 @@
       "it": "ARMS applica la tariffa residenziale, più economica, solo se almeno una persona risulta registrata come residente nell'immobile, e non avviene in automatico. Si dichiarano i residenti online con il Form H, allegando documento o carta di residenza di chi ha più di 16 anni. Attenzione ai tempi: secondo ARMS le registrazioni completate dopo il 30 novembre valgono dall'anno successivo, e ogni persona può essere registrata su un solo contratto."
      },
      "no_photo": true,
-     "url": "https://arms.com.mt/en/information/water-and-electricity/tariff-prices"
+     "url": "https://arms.com.mt/en/information/water-and-electricity/tariff-prices",
+     "no_map": true
     },
     {
      "name": "Sort out healthcare cover",
@@ -195,7 +201,8 @@
       "mt": "L-Isptar Mater Dei fl-Imsida",
       "it": "L'ospedale Mater Dei a Msida"
      },
-     "url": "https://s2.eessi.gov.mt/en/information-regarding-healthcare-in-malta/"
+     "url": "https://s2.eessi.gov.mt/en/information-regarding-healthcare-in-malta/",
+     "no_map": true
     }
    ]
   }

@@ -67,6 +67,11 @@ def _commons(query: str):
     return None
 
 
+def _named(name, url=None):
+    """A provider or place name, linked to its own site when the article gives one."""
+    return f'<a href="{html.escape(url)}" rel="noopener" target="_blank">{html.escape(name)}</a>' if url else html.escape(name)
+
+
 def _save(src_url, dest):
     from PIL import Image
 
@@ -205,12 +210,12 @@ def static_pages(seo):
                     th = "".join(f'<th title="{html.escape(_txt(c.get("help"), lang))}">{html.escape(_txt(c["label"], lang))}</th>' for c in cols)
                     rows = mx["rows"] + ([dict(mx["benchmark"], bench=True)] if mx.get("benchmark") else [])
                     trs = "".join(
-                        f'<tr{" class=bench" if r.get("bench") else ""}><td><b>{html.escape(_txt(r["name"], lang))}</b><br><small>{html.escape(r.get("sub", ""))}</small></td>'
+                        f'<tr{" class=bench" if r.get("bench") else ""}><td><b>{_named(_txt(r["name"], lang), r.get("url"))}</b><br><small>{html.escape(r.get("sub", ""))}</small></td>'
                         + "".join(f'<td class="sc s{r["scores"][c["key"]]}">{r["scores"][c["key"]]}</td>' for c in cols)
-                        + f'<td class="sc tot">{avg(r["scores"]):.1f}</td></tr>' for r in rows)
+                        + f'<td class="sc tot">{avg(r["scores"]) + 1e-9:.1f}</td></tr>' for r in rows)
                     body.append(f'<div class="seo-scroll"><table class="art-mx"><thead><tr><th></th>{th}<th>Overall</th></tr></thead><tbody>{trs}</tbody></table></div><p class="seo-muted">0 to {top}</p>')
                     md += ["| | " + " | ".join(_txt(c["label"], lang) for c in cols) + " | Overall |", "|---" * (len(cols) + 2) + "|"]
-                    md += [f"| {_txt(r['name'], lang)} | " + " | ".join(str(r["scores"][c["key"]]) for c in cols) + f" | {avg(r['scores']):.1f} |" for r in rows]
+                    md += [f"| {_txt(r['name'], lang)} | " + " | ".join(str(r["scores"][c["key"]]) for c in cols) + f" | {avg(r['scores']) + 1e-9:.1f} |" for r in rows]
                     md.append("")
                 for it in sec.get("items", []):
                     rank += 1
@@ -219,10 +224,10 @@ def static_pages(seo):
                     img = f'<img src="../../../{it["image"]}" alt="{html.escape(it.get("image_alt") or it["name"])}" loading="lazy">' if it.get("image") else ""
                     links = " · ".join(x for x in [
                         f'<a href="{html.escape(it["url"])}" rel="noopener" target="_blank">{s["visit"]} ↗</a>' if it.get("url") else "",
-                        f'<a href="https://www.google.com/maps/search/?api=1&query={quote(it["name"] + ", " + it.get("locality", "") + ", Malta")}" rel="noopener" target="_blank">{s["map"]} ↗</a>'] if x)
+                        "" if it.get("no_map") else f'<a href="https://www.google.com/maps/search/?api=1&query={quote(it["name"] + ", " + it.get("locality", "") + ", Malta")}" rel="noopener" target="_blank">{s["map"]} ↗</a>'] if x)
                     ph = "" if it.get("no_photo") else f'<div class="ph">{img}<span class="rk">{rank}</span></div>'
                     body.append(f'''<article class="art-item{" nophoto" if it.get("no_photo") else ""}">{ph}<div>
-<h3>{html.escape(it["name"])}</h3><div class="meta"><span class="{bcls}">{html.escape(badge)}</span>{" · ".join(html.escape(x) for x in [it.get("locality", ""), _txt(it.get("cuisine"), lang), it.get("price", "")] if x)}</div>
+<h3>{_named(it["name"], it.get("url"))}</h3><div class="meta"><span class="{bcls}">{html.escape(badge)}</span>{" · ".join(html.escape(x) for x in [it.get("locality", ""), _txt(it.get("cuisine"), lang), it.get("price", "")] if x)}</div>
 <p class="art-body" style="margin:0 0 8px">{html.escape(_txt(it.get("text"), lang))}</p><div class="seo-muted">{links}</div>
 <div class="art-credit">{_credit_txt(it.get("credit"), lang)}</div></div></article>''')
                     md += [f"{rank}. **{it['name']}** ({badge}), {it.get('locality', '')}: {_txt(it.get('text'), lang)}", ""]

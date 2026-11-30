@@ -38,7 +38,7 @@ A `date` in the future keeps an article hidden until that day, so articles can b
 }
 ```
 
-Every text field takes `en`, `mt` and `it`. Items are numbered automatically in order (the "ranking"); an article without a list can use sections with no items.
+Every text field takes `en`, `mt` and `it`. When an item has a `url`, its name links straight to that site; matrix rows can take a `url` too. Set `"no_map": true` on items that are not places (banks, apps, products) to hide the Map link. Items are numbered automatically in order (the "ranking"); an article without a list can use sections with no items.
 
 ## Editorial rules
 

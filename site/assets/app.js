@@ -967,18 +967,19 @@ async function pageArticle(slug) {
   const a = await get("articles/" + slug);
   if (!a) return `<div class="wrap"><div class="page-head"><h1>${t("artNotFound")}</h1><p><a class="link" href="#news">${t("artBack")} →</a></p></div></div>`;
   const credit = c => c ? `<div class="art-credit">${t("artPhotos")}: <a href="${esc(c.url || "#")}" target="_blank" rel="noopener nofollow">${esc(c.author)}</a>, ${esc(c.license)}, Wikimedia Commons</div>` : "";
+  const named = (n, u) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>` : esc(n);
   const maps = it => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${it.name}, ${it.locality || ""}, Malta`);
   let rank = 0;
   const mxHtml = mx => { if (!mx) return ""; const cols = mx.columns, avg = sc => cols.reduce((s, c) => s + sc[c.key], 0) / cols.length;
     const rows = [...mx.rows, ...(mx.benchmark ? [{...mx.benchmark, bench: true}] : [])];
     return `<div class="tbl art-mx-wrap"><table class="art-mx"><thead><tr><th></th>${cols.map(c => `<th title="${esc(tx(c.help))}">${esc(tx(c.label))}</th>`).join("")}<th>Overall</th></tr></thead><tbody>
-      ${rows.map(r => `<tr class="${r.bench ? "bench" : ""}"><td><b>${esc(tx(r.name))}</b>${r.sub ? `<small>${esc(r.sub)}</small>` : ""}</td>${cols.map(c => `<td class="sc s${r.scores[c.key]}"><span>${r.scores[c.key]}</span><i style="width:${r.scores[c.key] / (mx.max || 5) * 100}%"></i></td>`).join("")}<td class="sc tot">${avg(r.scores).toFixed(1)}</td></tr>`).join("")}
+      ${rows.map(r => `<tr class="${r.bench ? "bench" : ""}"><td><b>${named(tx(r.name), r.url)}</b>${r.sub ? `<small>${esc(r.sub)}</small>` : ""}</td>${cols.map(c => `<td class="sc s${r.scores[c.key]}"><span>${r.scores[c.key]}</span><i style="width:${r.scores[c.key] / (mx.max || 5) * 100}%"></i></td>`).join("")}<td class="sc tot">${avg(r.scores).toFixed(1)}</td></tr>`).join("")}
       </tbody></table></div><p class="note">${cols.map(c => `<b>${esc(tx(c.label))}</b>: ${esc(tx(c.help))}`).join(" · ")}</p>`; };
   const secs = (a.sections || []).map(sec => `<section class="art-sec"><h2>${esc(tx(sec.heading))}</h2>${sec.intro ? `<p class="art-p">${esc(tx(sec.intro))}</p>` : ""}${mxHtml(sec.matrix)}
     ${(sec.items || []).map(it => { rank++; return `<article class="art-item${it.no_photo ? " nophoto" : ""}">${it.no_photo ? "" : `<div class="ph">${it.image ? `<img src="${esc(it.image)}" alt="${esc(it.image_alt || it.name)}" loading="lazy">` : V.foodCover(it.name, tx(it.cuisine))}<span class="rk">${rank}</span></div>`}
-      <div><h3>${esc(it.name)}</h3><div class="meta"><span class="art-badge ${esc(it.badge_kind || "")}">${esc(tx(it.badge))}</span>${[it.locality, tx(it.cuisine), it.price].filter(Boolean).map(esc).join(" · ")}</div>
+      <div><h3>${named(it.name, it.url)}</h3><div class="meta"><span class="art-badge ${esc(it.badge_kind || "")}">${esc(tx(it.badge))}</span>${[it.locality, tx(it.cuisine), it.price].filter(Boolean).map(esc).join(" · ")}</div>
       <p class="art-p" style="margin:0 0 8px">${esc(tx(it.text))}</p>
-      <div class="art-links">${it.url ? `<a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">${t("artVisit")} ↗</a>` : ""}<a class="link" href="${maps(it)}" target="_blank" rel="noopener">${t("artMap")} ↗</a></div>
+      <div class="art-links">${it.url ? `<a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">${t("artVisit")} ↗</a>` : ""}${it.no_map ? "" : `<a class="link" href="${maps(it)}" target="_blank" rel="noopener">${t("artMap")} ↗</a>`}</div>
       ${credit(it.credit)}</div></article>`; }).join("")}</section>`).join("");
   const intro = tx(a.intro).split("\n").filter(p => p.trim()).map(p => `<p class="art-p">${esc(p)}</p>`).join("");
   return `<div class="wrap art-wrap"><div class="page-head"><p class="eyebrow"><a href="#articles">${esc(tx(a.kicker) || t("c").today[0])}</a> · ${new Date(a.date).toLocaleDateString(lang === "en" ? "en-GB" : lang, {day: "numeric", month: "long", year: "numeric"})}</p>
