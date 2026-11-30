@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T23:11:57+00:00",
- "date": "2026-11-29",
+ "updated": "2026-11-30T07:13:39+00:00",
+ "date": "2026-11-30",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,26 +15,26 @@
    "featured": true
   },
   {
-   "provider": "Ta' Kris",
-   "area": "Sliema",
-   "cuisine": "Traditional Maltese",
+   "provider": "Ta' Rikardu",
+   "area": "Gozo (Victoria)",
+   "cuisine": "Gozitan",
    "price_level": 2,
    "rating": 4.5,
-   "reviews": 3500,
-   "highlight": "Rabbit stew (stuffat tal-fenek)",
-   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Kris+Sliema+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Kris+Sliema+Malta"
+   "reviews": 1800,
+   "highlight": "Ġbejniet cheese",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta"
   },
   {
-   "provider": "ION Harbour",
+   "provider": "Noni",
    "area": "Valletta",
-   "cuisine": "Fine dining",
+   "cuisine": "Modern Maltese",
    "price_level": 4,
-   "rating": 4.8,
-   "reviews": 600,
-   "highlight": "Two Michelin stars, harbour view",
-   "url": "https://www.google.com/maps/search/?api=1&query=ION+Harbour+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=ION+Harbour+Valletta+Malta"
+   "rating": 4.7,
+   "reviews": 800,
+   "highlight": "Michelin star",
+   "url": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta"
   }
  ]
 }
