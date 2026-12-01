@@ -269,6 +269,7 @@ def footer(lang, depth, cats):
     links = " · ".join(f'<a href="{up}{lang}/{slug}/">{esc(title_of(cfg, lang))}</a>' for slug, cfg in cats.items())
     return f"""<footer class="foot"><div class="wrap"><p class="seo-muted">{links}</p>
 <p class="seo-muted"><a href="{up}{lang}/methodology/">{esc(s['methodology'])}</a> · <a href="{up}llms.txt">llms.txt</a> · <a href="{up}sitemap.xml">Sitemap</a> · <a href="mailto:info@comparemalta.ai">info@comparemalta.ai</a> · © {datetime.now().year} CompareMalta.ai</p></div></footer>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "18ca8de2af6b4f14af6d0f87cdb24414", "spa": true}}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>"""
 
 
