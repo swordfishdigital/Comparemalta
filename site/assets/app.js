@@ -186,6 +186,7 @@ const T3 = {
 <p><b>Comparing and Ask Blue.</b> We do not need an account and we do not ask for your name. Questions you type to Blue are sent to our AI provider (Anthropic) to write the answer and are not kept by us.</p>
 <p><b>Check my bill.</b> Only if you tick the box, the document you choose is sent once, over an encrypted connection, through our server (Cloudflare) to Anthropic so that Blue can read its prices. We do not store the document or the figures, we do not log their content, and only prices, plan details and dates come back to your screen. Names, addresses, account, card and customer numbers are not kept. The legal basis is your consent, which you can refuse: you can always type the numbers yourself instead.</p>
 <p><b>Visit statistics.</b> We count visits with Cloudflare Web Analytics to see which pages are useful. It uses no cookies, does not track you across sites and gives us only totals (pages viewed, country, browser, where visitors came from), never who you are.</p>
+<p><b>Videos.</b> Ads in our "Ad watch" are the advertisers' own YouTube videos. Nothing loads from YouTube until you press play; then YouTube (privacy-enhanced mode) receives your visit under its own policy.</p>
 <p><b>Our providers.</b> Cloudflare (servers and visit statistics), GitHub Pages (website hosting) and Anthropic (AI). They act on our behalf and may keep technical logs for security for a limited time under their own policies.</p>
 <p><b>Newsletter and contact form.</b> If you subscribe or write to us, we use your email only for that purpose. You can unsubscribe or ask us to delete it at any time.</p>
 <p><b>Your rights.</b> Under the GDPR you can ask for access, correction or deletion, withdraw consent and complain to Malta's Information and Data Protection Commissioner (IDPC).</p>`,
@@ -217,6 +218,7 @@ const T3 = {
 <p><b>Paraguni u Ask Blue.</b> M'hemmx bżonn kont u ma nitolbukx ismek. Il-mistoqsijiet li tikteb lil Blue jintbagħtu lill-fornitur tal-AI tagħna (Anthropic) biex tinkiteb it-tweġiba u ma jinżammux minna.</p>
 <p><b>Iċċekkja l-kont.</b> Biss jekk timmarka l-kaxxa, id-dokument li tagħżel jintbagħat darba, b'konnessjoni kriptata, mis-server tagħna (Cloudflare) lil Anthropic biex Blue jaqra l-prezzijiet. Ma naħżnux id-dokument jew il-figuri, ma nirreġistrawx il-kontenut tagħhom, u lura fuq l-iskrin jaslu biss prezzijiet, dettalji tal-pjan u dati. L-ismijiet, l-indirizzi u n-numri tal-kontijiet, tal-karti u tal-klijenti ma jinżammux. Il-bażi legali hija l-kunsens tiegħek, li tista' tirrifjuta: dejjem tista' tikteb in-numri int.</p>
 <p><b>Statistika taż-żjarat.</b> Ngħoddu ż-żjarat b'Cloudflare Web Analytics biex naraw liema paġni huma utli. Ma jużax cookies, ma jsegwikx minn sit għal ieħor u jagħtina biss totali (paġni li tara, pajjiż, browser, minn fejn ġejt), qatt min int.</p>
+<p><b>Vidjows.</b> Ir-reklami f'"Għajn fuq ir-reklami" huma l-vidjows tal-YouTube tar-reklamanti stess. Xejn ma jitniżżel minn YouTube qabel ma tagħfas play; imbagħad YouTube (modalità privata msaħħa) jirċievi ż-żjara tiegħek taħt il-politika tiegħu.</p>
 <p><b>Il-fornituri tagħna.</b> Cloudflare (servers and visit statistics), GitHub Pages (hosting tas-sit) u Anthropic (AI). Jaġixxu f'isimna u jistgħu jżommu logs tekniċi għas-sigurtà għal żmien limitat skont il-politiki tagħhom.</p>
 <p><b>Newsletter u formola ta' kuntatt.</b> Jekk tissottoskrivi jew tiktbilna, nużaw l-email tiegħek għal dak l-iskop biss. Tista' tneħħi l-abbonament jew titlobna nħassruha meta trid.</p>
 <p><b>Id-drittijiet tiegħek.</b> Taħt il-GDPR tista' titlob aċċess, korrezzjoni jew tħassir, tirtira l-kunsens u tilmenta mal-Kummissarju għall-Informazzjoni u l-Protezzjoni tad-Data (IDPC).</p>`,
@@ -248,6 +250,7 @@ const T3 = {
 <p><b>Confronti e Ask Blue.</b> Non serve un account e non chiediamo il tuo nome. Le domande che scrivi a Blue vengono inviate al nostro fornitore di AI (Anthropic) per scrivere la risposta e non vengono conservate da noi.</p>
 <p><b>Controlla la bolletta.</b> Solo se spunti la casella, il documento che scegli viene inviato una volta, con connessione cifrata, tramite il nostro server (Cloudflare) ad Anthropic perché Blue ne legga i prezzi. Non conserviamo il documento né i valori, non registriamo il loro contenuto e sullo schermo tornano solo prezzi, dettagli dell'offerta e date. Nomi, indirizzi e numeri di conto, carta e cliente non vengono tenuti. La base giuridica è il tuo consenso, che puoi negare: puoi sempre inserire tu i numeri.</p>
 <p><b>Statistiche delle visite.</b> Contiamo le visite con Cloudflare Web Analytics per capire quali pagine sono utili. Non usa cookie, non ti segue da un sito all'altro e ci dà solo totali (pagine viste, paese, browser, da dove arrivano i visitatori), mai chi sei.</p>
+<p><b>Video.</b> Gli spot di "Occhio agli spot" sono i video YouTube degli inserzionisti. Nulla viene caricato da YouTube finché non premi play; da quel momento YouTube (modalità privacy avanzata) riceve la tua visita secondo la propria policy.</p>
 <p><b>I nostri fornitori.</b> Cloudflare (server), GitHub Pages (hosting del sito) e Anthropic (AI). Agiscono per nostro conto e possono conservare log tecnici di sicurezza per un periodo limitato secondo le loro politiche.</p>
 <p><b>Newsletter e modulo di contatto.</b> Se ti iscrivi o ci scrivi, usiamo la tua email solo per questo scopo. Puoi annullare l'iscrizione o chiederci di cancellarla in qualsiasi momento.</p>
 <p><b>I tuoi diritti.</b> Secondo il GDPR puoi chiedere accesso, rettifica o cancellazione, revocare il consenso e presentare reclamo al Garante maltese (IDPC).</p>`,
@@ -430,7 +433,7 @@ const mkRowDark = (label, val) => `<div class="mk-row"><span>${esc(label)}</span
 const mkRow = r => { const mse = /^[A-Z0-9]{2,5}$/.test(r.symbol || "");
   return `<div class="mk-row"><span class="n"><b>${esc(mse ? r.symbol : r.name)}</b><small>${esc(mse ? r.name : "")}</small></span><span style="text-align:right">${nf(r.price, r.price < 10 ? 3 : 2)}<br>${chg(r.change_pct)}</span></div>`; };
 const newsImg = n => n.image ? `<img class="thumb" src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" ${n.image_src ? `data-alt="${esc(n.image_src)}"` : ""} onerror="if(this.dataset.alt&&this.src!==this.dataset.alt){this.src=this.dataset.alt}else{this.outerHTML=window.CMV.newsThumb('${esc(n.topic)}')}">` : V.newsThumb(n.topic);
-const newsList = items => items.length ? items.map(n => n.kind === "article" ? bluePick(n) : `
+const newsList = items => items.length ? items.map(n => n.kind === "ad" ? adCard(n) : n.kind === "article" ? bluePick(n) : `
   <a class="news-item${n.kind === "article" ? " is-art" : ""}" ${nLink(n)}>
     <div class="news-img">${newsImg(n)}</div>
     <div><div class="meta">${n.kind === "article" ? `<span class="art-tag">${t("artBadge")}</span>` : ""}<span class="t">${esc(n.topic)}</span>${esc(n.source)}${n.published ? " · " + ago(n.published) : ""}</div>
@@ -440,13 +443,41 @@ const tx = v => v && typeof v === "object" ? (v[lang] || v.en || "") : (v || "")
 // CompareMalta.ai's own articles, shaped like news items so they sit inside the news stream
 const artItems = arts => (arts?.items || []).map(a => ({kind: "article", id: "a-" + a.slug, slug: a.slug, title: tx(a.title), summary: tx(a.summary),
   topic: tx(a.topic), source: "CompareMalta.ai", published: a.date, image: a.hero_image || "", url: "#article/" + a.slug, pin: a.home_pin_until || ""}));
+/* "Ad watch": banks' and fintechs' own ads, shown as editorial with Blue's take. Not paid placements, so never labelled sponsored.
+   The video is the advertiser's official YouTube upload; nothing loads from YouTube until the visitor presses play. */
+const ADS = [
+  {id: "revolut-business-2026", brand: "Revolut Business", yt: "y6EAyyKbHcE", published: "2026-09-08T09:00:00Z",
+    title: {en: "Can your bank keep up with your business?", mt: "Il-bank tiegħek ilaħħaq man-negozju tiegħek?", it: "La tua banca sta al passo con la tua azienda?"},
+    take: {en: "Revolut Business's latest film sells speed: fast payments, cards and spend control for growing firms. In our ranking of eight business accounts in Malta, Revolut Business came top overall; compare plan fees before you switch.",
+      mt: "L-aħħar film ta' Revolut Business ibigħ il-veloċità: ħlasijiet malajr, kards u kontroll fuq l-infiq għal negozji li qed jikbru. Fil-klassifika tagħna ta' tmien kontijiet tan-negozju f'Malta, Revolut Business ħareġ l-ewwel; qabbel it-tariffi tal-pjanijiet qabel taqleb.",
+      it: "L'ultimo film di Revolut Business punta sulla velocità: pagamenti rapidi, carte e controllo delle spese per le aziende in crescita. Nella nostra classifica di otto conti business a Malta Revolut Business è primo; confronta i costi dei piani prima di cambiare."},
+    more: "#article/best-business-account-malta"},
+];
+const AT = {en: {tag: "Ad watch", by: "Official ad by", take: "Blue's take", more: "Compare business accounts", play: "Play the ad"},
+  mt: {tag: "Għajn fuq ir-reklami", by: "Reklam uffiċjali ta'", take: "Blue jgħid", more: "Qabbel il-kontijiet tan-negozju", play: "Ara r-reklam"},
+  it: {tag: "Occhio agli spot", by: "Spot ufficiale di", take: "Il parere di Blue", more: "Confronta i conti business", play: "Guarda lo spot"}};
+const at = k => (AT[lang] || AT.en)[k];
+const adItems = () => ADS.map(a => ({...a, kind: "ad", topic: at("tag"), source: a.brand})).sort((a, b) => b.published.localeCompare(a.published));
+const adCard = n => `
+  <div class="ad-card" data-yt="${esc(n.yt)}">
+    <button class="ad-vid" type="button" aria-label="${esc(at("play"))}: ${esc(tx(n.title))}"><img src="https://i.ytimg.com/vi/${esc(n.yt)}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ad-play">▶</span>${n.len ? `<span class="ad-len">${esc(n.len)}</span>` : ""}</button>
+    <div class="ad-body"><div class="meta"><span class="ad-tag">${at("tag")}</span>${at("by")} ${esc(n.brand)} · ${ago(n.published)}</div>
+      <h3>${esc(tx(n.title))}</h3><p><b>${at("take")}:</b> ${esc(tx(n.take))}</p>${n.more ? `<a class="link" href="${esc(n.more)}">${at("more")} →</a>` : ""}</div>
+  </div>`;
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest(".ad-vid"); if (!b) return;
+  const id = b.parentElement.dataset.yt;
+  b.outerHTML = `<div class="ad-vid on"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+});
+const AD_SLOTS = [2, 10];
 // the three newest articles always sit in the top ten, spaced out (2nd, 5th and 8th story); older ones fall in by date
 const ART_SLOTS = [1, 4, 7];
 function mixNews(items, arts) {
-  const A = artItems(arts); if (!A.length) return items;
+  const A = artItems(arts);
   const pinned = A.slice(0, ART_SLOTS.length);
   const out = [...items, ...A.slice(ART_SLOTS.length)].sort((a, b) => String(b.published).localeCompare(String(a.published)));
   pinned.forEach((a, i) => out.splice(Math.min(ART_SLOTS[i], out.length), 0, a));
+  adItems().slice(0, AD_SLOTS.length).forEach((a, i) => out.splice(Math.min(AD_SLOTS[i], out.length), 0, a));
   return out;
 }
 const bluePick = n => `
@@ -872,7 +903,7 @@ async function pageCheck() {
 
 /* ---------- privacy notice ---------- */
 const pagePrivacy = async () => `<div class="wrap prose"><div class="page-head"><p class="eyebrow">${t("fAbout")}</p><h1 style="font-size:clamp(32px,4vw,48px)">${t("privacy")}</h1></div>
-  ${t("privacyHtml")}${t("privacyMh")}<p class="note">${t("privacyUpdated")} 01.12.2026</p><div style="height:50px"></div></div>`;
+  ${t("privacyHtml")}${t("privacyMh")}<p class="note">${t("privacyUpdated")} 02.12.2026</p><div style="height:50px"></div></div>`;
 
 /* ---------- other pages ---------- */
 async function pageCategories() {
