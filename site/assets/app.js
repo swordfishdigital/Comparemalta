@@ -446,24 +446,24 @@ const artItems = arts => (arts?.items || []).map(a => ({kind: "article", id: "a-
 /* "Ad watch": banks' and fintechs' own ads, shown as editorial with Blue's take. Not paid placements, so never labelled sponsored.
    The video is the advertiser's official YouTube upload; nothing loads from YouTube until the visitor presses play. */
 const ADS = [
-  {id: "wamo-new-2026", brand: "wamo", yt: "Qufc4jQkIkY", published: "2026-09-24T14:27:00Z", len: "0:52",
-    title: {en: "Meet the new wamo", mt: "Iltaqa' mal-wamo l-ġdid", it: "Ecco il nuovo wamo"},
-    take: {en: "wamo's latest film shows its upgraded business account: connect your other business accounts in one place, see POS payouts land in real time and ask its assistant Oliva about your finances. In our ranking of eight business accounts in Malta, wamo came second and is the cheapest and quickest to start.",
-      mt: "L-aħħar film ta' wamo juri l-kont tan-negozju aġġornat: għaqqad il-kontijiet l-oħra tan-negozju f'post wieħed, ara l-ħlasijiet tal-POS jidħlu f'ħin reali u staqsi lill-assistent Oliva dwar il-finanzi tiegħek. Fil-klassifika tagħna ta' tmien kontijiet tan-negozju f'Malta, wamo ħareġ it-tieni u huwa l-irħas u l-aktar malajr biex tibda.",
-      it: "L'ultimo film di wamo mostra il conto business rinnovato: collega gli altri conti aziendali in un unico posto, vedi gli accrediti POS in tempo reale e chiedi all'assistente Oliva delle tue finanze. Nella nostra classifica di otto conti business a Malta wamo è secondo ed è il più economico e il più rapido da aprire."},
-    more: "#article/best-business-account-malta"},
   {id: "revolut-business-2026", brand: "Revolut Business", yt: "y6EAyyKbHcE", published: "2026-09-08T09:00:00Z",
     title: {en: "Can your bank keep up with your business?", mt: "Il-bank tiegħek ilaħħaq man-negozju tiegħek?", it: "La tua banca sta al passo con la tua azienda?"},
     take: {en: "Revolut Business's latest film sells speed: fast payments, cards and spend control for growing firms. In our ranking of eight business accounts in Malta, Revolut Business came top overall; compare plan fees before you switch.",
       mt: "L-aħħar film ta' Revolut Business ibigħ il-veloċità: ħlasijiet malajr, kards u kontroll fuq l-infiq għal negozji li qed jikbru. Fil-klassifika tagħna ta' tmien kontijiet tan-negozju f'Malta, Revolut Business ħareġ l-ewwel; qabbel it-tariffi tal-pjanijiet qabel taqleb.",
       it: "L'ultimo film di Revolut Business punta sulla velocità: pagamenti rapidi, carte e controllo delle spese per le aziende in crescita. Nella nostra classifica di otto conti business a Malta Revolut Business è primo; confronta i costi dei piani prima di cambiare."},
     more: "#article/best-business-account-malta"},
+  {id: "wamo-new-2026", brand: "wamo", yt: "Qufc4jQkIkY", published: "2026-09-24T14:27:00Z", len: "0:52",
+    title: {en: "Meet the new wamo", mt: "Iltaqa' mal-wamo l-ġdid", it: "Ecco il nuovo wamo"},
+    take: {en: "wamo's latest film shows its upgraded business account: connect your other business accounts in one place, see POS payouts land in real time and ask its assistant Oliva about your finances. In our ranking of eight business accounts in Malta, wamo came second and is the cheapest and quickest to start.",
+      mt: "L-aħħar film ta' wamo juri l-kont tan-negozju aġġornat: għaqqad il-kontijiet l-oħra tan-negozju f'post wieħed, ara l-ħlasijiet tal-POS jidħlu f'ħin reali u staqsi lill-assistent Oliva dwar il-finanzi tiegħek. Fil-klassifika tagħna ta' tmien kontijiet tan-negozju f'Malta, wamo ħareġ it-tieni u huwa l-irħas u l-aktar malajr biex tibda.",
+      it: "L'ultimo film di wamo mostra il conto business rinnovato: collega gli altri conti aziendali in un unico posto, vedi gli accrediti POS in tempo reale e chiedi all'assistente Oliva delle tue finanze. Nella nostra classifica di otto conti business a Malta wamo è secondo ed è il più economico e il più rapido da aprire."},
+    more: "#article/best-business-account-malta"},
 ];
 const AT = {en: {tag: "Ad watch", by: "Official ad by", take: "Blue's take", more: "Compare business accounts", play: "Play the ad"},
   mt: {tag: "Għajn fuq ir-reklami", by: "Reklam uffiċjali ta'", take: "Blue jgħid", more: "Qabbel il-kontijiet tan-negozju", play: "Ara r-reklam"},
   it: {tag: "Occhio agli spot", by: "Spot ufficiale di", take: "Il parere di Blue", more: "Confronta i conti business", play: "Guarda lo spot"}};
 const at = k => (AT[lang] || AT.en)[k];
-const adItems = () => ADS.map(a => ({...a, kind: "ad", topic: at("tag"), source: a.brand})).sort((a, b) => b.published.localeCompare(a.published));
+const adItems = () => ADS.map(a => ({...a, kind: "ad", topic: at("tag"), source: a.brand})); // shown in the order listed here
 const adCard = n => `
   <div class="ad-card" data-yt="${esc(n.yt)}">
     <button class="ad-vid" type="button" aria-label="${esc(at("play"))}: ${esc(tx(n.title))}"><img src="https://i.ytimg.com/vi/${esc(n.yt)}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ad-play">▶</span>${n.len ? `<span class="ad-len">${esc(n.len)}</span>` : ""}</button>
@@ -475,7 +475,7 @@ document.addEventListener("click", e => {
   const id = b.parentElement.dataset.yt;
   b.outerHTML = `<div class="ad-vid on"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 });
-const AD_SLOTS = [2, 10];
+const AD_SLOTS = [2, 5]; // 3rd and 6th item of the news stream
 // the three newest articles always sit in the top ten, spaced out (2nd, 5th and 8th story); older ones fall in by date
 const ART_SLOTS = [1, 4, 7];
 function mixNews(items, arts) {
