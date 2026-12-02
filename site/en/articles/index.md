@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [New to Malta? Seven things to sort out in your first months](https://comparemalta.ai/en/articles/seven-tips-moving-to-malta/) (2026-12-02): Residence, tax numbers, bank paperwork, free buses, your lease, the resident rate on utility bills and healthcare: the seven steps that save newcomers money and stress.
 - [The best business account in Malta? We scored eight, from wamo to BOV](https://comparemalta.ai/en/articles/best-business-account-malta/) (2026-11-29): Four Maltese banks against four EU licensed digital providers, scored on cost, opening, app and features, and local banking with protection. Revolut tops the table, wamo is second and the cheapest and quickest to start, and HSBC and APS lead the local banks.
 - [Malta's eight best rooftops, from Valletta to Mellieħa](https://comparemalta.ai/en/articles/best-rooftops-malta/) (2026-11-27): Harbour sunsets, infinity pools and the island's highest views: eight rooftop bars and terraces worth the lift ride, in order of a trip from Valletta up the coast.
 - [Lahmacun: what it is, where it comes from and three places to eat it in Malta](https://comparemalta.ai/en/articles/lahmacun-history-where-to-eat-malta/) (2026-11-25): A paper-thin flatbread with spiced minced meat, rolled up with parsley and lemon. Its story runs from medieval Aleppo to Gaziantep, and these are three places that serve it in Malta.

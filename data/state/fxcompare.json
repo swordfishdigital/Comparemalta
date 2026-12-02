@@ -14,7 +14,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:38:49.838430Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "Western Union",
@@ -30,23 +30,23 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:53:36.995675Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "Wise",
    "product": "EUR → USD",
    "corridor": "USD",
-   "you_get": 1079.5,
+   "you_get": 1079.55,
    "fee": 6.21,
-   "fx_rate": 1.0862,
+   "fx_rate": 1.0863,
    "markup": 0,
    "total_cost_pct": 0.62,
    "speed": "Within 14 h",
    "url": "https://wise.com",
    "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T08:02:05Z",
+   "checked": "2026-12-02T08:03:51Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "WorldRemit",
@@ -62,7 +62,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:44:42.385267Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "Remitly",
@@ -72,13 +72,13 @@
    "fee": 2.99,
    "fx_rate": 1.0795,
    "markup": 0.64,
-   "total_cost_pct": 0.91,
+   "total_cost_pct": 0.92,
    "speed": null,
    "url": "https://www.remitly.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:42:31.711561Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "MoneyGram",
@@ -88,13 +88,13 @@
    "fee": 0,
    "fx_rate": 1.0663,
    "markup": 1.86,
-   "total_cost_pct": 1.84,
+   "total_cost_pct": 1.85,
    "speed": null,
    "url": "https://www.moneygram.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-01T12:34:08.013423Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "Xoom",
@@ -104,13 +104,13 @@
    "fee": 1.99,
    "fx_rate": 1.0379,
    "markup": 4.47,
-   "total_cost_pct": 4.64,
+   "total_cost_pct": 4.65,
    "speed": null,
    "url": "https://www.xoom.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T05:11:38.075175Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "OFX",
@@ -120,13 +120,13 @@
    "fee": 10.0,
    "fx_rate": 1.068,
    "markup": 1.7,
-   "total_cost_pct": 2.66,
+   "total_cost_pct": 2.67,
    "speed": null,
    "url": "https://www.ofx.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:30:53.657035Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "Skrill",
@@ -136,13 +136,13 @@
    "fee": 0,
    "fx_rate": 1.0358,
    "markup": 4.66,
-   "total_cost_pct": 4.64,
+   "total_cost_pct": 4.65,
    "speed": null,
    "url": "https://www.skrill.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:32:44.715753Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "Instarem",
@@ -152,13 +152,13 @@
    "fee": 0,
    "fx_rate": 1.0807,
    "markup": 0.53,
-   "total_cost_pct": 0.51,
+   "total_cost_pct": 0.52,
    "speed": null,
    "url": "https://www.instarem.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:31:41.053051Z",
    "demo": false,
-   "mid": 1.08625
+   "mid": 1.0863
   },
   {
    "provider": "MoneyGram",
@@ -284,7 +284,7 @@
    "speed": "Minutes",
    "url": "https://wise.com",
    "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T08:02:05Z",
+   "checked": "2026-12-02T08:03:52Z",
    "demo": false,
    "mid": 0.834799982
   },
@@ -321,34 +321,18 @@
    "mid": 0.834799982
   },
   {
-   "provider": "PayPal",
+   "provider": "MoneyGram",
    "product": "EUR → CHF",
    "corridor": "CHF",
-   "you_get": 874.55,
-   "fee": 1.99,
-   "fx_rate": 0.8763,
-   "markup": 4.71,
-   "total_cost_pct": 5.0,
+   "you_get": 858.05,
+   "fee": 4.99,
+   "fx_rate": 0.8624,
+   "markup": 6.23,
+   "total_cost_pct": 6.79,
    "speed": null,
-   "url": "https://www.paypal.com",
+   "url": "https://www.moneygram.com",
    "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T07:36:42.168834Z",
-   "demo": false,
-   "mid": 0.92055
-  },
-  {
-   "provider": "Western Union",
-   "product": "EUR → CHF",
-   "corridor": "CHF",
-   "you_get": 902.53,
-   "fee": 3.99,
-   "fx_rate": 0.9061,
-   "markup": 1.46,
-   "total_cost_pct": 1.96,
-   "speed": null,
-   "url": "https://www.westernunion.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-11-29T21:01:09.592991Z",
+   "checked": "2026-12-01T12:31:39.017142Z",
    "demo": false,
    "mid": 0.92055
   },
@@ -369,38 +353,6 @@
    "mid": 0.92055
   },
   {
-   "provider": "Wise",
-   "product": "EUR → CHF",
-   "corridor": "CHF",
-   "you_get": 915.05,
-   "fee": 5.97,
-   "fx_rate": 0.9205,
-   "markup": 0,
-   "total_cost_pct": 0.6,
-   "speed": "Minutes",
-   "url": "https://wise.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T08:02:05Z",
-   "demo": false,
-   "mid": 0.92055
-  },
-  {
-   "provider": "MoneyGram",
-   "product": "EUR → CHF",
-   "corridor": "CHF",
-   "you_get": 858.05,
-   "fee": 4.99,
-   "fx_rate": 0.8624,
-   "markup": 6.23,
-   "total_cost_pct": 6.79,
-   "speed": null,
-   "url": "https://www.moneygram.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-01T12:31:39.017142Z",
-   "demo": false,
-   "mid": 0.92055
-  },
-  {
    "provider": "Xoom",
    "product": "EUR → CHF",
    "corridor": "CHF",
@@ -413,6 +365,54 @@
    "url": "https://www.xoom.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T05:05:51.022581Z",
+   "demo": false,
+   "mid": 0.92055
+  },
+  {
+   "provider": "Wise",
+   "product": "EUR → CHF",
+   "corridor": "CHF",
+   "you_get": 915.05,
+   "fee": 5.97,
+   "fx_rate": 0.9205,
+   "markup": 0,
+   "total_cost_pct": 0.6,
+   "speed": "Minutes",
+   "url": "https://wise.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T08:03:52Z",
+   "demo": false,
+   "mid": 0.92055
+  },
+  {
+   "provider": "Western Union",
+   "product": "EUR → CHF",
+   "corridor": "CHF",
+   "you_get": 902.53,
+   "fee": 3.99,
+   "fx_rate": 0.9061,
+   "markup": 1.46,
+   "total_cost_pct": 1.96,
+   "speed": null,
+   "url": "https://www.westernunion.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-11-29T21:01:09.592991Z",
+   "demo": false,
+   "mid": 0.92055
+  },
+  {
+   "provider": "PayPal",
+   "product": "EUR → CHF",
+   "corridor": "CHF",
+   "you_get": 874.55,
+   "fee": 1.99,
+   "fx_rate": 0.8763,
+   "markup": 4.71,
+   "total_cost_pct": 5.0,
+   "speed": null,
+   "url": "https://www.paypal.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T07:36:42.168834Z",
    "demo": false,
    "mid": 0.92055
   },
@@ -430,7 +430,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-11-25T10:51:42.008682Z",
    "demo": false,
-   "mid": 55.2496
+   "mid": 55.2523
   },
   {
    "provider": "OFX",
@@ -440,13 +440,13 @@
    "fee": 10.0,
    "fx_rate": 54.1604,
    "markup": 1.99,
-   "total_cost_pct": 2.95,
+   "total_cost_pct": 2.96,
    "speed": null,
    "url": "https://www.ofx.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:30:43.276162Z",
    "demo": false,
-   "mid": 55.2496
+   "mid": 55.2523
   },
   {
    "provider": "Instarem",
@@ -462,23 +462,23 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:31:36.638209Z",
    "demo": false,
-   "mid": 55.2496
+   "mid": 55.2523
   },
   {
    "provider": "Wise",
    "product": "EUR → TRY",
    "corridor": "TRY",
-   "you_get": 54867.83,
+   "you_get": 54870.51,
    "fee": 6.91,
-   "fx_rate": 55.2496,
+   "fx_rate": 55.2523,
    "markup": 0,
    "total_cost_pct": 0.69,
    "speed": "Within 5 h",
    "url": "https://wise.com",
    "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T08:02:05Z",
+   "checked": "2026-12-02T08:03:52Z",
    "demo": false,
-   "mid": 55.2496
+   "mid": 55.2523
   },
   {
    "provider": "MoneyGram",
@@ -494,7 +494,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-11-30T12:53:44.047285Z",
    "demo": false,
-   "mid": 55.2496
+   "mid": 55.2523
   },
   {
    "provider": "Remitly",
@@ -510,119 +510,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:48:40.131121Z",
    "demo": false,
-   "mid": 55.2496
-  },
-  {
-   "provider": "MoneyGram",
-   "product": "EUR → PHP",
-   "corridor": "PHP",
-   "you_get": 68925.25,
-   "fee": 0.9,
-   "fx_rate": 68.9873,
-   "markup": 0.67,
-   "total_cost_pct": 0.73,
-   "speed": null,
-   "url": "https://www.moneygram.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-01T12:32:52.844123Z",
-   "demo": false,
-   "mid": 69.4299
-  },
-  {
-   "provider": "OFX",
-   "product": "EUR → PHP",
-   "corridor": "PHP",
-   "you_get": 66164.97,
-   "fee": 10.0,
-   "fx_rate": 66.8333,
-   "markup": 3.77,
-   "total_cost_pct": 4.7,
-   "speed": null,
-   "url": "https://www.ofx.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T06:29:52.774383Z",
-   "demo": false,
-   "mid": 69.4299
-  },
-  {
-   "provider": "Xoom",
-   "product": "EUR → PHP",
-   "corridor": "PHP",
-   "you_get": 67425.97,
-   "fee": 2.99,
-   "fx_rate": 67.6282,
-   "markup": 2.62,
-   "total_cost_pct": 2.89,
-   "speed": null,
-   "url": "https://www.xoom.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T05:03:15.196287Z",
-   "demo": false,
-   "mid": 69.4299
-  },
-  {
-   "provider": "Remitly",
-   "product": "EUR → PHP",
-   "corridor": "PHP",
-   "you_get": 69154.16,
-   "fee": 0.99,
-   "fx_rate": 69.2227,
-   "markup": 0.33,
-   "total_cost_pct": 0.4,
-   "speed": null,
-   "url": "https://www.remitly.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T07:42:26.593212Z",
-   "demo": false,
-   "mid": 69.4299
-  },
-  {
-   "provider": "Instarem",
-   "product": "EUR → PHP",
-   "corridor": "PHP",
-   "you_get": 68914.18,
-   "fee": 0,
-   "fx_rate": 68.9142,
-   "markup": 0.77,
-   "total_cost_pct": 0.74,
-   "speed": null,
-   "url": "https://www.instarem.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T06:31:29.634068Z",
-   "demo": false,
-   "mid": 69.4299
-  },
-  {
-   "provider": "WorldRemit",
-   "product": "EUR → PHP",
-   "corridor": "PHP",
-   "you_get": 68954.78,
-   "fee": 1.99,
-   "fx_rate": 69.0923,
-   "markup": 0.51,
-   "total_cost_pct": 0.68,
-   "speed": null,
-   "url": "https://www.worldremit.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T07:44:35.950058Z",
-   "demo": false,
-   "mid": 69.4299
-  },
-  {
-   "provider": "Wise",
-   "product": "EUR → PHP",
-   "corridor": "PHP",
-   "you_get": 68921.67,
-   "fee": 7.32,
-   "fx_rate": 69.4299,
-   "markup": 0,
-   "total_cost_pct": 0.73,
-   "speed": "Within 1 day",
-   "url": "https://wise.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T08:02:06Z",
-   "demo": false,
-   "mid": 69.4299
+   "mid": 55.2523
   },
   {
    "provider": "PayPal",
@@ -632,13 +520,13 @@
    "fee": 3.99,
    "fx_rate": 66.3273,
    "markup": 4.5,
-   "total_cost_pct": 4.85,
+   "total_cost_pct": 4.87,
    "speed": null,
    "url": "https://www.paypal.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:38:04.926510Z",
    "demo": false,
-   "mid": 69.4299
+   "mid": 69.4475
   },
   {
    "provider": "Western Union",
@@ -648,13 +536,125 @@
    "fee": 0.99,
    "fx_rate": 68.7098,
    "markup": 1.07,
-   "total_cost_pct": 1.14,
+   "total_cost_pct": 1.16,
    "speed": null,
    "url": "https://www.westernunion.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:53:45.756174Z",
    "demo": false,
-   "mid": 69.4299
+   "mid": 69.4475
+  },
+  {
+   "provider": "Wise",
+   "product": "EUR → PHP",
+   "corridor": "PHP",
+   "you_get": 68939.14,
+   "fee": 7.32,
+   "fx_rate": 69.4475,
+   "markup": 0,
+   "total_cost_pct": 0.73,
+   "speed": "Within 1 day",
+   "url": "https://wise.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T08:03:53Z",
+   "demo": false,
+   "mid": 69.4475
+  },
+  {
+   "provider": "WorldRemit",
+   "product": "EUR → PHP",
+   "corridor": "PHP",
+   "you_get": 68954.78,
+   "fee": 1.99,
+   "fx_rate": 69.0923,
+   "markup": 0.51,
+   "total_cost_pct": 0.71,
+   "speed": null,
+   "url": "https://www.worldremit.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T07:44:35.950058Z",
+   "demo": false,
+   "mid": 69.4475
+  },
+  {
+   "provider": "MoneyGram",
+   "product": "EUR → PHP",
+   "corridor": "PHP",
+   "you_get": 68925.25,
+   "fee": 0.9,
+   "fx_rate": 68.9873,
+   "markup": 0.67,
+   "total_cost_pct": 0.75,
+   "speed": null,
+   "url": "https://www.moneygram.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-01T12:32:52.844123Z",
+   "demo": false,
+   "mid": 69.4475
+  },
+  {
+   "provider": "Remitly",
+   "product": "EUR → PHP",
+   "corridor": "PHP",
+   "you_get": 69154.16,
+   "fee": 0.99,
+   "fx_rate": 69.2227,
+   "markup": 0.33,
+   "total_cost_pct": 0.42,
+   "speed": null,
+   "url": "https://www.remitly.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T07:42:26.593212Z",
+   "demo": false,
+   "mid": 69.4475
+  },
+  {
+   "provider": "Xoom",
+   "product": "EUR → PHP",
+   "corridor": "PHP",
+   "you_get": 67425.97,
+   "fee": 2.99,
+   "fx_rate": 67.6282,
+   "markup": 2.62,
+   "total_cost_pct": 2.91,
+   "speed": null,
+   "url": "https://www.xoom.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T05:03:15.196287Z",
+   "demo": false,
+   "mid": 69.4475
+  },
+  {
+   "provider": "OFX",
+   "product": "EUR → PHP",
+   "corridor": "PHP",
+   "you_get": 66164.97,
+   "fee": 10.0,
+   "fx_rate": 66.8333,
+   "markup": 3.77,
+   "total_cost_pct": 4.73,
+   "speed": null,
+   "url": "https://www.ofx.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T06:29:52.774383Z",
+   "demo": false,
+   "mid": 69.4475
+  },
+  {
+   "provider": "Instarem",
+   "product": "EUR → PHP",
+   "corridor": "PHP",
+   "you_get": 68914.18,
+   "fee": 0,
+   "fx_rate": 68.9142,
+   "markup": 0.77,
+   "total_cost_pct": 0.77,
+   "speed": null,
+   "url": "https://www.instarem.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T06:31:29.634068Z",
+   "demo": false,
+   "mid": 69.4475
   },
   {
    "provider": "Skrill",
@@ -670,7 +670,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:31:25.692043Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
    "provider": "Remitly",
@@ -686,7 +686,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:42:21.958785Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
    "provider": "Instarem",
@@ -702,7 +702,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:31:18.961866Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
    "provider": "Xoom",
@@ -718,7 +718,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T05:01:48.968390Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
    "provider": "MoneyGram",
@@ -734,23 +734,23 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-01T12:32:21.025630Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
    "provider": "Wise",
    "product": "EUR → INR",
    "corridor": "INR",
-   "you_get": 100489.18,
+   "you_get": 100486.2,
    "fee": 6.7,
-   "fx_rate": 101.167,
+   "fx_rate": 101.164,
    "markup": 0,
    "total_cost_pct": 0.67,
    "speed": "Minutes",
    "url": "https://wise.com",
    "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T08:02:06Z",
+   "checked": "2026-12-02T08:03:53Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
    "provider": "WorldRemit",
@@ -760,13 +760,13 @@
    "fee": 1.99,
    "fx_rate": 100.3083,
    "markup": 0.89,
-   "total_cost_pct": 1.05,
+   "total_cost_pct": 1.04,
    "speed": null,
    "url": "https://www.worldremit.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:44:30.455511Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
    "provider": "Western Union",
@@ -782,7 +782,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-11-25T10:46:28.568272Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
    "provider": "OFX",
@@ -798,23 +798,23 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:28:51.142421Z",
    "demo": false,
-   "mid": 101.167
+   "mid": 101.164
   },
   {
-   "provider": "Wise",
+   "provider": "Xoom",
    "product": "EUR → NPR",
    "corridor": "NPR",
-   "you_get": 159657.0,
-   "fee": 13.66,
-   "fx_rate": 161.868,
-   "markup": 0,
-   "total_cost_pct": 1.37,
-   "speed": "Minutes",
-   "url": "https://wise.com",
+   "you_get": 157315.18,
+   "fee": 0,
+   "fx_rate": 157.3152,
+   "markup": 2.83,
+   "total_cost_pct": 2.82,
+   "speed": null,
+   "url": "https://www.xoom.com",
    "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T08:02:06Z",
+   "checked": "2026-12-02T05:02:20.885082Z",
    "demo": false,
-   "mid": 161.868
+   "mid": 161.875
   },
   {
    "provider": "Western Union",
@@ -830,7 +830,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:52:15.349144Z",
    "demo": false,
-   "mid": 161.868
+   "mid": 161.875
   },
   {
    "provider": "Skrill",
@@ -846,39 +846,7 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:32:41.227504Z",
    "demo": false,
-   "mid": 161.868
-  },
-  {
-   "provider": "Xoom",
-   "product": "EUR → NPR",
-   "corridor": "NPR",
-   "you_get": 157315.18,
-   "fee": 0,
-   "fx_rate": 157.3152,
-   "markup": 2.83,
-   "total_cost_pct": 2.81,
-   "speed": null,
-   "url": "https://www.xoom.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T05:02:20.885082Z",
-   "demo": false,
-   "mid": 161.868
-  },
-  {
-   "provider": "Remitly",
-   "product": "EUR → NPR",
-   "corridor": "NPR",
-   "you_get": 161102.21,
-   "fee": 2.99,
-   "fx_rate": 161.5854,
-   "markup": 0.19,
-   "total_cost_pct": 0.47,
-   "speed": null,
-   "url": "https://www.remitly.com",
-   "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T07:48:33.654972Z",
-   "demo": false,
-   "mid": 161.868
+   "mid": 161.875
   },
   {
    "provider": "Instarem",
@@ -894,7 +862,39 @@
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:31:23.909683Z",
    "demo": false,
-   "mid": 161.868
+   "mid": 161.875
+  },
+  {
+   "provider": "Wise",
+   "product": "EUR → NPR",
+   "corridor": "NPR",
+   "you_get": 159664.0,
+   "fee": 13.66,
+   "fx_rate": 161.875,
+   "markup": 0,
+   "total_cost_pct": 1.37,
+   "speed": "Minutes",
+   "url": "https://wise.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T08:03:53Z",
+   "demo": false,
+   "mid": 161.875
+  },
+  {
+   "provider": "Remitly",
+   "product": "EUR → NPR",
+   "corridor": "NPR",
+   "you_get": 161102.21,
+   "fee": 2.99,
+   "fx_rate": 161.5854,
+   "markup": 0.19,
+   "total_cost_pct": 0.48,
+   "speed": null,
+   "url": "https://www.remitly.com",
+   "source_url": "https://wise.com/gb/compare/",
+   "checked": "2026-12-02T07:48:33.654972Z",
+   "demo": false,
+   "mid": 161.875
   },
   {
    "provider": "PayPal",
@@ -904,13 +904,13 @@
    "fee": 3.99,
    "fx_rate": 1.5709,
    "markup": 4.1,
-   "total_cost_pct": 4.44,
+   "total_cost_pct": 4.48,
    "speed": null,
    "url": "https://www.paypal.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:34:20.914896Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   },
   {
    "provider": "Western Union",
@@ -920,13 +920,13 @@
    "fee": 2.99,
    "fx_rate": 1.604,
    "markup": 2.08,
-   "total_cost_pct": 2.33,
+   "total_cost_pct": 2.37,
    "speed": null,
    "url": "https://www.westernunion.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-11-25T10:42:44.056677Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   },
   {
    "provider": "OFX",
@@ -936,13 +936,13 @@
    "fee": 10.0,
    "fx_rate": 1.6092,
    "markup": 1.76,
-   "total_cost_pct": 2.71,
+   "total_cost_pct": 2.74,
    "speed": null,
    "url": "https://www.ofx.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:27:29.591470Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   },
   {
    "provider": "Skrill",
@@ -952,13 +952,13 @@
    "fee": 0,
    "fx_rate": 1.6094,
    "markup": 1.75,
-   "total_cost_pct": 1.71,
+   "total_cost_pct": 1.75,
    "speed": null,
    "url": "https://www.skrill.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:32:12.552288Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   },
   {
    "provider": "Instarem",
@@ -968,29 +968,29 @@
    "fee": 0,
    "fx_rate": 1.6256,
    "markup": 0.76,
-   "total_cost_pct": 0.72,
+   "total_cost_pct": 0.76,
    "speed": null,
    "url": "https://www.instarem.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T06:31:07.556515Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   },
   {
    "provider": "Wise",
    "product": "EUR → AUD",
    "corridor": "AUD",
-   "you_get": 1628.62,
+   "you_get": 1629.19,
    "fee": 5.36,
-   "fx_rate": 1.6374,
+   "fx_rate": 1.638,
    "markup": 0,
    "total_cost_pct": 0.54,
    "speed": "Minutes",
    "url": "https://wise.com",
    "source_url": "https://wise.com/gb/compare/",
-   "checked": "2026-12-02T08:02:07Z",
+   "checked": "2026-12-02T08:03:54Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   },
   {
    "provider": "MoneyGram",
@@ -1000,13 +1000,13 @@
    "fee": 3.99,
    "fx_rate": 1.6101,
    "markup": 1.71,
-   "total_cost_pct": 2.06,
+   "total_cost_pct": 2.1,
    "speed": null,
    "url": "https://www.moneygram.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-01T12:31:21.254005Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   },
   {
    "provider": "Remitly",
@@ -1016,13 +1016,13 @@
    "fee": 2.99,
    "fx_rate": 1.6157,
    "markup": 1.37,
-   "total_cost_pct": 1.62,
+   "total_cost_pct": 1.66,
    "speed": null,
    "url": "https://www.remitly.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T07:48:15.025103Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   },
   {
    "provider": "Xoom",
@@ -1032,14 +1032,14 @@
    "fee": 1.99,
    "fx_rate": 1.6126,
    "markup": 1.56,
-   "total_cost_pct": 1.71,
+   "total_cost_pct": 1.75,
    "speed": null,
    "url": "https://www.xoom.com",
    "source_url": "https://wise.com/gb/compare/",
    "checked": "2026-12-02T04:51:38.012491Z",
    "demo": false,
-   "mid": 1.6374
+   "mid": 1.63797
   }
  ],
- "updated": "2026-12-02T08:02:07+00:00"
+ "updated": "2026-12-02T08:03:54+00:00"
 }
