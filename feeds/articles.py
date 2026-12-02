@@ -228,12 +228,14 @@ def static_pages(seo):
                     links = " · ".join(x for x in [
                         f'<a href="{html.escape(it["url"])}" rel="noopener" target="_blank">{s["visit"]} ↗</a>' if it.get("url") else "",
                         "" if it.get("no_map") else f'<a href="https://www.google.com/maps/search/?api=1&query={quote(it["name"] + ", " + it.get("locality", "") + ", Malta")}" rel="noopener" target="_blank">{s["map"]} ↗</a>'] if x)
+                    acts = "".join(f'<p style="margin:6px 0"><a class="btn blue" href="{html.escape(x["url"])}" rel="noopener" target="_blank">{html.escape(_txt(x["label"], lang))} ↗</a></p>' for x in it.get("actions", []))
                     ph = "" if it.get("no_photo") else f'<div class="ph">{img}<span class="rk">{rank}</span></div>'
                     body.append(f'''<article class="art-item{" nophoto" if it.get("no_photo") else ""}">{ph}<div>
 <h3>{_named(it["name"], it.get("url"))}</h3><div class="meta"><span class="{bcls}">{html.escape(badge)}</span>{" · ".join(html.escape(x) for x in [it.get("locality", ""), _txt(it.get("cuisine"), lang), it.get("price", "")] if x)}</div>
-<p class="art-body" style="margin:0 0 8px">{html.escape(_txt(it.get("text"), lang))}</p><div class="seo-muted">{links}</div>
+<p class="art-body" style="margin:0 0 8px">{html.escape(_txt(it.get("text"), lang))}</p>{acts}<div class="seo-muted">{links}</div>
 <div class="art-credit">{_credit_txt(it.get("credit"), lang)}</div></div></article>''')
                     md += [f"{rank}. **{it['name']}** ({badge}), {it.get('locality', '')}: {_txt(it.get('text'), lang)}", ""]
+                    md += [f"   [{_txt(x['label'], lang)}]({x['url']})" for x in it.get("actions", [])]
                     items_ld.append({"@type": "ListItem", "position": rank, "item": {"@type": it.get("schema_type") or "Place", "name": it["name"],
                                      "address": {"@type": "PostalAddress", "addressLocality": it.get("locality", ""), "addressCountry": "MT"},
                                      **({"url": it["url"]} if it.get("url") else {})}})

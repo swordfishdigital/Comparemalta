@@ -536,3 +536,5 @@ tr.best td{background:rgba(43,76,196,.04)}
 .btn.ring::after{content:"";position:absolute;inset:-7px;border-radius:inherit;z-index:-2;filter:blur(10px);opacity:.5;
   background:conic-gradient(from var(--cm-a),#ff9f43,#ffd25c,#2fd18b,#4d90fe,#ff9f43);animation:cm-spin 3s linear infinite}
 @media(prefers-reduced-motion:reduce){.btn.blue,.btn.cta,.mh-pill::before,.mh-pill::after,.btn.ring::before,.btn.ring::after{animation:none}}
+
+.art-acts{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 12px}.art-acts .btn{white-space:normal;text-align:left}

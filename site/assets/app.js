@@ -982,6 +982,7 @@ async function pageArticle(slug) {
     ${(sec.items || []).map(it => ({...it, name: tx(it.name), locality: tx(it.locality), price: tx(it.price), image_alt: tx(it.image_alt)})).map(it => { rank++; return `<article class="art-item${it.no_photo ? " nophoto" : ""}">${it.no_photo ? "" : `<div class="ph">${it.image ? `<img src="${esc(it.image)}" alt="${esc(it.image_alt || it.name)}" loading="lazy">` : V.foodCover(it.name, tx(it.cuisine))}<span class="rk">${rank}</span></div>`}
       <div><h3>${named(it.name, it.url)}</h3><div class="meta"><span class="art-badge ${esc(it.badge_kind || "")}">${esc(tx(it.badge))}</span>${[it.locality, tx(it.cuisine), it.price].filter(Boolean).map(esc).join(" · ")}</div>
       <p class="art-p" style="margin:0 0 8px">${esc(tx(it.text))}</p>
+      ${(it.actions || []).length ? `<div class="art-acts">${it.actions.map(x => `<a class="btn blue sm" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(tx(x.label))} ↗</a>`).join("")}</div>` : ""}
       <div class="art-links">${it.url ? `<a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">${t("artVisit")} ↗</a>` : ""}${it.no_map ? "" : `<a class="link" href="${maps(it)}" target="_blank" rel="noopener">${t("artMap")} ↗</a>`}</div>
       ${credit(it.credit)}</div></article>`; }).join("")}</section>`).join("");
   const intro = tx(a.intro).split("\n").filter(p => p.trim()).map(p => `<p class="art-p">${esc(p)}</p>`).join("");
