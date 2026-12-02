@@ -219,6 +219,9 @@ def static_pages(seo):
                     md.append("")
                 for it in sec.get("items", []):
                     rank += 1
+                    # names and places may be plain text or {"en":..,"mt":..,"it":..}
+                    it = dict(it, name=_txt(it["name"], lang), locality=_txt(it.get("locality"), lang),
+                              price=_txt(it.get("price"), lang), image_alt=_txt(it.get("image_alt"), lang))
                     badge = _txt(it.get("badge"), lang)
                     bcls = "art-badge " + html.escape(it.get("badge_kind") or "")
                     img = f'<img src="../../../{it["image"]}" alt="{html.escape(it.get("image_alt") or it["name"])}" loading="lazy">' if it.get("image") else ""
