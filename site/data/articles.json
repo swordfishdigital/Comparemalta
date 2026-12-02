@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-01T22:34:31+00:00",
+ "updated": "2026-12-02T08:01:57+00:00",
  "items": [
+  {
+   "slug": "seven-tips-moving-to-malta",
+   "date": "2026-12-02T04:00:00+00:00",
+   "topic": {
+    "en": "Practical life",
+    "mt": "Ħajja prattika",
+    "it": "Vita pratica"
+   },
+   "title": {
+    "en": "New to Malta? Seven things to sort out in your first months",
+    "mt": "Għadek kif wasalt Malta? Seba' affarijiet li trid tirranġa fl-ewwel xhur",
+    "it": "Appena arrivati a Malta? Sette cose da sistemare nei primi mesi"
+   },
+   "summary": {
+    "en": "Residence, tax numbers, bank paperwork, free buses, your lease, the resident rate on utility bills and healthcare: the seven steps that save newcomers money and stress.",
+    "mt": "Ir-residenza, in-numri tat-taxxa, il-karti tal-bank, il-karozzi tal-linja b'xejn, il-kirja, it-tariffa residenzjali fuq il-kontijiet u s-saħħa: is-seba' passi li jiffrankaw flus u stress lil min għadu kif wasal.",
+    "it": "Residenza, codici fiscali, pratiche bancarie, autobus gratis, contratto d'affitto, tariffa residenziale sulle bollette e sanità: i sette passi che fanno risparmiare soldi e stress a chi arriva."
+   },
+   "hero_image": "article-img/seven-tips-moving-to-malta/hero.jpg",
+   "hero_credit": {
+    "author": "Txllxt TxllxT",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Sliema_-_Tower_Road_-_Sliema_Promenade_-_Exiles_Beach_-_360%C2%B0_Panorama_01.jpg",
+    "file": "File:Malta - St. Julian's - Sliema - Tower Road - Sliema Promenade - Exiles Beach - 360° Panorama 01.jpg"
+   },
+   "kicker": {
+    "en": "Malta today · Blue recommends",
+    "mt": "Malta llum · Blue jirrakkomanda",
+    "it": "Malta oggi · Blue consiglia"
+   },
+   "home_pin_until": null
+  },
   {
    "slug": "best-business-account-malta",
    "date": "2026-11-29T17:00:00+00:00",
