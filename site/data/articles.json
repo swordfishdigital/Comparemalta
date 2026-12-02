@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:12:11+00:00",
+ "updated": "2026-12-02T08:24:32+00:00",
  "items": [
   {
    "slug": "seven-tips-moving-to-malta",
@@ -19,12 +19,10 @@
     "mt": "Ir-residenza, in-numri tat-taxxa, il-karti tal-bank, il-karozzi tal-linja b'xejn, il-kirja, it-tariffa residenzjali fuq il-kontijiet u s-saħħa: is-seba' passi li jiffrankaw flus u stress lil min għadu kif wasal.",
     "it": "Residenza, codici fiscali, pratiche bancarie, autobus gratis, contratto d'affitto, tariffa residenziale sulle bollette e sanità: i sette passi che fanno risparmiare soldi e stress a chi arriva."
    },
-   "hero_image": "article-img/seven-tips-moving-to-malta/hero.jpg",
+   "hero_image": "article-img/seven-tips-moving-to-malta/hero-own.jpg",
    "hero_credit": {
-    "author": "TerryDOtt",
-    "license": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Yachts_docked_in_Valletta,_Malta.jpg",
-    "file": "File:Yachts docked in Valletta, Malta.jpg"
+    "own": true,
+    "author": "CompareMalta.ai"
    },
    "kicker": {
     "en": "Malta today · Blue recommends",
