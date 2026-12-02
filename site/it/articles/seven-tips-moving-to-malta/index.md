@@ -10,6 +10,8 @@ Residenza, codici fiscali, pratiche bancarie, autobus gratis, contratto d'affitt
 
 3. **Prepare for bank paperwork** (Documenti pronti), : Le banche maltesi di solito chiedono documento o passaporto, una prova di indirizzo come una bolletta recente, la vostra occupazione e, per le norme antiriciclaggio, la prova della provenienza del reddito. Chi risiede legalmente nell'UE ha diritto a un conto di pagamento con funzioni di base: secondo l'MFSA la banca deve decidere entro 10 giorni e motivare un eventuale rifiuto per iscritto, gratis. Molti nuovi arrivati tengono anche un conto digitale mentre aprono quello locale.
 
+   [Conto personale: richiesta online a BOV](https://join.bov.com/)
+   [Conto aziendale: apri con wamo](https://wamo.io/malta-business)
 4. **Order a personalised tallinja card** (Autobus gratis), : Con la tallinja card personalizzata, quella con nome e foto, gli autobus delle linee diurne, notturne e speciali a Malta e Gozo sono gratuiti; tallinja Direct e On Demand sono esclusi. La carta costa 25 euro per gli adulti e, chiesta online, arriva in circa due settimane. Nel frattempo il biglietto per una linea diurna acquistato dall'autista costa 2 euro in inverno (2,50 in estate).
 
 5. **Know your rights as a tenant** (Prima di firmare), : Secondo la legge sulle locazioni residenziali private, un contratto lungo dura almeno un anno, il deposito va indicato nel contratto con un inventario firmato e l'affitto può salire al massimo una volta l'anno e non oltre il 5%. Il proprietario deve registrare il contratto presso la Housing Authority; un contratto non registrato è nullo e l'inquilino può registrarlo a spese del proprietario. Da agosto 2025 tutti i contratti devono rispettare anche dei limiti al numero di persone per abitazione.

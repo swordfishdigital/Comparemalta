@@ -26,7 +26,7 @@
   "mt": "Malta hija żgħira, titkellem bl-Ingliż u faċli biex tidra, iżda ftit passi uffiċjali jiddeċiedu kemm imorru tajjeb l-ewwel xhur. Jekk taqbeż wieħed tista' tispiċċa tħallas aktar għad-dawl, tħallas il-karozza tal-linja meta tista' tivvjaġġa b'xejn, jew tiffirma kirja li tagħtik inqas protezzjoni milli tagħtik il-liġi.\nDawn is-seba' pariri huma ordnati bejn wieħed u ieħor skont l-ordni li bih ħafna nies jiltaqgħu magħhom, mill-wasla sakemm joqogħdu. Kull fatt ġej minn sorsi uffiċjali (Identità, l-awtoritajiet tas-sigurtà soċjali u tat-taxxa, l-MFSA, Malta Public Transport, ARMS, l-Awtorità tad-Djar u l-liġi nnifisha) iċċekkjati fid-29 ta' Novembru 2026. Ir-regoli jinbidlu u kull każ huwa differenti, allura ċċekkja l-paġna uffiċjali qabel tieħu deċiżjoni; din hija informazzjoni ġenerali, mhux parir legali.",
   "it": "Malta è piccola, parla inglese ed è facile ambientarsi, ma alcuni passaggi ufficiali decidono quanto saranno tranquilli i primi mesi. Saltarne uno può voler dire pagare di più la luce, pagare autobus che potreste usare gratis o firmare un affitto con meno tutele di quelle previste dalla legge.\nI sette consigli seguono più o meno l'ordine in cui li incontra la maggior parte delle persone, dall'arrivo alla sistemazione. Ogni informazione viene da fonti ufficiali (Identità, enti previdenziali e fiscali, MFSA, Malta Public Transport, ARMS, Housing Authority e il testo di legge) verificate il 29 novembre 2026. Le regole cambiano e ogni caso è diverso: controllate la pagina ufficiale prima di agire. Sono informazioni generali, non consulenza legale."
  },
- "hero_query": "Sliema Tower Road promenade Malta",
+ "hero_query": "File:Yachts docked in Valletta, Malta.jpg",
  "sections": [
   {
    "heading": {
@@ -99,7 +99,25 @@
      },
      "no_photo": true,
      "url": "https://www.mfsa.mt/consumers/banking/accounts/",
-     "no_map": true
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Personal account: apply online at BOV",
+        "mt": "Kont personali: applika online mal-BOV",
+        "it": "Conto personale: richiesta online a BOV"
+       },
+       "url": "https://join.bov.com/"
+      },
+      {
+       "label": {
+        "en": "Company account: open with wamo",
+        "mt": "Kont tal-kumpanija: iftaħ ma' wamo",
+        "it": "Conto aziendale: apri con wamo"
+       },
+       "url": "https://wamo.io/malta-business"
+      }
+     ]
     },
     {
      "name": "Order a personalised tallinja card",
@@ -301,9 +319,9 @@
  ],
  "hero_image": "article-img/seven-tips-moving-to-malta/hero.jpg",
  "hero_credit": {
-  "author": "Txllxt TxllxT",
-  "license": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Sliema_-_Tower_Road_-_Sliema_Promenade_-_Exiles_Beach_-_360%C2%B0_Panorama_01.jpg",
-  "file": "File:Malta - St. Julian's - Sliema - Tower Road - Sliema Promenade - Exiles Beach - 360° Panorama 01.jpg"
+  "author": "TerryDOtt",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Yachts_docked_in_Valletta,_Malta.jpg",
+  "file": "File:Yachts docked in Valletta, Malta.jpg"
  }
 }

@@ -10,6 +10,8 @@ Residence, tax numbers, bank paperwork, free buses, your lease, the resident rat
 
 3. **Prepare for bank paperwork** (Bring documents), : Maltese banks typically ask for ID or passport, proof of address such as a recent utility bill, your occupation and, under anti money laundering rules, proof of where your income comes from. If you are legally resident in the EU you have a right to a payment account with basic features, and the MFSA says the bank must decide within 10 days and explain any refusal in writing, free of charge. Many newcomers also keep a digital account running while the local one is set up.
 
+   [Personal account: apply online at BOV](https://join.bov.com/)
+   [Company account: open with wamo](https://wamo.io/malta-business)
 4. **Order a personalised tallinja card** (Free buses), : With a personalised tallinja card, the one with your name and photo, buses on all day, night and special routes across Malta and Gozo are free; tallinja Direct and On Demand services are not included. The card costs €25 for adults, and an online application is delivered in about two weeks. Until it arrives you pay €2 for a day route ticket from the driver in winter (€2.50 in summer).
 
 5. **Know your rights as a tenant** (Before you sign), : Under the Private Residential Leases Act, a long lease runs for at least a year, the deposit must be written into the contract with a signed inventory, and rent can rise at most once a year, by no more than 5%. The landlord must register the lease with the Housing Authority; an unregistered contract is void, and the tenant may register it at the landlord's expense. Since August 2025 all leases must also respect limits on how many people can live in a home.
