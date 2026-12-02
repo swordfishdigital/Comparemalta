@@ -120,7 +120,10 @@ def load_all():
         if not a or a.get("draft") or str(a.get("date", "9999"))[:10] > today:
             continue
         slug = a.setdefault("slug", f.stem)
-        a.update({f"hero_{k}": v for k, v in _picture(slug, "hero", a.get("hero_query"), cache).items()})
+        if a.get("hero_photo"):  # our own photo, kept in site/article-img/<slug>/
+            a.update(hero_image=f"article-img/{slug}/{a['hero_photo']}", hero_credit={"own": True, "author": "CompareMalta.ai"})
+        else:
+            a.update({f"hero_{k}": v for k, v in _picture(slug, "hero", a.get("hero_query"), cache).items()})
         n = 0
         for sec in a.get("sections", []):
             for it in sec.get("items", []):
@@ -179,6 +182,8 @@ CSS = """.art-hero{border-radius:18px;overflow:hidden;margin:18px 0 6px;aspect-r
 def _credit_txt(c, lang):
     if not c:
         return ""
+    if c.get("own"):
+        return f'{L[lang]["photos"]}: CompareMalta.ai'
     lic = html.escape(c.get("license", ""))
     return f'{L[lang]["photos"]}: <a href="{html.escape(c.get("url") or "#")}" rel="nofollow noopener" target="_blank">{html.escape(c.get("author", ""))}</a>, {lic}, Wikimedia Commons'
 
