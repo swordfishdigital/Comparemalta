@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:23:59+00:00",
+ "updated": "2026-12-02T12:17:04+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -22,78 +22,78 @@
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25584.01,
-   "change_pct": 3.57
+   "price": 25700.47,
+   "change_pct": 4.04
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10821.34,
-   "change_pct": 3.78
+   "price": 10851.98,
+   "change_pct": 4.08
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8278.61,
-   "change_pct": 2.09
+   "price": 8305.96,
+   "change_pct": 2.43
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6163.86,
-   "change_pct": 2.48
+   "price": 6183.21,
+   "change_pct": 2.8
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 11109.04,
-   "change_pct": 3.41
+   "price": 11122.65,
+   "change_pct": 3.53
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3650.4,
-   "change_pct": 3.24
+   "price": 3662.2,
+   "change_pct": 3.57
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 96.24,
-   "change_pct": 1.72
+   "price": 96.43,
+   "change_pct": 1.92
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0865,
-   "change_pct": -0.96
+   "price": 1.0867,
+   "change_pct": -0.94
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 54840,
-   "change_pct": -1.94
+   "price": 55217,
+   "change_pct": -1.58
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1532.41,
-   "change_pct": -1.96
+   "price": 1548.17,
+   "change_pct": -1.23
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 66.57,
-   "change_pct": -0.95
+   "price": 66.76,
+   "change_pct": -1.14
   }
  ],
  "mse": [
   {
    "symbol": "APS",
    "name": "APS Bank plc",
-   "price": 0.63,
-   "change_pct": 0.0
+   "price": 0.64,
+   "change_pct": 1.59
   },
   {
    "symbol": "AXR",
@@ -260,8 +260,8 @@
   {
    "symbol": "RS2",
    "name": "RS2 plc",
-   "price": 0.438,
-   "change_pct": 1.86
+   "price": 0.44,
+   "change_pct": 2.33
   },
   {
    "symbol": "RS2P",
