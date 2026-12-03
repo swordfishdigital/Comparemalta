@@ -1,99 +1,99 @@
 {
- "updated": "2026-12-02T13:11:57+00:00",
+ "updated": "2026-12-03T03:45:33+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7404.2,
-   "change_pct": 2.31
+   "price": 7401.26,
+   "change_pct": 2.78
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50935.33,
-   "change_pct": 2.7
+   "price": 51257.32,
+   "change_pct": 2.48
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 27523.768,
-   "change_pct": 2.91
+   "price": 27367.555,
+   "change_pct": 4.4
   },
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25729.64,
-   "change_pct": 4.16
+   "price": 25801.24,
+   "change_pct": 4.45
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10854.58,
-   "change_pct": 4.1
+   "price": 10924.1,
+   "change_pct": 4.77
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8317.95,
-   "change_pct": 2.58
+   "price": 8359.09,
+   "change_pct": 3.09
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6190.08,
-   "change_pct": 2.92
+   "price": 6210.59,
+   "change_pct": 3.26
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 11141.15,
-   "change_pct": 3.71
+   "price": 11107.58,
+   "change_pct": 3.39
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3657.7,
-   "change_pct": 3.45
+   "price": 3696.2,
+   "change_pct": 4.54
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 95.98,
-   "change_pct": 1.45
+   "price": 92.59,
+   "change_pct": -2.14
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0862,
-   "change_pct": -0.98
+   "price": 1.0823,
+   "change_pct": -1.36
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 55089,
-   "change_pct": -1.68
+   "price": 54800,
+   "change_pct": -0.38
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1546.78,
-   "change_pct": -1.64
+   "price": 1534.79,
+   "change_pct": 0.35
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 66.43,
-   "change_pct": -1.89
+   "price": 65.68,
+   "change_pct": -1.31
   }
  ],
  "mse": [
   {
    "symbol": "APS",
    "name": "APS Bank plc",
-   "price": 0.64,
-   "change_pct": 1.59
+   "price": 0.68,
+   "change_pct": 7.94
   },
   {
    "symbol": "AXR",
@@ -158,8 +158,8 @@
   {
    "symbol": "IHI",
    "name": "International Hotel Investments plc",
-   "price": 0.62,
-   "change_pct": 0.0
+   "price": 0.64,
+   "change_pct": 3.23
   },
   {
    "symbol": "LOM",
@@ -260,8 +260,8 @@
   {
    "symbol": "RS2",
    "name": "RS2 plc",
-   "price": 0.45,
-   "change_pct": 4.65
+   "price": 0.44,
+   "change_pct": 2.33
   },
   {
    "symbol": "RS2P",
@@ -296,7 +296,7 @@
  ],
  "mse_index": {
   "name": "MSE Equity Total Return Index",
-  "value": 10796.907,
+  "value": 10891.667,
   "change_pct": null
  }
 }
