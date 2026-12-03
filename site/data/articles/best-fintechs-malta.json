@@ -1,0 +1,336 @@
+{
+ "slug": "best-fintechs-malta",
+ "date": "2026-12-03T10:00:00+00:00",
+ "home_pin_until": "2026-12-06",
+ "topic": {
+  "en": "Fintech",
+  "mt": "Fintech",
+  "it": "Fintech"
+ },
+ "kicker": {
+  "en": "Malta today · Blue's picks",
+  "mt": "Malta llum · L-għażliet ta' Blue",
+  "it": "Malta oggi · Le scelte di Blue"
+ },
+ "title": {
+  "en": "Malta's 10 best fintechs right now, from Revolut to Moneybase",
+  "mt": "L-aqwa 10 fintechs f'Malta bħalissa, minn Revolut sa Moneybase",
+  "it": "Le 10 migliori fintech a Malta adesso, da Revolut a Moneybase"
+ },
+ "summary": {
+  "en": "Ten apps and providers that make money simpler in Malta: everyday accounts, a home grown investing app, business accounts, card payments and regulated crypto. Every one is licensed in the EU, and most from right here by the MFSA.",
+  "mt": "Għaxar apps u provdituri li jagħmlu l-flus aktar sempliċi f'Malta: kontijiet ta' kuljum, app Maltija tal-investiment, kontijiet tan-negozju, ħlasijiet bil-karta u kripto regolat. Kollha liċenzjati fl-UE, u ħafna minnhom hawn mill-MFSA.",
+  "it": "Dieci app e operatori che semplificano il denaro a Malta: conti quotidiani, un'app di investimento maltese, conti aziendali, pagamenti con carta e cripto regolamentate. Tutti autorizzati nell'UE, e la maggior parte qui dalla MFSA."
+ },
+ "intro": {
+  "en": "Malta has quietly become one of Europe's fintech hubs. The MFSA licenses dozens of payment and e-money firms, the biggest crypto exchanges picked the island as their EU base under MiCA, and home grown apps now compete with the global names on your phone.\nWe picked ten that matter for people and businesses in Malta today, mixing everyday accounts, investing, business banking, card payments and crypto. We looked at what each one actually offers here, how it is licensed and how widely it is used, using only public sources checked on 3 December 2026. Each name links straight to the provider's own site.",
+  "mt": "Malta saret bil-kwiet wieħed miċ-ċentri tal-fintech fl-Ewropa. L-MFSA tilliċenzja għexieren ta' kumpaniji tal-ħlasijiet u tal-flus elettroniċi, l-akbar exchanges tal-kripto għażlu l-gżira bħala l-bażi tagħhom fl-UE taħt MiCA, u apps Maltin issa jikkompetu mal-ismijiet globali fuq il-mowbajl tiegħek.\nGħażilna għaxra li jgħoddu għan-nies u n-negozji f'Malta llum, b'taħlita ta' kontijiet ta' kuljum, investiment, bankar tan-negozju, ħlasijiet bil-karta u kripto. Ħarisna lejn x'joffri kull wieħed hawn, kif huwa liċenzjat u kemm jintuża, billi użajna biss sorsi pubbliċi ċċekkjati fit-3 ta' Diċembru 2026. Kull isem jagħtik link dirett għas-sit tal-provditur.",
+  "it": "Malta è diventata in silenzio uno degli hub fintech d'Europa. La MFSA autorizza decine di società di pagamento e moneta elettronica, i maggiori exchange di cripto hanno scelto l'isola come base UE sotto MiCA e le app maltesi ora competono con i nomi globali sul vostro telefono.\nNe abbiamo scelte dieci che contano per persone e imprese a Malta oggi, tra conti quotidiani, investimenti, banca aziendale, pagamenti con carta e cripto. Abbiamo guardato cosa offre ciascuna qui, come è autorizzata e quanto è usata, solo da fonti pubbliche verificate il 3 dicembre 2026. Ogni nome porta direttamente al sito dell'operatore."
+ },
+ "hero_query": "File:Valletta from Sliema - panoramio.jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "The top 10",
+    "mt": "L-aqwa 10",
+    "it": "Le prime 10"
+   },
+   "items": [
+    {
+     "name": "Revolut",
+     "url": "https://www.revolut.com/en-MT/",
+     "locality": "EU bank (Lithuania)",
+     "badge": {
+      "en": "Best all round app",
+      "mt": "L-aħjar app b'mod ġenerali",
+      "it": "La migliore app completa"
+     },
+     "cuisine": {
+      "en": "Everyday money and travel",
+      "mt": "Flus ta' kuljum u vjaġġar",
+      "it": "Conto quotidiano e viaggi"
+     },
+     "text": {
+      "en": "The app most people in Malta already have on their phone: Revolut says it serves around 350,000 customers here. Instant transfers, cards that work with Apple Pay and Google Pay, savings vaults, currency exchange and stocks in one place, with a business version too. It is a bank licensed in Lithuania, so your IBAN starts with LT, not MT.",
+      "mt": "L-app li ħafna nies f'Malta diġà għandhom fuq il-mowbajl: Revolut tgħid li taqdi madwar 350,000 klijent hawn. Trasferimenti istantanji, karti li jaħdmu ma' Apple Pay u Google Pay, savings vaults, kambju u ishma f'post wieħed, b'verżjoni għan-negozju wkoll. Hija bank liċenzjat fil-Litwanja, għalhekk l-IBAN jibda b'LT u mhux MT.",
+      "it": "L'app che molti a Malta hanno già sul telefono: Revolut dice di servire circa 350.000 clienti qui. Bonifici istantanei, carte con Apple Pay e Google Pay, salvadanai, cambio valuta e azioni in un unico posto, con una versione business. È una banca con licenza lituana, quindi l'IBAN inizia con LT e non MT."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "Moneybase",
+     "url": "https://moneybase.com/",
+     "locality": "MFSA licensed",
+     "badge": {
+      "en": "Best home grown",
+      "mt": "L-aħjar Malti",
+      "it": "Il miglior made in Malta"
+     },
+     "cuisine": {
+      "en": "Payments and investing",
+      "mt": "Ħlasijiet u investiment",
+      "it": "Pagamenti e investimenti"
+     },
+     "text": {
+      "en": "Malta's own fintech, built by the Calamatta Cuschieri group. One app gives you an IBAN, a multicurrency Mastercard, instant payments to contacts and access to thousands of stocks, ETFs and bonds. Licensed by the MFSA, with customer care based in Malta seven days a week.",
+      "mt": "Il-fintech tagħna, mibnija mill-grupp Calamatta Cuschieri. App waħda tagħtik IBAN, Mastercard b'diversi muniti, ħlasijiet istantanji lill-kuntatti u aċċess għal eluf ta' ishma, ETFs u bonds. Liċenzjata mill-MFSA, b'servizz tal-klijenti f'Malta sebat ijiem fil-ġimgħa.",
+      "it": "La fintech di casa, creata dal gruppo Calamatta Cuschieri. Un'unica app offre IBAN, Mastercard multivaluta, pagamenti istantanei ai contatti e accesso a migliaia di azioni, ETF e obbligazioni. Autorizzata dalla MFSA, con assistenza clienti a Malta sette giorni su sette."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "wamo",
+     "url": "https://wamo.io/malta-business-account",
+     "locality": "EU EMI (Finland)",
+     "badge": {
+      "en": "Best for small businesses",
+      "mt": "L-aħjar għan-negozji żgħar",
+      "it": "La migliore per le piccole imprese"
+     },
+     "cuisine": {
+      "en": "Business account",
+      "mt": "Kont tan-negozju",
+      "it": "Conto aziendale"
+     },
+     "text": {
+      "en": "Built for SMEs and freelancers. Malta companies open an account from the phone, get cards with Apple Pay and Google Pay, invoicing and real time payouts from card terminals, and can connect their other bank accounts in one view. It also came out cheapest and quickest to start in our business account scores.",
+      "mt": "Mibnija għall-SMEs u l-freelancers. Il-kumpaniji Maltin jiftħu kont mill-mowbajl, jieħdu karti b'Apple Pay u Google Pay, invoices u ħlasijiet f'ħin reali mit-terminals tal-karti, u jistgħu jgħaqqdu l-kontijiet l-oħra f'veduta waħda. Ħarġet ukoll l-irħas u l-aktar malajr biex tibda fil-punteġġi tagħna tal-kontijiet tan-negozju.",
+      "it": "Pensata per PMI e freelance. Le società maltesi aprono il conto dal telefono, hanno carte con Apple Pay e Google Pay, fatturazione e accrediti in tempo reale dai POS, e possono collegare gli altri conti in un'unica vista. Nella nostra classifica dei conti aziendali è risultata anche la più economica e rapida per iniziare."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "MeDirect",
+     "url": "https://www.medirect.com.mt/",
+     "locality": "MFSA licensed bank",
+     "badge": {
+      "en": "Best digital bank",
+      "mt": "L-aħjar bank diġitali",
+      "it": "La migliore banca digitale"
+     },
+     "cuisine": {
+      "en": "Savings and investing",
+      "mt": "Tfaddil u investiment",
+      "it": "Risparmio e investimenti"
+     },
+     "text": {
+      "en": "Malta's first digital bank and a full credit institution, so deposits are covered by the Maltese Depositor Compensation Scheme. Its MeMax savings account pays interest every month and the app opens savings, term deposits and investments, with branches in Sliema and Gozo when you want a person.",
+      "mt": "L-ewwel bank diġitali ta' Malta u istituzzjoni ta' kreditu sħiħa, għalhekk id-depożiti huma koperti mid-Depositor Compensation Scheme Malti. Il-kont MeMax iħallas imgħax kull xahar u l-app tiftaħ tfaddil, term deposits u investimenti, b'fergħat f'Tas-Sliema u Għawdex meta trid tkellem persuna.",
+      "it": "La prima banca digitale di Malta e un vero istituto di credito, quindi i depositi sono coperti dal fondo di garanzia maltese. Il conto MeMax paga interessi ogni mese e l'app apre risparmi, depositi vincolati e investimenti, con filiali a Sliema e Gozo quando serve una persona."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "Wise",
+     "url": "https://wise.com/",
+     "locality": "EU EMI (Belgium)",
+     "badge": {
+      "en": "Best for sending money abroad",
+      "mt": "L-aħjar biex tibgħat flus barra",
+      "it": "La migliore per inviare denaro all'estero"
+     },
+     "cuisine": {
+      "en": "International transfers",
+      "mt": "Trasferimenti internazzjonali",
+      "it": "Trasferimenti internazionali"
+     },
+     "text": {
+      "en": "The go to choice for anyone paid or paying in more than one currency. Wise converts at the mid market rate with a fee shown upfront, holds 40 plus currencies and gives you local account details in several countries. Popular with Malta's many foreign workers sending money home.",
+      "mt": "L-għażla ewlenija għal min jitħallas jew iħallas f'aktar minn munita waħda. Wise tikkonverti bir-rata mid market b'tariffa murija minn qabel, iżżomm aktar minn 40 munita u tagħtik dettalji ta' kont lokali f'diversi pajjiżi. Popolari mal-ħafna ħaddiema barranin f'Malta li jibagħtu l-flus lura d-dar.",
+      "it": "La scelta naturale per chi riceve o paga in più valute. Wise converte al tasso medio di mercato con la commissione indicata in anticipo, gestisce oltre 40 valute e fornisce coordinate locali in vari paesi. Molto usata dai tanti lavoratori stranieri a Malta che mandano soldi a casa."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "Truevo",
+     "url": "https://truevo.com/",
+     "locality": "MFSA licensed",
+     "badge": {
+      "en": "Best for taking card payments",
+      "mt": "L-aħjar biex taċċetta ħlasijiet bil-karta",
+      "it": "Il migliore per incassare con carta"
+     },
+     "cuisine": {
+      "en": "Card acquiring and POS",
+      "mt": "Acquiring u POS",
+      "it": "Acquiring e POS"
+     },
+     "text": {
+      "en": "Born in Malta in 2013 as Swish Payments, Truevo is a licensed card acquirer. Shops, restaurants and online stores use it to accept Visa, Mastercard, Apple Pay and Google Pay through smart card machines, pay by link and online checkout, with settlement in the currency they choose.",
+      "mt": "Twieldet f'Malta fl-2013 bħala Swish Payments, Truevo hija acquirer tal-karti liċenzjata. Ħwienet, ristoranti u ħwienet online jużawha biex jaċċettaw Visa, Mastercard, Apple Pay u Google Pay permezz ta' magni smart, pay by link u checkout online, bis-settlement fil-munita li jagħżlu.",
+      "it": "Nata a Malta nel 2013 come Swish Payments, Truevo è un acquirer autorizzato. Negozi, ristoranti e shop online la usano per accettare Visa, Mastercard, Apple Pay e Google Pay con POS smart, pay by link e checkout online, con accredito nella valuta scelta."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "FinXP",
+     "url": "https://finxp.com/",
+     "locality": "MFSA licensed EMI",
+     "badge": {
+      "en": "Best alternative business IBAN",
+      "mt": "L-aħjar IBAN alternattiv għan-negozju",
+      "it": "Il miglior IBAN aziendale alternativo"
+     },
+     "cuisine": {
+      "en": "Business accounts",
+      "mt": "Kontijiet tan-negozju",
+      "it": "Conti aziendali"
+     },
+     "text": {
+      "en": "A Malta electronic money institution since 2014. Its IBAN4U account gives companies a dedicated euro IBAN in their own name, Mastercard debit cards and payouts, and it is known for serving sectors such as iGaming that often struggle to open accounts with traditional banks. It has won several Malta fintech awards.",
+      "mt": "Istituzzjoni tal-flus elettroniċi f'Malta mill-2014. Il-kont IBAN4U jagħti lill-kumpaniji IBAN tal-ewro dedikat f'isimhom, karti Mastercard debit u payouts, u hija magħrufa li taqdi setturi bħall-iGaming li spiss isibuha diffiċli jiftħu kont ma' banek tradizzjonali. Rebħet diversi premjijiet tal-fintech f'Malta.",
+      "it": "Istituto di moneta elettronica maltese dal 2014. Il conto IBAN4U offre alle aziende un IBAN in euro dedicato a proprio nome, carte di debito Mastercard e pagamenti in uscita, ed è noto per servire settori come l'iGaming che spesso faticano ad aprire conti con le banche tradizionali. Ha vinto diversi premi fintech a Malta."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "Crypto.com",
+     "url": "https://crypto.com/eea",
+     "locality": "MFSA, MiCA licence",
+     "badge": {
+      "en": "Best for crypto",
+      "mt": "L-aħjar għall-kripto",
+      "it": "La migliore per le cripto"
+     },
+     "cuisine": {
+      "en": "Crypto and card",
+      "mt": "Kripto u karta",
+      "it": "Cripto e carta"
+     },
+     "text": {
+      "en": "Crypto.com runs its European business from Malta and received its full MiCA licence from the MFSA in January 2025, one of the first major exchanges to do so. The app lets you buy, sell and hold crypto and stablecoins, with a card on top. Crypto prices swing hard, so only put in what you can afford to lose.",
+      "mt": "Crypto.com tmexxi n-negozju Ewropew tagħha minn Malta u ħadet il-liċenzja sħiħa MiCA mill-MFSA f'Jannar 2025, fost l-ewwel exchanges kbar. L-app tħallik tixtri, tbigħ u żżomm kripto u stablecoins, b'karta wkoll. Il-prezzijiet tal-kripto jitilgħu u jinżlu ħafna, għalhekk poġġi biss dak li tista' taffordja titlef.",
+      "it": "Crypto.com gestisce l'attività europea da Malta e ha ottenuto la licenza MiCA completa dalla MFSA nel gennaio 2025, tra i primi grandi exchange. L'app permette di comprare, vendere e detenere cripto e stablecoin, con una carta. I prezzi delle cripto oscillano molto: investite solo ciò che potete permettervi di perdere."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "OKX",
+     "url": "https://www.okx.com/en-eu",
+     "locality": "MFSA, MiCA licence",
+     "badge": {
+      "en": "Best for active crypto traders",
+      "mt": "L-aħjar għal min jinnegozja l-kripto",
+      "it": "La migliore per chi fa trading di cripto"
+     },
+     "cuisine": {
+      "en": "Crypto exchange",
+      "mt": "Exchange tal-kripto",
+      "it": "Exchange di cripto"
+     },
+     "text": {
+      "en": "OKX chose Malta as its European hub and serves the EEA under a MiCA licence from here. Free euro deposits and withdrawals by bank transfer, a wide token list, trading tools and an OKX card for spending. Built for people who trade often rather than first time buyers, and the same risk warning applies.",
+      "mt": "OKX għażlet Malta bħala ċ-ċentru Ewropew tagħha u taqdi ż-ŻEE b'liċenzja MiCA minn hawn. Depożiti u ġbid tal-ewro b'xejn bi trasferiment bankarju, lista wiesgħa ta' tokens, għodod tat-trading u karta OKX biex tonfoq. Magħmula għal min jinnegozja spiss aktar milli għal min qed jibda, u l-istess twissija dwar ir-riskju tapplika.",
+      "it": "OKX ha scelto Malta come hub europeo e serve lo SEE con una licenza MiCA da qui. Depositi e prelievi in euro gratuiti via bonifico, ampia scelta di token, strumenti di trading e una carta OKX per spendere. Pensata per chi fa trading spesso più che per chi inizia, e vale lo stesso avviso sui rischi."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    },
+    {
+     "name": "PayDo",
+     "url": "https://paydo.com/",
+     "locality": "MFSA licensed EMI",
+     "badge": {
+      "en": "Best for online businesses",
+      "mt": "L-aħjar għan-negozji online",
+      "it": "La migliore per i business online"
+     },
+     "cuisine": {
+      "en": "Multicurrency IBAN and checkout",
+      "mt": "IBAN b'diversi muniti u checkout",
+      "it": "IBAN multivaluta e checkout"
+     },
+     "text": {
+      "en": "PayDo added a Malta electronic money licence in 2025 to serve the EU from here. One account brings multicurrency IBANs, online checkout, mass payouts and corporate cards under a single dashboard and API, aimed at e-commerce and digital businesses selling across borders.",
+      "mt": "PayDo żiedet liċenzja tal-flus elettroniċi f'Malta fl-2025 biex taqdi l-UE minn hawn. Kont wieħed jiġbor IBANs b'diversi muniti, checkout online, ħlasijiet bil-massa u karti korporattivi f'dashboard u API waħda, immirat lejn negozji tal-e-commerce u diġitali li jbigħu bejn il-pajjiżi.",
+      "it": "PayDo ha aggiunto una licenza maltese di moneta elettronica nel 2025 per servire l'UE da qui. Un unico conto riunisce IBAN multivaluta, checkout online, pagamenti massivi e carte aziendali in una sola dashboard e API, pensato per e-commerce e business digitali che vendono oltre confine."
+     },
+     "badge_kind": "other",
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "Organization"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "A fintech is not always a bank. E-money institutions such as FinXP, PayDo and wamo must keep your money safeguarded and separate from their own, but it is not covered by the deposit guarantee that protects bank accounts like MeDirect's, and crypto is not protected at all. Check the provider's licence on the MFSA register or its home regulator before you sign up. Compare accounts and apps side by side on CompareMalta.ai, and if we missed a fintech you love, write to info@comparemalta.ai.",
+  "mt": "Fintech mhux dejjem bank. L-istituzzjonijiet tal-flus elettroniċi bħal FinXP, PayDo u wamo għandhom iżommu flusek protetti u separati minn tagħhom, iżda mhumiex koperti mill-garanzija tad-depożiti li tipproteġi kontijiet bankarji bħal ta' MeDirect, u l-kripto mhu protett xejn. Iċċekkja l-liċenzja tal-provditur fir-reġistru tal-MFSA jew tar-regolatur tiegħu qabel tiftaħ kont. Qabbel il-kontijiet u l-apps fuq CompareMalta.ai, u jekk qbiżna fintech li tħobb, ikteb lil info@comparemalta.ai.",
+  "it": "Una fintech non è sempre una banca. Gli istituti di moneta elettronica come FinXP, PayDo e wamo devono tenere il vostro denaro segregato e separato dal proprio, ma non è coperto dalla garanzia sui depositi che tutela i conti bancari come quelli di MeDirect, e le cripto non sono tutelate affatto. Verificate la licenza sul registro MFSA o del regolatore di origine prima di aprire un conto. Confrontate conti e app su CompareMalta.ai, e se manca una fintech che amate scrivete a info@comparemalta.ai."
+ },
+ "sources": [
+  {
+   "name": "Revolut Malta",
+   "url": "https://www.revolut.com/en-MT/"
+  },
+  {
+   "name": "Moneybase: about",
+   "url": "https://moneybase.com/about"
+  },
+  {
+   "name": "wamo: Malta business account",
+   "url": "https://wamo.io/malta-business-account"
+  },
+  {
+   "name": "MeDirect: savings accounts",
+   "url": "https://www.medirect.com.mt/save/savings-account/"
+  },
+  {
+   "name": "Wise",
+   "url": "https://wise.com/"
+  },
+  {
+   "name": "Truevo: about us",
+   "url": "https://truevo.com/about-us/"
+  },
+  {
+   "name": "FinanceMalta: FinXP profile",
+   "url": "https://financemalta.org/business-directory/finxp"
+  },
+  {
+   "name": "Crypto.com: MiCA licence, Jan 2025",
+   "url": "https://crypto.com/en/company-news/crypto-com-receives-markets-in-crypto-assets-mica-licence"
+  },
+  {
+   "name": "OKX: MiCA licence and Malta hub",
+   "url": "https://www.okx.com/en-eu/learn/our-mica-license"
+  },
+  {
+   "name": "FF News: PayDo MFSA licence",
+   "url": "https://ffnews.com/news/paydo-mfsa-licence-eu-expansion"
+  }
+ ],
+ "hero_image": "article-img/best-fintechs-malta/hero.jpg",
+ "hero_credit": {
+  "author": "Keith Ruffles",
+  "license": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Valletta_from_Sliema_-_panoramio.jpg",
+  "file": "File:Valletta from Sliema - panoramio.jpg"
+ }
+}

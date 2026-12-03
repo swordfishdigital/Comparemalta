@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [Malta's 10 best fintechs right now, from Revolut to Moneybase](https://comparemalta.ai/en/articles/best-fintechs-malta/) (2026-12-03): Ten apps and providers that make money simpler in Malta: everyday accounts, a home grown investing app, business accounts, card payments and regulated crypto. Every one is licensed in the EU, and most from right here by the MFSA.
 - [New to Malta? Seven things to sort out in your first months](https://comparemalta.ai/en/articles/seven-tips-moving-to-malta/) (2026-12-02): Residence, tax numbers, bank paperwork, free buses, your lease, the resident rate on utility bills and healthcare: the seven steps that save newcomers money and stress.
 - [The best business account in Malta? We scored eight, from wamo to BOV](https://comparemalta.ai/en/articles/best-business-account-malta/) (2026-11-29): Four Maltese banks against four EU licensed digital providers, scored on cost, opening, app and features, and local banking with protection. Revolut tops the table, wamo is second and the cheapest and quickest to start, and HSBC and APS lead the local banks.
 - [Malta's eight best rooftops, from Valletta to Mellieħa](https://comparemalta.ai/en/articles/best-rooftops-malta/) (2026-11-27): Harbour sunsets, infinity pools and the island's highest views: eight rooftop bars and terraces worth the lift ride, in order of a trip from Valletta up the coast.

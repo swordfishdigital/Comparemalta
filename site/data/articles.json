@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-03T03:45:42+00:00",
+ "updated": "2026-12-03T09:55:22+00:00",
  "items": [
+  {
+   "slug": "best-fintechs-malta",
+   "date": "2026-12-03T10:00:00+00:00",
+   "topic": {
+    "en": "Fintech",
+    "mt": "Fintech",
+    "it": "Fintech"
+   },
+   "title": {
+    "en": "Malta's 10 best fintechs right now, from Revolut to Moneybase",
+    "mt": "L-aqwa 10 fintechs f'Malta bħalissa, minn Revolut sa Moneybase",
+    "it": "Le 10 migliori fintech a Malta adesso, da Revolut a Moneybase"
+   },
+   "summary": {
+    "en": "Ten apps and providers that make money simpler in Malta: everyday accounts, a home grown investing app, business accounts, card payments and regulated crypto. Every one is licensed in the EU, and most from right here by the MFSA.",
+    "mt": "Għaxar apps u provdituri li jagħmlu l-flus aktar sempliċi f'Malta: kontijiet ta' kuljum, app Maltija tal-investiment, kontijiet tan-negozju, ħlasijiet bil-karta u kripto regolat. Kollha liċenzjati fl-UE, u ħafna minnhom hawn mill-MFSA.",
+    "it": "Dieci app e operatori che semplificano il denaro a Malta: conti quotidiani, un'app di investimento maltese, conti aziendali, pagamenti con carta e cripto regolamentate. Tutti autorizzati nell'UE, e la maggior parte qui dalla MFSA."
+   },
+   "hero_image": "article-img/best-fintechs-malta/hero.jpg",
+   "hero_credit": {
+    "author": "Keith Ruffles",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Valletta_from_Sliema_-_panoramio.jpg",
+    "file": "File:Valletta from Sliema - panoramio.jpg"
+   },
+   "kicker": {
+    "en": "Malta today · Blue's picks",
+    "mt": "Malta llum · L-għażliet ta' Blue",
+    "it": "Malta oggi · Le scelte di Blue"
+   },
+   "home_pin_until": "2026-12-06"
+  },
   {
    "slug": "seven-tips-moving-to-malta",
    "date": "2026-12-02T04:00:00+00:00",

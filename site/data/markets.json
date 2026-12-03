@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:45:33+00:00",
+ "updated": "2026-12-03T09:55:16+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -22,70 +22,70 @@
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25801.24,
-   "change_pct": 4.45
+   "price": 25908.6,
+   "change_pct": 2.75
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10924.1,
-   "change_pct": 4.77
+   "price": 10968.0,
+   "change_pct": 3.38
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8359.09,
-   "change_pct": 3.09
+   "price": 8383.27,
+   "change_pct": 2.79
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6210.59,
-   "change_pct": 3.26
+   "price": 6220.18,
+   "change_pct": 2.15
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 11107.58,
-   "change_pct": 3.39
+   "price": 11082.89,
+   "change_pct": 0.96
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3696.2,
-   "change_pct": 4.54
+   "price": 3700.2,
+   "change_pct": 0.94
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 92.59,
-   "change_pct": -2.14
+   "price": 91.5,
+   "change_pct": -4.35
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0823,
-   "change_pct": -1.36
+   "price": 1.0831,
+   "change_pct": -1.29
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 54800,
-   "change_pct": -0.38
+   "price": 48844,
+   "change_pct": -11.04
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1534.79,
-   "change_pct": 0.35
+   "price": 1405.27,
+   "change_pct": -8.33
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 65.68,
-   "change_pct": -1.31
+   "price": 59.88,
+   "change_pct": -10.0
   }
  ],
  "mse": [
@@ -93,7 +93,7 @@
    "symbol": "APS",
    "name": "APS Bank plc",
    "price": 0.68,
-   "change_pct": 7.94
+   "change_pct": 0.0
   },
   {
    "symbol": "AXR",
@@ -110,8 +110,8 @@
   {
    "symbol": "BOV",
    "name": "Bank of Valletta plc",
-   "price": 2.38,
-   "change_pct": 0.0
+   "price": 2.36,
+   "change_pct": -0.84
   },
   {
    "symbol": "CPT",
@@ -141,7 +141,7 @@
    "symbol": "GO",
    "name": "GO plc",
    "price": 2.54,
-   "change_pct": 2.42
+   "change_pct": 0.0
   },
   {
    "symbol": "HRV",
@@ -159,7 +159,7 @@
    "symbol": "IHI",
    "name": "International Hotel Investments plc",
    "price": 0.64,
-   "change_pct": 3.23
+   "change_pct": 0.0
   },
   {
    "symbol": "LOM",
@@ -242,8 +242,8 @@
   {
    "symbol": "PG",
    "name": "PG",
-   "price": 1.62,
-   "change_pct": 0.0
+   "price": 1.6,
+   "change_pct": -1.23
   },
   {
    "symbol": "PZC",
@@ -261,7 +261,7 @@
    "symbol": "RS2",
    "name": "RS2 plc",
    "price": 0.44,
-   "change_pct": 2.33
+   "change_pct": 0.0
   },
   {
    "symbol": "RS2P",
@@ -290,8 +290,8 @@
   {
    "symbol": "VBL",
    "name": "VBL",
-   "price": 0.22,
-   "change_pct": 0.0
+   "price": 0.21,
+   "change_pct": -4.55
   }
  ],
  "mse_index": {
