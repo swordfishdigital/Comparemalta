@@ -230,9 +230,9 @@
      },
      "url": "https://www.corrieredimalta.com/",
      "text": {
-      "en": "The largest EU community by far, in gaming, finance, food and tourism. It is the only group here with its own daily online newspaper, Corriere di Malta, written in Italian for Italians on the island.",
-      "mt": "L-akbar komunità tal-UE b'distakk, fil-gaming, il-finanzi, l-ikel u t-turiżmu. Huwa l-uniku grupp hawn b'gazzetta online ta' kuljum tiegħu, il-Corriere di Malta, miktuba bit-Taljan għat-Taljani fil-gżira.",
-      "it": "La comunità UE più grande, nel gaming, nella finanza, nella ristorazione e nel turismo. È l'unico gruppo con un proprio quotidiano online, il Corriere di Malta, scritto in italiano per gli italiani sull'isola."
+      "en": "The largest EU community by far, in gaming, finance, food and tourism. It also has its own daily online newspaper, Corriere di Malta, written in Italian for Italians on the island.",
+      "mt": "L-akbar komunità tal-UE b'distakk, fil-gaming, il-finanzi, l-ikel u t-turiżmu. Għandu wkoll gazzetta online ta' kuljum tiegħu, il-Corriere di Malta, miktuba bit-Taljan għat-Taljani fil-gżira.",
+      "it": "La comunità UE più grande, nel gaming, nella finanza, nella ristorazione e nel turismo. Ha anche un proprio quotidiano online, il Corriere di Malta, scritto in italiano per gli italiani sull'isola."
      },
      "no_photo": true,
      "no_map": true,
@@ -607,16 +607,32 @@
       "mt": "Tork",
       "it": "Turco"
      },
-     "url": "https://www.ntv.com.tr/",
+     "url": "https://www.maltahaber.com/",
      "text": {
-      "en": "Engineers, gaming and fintech staff, restaurant owners and students. Readers usually mix mainstream TV news with papers from different sides of the debate, and many add BBC Türkçe.",
-      "mt": "Inġiniera, ħaddiema fil-gaming u l-fintech, sidien ta' ristoranti u studenti. Il-qarrejja normalment iħalltu l-aħbarijiet tat-TV ewlenin ma' gazzetti minn naħat differenti tad-dibattitu, u ħafna jżidu l-BBC Türkçe.",
-      "it": "Ingegneri, addetti di gaming e fintech, ristoratori e studenti. Di solito si mescolano le notizie TV generaliste con giornali di diverse posizioni, e molti aggiungono BBC Türkçe."
+      "en": "Engineers, gaming and fintech staff, restaurant owners and students. The community has its own Malta based outlet, Malta Haber, with island news, guides and analysis in Turkish since 2020. For news from home, readers mix mainstream TV news with papers from different sides of the debate, and many add BBC Türkçe.",
+      "mt": "Inġiniera, ħaddiema fil-gaming u l-fintech, sidien ta' ristoranti u studenti. Il-komunità għandha l-mezz tagħha bbażat f'Malta, Malta Haber, b'aħbarijiet tal-gżira, gwidi u analiżi bit-Tork mill-2020. Għall-aħbarijiet minn pajjiżhom, il-qarrejja jħalltu l-aħbarijiet tat-TV ewlenin ma' gazzetti minn naħat differenti tad-dibattitu, u ħafna jżidu l-BBC Türkçe.",
+      "it": "Ingegneri, addetti di gaming e fintech, ristoratori e studenti. La comunità ha una propria testata basata a Malta, Malta Haber, con notizie dall'isola, guide e analisi in turco dal 2020. Per le notizie da casa si mescolano TV generaliste e giornali di diverse posizioni, e molti aggiungono BBC Türkçe."
      },
      "no_photo": true,
      "no_map": true,
      "schema_type": "Thing",
      "actions": [
+      {
+       "label": {
+        "en": "Malta Haber",
+        "mt": "Malta Haber",
+        "it": "Malta Haber"
+       },
+       "url": "https://www.maltahaber.com/"
+      },
+      {
+       "label": {
+        "en": "Malta Haber on LinkedIn",
+        "mt": "Malta Haber fuq LinkedIn",
+        "it": "Malta Haber su LinkedIn"
+       },
+       "url": "https://www.linkedin.com/company/maltahaber/"
+      },
       {
        "label": {
         "en": "NTV",
@@ -1234,6 +1250,10 @@
   {
    "name": "Corriere di Malta",
    "url": "https://www.corrieredimalta.com/"
+  },
+  {
+   "name": "Malta Haber",
+   "url": "https://www.maltahaber.com/"
   }
  ]
 }
