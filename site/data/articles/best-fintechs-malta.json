@@ -58,7 +58,17 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Revolut",
+        "mt": "Mur fuq Revolut",
+        "it": "Vai su Revolut"
+       },
+       "url": "https://www.revolut.com/en-MT/"
+      }
+     ]
     },
     {
      "name": "Moneybase",
@@ -82,7 +92,17 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Moneybase",
+        "mt": "Mur fuq Moneybase",
+        "it": "Vai su Moneybase"
+       },
+       "url": "https://moneybase.com/"
+      }
+     ]
     },
     {
      "name": "wamo",
@@ -106,7 +126,17 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to wamo",
+        "mt": "Mur fuq wamo",
+        "it": "Vai su wamo"
+       },
+       "url": "https://wamo.io/malta-business-account"
+      }
+     ]
     },
     {
      "name": "MeDirect",
@@ -130,7 +160,17 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to MeDirect",
+        "mt": "Mur fuq MeDirect",
+        "it": "Vai su MeDirect"
+       },
+       "url": "https://www.medirect.com.mt/"
+      }
+     ]
     },
     {
      "name": "Wise",
@@ -154,7 +194,17 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Wise",
+        "mt": "Mur fuq Wise",
+        "it": "Vai su Wise"
+       },
+       "url": "https://wise.com/"
+      }
+     ]
     },
     {
      "name": "Truevo",
@@ -178,7 +228,17 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Truevo",
+        "mt": "Mur fuq Truevo",
+        "it": "Vai su Truevo"
+       },
+       "url": "https://truevo.com/"
+      }
+     ]
     },
     {
      "name": "FinXP",
@@ -202,7 +262,17 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to FinXP",
+        "mt": "Mur fuq FinXP",
+        "it": "Vai su FinXP"
+       },
+       "url": "https://finxp.com/"
+      }
+     ]
     },
     {
      "name": "Crypto.com",
@@ -226,31 +296,51 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Crypto.com",
+        "mt": "Mur fuq Crypto.com",
+        "it": "Vai su Crypto.com"
+       },
+       "url": "https://crypto.com/eea"
+      }
+     ]
     },
     {
-     "name": "OKX",
-     "url": "https://www.okx.com/en-eu",
-     "locality": "MFSA, MiCA licence",
+     "name": "SumUp",
+     "url": "https://www.sumup.com/en-mt/",
+     "locality": "EU licensed",
      "badge": {
-      "en": "Best for active crypto traders",
-      "mt": "L-aħjar għal min jinnegozja l-kripto",
-      "it": "La migliore per chi fa trading di cripto"
+      "en": "Best for small shops and market stalls",
+      "mt": "L-aħjar għal ħwienet żgħar u stalel",
+      "it": "La migliore per piccoli negozi e bancarelle"
      },
      "cuisine": {
-      "en": "Crypto exchange",
-      "mt": "Exchange tal-kripto",
-      "it": "Exchange di cripto"
+      "en": "Card readers and Tap to Pay",
+      "mt": "Card readers u Tap to Pay",
+      "it": "Lettori di carte e Tap to Pay"
      },
      "text": {
-      "en": "OKX chose Malta as its European hub and serves the EEA under a MiCA licence from here. Free euro deposits and withdrawals by bank transfer, a wide token list, trading tools and an OKX card for spending. Built for people who trade often rather than first time buyers, and the same risk warning applies.",
-      "mt": "OKX għażlet Malta bħala ċ-ċentru Ewropew tagħha u taqdi ż-ŻEE b'liċenzja MiCA minn hawn. Depożiti u ġbid tal-ewro b'xejn bi trasferiment bankarju, lista wiesgħa ta' tokens, għodod tat-trading u karta OKX biex tonfoq. Magħmula għal min jinnegozja spiss aktar milli għal min qed jibda, u l-istess twissija dwar ir-riskju tapplika.",
-      "it": "OKX ha scelto Malta come hub europeo e serve lo SEE con una licenza MiCA da qui. Depositi e prelievi in euro gratuiti via bonifico, ampia scelta di token, strumenti di trading e una carta OKX per spendere. Pensata per chi fa trading spesso più che per chi inizia, e vale lo stesso avviso sui rischi."
+      "en": "The simplest way for a small Malta business to start taking cards. Pocket card readers with no monthly fee, Tap to Pay on iPhone so the phone itself becomes the terminal, payment links and a free business account with a Mastercard, with sales landing the next day.",
+      "mt": "L-aktar mod sempliċi biex negozju żgħir f'Malta jibda jaċċetta l-karti. Card readers żgħar mingħajr tariffa fix-xahar, Tap to Pay fuq l-iPhone biex il-mowbajl innifsu jsir terminal, payment links u kont tan-negozju b'xejn b'Mastercard, bil-bejgħ jasal l-għada.",
+      "it": "Il modo più semplice per una piccola attività maltese di accettare carte. Lettori tascabili senza canone mensile, Tap to Pay su iPhone per usare il telefono come POS, link di pagamento e un conto business gratuito con Mastercard, con incassi accreditati il giorno dopo."
      },
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to SumUp",
+        "mt": "Mur fuq SumUp",
+        "it": "Vai su SumUp"
+       },
+       "url": "https://www.sumup.com/en-mt/"
+      }
+     ]
     },
     {
      "name": "PayDo",
@@ -274,7 +364,17 @@
      "badge_kind": "other",
      "no_photo": true,
      "no_map": true,
-     "schema_type": "Organization"
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to PayDo",
+        "mt": "Mur fuq PayDo",
+        "it": "Vai su PayDo"
+       },
+       "url": "https://paydo.com/"
+      }
+     ]
     }
    ]
   }
@@ -318,8 +418,8 @@
    "url": "https://crypto.com/en/company-news/crypto-com-receives-markets-in-crypto-assets-mica-licence"
   },
   {
-   "name": "OKX: MiCA licence and Malta hub",
-   "url": "https://www.okx.com/en-eu/learn/our-mica-license"
+   "name": "SumUp Malta",
+   "url": "https://www.sumup.com/en-mt/"
   },
   {
    "name": "FF News: PayDo MFSA licence",
