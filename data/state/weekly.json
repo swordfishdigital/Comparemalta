@@ -54,12 +54,12 @@
    "money-transfer": "wamo"
   },
   "markets": {
-   "MSE Equity Total Return Index": 10873.022,
-   "EUR / USD": 1.0827,
-   "EUR / GBP": 0.834,
-   "Euro Stoxx 50": 6230.29,
-   "Gold (USD/oz)": 3727.5,
-   "Brent": 88.03
+   "MSE Equity Total Return Index": 10793.544,
+   "EUR / USD": 1.0801,
+   "EUR / GBP": 0.83413,
+   "Euro Stoxx 50": 6213.0,
+   "Gold (USD/oz)": 3740.3,
+   "Brent": 87.58
   }
  }
 }
