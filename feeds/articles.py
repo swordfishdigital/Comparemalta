@@ -117,8 +117,12 @@ def load_all():
     out = []
     for f in sorted(SRC.glob("*.json")):
         a = load_json(f)
-        if not a or a.get("draft") or str(a.get("date", "9999"))[:10] > today:
+        if not a or a.get("draft"):
             continue
+        if str(a.get("date", "9999"))[:10] > today:
+            if not a.get("preview"):
+                continue
+            a["_preview"] = True  # future article with "preview": true: page reachable by link only, not listed
         slug = a.setdefault("slug", f.stem)
         if a.get("hero_photo"):  # our own photo, kept in site/article-img/<slug>/
             a.update(hero_image=f"article-img/{slug}/{a['hero_photo']}", hero_credit={"own": True, "author": "CompareMalta.ai"})
@@ -145,7 +149,7 @@ def run(status):
     for f in (OUT / "articles").glob("*.json"):
         if f.name not in keep:
             f.unlink()
-    index = [{k: a.get(k) for k in ("slug", "date", "topic", "title", "summary", "hero_image", "hero_credit", "kicker", "home_pin_until")} for a in arts]
+    index = [{k: a.get(k) for k in ("slug", "date", "topic", "title", "summary", "hero_image", "hero_credit", "kicker", "home_pin_until")} for a in arts if not a.get("_preview")]
     save_json(OUT / "articles.json", {"updated": now_iso(), "items": index})
     pics = sum(1 for a in arts for s in a.get("sections", []) for i in s.get("items", []) if i.get("image"))
     status.ok("articles", len(arts), f"{len(arts)} articles, {pics} pictures")
@@ -191,7 +195,7 @@ def _credit_txt(c, lang):
 def static_pages(seo):
     """Yield (path_parts, html, md) for every article and language, using seo.py's page chrome."""
     arts = [load_json(f) for f in sorted((OUT / "articles").glob("*.json"))]
-    arts = sorted([a for a in arts if a], key=lambda a: a["date"], reverse=True)
+    arts = sorted([a for a in arts if a and not a.get("_preview")], key=lambda a: a["date"], reverse=True)
     pages = []
     for a in arts:
         slug = a["slug"]
