@@ -442,7 +442,10 @@ const newsList = items => items.length ? items.map(n => n.kind === "ad" ? adCard
 const tx = v => v && typeof v === "object" ? (v[lang] || v.en || "") : (v || "");
 // CompareMalta.ai's own articles, shaped like news items so they sit inside the news stream
 const artItems = arts => (arts?.items || []).map(a => ({kind: "article", id: "a-" + a.slug, slug: a.slug, title: tx(a.title), summary: tx(a.summary),
-  topic: tx(a.topic), source: "CompareMalta.ai", published: a.date, image: a.hero_image || "", url: "#article/" + a.slug, pin: a.home_pin_until || ""}));
+  topic: tx(a.topic), source: "CompareMalta.ai", published: a.date, image: a.hero_image || "", url: "#article/" + a.slug, pin: a.home_pin_until || "", sponsor: a.sponsor || null}));
+// "Powered by" chip for sponsored articles; cards are links, so the chip opens the sponsor's site itself
+const sponChip = sp => sp ? `<span class="spon-chip" role="link" tabindex="0" data-sp="${esc(sp.url)}" title="${esc(sp.name)}"><small>${esc(tx(sp.label) || "Powered by")}</small>${sp.logo ? `<img src="${esc(sp.logo)}" alt="${esc(sp.name)}" loading="lazy">` : `<b>${esc(sp.name)}</b>`}</span>` : "";
+document.addEventListener("click", e => { const c = e.target.closest && e.target.closest("[data-sp]"); if (!c) return; e.preventDefault(); e.stopPropagation(); window.open(c.dataset.sp, "_blank", "noopener"); }, true);
 /* "Ad watch": banks' and fintechs' own ads, shown as editorial with Blue's take. Not paid placements, so never labelled sponsored.
    The video is the advertiser's official YouTube upload; nothing loads from YouTube until the visitor presses play. */
 const ADS = [
@@ -490,7 +493,7 @@ const bluePick = n => `
   <a class="blue-pick" href="${esc(n.url)}">
     <div class="bp-img">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy">` : V.newsThumb(n.topic)}</div>
     <div class="bp-body"><div class="bp-head"><span class="bp-av">${V.mascot(30, "wink")}</span><span><b>${t("artBadge")}</b><small>${esc(n.topic)} · ${ago(n.published)}</small></span></div>
-    <h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p><span class="bp-cta">${t("readArt")} →</span></div>
+    <h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p><span class="bp-cta">${t("readArt")} →</span>${sponChip(n.sponsor)}</div>
   </a>`;
 const nLink = n => n.kind === "article" ? `href="${esc(n.url)}"` : `href="${esc(n.url)}" target="_blank" rel="noopener"`;
 const dishCard = (r, i) => `
@@ -977,7 +980,7 @@ async function pageBlog() {
   const arts = await get("articles"); const all = artItems(arts);
   const topics = [...new Set(all.map(a => a.topic))];
   const card = a => `<a class="blog-card" href="${esc(a.url)}"><div class="bc-img">${a.image ? `<img src="${esc(a.image)}" alt="" loading="lazy">` : V.newsThumb(a.topic)}</div>
-    <div class="bc-body"><p class="eyebrow">${esc(a.topic)} · ${artDate(a.published)}</p><h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p><span class="bp-cta">${t("readArt")} →</span></div></a>`;
+    <div class="bc-body"><p class="eyebrow">${esc(a.topic)} · ${artDate(a.published)}</p><h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p><span class="bp-cta">${t("readArt")} →</span>${sponChip(a.sponsor)}</div></a>`;
   setTimeout(() => {
     let tp = "";
     const vids = [...VIDEOS].sort(() => Math.random() - .5); // a different order on every visit, always near the top
@@ -988,7 +991,7 @@ async function pageBlog() {
       $("#blog").innerHTML = !lead ? `<div class="empty">${V.mascot(56)}<span>${t("mNo")}</span></div>` : `
         <a class="blog-lead" href="${esc(lead.url)}"><div class="bl-img">${lead.image ? `<img src="${esc(lead.image)}" alt="">` : V.newsThumb(lead.topic)}</div>
           <div class="bl-body"><div class="bp-head"><span class="bp-av">${V.mascot(30, "wink")}</span><span><b>${t("blogLatest")}</b><small>${esc(lead.topic)} · ${artDate(lead.published)}</small></span></div>
-          <h2>${esc(lead.title)}</h2><p>${esc(lead.summary)}</p><span class="bp-cta">${t("readArt")} →</span></div></a>
+          <h2>${esc(lead.title)}</h2><p>${esc(lead.summary)}</p><span class="bp-cta">${t("readArt")} →</span>${sponChip(lead.sponsor)}</div></a>
         ${Object.entries(months).map(([m, list], i) => { const cells = list.map(card);
           if (i === 0 && !tp) vids.forEach(v => cells.splice(Math.floor(Math.random() * Math.min(cells.length + 1, 4)), 0, vidCard(v)));
           return `<h3 class="blog-month">${esc(m)}</h3><div class="blog-grid">${cells.join("")}</div>`; }).join("")}
@@ -1025,7 +1028,7 @@ async function pageArticle(slug) {
       ${credit(it.credit)}</div></article>`; })()).join("")}</section>`).join("");
   const intro = tx(a.intro).split("\n").filter(p => p.trim()).map(p => `<p class="art-p">${esc(p)}</p>`).join("");
   return `<div class="wrap art-wrap"><div class="page-head"><p class="eyebrow"><a href="#articles">${esc(tx(a.kicker) || t("c").today[0])}</a> · ${new Date(a.date).toLocaleDateString(lang === "en" ? "en-GB" : lang, {day: "numeric", month: "long", year: "numeric"})}</p>
-    <h1 style="font-size:clamp(30px,4vw,46px)">${esc(tx(a.title))}</h1><p class="art-lead">${esc(tx(a.summary))}</p><p class="note">${t("artBy")}</p>${a.sponsor ? `<a class="art-spon" href="${esc(a.sponsor.url)}" target="_blank" rel="noopener sponsored"><span>${esc(tx(a.sponsor.label))}</span><b>${esc(a.sponsor.name)}</b></a>` : ""}</div>
+    <h1 style="font-size:clamp(30px,4vw,46px)">${esc(tx(a.title))}</h1><p class="art-lead">${esc(tx(a.summary))}</p><p class="note">${t("artBy")}</p>${a.sponsor ? `<a class="art-spon${a.sponsor.logo ? " has-logo" : ""}" href="${esc(a.sponsor.url)}" target="_blank" rel="noopener sponsored"><span>${esc(tx(a.sponsor.label))}</span>${a.sponsor.logo ? `<img src="${esc(a.sponsor.logo)}" alt="${esc(a.sponsor.name)}">` : `<b>${esc(a.sponsor.name)}</b>`}</a>` : ""}</div>
     ${a.hero_image ? `<div class="art-hero"><img src="${esc(a.hero_image)}" alt="${esc(tx(a.title))}"></div>${credit(a.hero_credit)}` : ""}
     ${intro}${secs}${a.outro ? `<p class="art-p" style="margin-top:26px">${esc(tx(a.outro))}</p>` : ""}
     ${a.sponsor ? `<aside class="art-spon-card"><p class="eyebrow">${esc(tx(a.sponsor.label))} ${esc(a.sponsor.name)}</p><p class="art-p">${esc(tx(a.sponsor.text))}</p><a class="btn blue sm" href="${esc(a.sponsor.url)}" target="_blank" rel="noopener sponsored">${esc(tx(a.sponsor.cta))} ↗</a></aside>` : ""}

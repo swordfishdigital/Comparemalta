@@ -86,6 +86,23 @@ def _save(src_url, dest):
     img.resize((960, 600), Image.LANCZOS).save(dest, "JPEG", quality=80, optimize=True, progressive=True)
 
 
+def _sponsor_logo(slug, sp):
+    """Download a sponsor's own logo once into site/article-img/<slug>/ so pages never hotlink it."""
+    url = sp.get("logo_url")
+    if not url:
+        return
+    ext = ".svg" if url.lower().split("?")[0].endswith(".svg") else ".png"
+    dest = IMG / slug / f"sponsor-logo{ext}"
+    if not dest.exists():
+        try:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(http_get(url, timeout=20).content)
+        except Exception as e:  # noqa: BLE001
+            log.warning("articles: no sponsor logo for %s: %s", slug, e)
+            return
+    sp["logo"] = f"article-img/{slug}/{dest.name}"
+
+
 def _picture(slug, key, query, cache):
     """Return {image, credit} for one picture, downloading it once and reusing it afterwards."""
     if not query:
@@ -128,6 +145,8 @@ def load_all():
             a.update(hero_image=f"article-img/{slug}/{a['hero_photo']}", hero_credit={"own": True, "author": "CompareMalta.ai"})
         else:
             a.update({f"hero_{k}": v for k, v in _picture(slug, "hero", a.get("hero_query"), cache).items()})
+        if a.get("sponsor"):
+            _sponsor_logo(slug, a["sponsor"])
         n = 0
         for sec in a.get("sections", []):
             for it in sec.get("items", []):
@@ -149,7 +168,7 @@ def run(status):
     for f in (OUT / "articles").glob("*.json"):
         if f.name not in keep:
             f.unlink()
-    index = [{k: a.get(k) for k in ("slug", "date", "topic", "title", "summary", "hero_image", "hero_credit", "kicker", "home_pin_until")} for a in arts if not a.get("_preview")]
+    index = [{k: a.get(k) for k in ("slug", "date", "topic", "title", "summary", "hero_image", "hero_credit", "kicker", "home_pin_until", "sponsor")} for a in arts if not a.get("_preview")]
     save_json(OUT / "articles.json", {"updated": now_iso(), "items": index})
     pics = sum(1 for a in arts for s in a.get("sections", []) for i in s.get("items", []) if i.get("image"))
     status.ok("articles", len(arts), f"{len(arts)} articles, {pics} pictures")
