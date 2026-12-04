@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:38:03+00:00",
+ "updated": "2026-12-04T13:44:48+00:00",
  "items": [
   {
    "slug": "what-to-watch-10-films-10-series",
@@ -31,7 +31,28 @@
     "mt": "Malta llum · L-għażliet ta' Blue",
     "it": "Malta oggi · Le scelte di Blue"
    },
-   "home_pin_until": "2026-12-08"
+   "home_pin_until": "2026-12-08",
+   "sponsor": {
+    "name": "Kebab Factory",
+    "url": "https://kebabfactory.com.mt/",
+    "label": {
+     "en": "Powered by",
+     "mt": "Powered by",
+     "it": "Powered by"
+    },
+    "cta": {
+     "en": "Order from Kebab Factory",
+     "mt": "Ordna minn Kebab Factory",
+     "it": "Ordina da Kebab Factory"
+    },
+    "text": {
+     "en": "This week's watchlist is brought to you by Kebab Factory, Malta's home of real Turkish döner since 2019. Founded by Ulaş Utku Bozdoğan, it now serves kebabs, wraps, plates and baklava from branches across the island, from Valletta and Msida to St Julian's, Ħamrun, San Ġwann and Mellieħa. Pick your film, pick your döner, and make it a proper movie night.",
+     "mt": "Il-lista ta' din il-ġimgħa tasal għandek minn Kebab Factory, id-dar tad-döner Tork veru f'Malta mill-2019. Imwaqqfa minn Ulaş Utku Bozdoğan, illum isservi kebabs, wraps, platti u baklava minn fergħat madwar il-gżira, mill-Belt u l-Imsida sa San Ġiljan, il-Ħamrun, San Ġwann u l-Mellieħa. Agħżel il-film, agħżel id-döner, u agħmilha lejla tal-films kif suppost.",
+     "it": "La watchlist di questa settimana vi è offerta da Kebab Factory, la casa del vero döner turco a Malta dal 2019. Fondata da Ulaş Utku Bozdoğan, serve kebab, wrap, piatti e baklava in locali in tutta l'isola, da La Valletta e Msida a St Julian's, Ħamrun, San Ġwann e Mellieħa. Scegliete il film, scegliete il döner, e fatene una vera serata cinema."
+    },
+    "logo_url": "https://kebabfactory.com.mt/images/logo.png",
+    "logo": "article-img/what-to-watch-10-films-10-series/sponsor-logo.png"
+   }
   },
   {
    "slug": "malta-foreign-communities-news",
@@ -63,7 +84,8 @@
     "mt": "Malta llum · L-għażliet ta' Blue",
     "it": "Malta oggi · Le scelte di Blue"
    },
-   "home_pin_until": "2026-12-07"
+   "home_pin_until": "2026-12-07",
+   "sponsor": null
   },
   {
    "slug": "best-fintechs-malta",
@@ -95,7 +117,8 @@
     "mt": "Malta llum · L-għażliet ta' Blue",
     "it": "Malta oggi · Le scelte di Blue"
    },
-   "home_pin_until": "2026-12-06"
+   "home_pin_until": "2026-12-06",
+   "sponsor": null
   },
   {
    "slug": "seven-tips-moving-to-malta",
@@ -125,7 +148,8 @@
     "mt": "Malta llum · Blue jirrakkomanda",
     "it": "Malta oggi · Blue consiglia"
    },
-   "home_pin_until": null
+   "home_pin_until": null,
+   "sponsor": null
   },
   {
    "slug": "best-business-account-malta",
@@ -157,7 +181,8 @@
     "mt": "Malta llum · Il-verdett ta' Blue",
     "it": "Malta oggi · Il verdetto di Blue"
    },
-   "home_pin_until": null
+   "home_pin_until": null,
+   "sponsor": null
   },
   {
    "slug": "best-rooftops-malta",
@@ -189,7 +214,8 @@
     "mt": "Malta llum · Blue jirrakkomanda",
     "it": "Malta oggi · Blue consiglia"
    },
-   "home_pin_until": null
+   "home_pin_until": null,
+   "sponsor": null
   },
   {
    "slug": "lahmacun-history-where-to-eat-malta",
@@ -221,7 +247,8 @@
     "mt": "Malta llum · Blue jirrakkomanda",
     "it": "Malta oggi · Blue consiglia"
    },
-   "home_pin_until": null
+   "home_pin_until": null,
+   "sponsor": null
   },
   {
    "slug": "best-supermarket-experiences-malta",
@@ -253,7 +280,8 @@
     "mt": "Malta llum · Blue jirrakkomanda",
     "it": "Malta oggi · Blue consiglia"
    },
-   "home_pin_until": null
+   "home_pin_until": null,
+   "sponsor": null
   },
   {
    "slug": "malta-bank-apps-compared",
@@ -285,7 +313,8 @@
     "mt": "Malta llum · Il-verdett ta' Blue",
     "it": "Malta oggi · Il verdetto di Blue"
    },
-   "home_pin_until": null
+   "home_pin_until": null,
+   "sponsor": null
   },
   {
    "slug": "best-bakeries-malta",
@@ -317,7 +346,8 @@
     "mt": "Malta llum · Blue jirrakkomanda",
     "it": "Malta oggi · Blue consiglia"
    },
-   "home_pin_until": "2026-11-30"
+   "home_pin_until": "2026-11-30",
+   "sponsor": null
   },
   {
    "slug": "michelin-malta-2026",
@@ -349,7 +379,8 @@
     "mt": "Malta llum · Blue jirrakkomanda",
     "it": "Malta oggi · Blue consiglia"
    },
-   "home_pin_until": null
+   "home_pin_until": null,
+   "sponsor": null
   }
  ]
 }
