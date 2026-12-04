@@ -23,9 +23,9 @@
   "it": "La watchlist di Blue per le lunghe serate d'inverno: dieci film e dieci serie, dal premiato film maltese Żejtune e dal premio Oscar One Battle After Another a MobLand, Welcome to El Bulli e il successo turco Yeraltı."
  },
  "intro": {
-  "en": "Winter in Malta means shorter days, the odd storm and a lot of evenings on the sofa. Blue put together a watchlist for them: ten films and ten series, mixing recent award winners, this autumn's new releases and the shows everyone keeps recommending.\nWe start at home. Żejtune, the second feature by Luzzu director Alex Camilleri, is one of the best things to come out of Maltese cinema, and this year it won over audiences and juries from New York to Croatia. Each title links to a page with the cast, the story and where it streams.",
-  "mt": "Ix-xitwa f'Malta tfisser ġranet iqsar, xi maltempata u ħafna lejliet fuq is-sufan. Blue ġabret lista għalihom: għaxar films u għaxar serje, taħlita ta' rebbieħa riċenti, ħruġ ġdid tal-ħarifa u x-shows li kulħadd jibqa' jirrakkomanda.\nNibdew mid-dar. Żejtune, it-tieni film twil tad-direttur ta' Luzzu Alex Camilleri, huwa wieħed mill-aqwa xogħlijiet taċ-ċinema Maltija, u din is-sena rebaħ qlub l-udjenzi u l-ġuriji minn New York sal-Kroazja. Kull titlu għandu link għal paġna bl-atturi, l-istorja u fejn tarah.",
-  "it": "L'inverno a Malta significa giornate più corte, qualche temporale e tante serate sul divano. Blue ha preparato una watchlist: dieci film e dieci serie, tra recenti premiati, novità dell'autunno e le serie che tutti continuano a consigliare.\nPartiamo da casa. Żejtune, il secondo lungometraggio del regista di Luzzu Alex Camilleri, è tra le cose migliori del cinema maltese e quest'anno ha conquistato pubblico e giurie da New York alla Croazia. Ogni titolo rimanda a una pagina con cast, trama e piattaforma."
+  "en": "Winter in Malta means shorter days, the odd storm and a lot of evenings on the sofa. Blue put together a watchlist for them: ten films and ten series, mixing recent award winners, this autumn's new releases and the shows everyone keeps recommending.\nWe start at home. Żejtune, the second feature by Luzzu director Alex Camilleri, is one of the best things to come out of Maltese cinema, and this year it won over audiences and juries from New York to Croatia. Press play on any title to watch its official trailer right here, with links to the cast, the story and the official channels.",
+  "mt": "Ix-xitwa f'Malta tfisser ġranet iqsar, xi maltempata u ħafna lejliet fuq is-sufan. Blue ġabret lista għalihom: għaxar films u għaxar serje, taħlita ta' rebbieħa riċenti, ħruġ ġdid tal-ħarifa u x-shows li kulħadd jibqa' jirrakkomanda.\nNibdew mid-dar. Żejtune, it-tieni film twil tad-direttur ta' Luzzu Alex Camilleri, huwa wieħed mill-aqwa xogħlijiet taċ-ċinema Maltija, u din is-sena rebaħ qlub l-udjenzi u l-ġuriji minn New York sal-Kroazja. Agħfas play fuq kull titlu biex tara t-trailer uffiċjali hawn stess, b'links għall-atturi, l-istorja u l-kanali uffiċjali.",
+  "it": "L'inverno a Malta significa giornate più corte, qualche temporale e tante serate sul divano. Blue ha preparato una watchlist: dieci film e dieci serie, tra recenti premiati, novità dell'autunno e le serie che tutti continuano a consigliare.\nPartiamo da casa. Żejtune, il secondo lungometraggio del regista di Luzzu Alex Camilleri, è tra le cose migliori del cinema maltese e quest'anno ha conquistato pubblico e giurie da New York alla Croazia. Premete play su ogni titolo per vedere qui il trailer ufficiale, con link a cast, trama e canali ufficiali."
  },
  "hero_query": "File:Popeye Village overview.JPG",
  "sections": [
@@ -49,7 +49,7 @@
       "mt": "Drama",
       "it": "Dramma"
      },
-     "url": "https://mubi.com/en/films/zejtune",
+     "url": "https://www.youtube.com/watch?v=e4pKXN3VkZo",
      "text": {
       "en": "Our home grown pick. Alex Camilleri, the director of Luzzu, follows a young woman who comes back to Malta to sell her late mother's farmland and is pulled into the world of għana, the island's folk singing. It won Best Screenplay at Tribeca 2026 and an audience award in Split, and has sold to 14 countries.",
       "mt": "L-għażla Maltija tagħna. Alex Camilleri, id-direttur ta' Luzzu, isegwi żagħżugħa li terġa' lura Malta biex tbigħ l-art tal-mejta ommha u tinġibed fid-dinja tal-għana. Rebaħ l-Aħjar Screenplay f'Tribeca 2026 u premju tal-udjenza fi Split, u nbiegħ f'14-il pajjiż.",
@@ -57,7 +57,34 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "e4pKXN3VkZo",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=e4pKXN3VkZo"
+      },
+      {
+       "label": {
+        "en": "Instagram",
+        "mt": "Instagram",
+        "it": "Instagram"
+       },
+       "url": "https://www.instagram.com/zejtunefilm/"
+      },
+      {
+       "label": {
+        "en": "YouTube channel",
+        "mt": "Kanal YouTube",
+        "it": "Canale YouTube"
+       },
+       "url": "https://www.youtube.com/@zejtunefilm"
+      }
+     ]
     },
     {
      "name": "One Battle After Another",
@@ -72,7 +99,7 @@
       "mt": "Azzjoni, satira politika",
       "it": "Azione, satira politica"
      },
-     "url": "https://en.wikipedia.org/wiki/One_Battle_After_Another",
+     "url": "https://www.youtube.com/watch?v=kQUPdVxZNPk",
      "text": {
       "en": "Paul Thomas Anderson's wild, funny and furious epic with Leonardo DiCaprio and Sean Penn. It won Best Picture at the March 2026 Oscars, six awards in all, and still feels like the boldest studio film in years.",
       "mt": "L-epika selvaġġa, umoristika u rrabjata ta' Paul Thomas Anderson b'Leonardo DiCaprio u Sean Penn. Rebħet l-Aħjar Film fl-Oscars ta' Marzu 2026, sitt premjijiet b'kollox, u għadha tħossha l-aktar film kuraġġuż ta' studio f'ħafna snin.",
@@ -80,7 +107,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "kQUPdVxZNPk",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=kQUPdVxZNPk"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/One_Battle_After_Another"
+      }
+     ]
     },
     {
      "name": "The Social Reckoning",
@@ -95,7 +141,7 @@
       "mt": "Drama, teknoloġija",
       "it": "Dramma, tecnologia"
      },
-     "url": "https://en.wikipedia.org/wiki/The_Social_Reckoning",
+     "url": "https://www.youtube.com/watch?v=MfHEZw7Xw_c",
      "text": {
       "en": "Aaron Sorkin writes and directs a companion to The Social Network, following the Wall Street Journal reporting behind the Facebook Files, with Jeremy Strong as Mark Zuckerberg and Mikey Madison. Critics are split, but it is the conversation starter of the season and now on digital.",
       "mt": "Aaron Sorkin jikteb u jidderieġi film kumpann għal The Social Network, dwar ir-rappurtaġġ tal-Wall Street Journal wara l-Facebook Files, b'Jeremy Strong bħala Mark Zuckerberg u Mikey Madison. Il-kritiċi huma maqsuma, iżda huwa l-film li kulħadd qed jiddiskuti u issa jinsab diġitali.",
@@ -103,7 +149,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "MfHEZw7Xw_c",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=MfHEZw7Xw_c"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/The_Social_Reckoning"
+      }
+     ]
     },
     {
      "name": "Anora",
@@ -118,7 +183,7 @@
       "mt": "Kummiedja drammatika",
       "it": "Commedia drammatica"
      },
-     "url": "https://en.wikipedia.org/wiki/Anora",
+     "url": "https://www.youtube.com/watch?v=8m6UrWMl18M",
      "text": {
       "en": "Sean Baker's fast, funny and tender Cinderella story set in Brooklyn and Las Vegas. Winner of the Palme d'Or and the 2025 Best Picture Oscar, and the film that made Mikey Madison a star.",
       "mt": "L-istorja ta' Ċenerentola ta' Sean Baker, mgħaġġla, umoristika u tenera, f'Brooklyn u Las Vegas. Rebħet il-Palme d'Or u l-Oscar tal-Aħjar Film tal-2025, u għamlet lil Mikey Madison stilla.",
@@ -126,7 +191,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "8m6UrWMl18M",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=8m6UrWMl18M"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Anora"
+      }
+     ]
     },
     {
      "name": "Anatomy of a Fall",
@@ -141,7 +225,7 @@
       "mt": "Drama tal-qorti",
       "it": "Dramma giudiziario"
      },
-     "url": "https://en.wikipedia.org/wiki/Anatomy_of_a_Fall",
+     "url": "https://www.youtube.com/watch?v=FUXawkH-ONM",
      "text": {
       "en": "Justine Triet's razor sharp French courtroom drama about a marriage on trial, carried by Sandra Hüller. Palme d'Or winner and Oscar for Best Original Screenplay.",
       "mt": "Id-drama Franċiża tal-qorti ta' Justine Triet, preċiża daqs xafra, dwar żwieġ fil-proċess, imġarrba minn Sandra Hüller. Rebbieħa tal-Palme d'Or u tal-Oscar għall-Aħjar Screenplay Oriġinali.",
@@ -149,7 +233,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "FUXawkH-ONM",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=FUXawkH-ONM"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Anatomy_of_a_Fall"
+      }
+     ]
     },
     {
      "name": "Past Lives",
@@ -164,7 +267,7 @@
       "mt": "Rumanz",
       "it": "Sentimentale"
      },
-     "url": "https://en.wikipedia.org/wiki/Past_Lives_(film)",
+     "url": "https://www.youtube.com/watch?v=kA244xewjcI",
      "text": {
       "en": "Celine Song's quiet debut about two childhood friends from Seoul who meet again in New York decades later. A modern romance that stays with you long after the credits.",
       "mt": "L-ewwel film kwiet ta' Celine Song dwar żewġ ħbieb tat-tfulija minn Seoul li jerġgħu jiltaqgħu fi New York għexieren ta' snin wara. Rumanz modern li jibqa' miegħek wara l-aħħar.",
@@ -172,7 +275,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "kA244xewjcI",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=kA244xewjcI"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Past_Lives_(film)"
+      }
+     ]
     },
     {
      "name": "The Zone of Interest",
@@ -187,7 +309,7 @@
       "mt": "Drama storika",
       "it": "Dramma storico"
      },
-     "url": "https://en.wikipedia.org/wiki/The_Zone_of_Interest_(film)",
+     "url": "https://www.youtube.com/watch?v=r-vfg3KkV54",
      "text": {
       "en": "Jonathan Glazer shows the everyday family life of the Auschwitz commandant next to the camp wall, and lets the sound tell the rest. Chilling, essential viewing.",
       "mt": "Jonathan Glazer juri l-ħajja tal-familja ta' kuljum tal-kmandant ta' Auschwitz ħdejn il-ħajt tal-kamp, u jħalli l-ħoss jgħid il-bqija. Tkexkex u essenzjali.",
@@ -195,7 +317,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "r-vfg3KkV54",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=r-vfg3KkV54"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/The_Zone_of_Interest_(film)"
+      }
+     ]
     },
     {
      "name": "Dune: Part Two",
@@ -210,7 +351,7 @@
       "mt": "Fantaxjenza",
       "it": "Fantascienza"
      },
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
+     "url": "https://www.youtube.com/watch?v=Way9Dexny3w",
      "text": {
       "en": "Denis Villeneuve's desert epic is blockbuster cinema at its most ambitious, with world building and sound design made for the biggest screen you can find.",
       "mt": "L-epika tad-deżert ta' Denis Villeneuve hija ċinema blockbuster fl-aktar ambizzjuża tagħha, b'dinja u ħoss magħmulin għall-akbar skrin li ssib.",
@@ -218,7 +359,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "Way9Dexny3w",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=Way9Dexny3w"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two"
+      }
+     ]
     },
     {
      "name": "Everything Everywhere All at Once",
@@ -233,7 +393,7 @@
       "mt": "Kummiedja fantaxjentifika",
       "it": "Commedia fantascientifica"
      },
-     "url": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
+     "url": "https://www.youtube.com/watch?v=wxN1T1uxQ2g",
      "text": {
       "en": "The Daniels' multiverse family drama about a laundromat owner and her taxes. Seven Oscars including Best Picture, and still the most joyful mess in modern cinema.",
       "mt": "Id-drama tal-familja fil-multivers tad-Daniels dwar sidt ta' laundrette u t-taxxi tagħha. Seba' Oscars fosthom l-Aħjar Film, u għadha l-aktar taħwida ferrieħa fiċ-ċinema moderna.",
@@ -241,7 +401,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "wxN1T1uxQ2g",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=wxN1T1uxQ2g"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once"
+      }
+     ]
     },
     {
      "name": "Tár",
@@ -256,7 +435,7 @@
       "mt": "Drama psikoloġika",
       "it": "Dramma psicologico"
      },
-     "url": "https://en.wikipedia.org/wiki/T%C3%A1r",
+     "url": "https://www.youtube.com/watch?v=Na6gA1RehsU",
      "text": {
       "en": "Cate Blanchett is a world famous conductor whose power starts to slip in Todd Field's precise, unsettling character study.",
       "mt": "Cate Blanchett hija direttriċi tal-orkestra famuża madwar id-dinja li l-poter tagħha jibda jiżloq, fl-istudju ta' karattru preċiż u inkwetanti ta' Todd Field.",
@@ -264,7 +443,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "Na6gA1RehsU",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=Na6gA1RehsU"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/T%C3%A1r"
+      }
+     ]
     }
    ]
   },
@@ -288,7 +486,7 @@
       "mt": "Drama tal-kriminalità",
       "it": "Crime"
      },
-     "url": "https://en.wikipedia.org/wiki/MobLand",
+     "url": "https://www.youtube.com/watch?v=VvYl1a1Px5Y",
      "text": {
       "en": "Tom Hardy, Pierce Brosnan and Helen Mirren in a London crime family drama from the Guy Ritchie stable. Season two wrapped on 20 November and a third season is already confirmed, so now is the time to binge.",
       "mt": "Tom Hardy, Pierce Brosnan u Helen Mirren f'drama ta' familja kriminali ta' Londra mill-istess dar ta' Guy Ritchie. It-tieni staġun intemm fl-20 ta' Novembru u t-tielet staġun diġà kkonfermat, għalhekk issa hu l-mument li tarah kollu.",
@@ -296,7 +494,34 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "VvYl1a1Px5Y",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=VvYl1a1Px5Y"
+      },
+      {
+       "label": {
+        "en": "Season 1 trailer",
+        "mt": "Trailer tal-ewwel staġun",
+        "it": "Trailer della prima stagione"
+       },
+       "url": "https://www.youtube.com/watch?v=qKGgw7Ob5f4"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/MobLand"
+      }
+     ]
     },
     {
      "name": "Welcome to El Bulli",
@@ -311,7 +536,7 @@
       "mt": "Drama, ikel",
       "it": "Dramma, cucina"
      },
-     "url": "https://www.whats-on-netflix.com/news/welcome-to-el-bulli-ferran-adria-chef-drama-sets-netflix-release-date/",
+     "url": "https://www.youtube.com/watch?v=COovILrBjuI",
      "text": {
       "en": "Six episodes on how a shy young Ferran Adrià turned a beach restaurant on the Costa Brava into the most famous kitchen in the world. A Catalan series made with Adrià himself, on Netflix since 20 November. Perfect for anyone who loved The Bear.",
       "mt": "Sitt episodji dwar kif Ferran Adrià, żagħżugħ jitmeżmeż, biddel ristorant fuq il-bajja fil-Costa Brava fl-aktar kċina famuża fid-dinja. Serje Katalana magħmula ma' Adrià nnifsu, fuq Netflix mill-20 ta' Novembru. Perfetta għal min ħabb The Bear.",
@@ -319,7 +544,18 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "COovILrBjuI",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=COovILrBjuI"
+      }
+     ]
     },
     {
      "name": "Yeraltı",
@@ -334,7 +570,7 @@
       "mt": "Drama tal-kriminalità Torka",
       "it": "Crime turco"
      },
-     "url": "https://www.justwatch.com/tr/tv-sovu/yeralti",
+     "url": "https://www.youtube.com/@Yeraltidizisi",
      "text": {
       "en": "The Turkish hit of the year. Medyapım's underworld drama with Deniz Can Aktaş started on NOW in January, took the top of the ratings within weeks and returned for a second season this autumn. Love, loyalty and revenge in a criminal world where nobody is quite who they seem.",
       "mt": "Is-suċċess Tork tas-sena. Id-drama tad-dinja ta' taħt ta' Medyapım ma' Deniz Can Aktaş bdiet fuq NOW f'Jannar, telgħet fuq nett tar-ratings fi ftit ġimgħat u reġgħet lura għat-tieni staġun din il-ħarifa. Imħabba, lealtà u vendetta f'dinja kriminali fejn ħadd mhu eżatt min jidher.",
@@ -342,7 +578,25 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "actions": [
+      {
+       "label": {
+        "en": "Official YouTube channel",
+        "mt": "Kanal YouTube uffiċjali",
+        "it": "Canale YouTube ufficiale"
+       },
+       "url": "https://www.youtube.com/@Yeraltidizisi"
+      },
+      {
+       "label": {
+        "en": "Where to watch",
+        "mt": "Fejn tarah",
+        "it": "Dove vederla"
+       },
+       "url": "https://www.justwatch.com/tr/tv-sovu/yeralti"
+      }
+     ]
     },
     {
      "name": "Adolescence",
@@ -357,7 +611,7 @@
       "mt": "Drama limitata",
       "it": "Miniserie drammatica"
      },
-     "url": "https://en.wikipedia.org/wiki/Adolescence_(TV_series)",
+     "url": "https://www.youtube.com/watch?v=Wk5OxqtpBR4",
      "text": {
       "en": "Four episodes, each shot in one continuous take, about a 13 year old boy arrested for murder. Stephen Graham and Owen Cooper are extraordinary, and it won eight Emmys. Watch it, then talk to your kids.",
       "mt": "Erba' episodji, kull wieħed iffilmjat f'teħid wieħed kontinwu, dwar tifel ta' 13-il sena arrestat għal qtil. Stephen Graham u Owen Cooper huma straordinarji, u rebħet tmien Emmys. Araha, imbagħad kellem lil uliedek.",
@@ -365,7 +619,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "Wk5OxqtpBR4",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=Wk5OxqtpBR4"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Adolescence_(TV_series)"
+      }
+     ]
     },
     {
      "name": "The Pitt",
@@ -380,7 +653,7 @@
       "mt": "Drama medika",
       "it": "Medical drama"
      },
-     "url": "https://en.wikipedia.org/wiki/The_Pitt",
+     "url": "https://www.youtube.com/watch?v=ufR_08V38sQ",
      "text": {
       "en": "One 15 hour shift in a Pittsburgh emergency room, told in real time, with Noah Wyle. It reinvented the hospital drama and won the Emmy for Best Drama two years running, in 2025 and 2026.",
       "mt": "Xift wieħed ta' 15-il siegħa f'emerġenza ta' Pittsburgh, f'ħin reali, ma' Noah Wyle. Ġedded id-drama tal-isptar u rebaħ l-Emmy għall-Aħjar Drama sentejn wara xulxin, fl-2025 u fl-2026.",
@@ -388,7 +661,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "ufR_08V38sQ",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=ufR_08V38sQ"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/The_Pitt"
+      }
+     ]
     },
     {
      "name": "Severance",
@@ -403,7 +695,7 @@
       "mt": "Thriller fantaxjentifiku",
       "it": "Thriller fantascientifico"
      },
-     "url": "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "url": "https://www.youtube.com/watch?v=xEQP4VVuyrY",
      "text": {
       "en": "Office workers who surgically split their work memories from their private lives. A sharp satire of corporate life wrapped in a mystery that half the internet keeps trying to solve.",
       "mt": "Impjegati tal-uffiċċju li jaqsmu kirurġikament il-memorji tax-xogħol mill-ħajja privata. Satira qawwija tal-ħajja korporattiva f'misteru li nofs l-internet qed jipprova jsolvi.",
@@ -411,7 +703,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "xEQP4VVuyrY",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=xEQP4VVuyrY"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Severance_(TV_series)"
+      }
+     ]
     },
     {
      "name": "Shōgun",
@@ -426,7 +737,7 @@
       "mt": "Drama storika",
       "it": "Dramma storico"
      },
-     "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dgun_(2024_TV_series)",
+     "url": "https://www.youtube.com/watch?v=yAN5uspO_hk",
      "text": {
       "en": "A lavish, politically intricate adaptation of James Clavell's novel set in 1600 Japan. It set a record with 18 Emmys for a single season.",
       "mt": "Adattament lussuż u politikament kumpless tar-rumanz ta' James Clavell fil-Ġappun tal-1600. Stabbilixxa rekord bi 18-il Emmy għal staġun wieħed.",
@@ -434,7 +745,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "yAN5uspO_hk",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=yAN5uspO_hk"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dgun_(2024_TV_series)"
+      }
+     ]
     },
     {
      "name": "The Bear",
@@ -449,7 +779,7 @@
       "mt": "Drama tal-kċina",
       "it": "Dramma in cucina"
      },
-     "url": "https://en.wikipedia.org/wiki/The_Bear_(TV_series)",
+     "url": "https://www.youtube.com/watch?v=ojjCvICC86c",
      "text": {
       "en": "A young chef takes over his late brother's Chicago sandwich shop. Pure kitchen stress and real emotion, with standalone episodes like Fishes and Forks among the best TV of the decade.",
       "mt": "Kok żagħżugħ jieħu f'idejh il-ħanut tas-sandwiches ta' ħuh il-mejjet f'Chicago. Stress tal-kċina u emozzjoni vera, b'episodji bħal Fishes u Forks fost l-aħjar televiżjoni tad-deċennju.",
@@ -457,7 +787,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "ojjCvICC86c",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=ojjCvICC86c"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/The_Bear_(TV_series)"
+      }
+     ]
     },
     {
      "name": "Andor",
@@ -472,7 +821,7 @@
       "mt": "Thriller politiku",
       "it": "Thriller politico"
      },
-     "url": "https://en.wikipedia.org/wiki/Andor",
+     "url": "https://www.youtube.com/watch?v=duN-KQgOjYs",
      "text": {
       "en": "Tony Gilroy turned a Star Wars spin-off into a grown up political thriller about how ordinary people end up joining a rebellion. You do not need to be a fan to love it.",
       "mt": "Tony Gilroy biddel spin-off ta' Star Wars f'thriller politiku għall-kbar dwar kif nies ordinarji jispiċċaw jingħaqdu ma' ribelljoni. M'għandekx bżonn tkun fan biex tħobbha.",
@@ -480,7 +829,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "duN-KQgOjYs",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=duN-KQgOjYs"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Andor"
+      }
+     ]
     },
     {
      "name": "The White Lotus",
@@ -495,7 +863,7 @@
       "mt": "Satira",
       "it": "Satira"
      },
-     "url": "https://en.wikipedia.org/wiki/The_White_Lotus",
+     "url": "https://www.youtube.com/watch?v=XwQRkOK5KC4",
      "text": {
       "en": "Mike White's anthology satire of rich guests and the staff who serve them, set in luxury resorts in Hawaii, Sicily and Thailand. The Sicily season is the one to start with from Malta.",
       "mt": "Is-satira antoloġika ta' Mike White dwar mistednin sinjuri u l-ħaddiema li jaqduhom, f'resorts lussużi f'Hawaii, Sqallija u t-Tajlandja. Mill-Malta, ibda mill-istaġun ta' Sqallija.",
@@ -503,7 +871,26 @@
      },
      "no_photo": true,
      "no_map": true,
-     "schema_type": "CreativeWork"
+     "schema_type": "CreativeWork",
+     "video": "XwQRkOK5KC4",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=XwQRkOK5KC4"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/The_White_Lotus"
+      }
+     ]
     }
    ]
   }
@@ -554,5 +941,24 @@
    "name": "Rotten Tomatoes: The Social Reckoning",
    "url": "https://www.rottentomatoes.com/m/the_social_reckoning"
   }
- ]
+ ],
+ "sponsor": {
+  "name": "Fuze Finance",
+  "url": "https://fuze.finance/",
+  "label": {
+   "en": "Powered by",
+   "mt": "Powered by",
+   "it": "Powered by"
+  },
+  "cta": {
+   "en": "Discover Fuze Finance for business",
+   "mt": "Skopri Fuze Finance għan-negozji",
+   "it": "Scopri Fuze Finance per le aziende"
+  },
+  "text": {
+   "en": "This watchlist is brought to you by Fuze Finance, the regulated digital asset infrastructure that banks, neobanks and fintechs plug into. With one integration, financial institutions can offer crypto trading, stablecoin payments and real time cross-border settlement inside their own app, and go live in weeks instead of years. Building the next great money app? Fuze handles the licensing, custody and compliance so you can focus on the story your customers love.",
+   "mt": "Din il-lista tasal għandek minn Fuze Finance, l-infrastruttura regolata tal-assi diġitali li fiha jgħaqqdu banek, neobanks u fintechs. B'integrazzjoni waħda, l-istituzzjonijiet finanzjarji jistgħu joffru trading tal-kripto, ħlasijiet bi stablecoins u settlement internazzjonali f'ħin reali ġewwa l-app tagħhom, u jniedu f'ġimgħat minflok snin. Qed tibni l-app tal-flus li jmiss? Fuze tieħu ħsieb il-liċenzji, il-kustodja u l-konformità biex int tiffoka fuq l-istorja li jħobbu l-klijenti tiegħek.",
+   "it": "Questa watchlist vi è offerta da Fuze Finance, l'infrastruttura regolamentata per asset digitali a cui si collegano banche, neobank e fintech. Con un'unica integrazione le istituzioni finanziarie possono offrire trading di cripto, pagamenti in stablecoin e regolamento internazionale in tempo reale nella propria app, e partire in settimane invece che in anni. State costruendo la prossima grande app finanziaria? Fuze si occupa di licenze, custodia e compliance, voi pensate alla storia che i clienti amano."
+  }
+ }
 }

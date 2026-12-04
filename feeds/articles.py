@@ -160,7 +160,7 @@ L = {
     "it": {"home": "Home", "today": "Malta oggi", "by": "A cura di CompareMalta.ai", "photos": "Foto", "sources": "Fonti",
            "visit": "Sito web", "map": "Mappa", "read": "Leggi su CompareMalta.ai", "more": "Altro da Malta oggi"},
 }
-CSS = """.art-hero{border-radius:18px;overflow:hidden;margin:18px 0 6px;aspect-ratio:16/10;background:#0d2a4a}.art-hero img,.art-item img{width:100%;height:100%;object-fit:cover;display:block}
+CSS = """.art-spon-card{margin:28px 0 8px;padding:18px 22px;border:1px solid #c9d6ea;border-radius:16px;background:#f3f7fd}.art-hero{border-radius:18px;overflow:hidden;margin:18px 0 6px;aspect-ratio:16/10;background:#0d2a4a}.art-hero img,.art-item img{width:100%;height:100%;object-fit:cover;display:block}
 .art-credit{font-size:12px;color:#5b6b80;margin:4px 0 18px}.art-credit a{color:inherit}
 .art-body{font-size:17px;line-height:1.65;color:#22324a;max-width:760px}
 .art-sec h2{font-family:'Space Grotesk',Inter,sans-serif;color:#0d2a4a;font-size:26px;margin:36px 0 6px}
@@ -234,8 +234,10 @@ def static_pages(seo):
                         f'<a href="{html.escape(it["url"])}" rel="noopener" target="_blank">{s["visit"]} ↗</a>' if it.get("url") else "",
                         "" if it.get("no_map") else f'<a href="https://www.google.com/maps/search/?api=1&query={quote(it["name"] + ", " + it.get("locality", "") + ", Malta")}" rel="noopener" target="_blank">{s["map"]} ↗</a>'] if x)
                     acts = "".join(f'<p style="margin:6px 0"><a class="btn blue" href="{html.escape(x["url"])}" rel="noopener" target="_blank">{html.escape(_txt(x["label"], lang))} ↗</a></p>' for x in it.get("actions", []))
-                    ph = "" if it.get("no_photo") else f'<div class="ph">{img}<span class="rk">{rank}</span></div>'
-                    body.append(f'''<article class="art-item{" nophoto" if it.get("no_photo") else ""}">{ph}<div>
+                    vid = it.get("video")
+                    ph = (f'<div class="ph"><a href="https://www.youtube.com/watch?v={html.escape(vid)}" rel="noopener" target="_blank"><img src="https://i.ytimg.com/vi/{html.escape(vid)}/hqdefault.jpg" alt="{html.escape(it["name"])} trailer" loading="lazy" referrerpolicy="no-referrer"></a><span class="rk">{rank}</span></div>' if vid
+                          else "" if it.get("no_photo") else f'<div class="ph">{img}<span class="rk">{rank}</span></div>')
+                    body.append(f'''<article class="art-item{" nophoto" if it.get("no_photo") and not vid else ""}">{ph}<div>
 <h3>{_named(it["name"], it.get("url"))}</h3><div class="meta"><span class="{bcls}">{html.escape(badge)}</span>{" · ".join(html.escape(x) for x in [it.get("locality", ""), _txt(it.get("cuisine"), lang), it.get("price", "")] if x)}</div>
 <p class="art-body" style="margin:0 0 8px">{html.escape(_txt(it.get("text"), lang))}</p>{acts}<div class="seo-muted">{links}</div>
 <div class="art-credit">{_credit_txt(it.get("credit"), lang)}</div></div></article>''')
@@ -248,6 +250,10 @@ def static_pages(seo):
             if a.get("outro"):
                 body.append(f'<p class="art-body" style="margin-top:28px">{html.escape(_txt(a["outro"], lang))}</p>')
                 md += [_txt(a["outro"], lang), ""]
+            sp = a.get("sponsor")
+            if sp:
+                body.append(f'<aside class="art-spon-card"><p class="seo-muted"><b>{html.escape(_txt(sp["label"], lang))} {html.escape(sp["name"])}</b></p><p class="art-body">{html.escape(_txt(sp["text"], lang))}</p><p><a class="btn blue" href="{html.escape(sp["url"])}" rel="noopener sponsored" target="_blank">{html.escape(_txt(sp["cta"], lang))} ↗</a></p></aside>')
+                md += [f"*{_txt(sp['label'], lang)} [{sp['name']}]({sp['url']})*: {_txt(sp['text'], lang)}", ""]
             srcs = a.get("sources") or []
             if srcs:
                 body.append(f'<p class="seo-muted" style="margin-top:22px"><b>{s["sources"]}:</b> ' + " · ".join(
@@ -263,9 +269,11 @@ def static_pages(seo):
             page = seo.head(lang, f"{title} | CompareMalta.ai", summary, canonical, alternates, 3, ld, md_href=canonical + "index.md",
                             image=hero or f"og/{lang}/articles.png", wh=(960, 600) if hero else (1200, 630), og_type="article")
             page = page.replace("</style>", CSS + "</style>", 1)
+            spo = a.get("sponsor")
+            spon_by = (' · ' + html.escape(_txt(spo["label"], lang)) + ' <a href="' + html.escape(spo["url"]) + '" rel="noopener sponsored" target="_blank">' + html.escape(spo["name"]) + '</a>') if spo else ""
             page += seo.topbar(lang, 3, alternates, [])
             page += f'''<main class="wrap seo-main"><p class="eyebrow">{html.escape(_txt(a.get("kicker"), lang) or s["today"])} · {seo.date_txt(a["date"], lang)}</p>
-<h1 class="seo-h1">{html.escape(title)}</h1><p class="seo-intro">{html.escape(summary)}</p><p class="seo-muted">{s["by"]}</p>
+<h1 class="seo-h1">{html.escape(title)}</h1><p class="seo-intro">{html.escape(summary)}</p><p class="seo-muted">{s["by"]}{spon_by}</p>
 {f'<div class="art-hero"><img src="../../../{hero}" alt="{html.escape(title)}"></div><div class="art-credit">{_credit_txt(a.get("hero_credit"), lang)}</div>' if hero else ""}
 {"".join(f'<p class="art-body">{html.escape(p)}</p>' for p in _txt(a.get("intro"), lang).split(chr(10)) if p.strip())}
 {"".join(body)}
