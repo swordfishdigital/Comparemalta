@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-04T13:01:55+00:00",
+ "updated": "2026-12-04T13:12:11+00:00",
  "items": [
+  {
+   "slug": "what-to-watch-10-films-10-series",
+   "date": "2026-12-04T13:15:00+00:00",
+   "topic": {
+    "en": "Culture",
+    "mt": "Kultura",
+    "it": "Cultura"
+   },
+   "title": {
+    "en": "10 films and 10 series to watch this winter, starting with a Maltese one",
+    "mt": "10 films u 10 serje x'tara dan ix-xitwa, nibdew b'wieħed Malti",
+    "it": "10 film e 10 serie da vedere quest'inverno, a partire da uno maltese"
+   },
+   "summary": {
+    "en": "Blue's watchlist for the long winter evenings: ten films and ten series, from the award winning Maltese film Żejtune and the Oscar winner One Battle After Another to MobLand, Welcome to El Bulli and the Turkish hit Yeraltı.",
+    "mt": "Il-lista ta' Blue għal-lejliet twal tax-xitwa: għaxar films u għaxar serje, mill-film Malti rebbieħ Żejtune u r-rebbieħ tal-Oscar One Battle After Another sa MobLand, Welcome to El Bulli u s-suċċess Tork Yeraltı.",
+    "it": "La watchlist di Blue per le lunghe serate d'inverno: dieci film e dieci serie, dal premiato film maltese Żejtune e dal premio Oscar One Battle After Another a MobLand, Welcome to El Bulli e il successo turco Yeraltı."
+   },
+   "hero_image": "article-img/what-to-watch-10-films-10-series/hero.jpg",
+   "hero_credit": {
+    "author": "Wusel007",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Popeye_Village_overview.JPG",
+    "file": "File:Popeye Village overview.JPG"
+   },
+   "kicker": {
+    "en": "Malta today · Blue's picks",
+    "mt": "Malta llum · L-għażliet ta' Blue",
+    "it": "Malta oggi · Le scelte di Blue"
+   },
+   "home_pin_until": "2026-12-08"
+  },
   {
    "slug": "malta-foreign-communities-news",
    "date": "2026-12-04T05:00:00+00:00",
