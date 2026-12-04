@@ -171,28 +171,28 @@
      ]
     },
     {
-     "name": "Anora",
+     "name": "Tenzing",
      "badge": {
-      "en": "Film · 2024",
-      "mt": "Film · 2024",
-      "it": "Film · 2024"
+      "en": "Apple TV · 2026",
+      "mt": "Apple TV · 2026",
+      "it": "Apple TV · 2026"
      },
      "badge_kind": "other",
      "cuisine": {
-      "en": "Comedy drama",
-      "mt": "Kummiedja drammatika",
-      "it": "Commedia drammatica"
+      "en": "Adventure, true story",
+      "mt": "Avventura, storja vera",
+      "it": "Avventura, storia vera"
      },
-     "url": "https://www.youtube.com/watch?v=8m6UrWMl18M",
+     "url": "https://www.youtube.com/watch?v=KkYCY5YR12U",
      "text": {
-      "en": "Sean Baker's fast, funny and tender Cinderella story set in Brooklyn and Las Vegas. Winner of the Palme d'Or and the 2025 Best Picture Oscar, and the film that made Mikey Madison a star.",
-      "mt": "L-istorja ta' Ċenerentola ta' Sean Baker, mgħaġġla, umoristika u tenera, f'Brooklyn u Las Vegas. Rebħet il-Palme d'Or u l-Oscar tal-Aħjar Film tal-2025, u għamlet lil Mikey Madison stilla.",
-      "it": "La Cenerentola veloce, divertente e tenera di Sean Baker tra Brooklyn e Las Vegas. Palma d'oro e Oscar al miglior film 2025, il film che ha reso Mikey Madison una star."
+      "en": "The true story of Tenzing Norgay, the Sherpa who reached the summit of Everest with Edmund Hillary in 1953, finally told from his side. Jennifer Peedom directs Genden Phuntsok, Tom Hiddleston and Willem Dafoe, and it is on Apple TV since October. A special one for Malta's large Nepali community.",
+      "mt": "L-istorja vera ta' Tenzing Norgay, is-Sherpa li laħaq il-quċċata tal-Everest ma' Edmund Hillary fl-1953, finalment mirrakkontata min-naħa tiegħu. Jennifer Peedom tidderieġi lil Genden Phuntsok, Tom Hiddleston u Willem Dafoe, u jinsab fuq Apple TV minn Ottubru. Wieħed speċjali għall-komunità Nepaliża kbira ta' Malta.",
+      "it": "La vera storia di Tenzing Norgay, lo sherpa che raggiunse la vetta dell'Everest con Edmund Hillary nel 1953, finalmente raccontata dal suo punto di vista. Jennifer Peedom dirige Genden Phuntsok, Tom Hiddleston e Willem Dafoe, su Apple TV da ottobre. Speciale per la grande comunità nepalese di Malta."
      },
      "no_photo": true,
      "no_map": true,
      "schema_type": "CreativeWork",
-     "video": "8m6UrWMl18M",
+     "video": "KkYCY5YR12U",
      "actions": [
       {
        "label": {
@@ -200,7 +200,7 @@
         "mt": "Trailer fuq YouTube",
         "it": "Trailer su YouTube"
        },
-       "url": "https://www.youtube.com/watch?v=8m6UrWMl18M"
+       "url": "https://www.youtube.com/watch?v=KkYCY5YR12U"
       },
       {
        "label": {
@@ -208,7 +208,7 @@
         "mt": "Atturi u storja",
         "it": "Cast e trama"
        },
-       "url": "https://en.wikipedia.org/wiki/Anora"
+       "url": "https://en.wikipedia.org/wiki/Tenzing_(film)"
       }
      ]
     },
@@ -297,28 +297,28 @@
      ]
     },
     {
-     "name": "The Zone of Interest",
+     "name": "The Brutalist",
      "badge": {
-      "en": "Film · 2023",
-      "mt": "Film · 2023",
-      "it": "Film · 2023"
+      "en": "Film · 2024",
+      "mt": "Film · 2024",
+      "it": "Film · 2024"
      },
      "badge_kind": "other",
      "cuisine": {
-      "en": "Historical drama",
-      "mt": "Drama storika",
-      "it": "Dramma storico"
+      "en": "Epic drama",
+      "mt": "Drama epika",
+      "it": "Dramma epico"
      },
-     "url": "https://www.youtube.com/watch?v=r-vfg3KkV54",
+     "url": "https://www.youtube.com/watch?v=GdRXPAHIEW4",
      "text": {
-      "en": "Jonathan Glazer shows the everyday family life of the Auschwitz commandant next to the camp wall, and lets the sound tell the rest. Chilling, essential viewing.",
-      "mt": "Jonathan Glazer juri l-ħajja tal-familja ta' kuljum tal-kmandant ta' Auschwitz ħdejn il-ħajt tal-kamp, u jħalli l-ħoss jgħid il-bqija. Tkexkex u essenzjali.",
-      "it": "Jonathan Glazer mostra la vita familiare quotidiana del comandante di Auschwitz accanto al muro del campo, e lascia che sia il suono a raccontare il resto. Agghiacciante ed essenziale."
+      "en": "Brady Corbet's three and a half hour epic, with an intermission, about a Hungarian Jewish architect rebuilding his life in postwar America. Adrien Brody won the Oscar for Best Actor, and every frame looks like a photograph.",
+      "mt": "L-epika ta' tliet sigħat u nofs ta' Brady Corbet, b'intervall, dwar perit Lhudi Ungeriż li jerġa' jibni ħajtu fl-Amerika ta' wara l-gwerra. Adrien Brody rebaħ l-Oscar għall-Aħjar Attur, u kull xena tidher ritratt.",
+      "it": "L'epopea di tre ore e mezza di Brady Corbet, con intervallo, su un architetto ebreo ungherese che ricostruisce la sua vita nell'America del dopoguerra. Adrien Brody ha vinto l'Oscar come miglior attore, e ogni inquadratura sembra una fotografia."
      },
      "no_photo": true,
      "no_map": true,
      "schema_type": "CreativeWork",
-     "video": "r-vfg3KkV54",
+     "video": "GdRXPAHIEW4",
      "actions": [
       {
        "label": {
@@ -326,7 +326,7 @@
         "mt": "Trailer fuq YouTube",
         "it": "Trailer su YouTube"
        },
-       "url": "https://www.youtube.com/watch?v=r-vfg3KkV54"
+       "url": "https://www.youtube.com/watch?v=GdRXPAHIEW4"
       },
       {
        "label": {
@@ -334,7 +334,7 @@
         "mt": "Atturi u storja",
         "it": "Cast e trama"
        },
-       "url": "https://en.wikipedia.org/wiki/The_Zone_of_Interest_(film)"
+       "url": "https://en.wikipedia.org/wiki/The_Brutalist"
       }
      ]
     },
@@ -582,6 +582,14 @@
      "actions": [
       {
        "label": {
+        "en": "Teaser on YouTube",
+        "mt": "Teaser fuq YouTube",
+        "it": "Teaser su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=OKld1dtFycg"
+      },
+      {
+       "label": {
         "en": "Official YouTube channel",
         "mt": "Kanal YouTube uffiċjali",
         "it": "Canale YouTube ufficiale"
@@ -595,6 +603,91 @@
         "it": "Dove vederla"
        },
        "url": "https://www.justwatch.com/tr/tv-sovu/yeralti"
+      }
+     ],
+     "video": "OKld1dtFycg"
+    },
+    {
+     "name": "War",
+     "badge": {
+      "en": "HBO Max · 2026",
+      "mt": "HBO Max · 2026",
+      "it": "HBO Max · 2026"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Legal thriller",
+      "mt": "Thriller legali",
+      "it": "Legal thriller"
+     },
+     "url": "https://www.youtube.com/watch?v=ZybkHGaoPvQ",
+     "text": {
+      "en": "The divorce of the year, fought by two rival London law firms. Sienna Miller is a film star, Dominic West her tech mogul husband, and George Kay, the creator of Lupin and Hijack, turns every hearing into a twist. Eight episodes on HBO Max, and a second season is already on the way.",
+      "mt": "Id-divorzju tas-sena, miġġieled minn żewġ ditti legali rivali ta' Londra. Sienna Miller hija stilla tal-films, Dominic West ir-raġel magnat tat-teknoloġija tagħha, u George Kay, il-ħallieq ta' Lupin u Hijack, ibiddel kull seduta f'sorpriża. Tmien episodji fuq HBO Max, u t-tieni staġun diġà fi triqtu.",
+      "it": "Il divorzio dell'anno, combattuto da due studi legali rivali di Londra. Sienna Miller è una star del cinema, Dominic West il marito magnate tech, e George Kay, autore di Lupin e Hijack, trasforma ogni udienza in un colpo di scena. Otto episodi su HBO Max, e la seconda stagione è già in arrivo."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "ZybkHGaoPvQ",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=ZybkHGaoPvQ"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/War_(TV_series)"
+      }
+     ]
+    },
+    {
+     "name": "Pluribus",
+     "badge": {
+      "en": "Apple TV · 2025",
+      "mt": "Apple TV · 2025",
+      "it": "Apple TV · 2025"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Science fiction",
+      "mt": "Fantaxjenza",
+      "it": "Fantascienza"
+     },
+     "url": "https://www.youtube.com/watch?v=a6lzvWby9UE",
+     "text": {
+      "en": "From Vince Gilligan, the creator of Breaking Bad. A virus makes the whole world blissfully happy and of one mind, except for one grumpy novelist played by Rhea Seehorn. Six Emmys in 2026, including Best Actress for Seehorn, and season two is being written.",
+      "mt": "Minn Vince Gilligan, il-ħallieq ta' Breaking Bad. Virus jagħmel lid-dinja kollha kuntenta u b'moħħ wieħed, ħlief rumanziera imqarba li tilgħab Rhea Seehorn. Sitt Emmys fl-2026, fosthom l-Aħjar Attriċi għal Seehorn, u t-tieni staġun qed jinkiteb.",
+      "it": "Da Vince Gilligan, il creatore di Breaking Bad. Un virus rende il mondo intero felice e con un'unica mente, tranne una scrittrice scontrosa interpretata da Rhea Seehorn. Sei Emmy nel 2026, tra cui miglior attrice per Seehorn, e la seconda stagione è in scrittura."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "a6lzvWby9UE",
+     "actions": [
+      {
+       "label": {
+        "en": "Trailer on YouTube",
+        "mt": "Trailer fuq YouTube",
+        "it": "Trailer su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=a6lzvWby9UE"
+      },
+      {
+       "label": {
+        "en": "Cast and story",
+        "mt": "Atturi u storja",
+        "it": "Cast e trama"
+       },
+       "url": "https://en.wikipedia.org/wiki/Pluribus_(TV_series)"
       }
      ]
     },
@@ -725,28 +818,28 @@
      ]
     },
     {
-     "name": "Shōgun",
+     "name": "Ted Lasso",
      "badge": {
-      "en": "Disney+ · 2024",
-      "mt": "Disney+ · 2024",
-      "it": "Disney+ · 2024"
+      "en": "Apple TV · 2020",
+      "mt": "Apple TV · 2020",
+      "it": "Apple TV · 2020"
      },
      "badge_kind": "other",
      "cuisine": {
-      "en": "Historical drama",
-      "mt": "Drama storika",
-      "it": "Dramma storico"
+      "en": "Feel-good comedy",
+      "mt": "Kummiedja ferrieħa",
+      "it": "Commedia feel-good"
      },
-     "url": "https://www.youtube.com/watch?v=yAN5uspO_hk",
+     "url": "https://www.youtube.com/watch?v=Kk1KdTMhFs8",
      "text": {
-      "en": "A lavish, politically intricate adaptation of James Clavell's novel set in 1600 Japan. It set a record with 18 Emmys for a single season.",
-      "mt": "Adattament lussuż u politikament kumpless tar-rumanz ta' James Clavell fil-Ġappun tal-1600. Stabbilixxa rekord bi 18-il Emmy għal staġun wieħed.",
-      "it": "Un adattamento sontuoso e politicamente intricato del romanzo di James Clavell, nel Giappone del 1600. Record di 18 Emmy per una sola stagione."
+      "en": "The kindest show on television is back. In season four Jason Sudeikis returns to Richmond to coach a second division women's football team, with the same warmth, biscuits and terrible puns. Perfect for a Sunday night.",
+      "mt": "L-aktar show ġentili fuq it-televiżjoni reġa' lura. Fir-raba' staġun Jason Sudeikis jerġa' lura Richmond biex jikkowċja tim tal-futbol tan-nisa tat-tieni diviżjoni, bl-istess sħana, biskuttini u ċajt terribbli. Perfett għal Ħadd filgħaxija.",
+      "it": "La serie più gentile della TV è tornata. Nella quarta stagione Jason Sudeikis torna a Richmond ad allenare una squadra di calcio femminile di seconda divisione, con il solito calore, i biscotti e i giochi di parole terribili. Perfetta per la domenica sera."
      },
      "no_photo": true,
      "no_map": true,
      "schema_type": "CreativeWork",
-     "video": "yAN5uspO_hk",
+     "video": "Kk1KdTMhFs8",
      "actions": [
       {
        "label": {
@@ -754,7 +847,7 @@
         "mt": "Trailer fuq YouTube",
         "it": "Trailer su YouTube"
        },
-       "url": "https://www.youtube.com/watch?v=yAN5uspO_hk"
+       "url": "https://www.youtube.com/watch?v=Kk1KdTMhFs8"
       },
       {
        "label": {
@@ -762,7 +855,7 @@
         "mt": "Atturi u storja",
         "it": "Cast e trama"
        },
-       "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dgun_(2024_TV_series)"
+       "url": "https://en.wikipedia.org/wiki/Ted_Lasso"
       }
      ]
     },
@@ -807,98 +900,14 @@
        "url": "https://en.wikipedia.org/wiki/The_Bear_(TV_series)"
       }
      ]
-    },
-    {
-     "name": "Andor",
-     "badge": {
-      "en": "Disney+ · 2022",
-      "mt": "Disney+ · 2022",
-      "it": "Disney+ · 2022"
-     },
-     "badge_kind": "other",
-     "cuisine": {
-      "en": "Political thriller",
-      "mt": "Thriller politiku",
-      "it": "Thriller politico"
-     },
-     "url": "https://www.youtube.com/watch?v=duN-KQgOjYs",
-     "text": {
-      "en": "Tony Gilroy turned a Star Wars spin-off into a grown up political thriller about how ordinary people end up joining a rebellion. You do not need to be a fan to love it.",
-      "mt": "Tony Gilroy biddel spin-off ta' Star Wars f'thriller politiku għall-kbar dwar kif nies ordinarji jispiċċaw jingħaqdu ma' ribelljoni. M'għandekx bżonn tkun fan biex tħobbha.",
-      "it": "Tony Gilroy ha trasformato uno spin-off di Star Wars in un thriller politico adulto su come la gente comune finisce per unirsi a una ribellione. Non serve essere fan per amarla."
-     },
-     "no_photo": true,
-     "no_map": true,
-     "schema_type": "CreativeWork",
-     "video": "duN-KQgOjYs",
-     "actions": [
-      {
-       "label": {
-        "en": "Trailer on YouTube",
-        "mt": "Trailer fuq YouTube",
-        "it": "Trailer su YouTube"
-       },
-       "url": "https://www.youtube.com/watch?v=duN-KQgOjYs"
-      },
-      {
-       "label": {
-        "en": "Cast and story",
-        "mt": "Atturi u storja",
-        "it": "Cast e trama"
-       },
-       "url": "https://en.wikipedia.org/wiki/Andor"
-      }
-     ]
-    },
-    {
-     "name": "The White Lotus",
-     "badge": {
-      "en": "HBO Max · 2021",
-      "mt": "HBO Max · 2021",
-      "it": "HBO Max · 2021"
-     },
-     "badge_kind": "other",
-     "cuisine": {
-      "en": "Satire",
-      "mt": "Satira",
-      "it": "Satira"
-     },
-     "url": "https://www.youtube.com/watch?v=XwQRkOK5KC4",
-     "text": {
-      "en": "Mike White's anthology satire of rich guests and the staff who serve them, set in luxury resorts in Hawaii, Sicily and Thailand. The Sicily season is the one to start with from Malta.",
-      "mt": "Is-satira antoloġika ta' Mike White dwar mistednin sinjuri u l-ħaddiema li jaqduhom, f'resorts lussużi f'Hawaii, Sqallija u t-Tajlandja. Mill-Malta, ibda mill-istaġun ta' Sqallija.",
-      "it": "La satira antologica di Mike White su ospiti ricchi e il personale che li serve, in resort di lusso alle Hawaii, in Sicilia e in Thailandia. Da Malta, iniziate dalla stagione siciliana."
-     },
-     "no_photo": true,
-     "no_map": true,
-     "schema_type": "CreativeWork",
-     "video": "XwQRkOK5KC4",
-     "actions": [
-      {
-       "label": {
-        "en": "Trailer on YouTube",
-        "mt": "Trailer fuq YouTube",
-        "it": "Trailer su YouTube"
-       },
-       "url": "https://www.youtube.com/watch?v=XwQRkOK5KC4"
-      },
-      {
-       "label": {
-        "en": "Cast and story",
-        "mt": "Atturi u storja",
-        "it": "Cast e trama"
-       },
-       "url": "https://en.wikipedia.org/wiki/The_White_Lotus"
-      }
-     ]
     }
    ]
   }
  ],
  "outro": {
-  "en": "Still hungry? Add Luzzu, Alex Camilleri's first film about a Marsaxlokk fisherman, plus The Brutalist, Sinners, Poor Things, The Holdovers, Aftersun, Drive My Car and The Banshees of Inisherin on the film side, and Better Call Saul and The Last of Us for series. Platforms are where each title streams in most of Europe, and the catalogue in Malta can differ, so check the app before you settle in. Paying for four streaming services adds up: CompareMalta.ai's Check my bill can tell you if your mobile or TV package is worth switching.",
-  "mt": "Għadek trid aktar? Żid Luzzu, l-ewwel film ta' Alex Camilleri dwar sajjied minn Marsaxlokk, flimkien ma' The Brutalist, Sinners, Poor Things, The Holdovers, Aftersun, Drive My Car u The Banshees of Inisherin għall-films, u Better Call Saul u The Last of Us għas-serje. Il-pjattaformi huma fejn jistrimjaw f'ħafna mill-Ewropa, u l-katalgu f'Malta jista' jkun differenti, għalhekk iċċekkja l-app qabel tibda. Erba' servizzi ta' streaming jiswew: il-Check my bill ta' CompareMalta.ai jgħidlek jekk jaqblek tibdel il-pakkett tal-mowbajl jew tat-TV.",
-  "it": "Ancora fame? Aggiungete Luzzu, il primo film di Alex Camilleri su un pescatore di Marsaxlokk, e poi The Brutalist, Sinners, Poor Things, The Holdovers, Aftersun, Drive My Car e Gli spiriti dell'isola per i film, Better Call Saul e The Last of Us per le serie. Le piattaforme indicate sono quelle della maggior parte d'Europa e il catalogo a Malta può variare, quindi controllate l'app prima di iniziare. Quattro abbonamenti streaming pesano: Check my bill di CompareMalta.ai vi dice se conviene cambiare pacchetto mobile o TV."
+  "en": "Still hungry? Add Luzzu, Alex Camilleri's first film about a Marsaxlokk fisherman, plus Anora, The Zone of Interest, Sinners, Poor Things, The Holdovers, Aftersun and Drive My Car on the film side, and Shōgun, Andor, The White Lotus, Better Call Saul and The Last of Us for series. Platforms are where each title streams in most of Europe, and the catalogue in Malta can differ, so check the app before you settle in. Paying for four streaming services adds up: CompareMalta.ai's Check my bill can tell you if your mobile or TV package is worth switching.",
+  "mt": "Għadek trid aktar? Żid Luzzu, l-ewwel film ta' Alex Camilleri dwar sajjied minn Marsaxlokk, flimkien ma' Anora, The Zone of Interest, Sinners, Poor Things, The Holdovers, Aftersun u Drive My Car għall-films, u Shōgun, Andor, The White Lotus, Better Call Saul u The Last of Us għas-serje. Il-pjattaformi huma fejn jistrimjaw f'ħafna mill-Ewropa, u l-katalgu f'Malta jista' jkun differenti, għalhekk iċċekkja l-app qabel tibda. Erba' servizzi ta' streaming jiswew: il-Check my bill ta' CompareMalta.ai jgħidlek jekk jaqblek tibdel il-pakkett tal-mowbajl jew tat-TV.",
+  "it": "Ancora fame? Aggiungete Luzzu, il primo film di Alex Camilleri su un pescatore di Marsaxlokk, e poi Anora, La zona d'interesse, Sinners, Poor Things, The Holdovers, Aftersun e Drive My Car per i film, Shōgun, Andor, The White Lotus, Better Call Saul e The Last of Us per le serie. Le piattaforme indicate sono quelle della maggior parte d'Europa e il catalogo a Malta può variare, quindi controllate l'app prima di iniziare. Quattro abbonamenti streaming pesano: Check my bill di CompareMalta.ai vi dice se conviene cambiare pacchetto mobile o TV."
  },
  "sources": [
   {
@@ -940,6 +949,22 @@
   {
    "name": "Rotten Tomatoes: The Social Reckoning",
    "url": "https://www.rottentomatoes.com/m/the_social_reckoning"
+  },
+  {
+   "name": "Apple TV: Tenzing",
+   "url": "https://www.apple.com/tv-pr/originals/tenzing/"
+  },
+  {
+   "name": "TheWrap: Pluribus wins six Emmys",
+   "url": "https://www.thewrap.com/creative-content/tv-shows/pluribus-vince-gilligan-season-2-update/"
+  },
+  {
+   "name": "Sky: War",
+   "url": "https://www.sky.com/watch/war"
+  },
+  {
+   "name": "Apple TV: Ted Lasso season 4",
+   "url": "https://www.apple.com/tv-pr/news/2026/07/apple-tvs-emmy-award-winning-and-globally-beloved-hit-series-ted-lasso-returns-to-the-pitch-in-season-four-trailer/"
   }
  ],
  "sponsor": {
