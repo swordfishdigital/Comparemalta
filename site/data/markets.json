@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:10:11+00:00",
+ "updated": "2026-12-04T12:44:36+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -22,78 +22,78 @@
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25812.68,
-   "change_pct": 2.37
+   "price": 25925.61,
+   "change_pct": 1.9
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10926.52,
-   "change_pct": 2.99
+   "price": 10994.99,
+   "change_pct": 2.77
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8365.59,
-   "change_pct": 2.57
+   "price": 8385.52,
+   "change_pct": 2.89
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6221.01,
-   "change_pct": 2.16
+   "price": 6227.98,
+   "change_pct": 2.23
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 10888.2,
-   "change_pct": -0.81
+   "price": 10893.85,
+   "change_pct": -0.47
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3696.4,
-   "change_pct": 0.83
+   "price": 3671.4,
+   "change_pct": 0.15
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 89.35,
-   "change_pct": -6.6
+   "price": 90.53,
+   "change_pct": -5.36
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0814,
-   "change_pct": -1.09
+   "price": 1.0808,
+   "change_pct": -1.14
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 47651,
-   "change_pct": -12.16
+   "price": 48401,
+   "change_pct": 1.4
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1454.04,
-   "change_pct": -4.41
+   "price": 1467.27,
+   "change_pct": 5.17
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 62.25,
-   "change_pct": -4.54
+   "price": 61.39,
+   "change_pct": 4.99
   }
  ],
  "mse": [
   {
    "symbol": "APS",
    "name": "APS Bank plc",
-   "price": 0.68,
-   "change_pct": 0.0
+   "price": 0.67,
+   "change_pct": -1.47
   },
   {
    "symbol": "AXR",
@@ -111,7 +111,7 @@
    "symbol": "BOV",
    "name": "Bank of Valletta plc",
    "price": 2.37,
-   "change_pct": -0.42
+   "change_pct": 0.0
   },
   {
    "symbol": "CPT",
@@ -152,8 +152,8 @@
   {
    "symbol": "HSB",
    "name": "HSBC Bank Malta plc",
-   "price": 1.56,
-   "change_pct": 0.0
+   "price": 1.5,
+   "change_pct": -3.85
   },
   {
    "symbol": "IHI",
@@ -164,8 +164,8 @@
   {
    "symbol": "LOM",
    "name": "Lombard Bank Malta plc",
-   "price": 0.725,
-   "change_pct": 0.0
+   "price": 0.73,
+   "change_pct": 0.69
   },
   {
    "symbol": "LQS",
@@ -188,8 +188,8 @@
   {
    "symbol": "MAP",
    "name": "Mapfre Malta plc",
-   "price": 1.37,
-   "change_pct": 0.0
+   "price": 1.47,
+   "change_pct": 7.3
   },
   {
    "symbol": "MDI",
@@ -206,8 +206,8 @@
   {
    "symbol": "MIA",
    "name": "Malta International Airport plc",
-   "price": 6.35,
-   "change_pct": 0.0
+   "price": 6.3,
+   "change_pct": -0.79
   },
   {
    "symbol": "MLT",
@@ -218,8 +218,8 @@
   {
    "symbol": "MPC",
    "name": "Malita Investments plc",
-   "price": 0.46,
-   "change_pct": 0.0
+   "price": 0.406,
+   "change_pct": -11.74
   },
   {
    "symbol": "MSC",
@@ -230,8 +230,8 @@
   {
    "symbol": "MTP",
    "name": "MaltaPost plc",
-   "price": 0.488,
-   "change_pct": 0.0
+   "price": 0.48,
+   "change_pct": -1.64
   },
   {
    "symbol": "MZ",
@@ -242,8 +242,8 @@
   {
    "symbol": "PG",
    "name": "PG",
-   "price": 1.6,
-   "change_pct": -1.23
+   "price": 1.61,
+   "change_pct": 0.62
   },
   {
    "symbol": "PZC",
@@ -254,14 +254,14 @@
   {
    "symbol": "QNC",
    "name": "QNC",
-   "price": 0.875,
-   "change_pct": 0.0
+   "price": 0.735,
+   "change_pct": -16.0
   },
   {
    "symbol": "RS2",
    "name": "RS2 plc",
    "price": 0.45,
-   "change_pct": 2.27
+   "change_pct": 0.0
   },
   {
    "symbol": "RS2P",
@@ -272,8 +272,8 @@
   {
    "symbol": "SFC",
    "name": "Simonds Farsons Cisk plc",
-   "price": 6.35,
-   "change_pct": 0.0
+   "price": 6.15,
+   "change_pct": -3.15
   },
   {
    "symbol": "STS",
@@ -291,7 +291,7 @@
    "symbol": "VBL",
    "name": "VBL",
    "price": 0.21,
-   "change_pct": -4.55
+   "change_pct": 0.0
   }
  ],
  "mse_index": {
