@@ -255,6 +255,40 @@
      ]
     },
     {
+     "promo": true,
+     "name": "Kebab Factory",
+     "badge": {
+      "en": "Sponsored · Movie night snacks",
+      "mt": "Sponsorjat · Snacks għal-lejl tal-films",
+      "it": "Sponsorizzato · Snack per la serata film"
+     },
+     "video": "WwgqFGcp4-M",
+     "url": "https://kebabfactory.com.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "Order from Kebab Factory",
+        "mt": "Ordna minn Kebab Factory",
+        "it": "Ordina da Kebab Factory"
+       },
+       "url": "https://kebabfactory.com.mt/"
+      },
+      {
+       "label": {
+        "en": "Instagram",
+        "mt": "Instagram",
+        "it": "Instagram"
+       },
+       "url": "https://www.instagram.com/kebabfactory.mt/"
+      }
+     ],
+     "text": {
+      "en": "Halfway through the films and the popcorn is gone? Real Turkish döner, wraps and plates from Kebab Factory, made the same way since 2019 and served across Malta. Order before the next trailer.",
+      "mt": "Nofs it-triq mill-films u l-popcorn spiċċa? Döner Tork veru, wraps u platti minn Kebab Factory, magħmulin bl-istess mod mill-2019 u servuti madwar Malta. Ordna qabel it-trailer li jmiss.",
+      "it": "A metà dei film e i popcorn sono finiti? Vero döner turco, wrap e piatti di Kebab Factory, preparati allo stesso modo dal 2019 e serviti in tutta Malta. Ordinate prima del prossimo trailer."
+     }
+    },
+    {
      "name": "Past Lives",
      "badge": {
       "en": "Film · 2023",
@@ -692,6 +726,40 @@
      ]
     },
     {
+     "promo": true,
+     "name": "Kebab Factory",
+     "badge": {
+      "en": "Sponsored · Movie night snacks",
+      "mt": "Sponsorjat · Snacks għal-lejl tal-films",
+      "it": "Sponsorizzato · Snack per la serata film"
+     },
+     "video": "juZwkhHuFYg",
+     "url": "https://kebabfactory.com.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "Order from Kebab Factory",
+        "mt": "Ordna minn Kebab Factory",
+        "it": "Ordina da Kebab Factory"
+       },
+       "url": "https://kebabfactory.com.mt/"
+      },
+      {
+       "label": {
+        "en": "Instagram",
+        "mt": "Instagram",
+        "it": "Instagram"
+       },
+       "url": "https://www.instagram.com/kebabfactory.mt/"
+      }
+     ],
+     "text": {
+      "en": "Binge night needs fuel. With branches from Valletta and Msida to St Julian's, Ħamrun, San Ġwann and Mellieħa, Kebab Factory is never far from your sofa. Everywhere, for everyone.",
+      "mt": "Lejl ta' binge jeħtieġ il-fjuwil. B'fergħat mill-Belt u l-Imsida sa San Ġiljan, il-Ħamrun, San Ġwann u l-Mellieħa, Kebab Factory qatt mhu 'l bogħod mis-sufan tiegħek. Kullimkien, għal kulħadd.",
+      "it": "La maratona di serie ha bisogno di carburante. Con locali da La Valletta e Msida a St Julian's, Ħamrun, San Ġwann e Mellieħa, Kebab Factory non è mai lontano dal vostro divano. Ovunque, per tutti."
+     }
+    },
+    {
      "name": "Adolescence",
      "badge": {
       "en": "Netflix · 2025",
@@ -965,25 +1033,29 @@
   {
    "name": "Apple TV: Ted Lasso season 4",
    "url": "https://www.apple.com/tv-pr/news/2026/07/apple-tvs-emmy-award-winning-and-globally-beloved-hit-series-ted-lasso-returns-to-the-pitch-in-season-four-trailer/"
+  },
+  {
+   "name": "Kebab Factory",
+   "url": "https://kebabfactory.com.mt/"
   }
  ],
  "sponsor": {
-  "name": "Fuze Finance",
-  "url": "https://fuze.finance/",
+  "name": "Kebab Factory",
+  "url": "https://kebabfactory.com.mt/",
   "label": {
    "en": "Powered by",
    "mt": "Powered by",
    "it": "Powered by"
   },
   "cta": {
-   "en": "Discover Fuze Finance for business",
-   "mt": "Skopri Fuze Finance għan-negozji",
-   "it": "Scopri Fuze Finance per le aziende"
+   "en": "Order from Kebab Factory",
+   "mt": "Ordna minn Kebab Factory",
+   "it": "Ordina da Kebab Factory"
   },
   "text": {
-   "en": "This watchlist is brought to you by Fuze Finance, the regulated digital asset infrastructure that banks, neobanks and fintechs plug into. With one integration, financial institutions can offer crypto trading, stablecoin payments and real time cross-border settlement inside their own app, and go live in weeks instead of years. Building the next great money app? Fuze handles the licensing, custody and compliance so you can focus on the story your customers love.",
-   "mt": "Din il-lista tasal għandek minn Fuze Finance, l-infrastruttura regolata tal-assi diġitali li fiha jgħaqqdu banek, neobanks u fintechs. B'integrazzjoni waħda, l-istituzzjonijiet finanzjarji jistgħu joffru trading tal-kripto, ħlasijiet bi stablecoins u settlement internazzjonali f'ħin reali ġewwa l-app tagħhom, u jniedu f'ġimgħat minflok snin. Qed tibni l-app tal-flus li jmiss? Fuze tieħu ħsieb il-liċenzji, il-kustodja u l-konformità biex int tiffoka fuq l-istorja li jħobbu l-klijenti tiegħek.",
-   "it": "Questa watchlist vi è offerta da Fuze Finance, l'infrastruttura regolamentata per asset digitali a cui si collegano banche, neobank e fintech. Con un'unica integrazione le istituzioni finanziarie possono offrire trading di cripto, pagamenti in stablecoin e regolamento internazionale in tempo reale nella propria app, e partire in settimane invece che in anni. State costruendo la prossima grande app finanziaria? Fuze si occupa di licenze, custodia e compliance, voi pensate alla storia che i clienti amano."
+   "en": "This week's watchlist is brought to you by Kebab Factory, Malta's home of real Turkish döner since 2019. Founded by Ulaş Utku Bozdoğan, it now serves kebabs, wraps, plates and baklava from branches across the island, from Valletta and Msida to St Julian's, Ħamrun, San Ġwann and Mellieħa. Pick your film, pick your döner, and make it a proper movie night.",
+   "mt": "Il-lista ta' din il-ġimgħa tasal għandek minn Kebab Factory, id-dar tad-döner Tork veru f'Malta mill-2019. Imwaqqfa minn Ulaş Utku Bozdoğan, illum isservi kebabs, wraps, platti u baklava minn fergħat madwar il-gżira, mill-Belt u l-Imsida sa San Ġiljan, il-Ħamrun, San Ġwann u l-Mellieħa. Agħżel il-film, agħżel id-döner, u agħmilha lejla tal-films kif suppost.",
+   "it": "La watchlist di questa settimana vi è offerta da Kebab Factory, la casa del vero döner turco a Malta dal 2019. Fondata da Ulaş Utku Bozdoğan, serve kebab, wrap, piatti e baklava in locali in tutta l'isola, da La Valletta e Msida a St Julian's, Ħamrun, San Ġwann e Mellieħa. Scegliete il film, scegliete il döner, e fatene una vera serata cinema."
   }
  },
  "hero_image": "article-img/what-to-watch-10-films-10-series/hero.jpg",

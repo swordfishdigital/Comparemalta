@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-04T13:12:11+00:00",
+ "updated": "2026-12-04T13:38:03+00:00",
  "items": [
+  {
+   "id": "786615f7a6f8",
+   "title": "Italian ship to replace Gozo Channel's Nikolaos",
+   "url": "https://timesofmalta.com/article/italian-caronte-touris-ship-tender-nikolaus-gozo-channel.1138133",
+   "source": "Times of Malta",
+   "published": "2026-12-04T13:32:00+00:00",
+   "summary": "The leased ship will replace the Nikolaos. Photo Matthew Mirabelli",
+   "image": "news-img/786615f7a6f8.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/8aca53c4a8ab138c015aa22b742a70a79543a29e-1796390599-ff1ee07e-1920x1280.jpg"
+  },
+  {
+   "id": "5852ed6c99e1",
+   "title": "Have you seen this man?",
+   "url": "https://timesofmalta.com/article/seen-man.1138135",
+   "source": "Times of Malta",
+   "published": "2026-12-04T13:30:00+00:00",
+   "summary": "Ahmed Rasem R. Franka is wanted by order of the magistrate. Photo: Malta Police Force",
+   "image": "news-img/5852ed6c99e1.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a32798144ff3c9bc4572cbdf29553485b8481170-1796391086-9eee885a-1920x1280.jpeg"
+  },
+  {
+   "id": "87d3fd0a61e2",
+   "title": "Roberta Metsola Set To Run Again For European Parliament President",
+   "url": "https://lovinmalta.com/news/local/roberta-metsola-set-to-run-again-for-european-parliament-president/",
+   "source": "Lovin Malta",
+   "published": "2026-12-04T13:20:29+00:00",
+   "summary": "Roberta Metsola is set to seek another term as President of the European Parliament, with sources close to the President confirming her intention to run again.  “She will run again. Over the last weeks, she has spoken to",
+   "image": "news-img/87d3fd0a61e2.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-36-1024x536.jpg"
+  },
+  {
+   "id": "ddb77a34a29f",
+   "title": "€9m AI project to create a digital replica of Maltese islands",
+   "url": "https://timesofmalta.com/article/9m-ai-project-create-digital-replica-maltese-islands.1138132",
+   "source": "Times of Malta",
+   "published": "2026-12-04T13:20:00+00:00",
+   "summary": "Photo: OPM",
+   "image": "news-img/ddb77a34a29f.jpg",
+   "topic": "Tech",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0c68db9753bb8a591cd32444848dd5c4e4b2c78c-1796390499-9c2875f2-1920x1280.jpg"
+  },
+  {
+   "id": "2fb72e51f2fd",
+   "title": "PN pledges to re-establish Malta Maritime Authority",
+   "url": "https://newsbook.com.mt/en/pn-pledges-to-re-establish-malta-maritime-authority/",
+   "source": "Newsbook",
+   "published": "2026-12-04T13:19:09+00:00",
+   "summary": "The Nationalist Party has pledged to re-establish the Malta Maritime Authority as a body separate from Transport Malta and to appoint a minister with specific responsibility for maritime affairs, stating that it laid the",
+   "image": "news-img/2fb72e51f2fd.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04141551/PN-Malta-Marittima-Il-Pass-li-jmiss-3-1024x682.jpg"
+  },
+  {
+   "id": "1ea859364d74",
+   "title": "Malta must look beyond national envelope to tap direct EU funds for projects, MEPs urge",
+   "url": "https://newsbook.com.mt/en/malta-must-look-beyond-national-envelope-to-tap-direct-eu-funds-for-projects-meps-urge/",
+   "source": "Newsbook",
+   "published": "2026-12-04T13:16:39+00:00",
+   "summary": "Malta must ramp up efforts to secure competitive, direct European Union funding for major infrastructure such as a national metro, while ensuring the bloc’s next seven-year budget accounts for the structural realities of",
+   "image": "news-img/1ea859364d74.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04141444/Peter-Agius-Thomas-Bajada.jpeg"
+  },
+  {
+   "id": "55db05593850",
+   "title": "Watch: Siġġiewi Fireworks Factory Catches Fire Again Two Days After Massive Explosion",
+   "url": "https://lovinmalta.com/news/local/watch-siggiewi-fireworks-factory-catches-fire-again-two-days-after-massive-explosion/",
+   "source": "Lovin Malta",
+   "published": "2026-12-04T13:15:24+00:00",
+   "summary": "Black smoke has been spotted rising from the San Nikola fireworks factory in Siġġiewi again this afternoon, two days after a powerful explosion left three men injured.   View this post on Instagram   A post shared by Lov",
+   "image": "news-img/55db05593850.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-92-1024x536.jpg"
+  },
   {
    "id": "3d8124c644b2",
    "title": "Your Tuesday Supermarket And Grocery Shopping Could Win You €10 Cashback",
@@ -310,17 +387,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/2c04cba4b7ab003dbc5606461d70049575e5ed61-1796379836-78b54a91-1920x1280.jpg"
   },
   {
-   "id": "665052c1b156",
-   "title": "Watch: Malta Paralympic Committee Marks International Day  Of Persons With Disabilities With ‘We Are’ Campaign",
-   "url": "https://lovinmalta.com/news/local/watch-malta-paralympic-committee-marks-international-day-of-persons-with-disabilities-with-we-are-campaign/",
-   "source": "Lovin Malta",
-   "published": "2026-12-04T10:18:54+00:00",
-   "summary": "The International Day of Persons with Disabilities was marked on 3rd December, with the Malta Paralympic Committee sharing a video that puts people and their identities front and centre.   View this post on Instagram   A",
-   "image": "news-img/665052c1b156.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-87-1024x536.jpg"
-  },
-  {
    "id": "86f7acdbf76c",
    "title": "Packaging rule suspension: What will change, and what remains the same",
    "url": "https://businessnow.mt/packaging-rule-suspension-what-will-change-and-what-will-remain-the-same/",
@@ -354,17 +420,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/e81586b025379d7026e5a8700163341351cc9aa3-1796379112-a868612a-1920x1280.png"
   },
   {
-   "id": "c6cc847b39af",
-   "title": "'A second chance at life': Boy victim of boating accident returns home",
-   "url": "https://timesofmalta.com/article/a-second-chance-life-boy-victim-boating-accident-returns-home.1138099",
-   "source": "Times of Malta",
-   "published": "2026-12-04T10:00:00+00:00",
-   "summary": "Ben and his mother Yanika at hospital. Photo: Facebook/Yanika Rizzo",
-   "image": "news-img/c6cc847b39af.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/5b6bc6e7f3476eaee4979d565351e2470115bd01-1796377305-a52a87e8-1920x1280.jpg"
-  },
-  {
    "id": "a2611cc3f7d2",
    "title": "Saint James disputes suggestion of irregularity in €8 million emergency care scheme",
    "url": "https://newsbook.com.mt/en/saint-james-disputes-suggestion-of-irregularity-in-e8-million-emergency-care-scheme/",
@@ -374,28 +429,6 @@
    "image": "news-img/a2611cc3f7d2.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/10/28162922/BUDGET-2025-Gozo-General-Hospital-Sptar-Ghawdex-Emergenza-Emergency-218x150.jpg"
-  },
-  {
-   "id": "fa1e0f6e20cc",
-   "title": "Meridianbet Casino Introduces €2,500 Winter Wonderland Tournament This December",
-   "url": "https://lovinmalta.com/news/meridianbet-casino-introduces-e2500-winter-wonderland-tournament-this-december/",
-   "source": "Lovin Malta",
-   "published": "2026-12-04T09:55:38+00:00",
-   "summary": "The Gates of Christmas tournament features 17 Expanse Studios slot games, with cash prizes, casino bonuses and free spins available to the top 50 eligible participants. The festive season has arrived at Meridianbet Casin",
-   "image": "news-img/fa1e0f6e20cc.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-08.26.15-2-1024x576.jpeg"
-  },
-  {
-   "id": "8a69efbe0cf7",
-   "title": "Two suspects in drug-trafficking ring granted bail six days after arrest",
-   "url": "https://timesofmalta.com/article/two-suspects-drugtrafficking-ring-granted-bail-six-days-arrest.1138098",
-   "source": "Times of Malta",
-   "published": "2026-12-04T09:15:00+00:00",
-   "summary": "Suspected drugs seized during two operations on Friday. Photo: Malta Police Force",
-   "image": "news-img/8a69efbe0cf7.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/43277d26d3a25f0e90c83a06603c58a6b3f51d4d-1796375675-6bdec070-1920x1280.jpg"
   },
   {
    "id": "2c23fdf51568",
@@ -418,17 +451,6 @@
    "image": "news-img/36dd2629d9a4.jpg",
    "topic": "Politics",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/12143401/WhatsApp-Image-2025-06-10-at-11.56.08-218x150.jpeg"
-  },
-  {
-   "id": "300cb77f738d",
-   "title": "Robert Aquilina's wife reports PL 'persecutors' to Robert Abela",
-   "url": "https://timesofmalta.com/article/robert-aquilina-wife-reports-pl-persecutors-robert-abela.1138092",
-   "source": "Times of Malta",
-   "published": "2026-12-04T08:30:00+00:00",
-   "summary": "Robert Aquilina's wife says lies have been fabricated about their marriage. File photo: Times of Malta",
-   "image": "news-img/300cb77f738d.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ea3525d02e562f8f2b1325cec8394ac0fe5f1a8b-1796374581-15af8ade-1920x1280.jpg"
   },
   {
    "id": "40cce9fc4f77",
@@ -484,28 +506,6 @@
    "image": "news-img/ff2bfda7b1e0.jpg",
    "topic": "Malta",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-15.27.40-e1796308200334.jpeg"
-  },
-  {
-   "id": "006c3663aadd",
-   "title": "Blood flows through all of us – the artistic performance on this week’s Kre-attivi on RTK103",
-   "url": "https://newsbook.com.mt/en/blood-flows-through-all-of-us-the-artistic-performance-on-this-weeks-kre-attivi-on-rtk103/",
-   "source": "Newsbook",
-   "published": "2026-12-03T14:00:00+00:00",
-   "summary": "Kre-attivi is broadcast every Thursday at 2pm and Saturdays at 7:30pm on RTK103.\nThe post Blood flows through all of us – the artistic performance on this week’s Kre-attivi on RTK103 appeared first on Newsbook.",
-   "image": "news-img/006c3663aadd.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/03133123/Kreattivi-Rubberbodies-Collective-art-Ira-Melkonyan-u-Jimmy-Grima-1.jpg"
-  },
-  {
-   "id": "bcef67439bd0",
-   "title": "Media reform bill falls short despite progress, journalists and NGOs warn",
-   "url": "https://newsbook.com.mt/en/media-reform-bill-falls-short-despite-progress-journalists-and-ngos-warn/",
-   "source": "Newsbook",
-   "published": "2026-12-03T13:45:20+00:00",
-   "summary": "The new proposed law on the protection of freedom of expression, journalism and the rule of law has been welcomed by journalists and civil society, who however warned that several of its provisions fall short of what is ",
-   "image": "news-img/bcef67439bd0.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/05/31135049/Dar-Centrali-2026-218x150.jpeg"
   },
   {
    "id": "47305819ac8b",
