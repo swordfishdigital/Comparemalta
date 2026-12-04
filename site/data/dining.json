@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T17:25:22+00:00",
- "date": "2026-12-03",
+ "updated": "2026-12-04T05:10:18+00:00",
+ "date": "2026-12-04",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,26 +15,26 @@
    "featured": true
   },
   {
-   "provider": "Commando",
-   "area": "Mellieħa",
-   "cuisine": "Modern Mediterranean",
-   "price_level": 3,
+   "provider": "Rubino",
+   "area": "Valletta",
+   "cuisine": "Traditional Maltese",
+   "price_level": 2,
    "rating": 4.6,
-   "reviews": 1300,
-   "highlight": "Tasting menu",
-   "url": "https://www.google.com/maps/search/?api=1&query=Commando+Mellie%C4%A7a+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Commando+Mellie%C4%A7a+Malta"
+   "reviews": 1500,
+   "highlight": "Cassata Siciliana",
+   "url": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta"
   },
   {
-   "provider": "Ta' Rikardu",
-   "area": "Gozo (Victoria)",
-   "cuisine": "Gozitan",
+   "provider": "Diar il-Bniet",
+   "area": "Dingli",
+   "cuisine": "Farm-to-table",
    "price_level": 2,
-   "rating": 4.5,
-   "reviews": 1800,
-   "highlight": "Ġbejniet cheese",
-   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta"
+   "rating": 4.6,
+   "reviews": 2500,
+   "highlight": "Produce from its own farm",
+   "url": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta"
   }
  ]
 }

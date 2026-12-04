@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-03T17:25:22+00:00",
+ "updated": "2026-12-04T05:10:18+00:00",
  "items": [
+  {
+   "slug": "malta-foreign-communities-news",
+   "date": "2026-12-04T05:00:00+00:00",
+   "topic": {
+    "en": "Living in Malta",
+    "mt": "Ngħixu f'Malta",
+    "it": "Vivere a Malta"
+   },
+   "title": {
+    "en": "Malta's 20 biggest foreign communities and the news sites they read",
+    "mt": "L-akbar 20 komunità barranija f'Malta u s-siti tal-aħbarijiet li jaqraw",
+    "it": "Le 20 comunità straniere più grandi di Malta e i siti di notizie che leggono"
+   },
+   "summary": {
+    "en": "Almost a third of Malta's residents are not Maltese. Here are the 20 largest foreign communities in the workforce, from India, Nepal and the Philippines to Italy, Türkiye and Sweden, with the news sites each one follows in its own language.",
+    "mt": "Kważi terz tar-residenti ta' Malta mhumiex Maltin. Hawn l-akbar 20 komunità barranija fil-forza tax-xogħol, mill-Indja, in-Nepal u l-Filippini sal-Italja, it-Turkija u l-Iżvezja, bis-siti tal-aħbarijiet li kull waħda ssegwi bil-lingwa tagħha.",
+    "it": "Quasi un terzo dei residenti di Malta non è maltese. Ecco le 20 comunità straniere più grandi nel mondo del lavoro, da India, Nepal e Filippine a Italia, Turchia e Svezia, con i siti di notizie che ciascuna segue nella propria lingua."
+   },
+   "hero_image": "article-img/malta-foreign-communities-news/hero.jpg",
+   "hero_credit": {
+    "author": "John Haslam",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Entering_the_Grand_Harbour;_Valletta,_Malta.jpg",
+    "file": "File:Entering the Grand Harbour; Valletta, Malta.jpg"
+   },
+   "kicker": {
+    "en": "Malta today · Blue's picks",
+    "mt": "Malta llum · L-għażliet ta' Blue",
+    "it": "Malta oggi · Le scelte di Blue"
+   },
+   "home_pin_until": "2026-12-07"
+  },
   {
    "slug": "best-fintechs-malta",
    "date": "2026-12-03T10:00:00+00:00",
