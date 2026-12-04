@@ -278,6 +278,10 @@ def static_pages(seo):
             if a.get("outro"):
                 body.append(f'<p class="art-body" style="margin-top:28px">{html.escape(_txt(a["outro"], lang))}</p>')
                 md += [_txt(a["outro"], lang), ""]
+            CK = {"en": ("Check your bill", "Upload your card payment (POS) statement, or your mobile or internet bill. Blue reads the prices, you check them, and we show what you would pay with the providers we compare.", "Check my bill"),
+                  "mt": ("Iċċekkja l-kont tiegħek", "Tella' l-istqarrija tal-ħlas bil-karta (POS), jew il-kont tal-mowbajl jew tal-internet. Blue jaqra l-prezzijiet, inti tiċċekkjahom, u nuruk kemm tħallas mal-fornituri li nqabblu.", "Iċċekkja l-kont"),
+                  "it": ("Controlla la tua bolletta", "Carica l'estratto conto dei pagamenti con carta (POS) o la bolletta del cellulare o di internet. Blue legge i prezzi, tu li controlli e ti mostriamo quanto pagheresti con i fornitori che confrontiamo.", "Controlla la bolletta")}[lang]
+            body.append(f'<aside class="art-spon-card"><p class="seo-muted"><b>{CK[0]}</b></p><p class="art-body">{html.escape(CK[1])}</p><p><a class="btn blue" href="/?lang={lang}#check">{CK[2]} →</a></p></aside>')
             sp = a.get("sponsor")
             if sp:
                 body.append(f'<aside class="art-spon-card"><p class="seo-muted"><b>{html.escape(_txt(sp["label"], lang))} {html.escape(sp["name"])}</b></p><p class="art-body">{html.escape(_txt(sp["text"], lang))}</p><p><a class="btn blue" href="{html.escape(sp["url"])}" rel="noopener sponsored" target="_blank">{html.escape(_txt(sp["cta"], lang))} ↗</a></p></aside>')

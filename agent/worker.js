@@ -544,6 +544,12 @@ export default {
     if (url.pathname === "/health") { const raw = String(env.ANTHROPIC_API_KEY || ""), k = apiKey(env);
       // shape only, never the value: helps spot a mis-pasted secret
       return json({ ok: true, model: env.MODEL || "claude-sonnet-5-5", key: !!raw, key_shape: !raw ? "missing" : /^sk-ant-[A-Za-z0-9_-]{20,}$/.test(k) ? "ok" : "unexpected", key_extra_text: raw.trim() !== k }, 200, h); }
+    if (url.pathname === "/e" && request.method === "POST") {   // anonymous usage counter: event name, language, page; nothing else is read or kept
+      let d = {}; try { d = JSON.parse((await request.text()).slice(0, 300)); } catch (e) {}
+      const clean = v => String(v || "").replace(/[^a-z0-9_\-\/]/gi, "").slice(0, 80);
+      if (clean(d.e)) console.log(JSON.stringify({ event: clean(d.e), lang: clean(d.l).slice(0, 2), page: clean(d.p) }));
+      return new Response(null, { status: 204, headers: h });
+    }
     if (url.pathname === "/contact" && request.method === "POST") return contact(request, env, h);
     if (url.pathname === "/subscribe" && request.method === "POST") return subscribe(request, env, h);
     if (url.pathname === "/analyze" && request.method === "POST") return analyze(request, env, h);

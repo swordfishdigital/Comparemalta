@@ -185,7 +185,7 @@ const T3 = {
   privacyHtml: `<p><b>Who we are.</b> CompareMalta.ai is an independent comparison website. It is not yet run by a company. For any privacy question or request, email <a class="link" href="mailto:info@comparemalta.ai">info@comparemalta.ai</a>.</p>
 <p><b>Comparing and Ask Blue.</b> We do not need an account and we do not ask for your name. Questions you type to Blue are sent to our AI provider (Anthropic) to write the answer and are not kept by us.</p>
 <p><b>Check my bill.</b> Only if you tick the box, the document you choose is sent once, over an encrypted connection, through our server (Cloudflare) to Anthropic so that Blue can read its prices. We do not store the document or the figures, we do not log their content, and only prices, plan details and dates come back to your screen. Names, addresses, account, card and customer numbers are not kept. The legal basis is your consent, which you can refuse: you can always type the numbers yourself instead.</p>
-<p><b>Visit statistics.</b> We count visits with Cloudflare Web Analytics to see which pages are useful. It uses no cookies, does not track you across sites and gives us only totals (pages viewed, country, browser, where visitors came from), never who you are.</p>
+<p><b>Visit statistics.</b> We count visits with Cloudflare Web Analytics to see which pages are useful. It uses no cookies, does not track you across sites and gives us only totals (pages viewed, country, browser, where visitors came from), never who you are. We also count a few anonymous steps, such as opening Check my bill or choosing a file, as a bare event name with the page and language, so we can see whether the tools are used. No cookies, no identifiers and no file content..</p>
 <p><b>Videos.</b> Ads in our "Ad watch" are the advertisers' own YouTube videos. Nothing loads from YouTube until you press play; then YouTube (privacy-enhanced mode) receives your visit under its own policy.</p>
 <p><b>Our providers.</b> Cloudflare (servers and visit statistics), GitHub Pages (website hosting) and Anthropic (AI). They act on our behalf and may keep technical logs for security for a limited time under their own policies.</p>
 <p><b>Newsletter and contact form.</b> If you subscribe or write to us, we use your email only for that purpose. You can unsubscribe or ask us to delete it at any time.</p>
@@ -217,7 +217,7 @@ const T3 = {
   privacyHtml: `<p><b>Min aħna.</b> CompareMalta.ai huwa sit indipendenti tal-paragun. Għadu mhux immexxi minn kumpanija. Għal kull mistoqsija jew talba dwar il-privatezza, ibgħat email lil <a class="link" href="mailto:info@comparemalta.ai">info@comparemalta.ai</a>.</p>
 <p><b>Paraguni u Ask Blue.</b> M'hemmx bżonn kont u ma nitolbukx ismek. Il-mistoqsijiet li tikteb lil Blue jintbagħtu lill-fornitur tal-AI tagħna (Anthropic) biex tinkiteb it-tweġiba u ma jinżammux minna.</p>
 <p><b>Iċċekkja l-kont.</b> Biss jekk timmarka l-kaxxa, id-dokument li tagħżel jintbagħat darba, b'konnessjoni kriptata, mis-server tagħna (Cloudflare) lil Anthropic biex Blue jaqra l-prezzijiet. Ma naħżnux id-dokument jew il-figuri, ma nirreġistrawx il-kontenut tagħhom, u lura fuq l-iskrin jaslu biss prezzijiet, dettalji tal-pjan u dati. L-ismijiet, l-indirizzi u n-numri tal-kontijiet, tal-karti u tal-klijenti ma jinżammux. Il-bażi legali hija l-kunsens tiegħek, li tista' tirrifjuta: dejjem tista' tikteb in-numri int.</p>
-<p><b>Statistika taż-żjarat.</b> Ngħoddu ż-żjarat b'Cloudflare Web Analytics biex naraw liema paġni huma utli. Ma jużax cookies, ma jsegwikx minn sit għal ieħor u jagħtina biss totali (paġni li tara, pajjiż, browser, minn fejn ġejt), qatt min int.</p>
+<p><b>Statistika taż-żjarat.</b> Ngħoddu ż-żjarat b'Cloudflare Web Analytics biex naraw liema paġni huma utli. Ma jużax cookies, ma jsegwikx minn sit għal ieħor u jagħtina biss totali (paġni li tara, pajjiż, browser, minn fejn ġejt), qatt min int. Ngħoddu wkoll xi passi anonimi, bħal meta tiftaħ Iċċekkja l-kont jew tagħżel fajl, bħala isem ta' avveniment biss mal-paġna u l-lingwa, biex naraw jekk l-għodod jintużawx. Ebda cookies, ebda identifikatur u ebda kontenut tal-fajl.</p>
 <p><b>Vidjows.</b> Ir-reklami f'"Għajn fuq ir-reklami" huma l-vidjows tal-YouTube tar-reklamanti stess. Xejn ma jitniżżel minn YouTube qabel ma tagħfas play; imbagħad YouTube (modalità privata msaħħa) jirċievi ż-żjara tiegħek taħt il-politika tiegħu.</p>
 <p><b>Il-fornituri tagħna.</b> Cloudflare (servers and visit statistics), GitHub Pages (hosting tas-sit) u Anthropic (AI). Jaġixxu f'isimna u jistgħu jżommu logs tekniċi għas-sigurtà għal żmien limitat skont il-politiki tagħhom.</p>
 <p><b>Newsletter u formola ta' kuntatt.</b> Jekk tissottoskrivi jew tiktbilna, nużaw l-email tiegħek għal dak l-iskop biss. Tista' tneħħi l-abbonament jew titlobna nħassruha meta trid.</p>
@@ -249,7 +249,7 @@ const T3 = {
   privacyHtml: `<p><b>Chi siamo.</b> CompareMalta.ai è un sito di confronto indipendente. Non è ancora gestito da una società. Per qualsiasi domanda o richiesta sulla privacy scrivi a <a class="link" href="mailto:info@comparemalta.ai">info@comparemalta.ai</a>.</p>
 <p><b>Confronti e Ask Blue.</b> Non serve un account e non chiediamo il tuo nome. Le domande che scrivi a Blue vengono inviate al nostro fornitore di AI (Anthropic) per scrivere la risposta e non vengono conservate da noi.</p>
 <p><b>Controlla la bolletta.</b> Solo se spunti la casella, il documento che scegli viene inviato una volta, con connessione cifrata, tramite il nostro server (Cloudflare) ad Anthropic perché Blue ne legga i prezzi. Non conserviamo il documento né i valori, non registriamo il loro contenuto e sullo schermo tornano solo prezzi, dettagli dell'offerta e date. Nomi, indirizzi e numeri di conto, carta e cliente non vengono tenuti. La base giuridica è il tuo consenso, che puoi negare: puoi sempre inserire tu i numeri.</p>
-<p><b>Statistiche delle visite.</b> Contiamo le visite con Cloudflare Web Analytics per capire quali pagine sono utili. Non usa cookie, non ti segue da un sito all'altro e ci dà solo totali (pagine viste, paese, browser, da dove arrivano i visitatori), mai chi sei.</p>
+<p><b>Statistiche delle visite.</b> Contiamo le visite con Cloudflare Web Analytics per capire quali pagine sono utili. Non usa cookie, non ti segue da un sito all'altro e ci dà solo totali (pagine viste, paese, browser, da dove arrivano i visitatori), mai chi sei. Contiamo anche alcuni passaggi anonimi, come aprire Controlla la bolletta o scegliere un file, solo come nome dell'evento con pagina e lingua, per capire se gli strumenti vengono usati. Nessun cookie, nessun identificativo e nessun contenuto dei file.</p>
 <p><b>Video.</b> Gli spot di "Occhio agli spot" sono i video YouTube degli inserzionisti. Nulla viene caricato da YouTube finché non premi play; da quel momento YouTube (modalità privacy avanzata) riceve la tua visita secondo la propria policy.</p>
 <p><b>I nostri fornitori.</b> Cloudflare (server), GitHub Pages (hosting del sito) e Anthropic (AI). Agiscono per nostro conto e possono conservare log tecnici di sicurezza per un periodo limitato secondo le loro politiche.</p>
 <p><b>Newsletter e modulo di contatto.</b> Se ti iscrivi o ci scrivi, usiamo la tua email solo per questo scopo. Puoi annullare l'iscrizione o chiederci di cancellarla in qualsiasi momento.</p>
@@ -553,7 +553,7 @@ async function pageHome() {
       <div class="door-h"><span class="door-ic">${V.catIcon(icon, 56)}</span><div><h2>${t(k)}</h2><p>${t(sub)}</p></div></div>
       <div class="chips">${cats.filter(c => D.categories?.config[c]).map(c => `<a class="chip" href="#${c}">${V.icon(c, 15)} ${esc(catTitle(D.categories.config[c]))}</a>`).join("")}</div>
       </div>`).join("")}</div>
-    <a class="card ck-band" href="#check"><span>${V.mascot(54, "wink")}</span><span><b>${t("ckTitle")}</b><br><span class="muted">${t("ckLead")}</span></span><span class="btn blue sm ring">${t("ckNav")} →</span></a>
+    <a class="card ck-band" href="#check" data-tr="home_ck_click"><span>${V.mascot(54, "wink")}</span><span><b>${t("ckTitle")}</b><br><span class="muted">${t("ckLead")}</span></span><span class="btn blue sm ring">${t("ckNav")} →</span></a>
     <p class="note cov">${coverageTxt()}</p>
     <a class="mh-band" href="#money-health"><div class="mh-band-g">${window.CMMoneyHealth ? `<svg viewBox="0 0 120 70"><defs><linearGradient id="mhb" x1="0" x2="1"><stop offset="0" stop-color="#ff6b5b"/><stop offset=".5" stop-color="#ffd25c"/><stop offset="1" stop-color="#2fd18b"/></linearGradient></defs><path d="M12 62 A48 48 0 0 1 108 62" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="12" stroke-linecap="round"/><path d="M12 62 A48 48 0 0 1 108 62" fill="none" stroke="url(#mhb)" stroke-width="12" stroke-linecap="round" stroke-dasharray="151" stroke-dashoffset="34"/></svg>` : ""}</div>
       <div class="mh-band-t"><span class="mh-band-e">${t("mhNew")}</span><b>${t("mhBandH")}</b><span>${t("mhBandP")}</span></div><span class="mh-band-cta">${t("mhBandCta")} →</span></a>
@@ -864,12 +864,12 @@ function ckShowForm() {
 }
 function bindCheck() {
   const ok = () => { $("#ckGo").disabled = !($("#ckOk").checked && $("#ckFile").files.length); };
-  document.querySelectorAll("#ckKind button").forEach(b => b.onclick = () => { CK.kind = b.dataset.k; document.querySelectorAll("#ckKind button").forEach(x => x.classList.toggle("on", x === b)); $("#ckForm").hidden = true; $("#ckResult").innerHTML = ""; });
-  $("#ckFile").onchange = () => { $("#ckFileName").textContent = $("#ckFile").files[0]?.name || t("ckChoose"); ok(); };
+  document.querySelectorAll("#ckKind button").forEach(b => b.onclick = () => { track("ck_kind_" + b.dataset.k); CK.kind = b.dataset.k; document.querySelectorAll("#ckKind button").forEach(x => x.classList.toggle("on", x === b)); $("#ckForm").hidden = true; $("#ckResult").innerHTML = ""; });
+  $("#ckFile").onchange = () => { if ($("#ckFile").files.length) track("ck_file"); $("#ckFileName").textContent = $("#ckFile").files[0]?.name || t("ckChoose"); ok(); };
   $("#ckOk").onchange = ok;
-  $("#ckManual").onclick = e => { e.preventDefault(); CK.fields = {}; CK.unsure = []; CK.notes = ""; ckShowForm(); };
+  $("#ckManual").onclick = e => { e.preventDefault(); track("ck_manual"); CK.fields = {}; CK.unsure = []; CK.notes = ""; ckShowForm(); };
   $("#ckGo").onclick = async () => {
-    const msg = $("#ckMsg"); msg.textContent = t("ckReading"); $("#ckGo").disabled = true;
+    const msg = $("#ckMsg"); msg.textContent = t("ckReading"); $("#ckGo").disabled = true; track("ck_send");
     try {
       const file = await ckFile($("#ckFile").files[0]);
       const base = (window.CM_AGENT_URL || "").replace(/\/$/, "");
@@ -878,12 +878,12 @@ function bindCheck() {
       if (!r.ok) throw new Error(d.error === "file_too_large" ? t("ckTooBig") : d.error === "rate_limited" ? t("ckLimit") : t("ckFail"));
       CK.fields = d.fields || {}; CK.unsure = d.unsure || []; CK.notes = d.notes || "";
       if (/broad|bundle/.test(CK.fields.kind || "") && CK.kind !== "pos") CK.fields.kind = "broadband";
-      msg.textContent = Object.keys(CK.fields).length ? t("ckRead") : t("ckNothing");
+      msg.textContent = Object.keys(CK.fields).length ? t("ckRead") : t("ckNothing"); track(Object.keys(CK.fields).length ? "ck_read_ok" : "ck_read_empty");
       ckShowForm();
-    } catch (e) { msg.textContent = e.message || t("ckFail"); }
+    } catch (e) { msg.textContent = e.message || t("ckFail"); track("ck_read_fail"); }
     finally { $("#ckFile").value = ""; $("#ckFileName").textContent = t("ckChoose"); ok(); }   // the file is not kept in the page either
   };
-  $("#ckCmp").onclick = ckCompare;
+  $("#ckCmp").onclick = () => { track("ck_compare"); ckCompare(); };
 }
 async function pageCheck() {
   await get("categories");
@@ -912,7 +912,7 @@ async function pageCheck() {
 
 /* ---------- privacy notice ---------- */
 const pagePrivacy = async () => `<div class="wrap prose"><div class="page-head"><p class="eyebrow">${t("fAbout")}</p><h1 style="font-size:clamp(32px,4vw,48px)">${t("privacy")}</h1></div>
-  ${t("privacyHtml")}${t("privacyMh")}<p class="note">${t("privacyUpdated")} 02.12.2026</p><div style="height:50px"></div></div>`;
+  ${t("privacyHtml")}${t("privacyMh")}<p class="note">${t("privacyUpdated")} 04.12.2026</p><div style="height:50px"></div></div>`;
 
 /* ---------- other pages ---------- */
 async function pageCategories() {
@@ -1032,6 +1032,7 @@ async function pageArticle(slug) {
     ${a.hero_image ? `<div class="art-hero"><img src="${esc(a.hero_image)}" alt="${esc(tx(a.title))}"></div>${credit(a.hero_credit)}` : ""}
     ${intro}${secs}${a.outro ? `<p class="art-p" style="margin-top:26px">${esc(tx(a.outro))}</p>` : ""}
     ${a.sponsor ? `<aside class="art-spon-card"><p class="eyebrow">${esc(tx(a.sponsor.label))} ${esc(a.sponsor.name)}</p><p class="art-p">${esc(tx(a.sponsor.text))}</p><a class="btn blue sm" href="${esc(a.sponsor.url)}" target="_blank" rel="noopener sponsored">${esc(tx(a.sponsor.cta))} ↗</a></aside>` : ""}
+    <a class="card ck-band art-ck" href="#check" data-tr="art_ck_click"><span>${V.mascot(54, "wink")}</span><span><b>${t("ckTitle")}</b><br><span class="muted">${t("ckLead")}</span></span><span class="btn blue sm ring">${t("ckNav")} →</span></a>
     ${(a.sources || []).length ? `<p class="note" style="margin-top:18px"><b>${t("artSources")}:</b> ${a.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener nofollow">${esc(x.name)}</a>`).join(" · ")}</p>` : ""}
     <p style="margin:26px 0 50px"><a class="link" href="#articles">← ${t("artBack")}</a></p></div>`;
 }
@@ -1298,6 +1299,15 @@ document.addEventListener("click", e => {
   const h = a.getAttribute("href"); if (h.length < 2) return;
   e.preventDefault(); history.pushState(null, "", "/" + h); route();
 });
+/* Anonymous usage counters: an event name, the language and the page, nothing about the person (no cookies, no IDs, no file contents).
+   Sent with sendBeacon to the agent, which writes one log line; read in Cloudflare Workers Logs (path /e). */
+function track(e) {
+  try {
+    const base = (window.CM_AGENT_URL || "").replace(/\/$/, ""); if (!base || /^api$/.test(base)) return;
+    navigator.sendBeacon(`${base}/e`, JSON.stringify({e: String(e).slice(0, 40), l: lang, p: (routeFromUrl() || "home").slice(0, 80)}));
+  } catch (err) {}
+}
+document.addEventListener("click", ev => { const el = ev.target.closest && ev.target.closest("[data-tr]"); if (el) track(el.dataset.tr); }, true);
 async function route() {
   await get("categories");
   const r = routeFromUrl() || "home";
@@ -1309,7 +1319,7 @@ async function route() {
   $("#app").innerHTML = await (r.startsWith("article/") ? pageArticle(r.slice(8)) : pages[r] ? pages[r]() : D.categories?.config[r] ? pageCategory(r) : pageHome());
   if ($("#heroForm")) bindHome();
   if (r === "money-health") { window.CMMoneyHealth?.mount(); introOnce("money-health"); }
-  if (r === "check") introOnce("check-my-bill");
+  if (r === "check") { introOnce("check-my-bill"); track("ck_open"); }
   bindNewsletter();
   window.scrollTo(0, 0);
 }

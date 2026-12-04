@@ -555,3 +555,4 @@ tr.best td{background:rgba(43,76,196,.04)}
 .art-promo{background:#fff8ec;border:1px dashed #e3b86a;border-radius:16px;padding:16px;margin:12px 0}.art-promo .eyebrow{margin:0 0 4px;color:#b45309}
 .spon-chip{display:inline-flex;align-items:center;gap:8px;margin:10px 0 0 12px;padding:5px 12px;border-radius:999px;background:#1d1d1f;color:#fff;cursor:pointer;vertical-align:middle;line-height:1}.spon-chip small{font-size:11px;letter-spacing:.04em;opacity:.8}.spon-chip img{height:16px;width:auto;display:block}.spon-chip b{font-size:12.5px}.spon-chip:hover{background:#000}
 .art-spon.has-logo{background:#1d1d1f;border-color:#1d1d1f;color:#fff}.art-spon.has-logo span{color:#ddd}.art-spon img{height:18px;width:auto;display:block}
+.art-ck{margin:28px 0 8px;text-decoration:none}
