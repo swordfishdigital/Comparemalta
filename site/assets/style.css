@@ -552,3 +552,4 @@ tr.best td{background:rgba(43,76,196,.04)}
 .art-item .art-vid{aspect-ratio:16/9;background:#000}.art-item .art-vid .ad-vid{border-radius:0;height:100%}.art-item .art-vid .ad-vid.on{aspect-ratio:auto;height:100%}
 .art-spon{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:6px 14px;border:1px solid #c9d6ea;border-radius:999px;background:#f3f7fd;color:#0d2a4a;text-decoration:none;font-size:13.5px}.art-spon span{color:var(--muted)}.art-spon:hover{border-color:#0d2a4a}
 .art-spon-card{margin:28px 0 8px;padding:20px 22px;border:1px solid #c9d6ea;border-radius:16px;background:linear-gradient(135deg,#f3f7fd,#eef4ff)}.art-spon-card .eyebrow{margin:0 0 6px}.art-spon-card .art-p{margin:0 0 12px}
+.art-promo{background:#fff8ec;border:1px dashed #e3b86a;border-radius:16px;padding:16px;margin:12px 0}.art-promo .eyebrow{margin:0 0 4px;color:#b45309}

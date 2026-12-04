@@ -164,7 +164,7 @@ L = {
     "it": {"home": "Home", "today": "Malta oggi", "by": "A cura di CompareMalta.ai", "photos": "Foto", "sources": "Fonti",
            "visit": "Sito web", "map": "Mappa", "read": "Leggi su CompareMalta.ai", "more": "Altro da Malta oggi"},
 }
-CSS = """.art-spon-card{margin:28px 0 8px;padding:18px 22px;border:1px solid #c9d6ea;border-radius:16px;background:#f3f7fd}.art-hero{border-radius:18px;overflow:hidden;margin:18px 0 6px;aspect-ratio:16/10;background:#0d2a4a}.art-hero img,.art-item img{width:100%;height:100%;object-fit:cover;display:block}
+CSS = """.art-promo{background:#fff8ec;border:1px dashed #e3b86a;border-radius:16px;padding:16px;margin:12px 0}.art-spon-card{margin:28px 0 8px;padding:18px 22px;border:1px solid #c9d6ea;border-radius:16px;background:#f3f7fd}.art-hero{border-radius:18px;overflow:hidden;margin:18px 0 6px;aspect-ratio:16/10;background:#0d2a4a}.art-hero img,.art-item img{width:100%;height:100%;object-fit:cover;display:block}
 .art-credit{font-size:12px;color:#5b6b80;margin:4px 0 18px}.art-credit a{color:inherit}
 .art-body{font-size:17px;line-height:1.65;color:#22324a;max-width:760px}
 .art-sec h2{font-family:'Space Grotesk',Inter,sans-serif;color:#0d2a4a;font-size:26px;margin:36px 0 6px}
@@ -227,6 +227,11 @@ def static_pages(seo):
                     md += [f"| {_txt(r['name'], lang)} | " + " | ".join(str(r["scores"][c["key"]]) for c in cols) + f" | {avg(r['scores']) + 1e-9:.1f} |" for r in rows]
                     md.append("")
                 for it in sec.get("items", []):
+                    if it.get("promo"):
+                        pv = html.escape(it["video"]); pn = html.escape(_txt(it["name"], lang))
+                        pacts = "".join(f'<a class="btn blue" href="{html.escape(x["url"])}" rel="noopener sponsored" target="_blank">{html.escape(_txt(x["label"], lang))} ↗</a> ' for x in it.get("actions", []))
+                        body.append(f'<aside class="art-item art-promo"><div class="ph"><a href="https://www.youtube.com/watch?v={pv}" rel="noopener sponsored" target="_blank"><img src="https://i.ytimg.com/vi/{pv}/hqdefault.jpg" alt="{pn}" loading="lazy" referrerpolicy="no-referrer"></a></div><div><p class="seo-muted"><b>{html.escape(_txt(it.get("badge"), lang))}</b></p><h3>{_named(pn, it.get("url"))}</h3><p class="art-body">{html.escape(_txt(it.get("text"), lang))}</p><p>{pacts}</p></div></aside>')
+                        continue
                     rank += 1
                     # names and places may be plain text or {"en":..,"mt":..,"it":..}
                     it = dict(it, name=_txt(it["name"], lang), locality=_txt(it.get("locality"), lang),
