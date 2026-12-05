@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T22:40:37+00:00",
- "date": "2026-12-04",
+ "updated": "2026-12-05T13:16:27+00:00",
+ "date": "2026-12-05",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,17 +15,6 @@
    "featured": true
   },
   {
-   "provider": "Rubino",
-   "area": "Valletta",
-   "cuisine": "Traditional Maltese",
-   "price_level": 2,
-   "rating": 4.6,
-   "reviews": 1500,
-   "highlight": "Cassata Siciliana",
-   "url": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta"
-  },
-  {
    "provider": "Diar il-Bniet",
    "area": "Dingli",
    "cuisine": "Farm-to-table",
@@ -35,6 +24,17 @@
    "highlight": "Produce from its own farm",
    "url": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta",
    "maps": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta"
+  },
+  {
+   "provider": "Under Grain",
+   "area": "Valletta",
+   "cuisine": "Modern European",
+   "price_level": 4,
+   "rating": 4.7,
+   "reviews": 900,
+   "highlight": "Michelin star",
+   "url": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Valletta+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Valletta+Malta"
   }
  ]
 }
