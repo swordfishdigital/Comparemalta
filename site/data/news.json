@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:03:51+00:00",
+ "updated": "2026-12-05T22:55:33+00:00",
  "items": [
   {
    "id": "75ebf2a81e65",
@@ -22,6 +22,17 @@
    "image": "news-img/deb563e036d4.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/50f9820166d4ffd5f5ba71cdd7c64b3d6d745a98-1796493004-600ba2d5-1920x1280.jpeg"
+  },
+  {
+   "id": "71bc84db04a5",
+   "title": "Momentum calls for urgent review of fire and industrial safety measures",
+   "url": "https://newsbook.com.mt/en/momentum-calls-for-urgent-review-of-fire-and-industrial-safety-measures/",
+   "source": "Newsbook",
+   "published": "2026-12-05T16:49:01+00:00",
+   "summary": "Momentum has called for an urgent review of Malta’s fire and industrial safety measures, expressing concern about recurring explosions at fireworks factories and fires at industrial sites and waste-management facilities ",
+   "image": "news-img/71bc84db04a5.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02200852/Siggiewi-explosion-e1796489178313.jpeg"
   },
   {
    "id": "235a3c968a5a",
@@ -451,17 +462,6 @@
    "image": "news-img/42d5c51aca98.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04144501/Finch-Malta-Ranger-Unit.jpeg"
-  },
-  {
-   "id": "2de44ac05a54",
-   "title": "The Police is looking for this man",
-   "url": "https://newsbook.com.mt/en/the-police-is-looking-for-this-man/",
-   "source": "Newsbook",
-   "published": "2026-12-04T19:06:30+00:00",
-   "summary": "Ahmed Rasem A. Franka is being sought by order of the Magistrate in connection with ongoing court proceedings.\nThe post The Police is looking for this man appeared first on Newsbook.",
-   "image": "news-img/2de44ac05a54.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04143519/Ahmed-Rasem-A.-Franka.jpg"
   },
   {
    "id": "45febfb470f5",
