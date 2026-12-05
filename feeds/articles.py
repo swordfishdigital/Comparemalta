@@ -10,6 +10,7 @@ Articles are written as JSON in data/articles/<slug>.json (see docs/ARTICLES.md 
 Articles with a future "date" stay hidden until that day, so several can be queued at once."""
 from __future__ import annotations
 
+import hashlib
 import html
 import io
 import re
@@ -141,6 +142,8 @@ def load_all():
                 continue
             a["_preview"] = True  # future article with "preview": true: page reachable by link only, not listed
         slug = a.setdefault("slug", f.stem)
+        if not a.get("author"):  # team editor; set "author" in the JSON, otherwise one is picked from the slug
+            a["author"] = AUTHORS[int(hashlib.md5(slug.encode()).hexdigest(), 16) % len(AUTHORS)]
         if a.get("hero_photo"):  # our own photo, kept in site/article-img/<slug>/
             a.update(hero_image=f"article-img/{slug}/{a['hero_photo']}", hero_credit={"own": True, "author": "CompareMalta.ai"})
         else:
@@ -168,19 +171,21 @@ def run(status):
     for f in (OUT / "articles").glob("*.json"):
         if f.name not in keep:
             f.unlink()
-    index = [{k: a.get(k) for k in ("slug", "date", "topic", "title", "summary", "hero_image", "hero_credit", "kicker", "home_pin_until", "sponsor")} for a in arts if not a.get("_preview")]
+    index = [{k: a.get(k) for k in ("slug", "date", "topic", "title", "summary", "hero_image", "hero_credit", "kicker", "home_pin_until", "sponsor", "author")} for a in arts if not a.get("_preview")]
     save_json(OUT / "articles.json", {"updated": now_iso(), "items": index})
     pics = sum(1 for a in arts for s in a.get("sections", []) for i in s.get("items", []) if i.get("image"))
     status.ok("articles", len(arts), f"{len(arts)} articles, {pics} pictures")
 
 
 # ---------- static pages (called from seo.run) ----------
+AUTHORS = ["Olivia Baron", "Hiero Sanchez", "Kevin Falzon", "Patricia Van Der Boer"]
+
 L = {
-    "en": {"home": "Home", "today": "Malta today", "by": "By CompareMalta.ai", "photos": "Photos", "sources": "Sources",
+    "en": {"home": "Home", "today": "Malta today", "by": "Blue Pick · By {a}, CompareMalta.ai", "photos": "Photos", "sources": "Sources",
            "visit": "Website", "map": "Map", "read": "Read on CompareMalta.ai", "more": "More from Malta today"},
-    "mt": {"home": "Paġna ewlenija", "today": "Malta llum", "by": "Minn CompareMalta.ai", "photos": "Ritratti", "sources": "Sorsi",
+    "mt": {"home": "Paġna ewlenija", "today": "Malta llum", "by": "Blue Pick · Minn {a}, CompareMalta.ai", "photos": "Ritratti", "sources": "Sorsi",
            "visit": "Websajt", "map": "Mappa", "read": "Aqra fuq CompareMalta.ai", "more": "Aktar minn Malta llum"},
-    "it": {"home": "Home", "today": "Malta oggi", "by": "A cura di CompareMalta.ai", "photos": "Foto", "sources": "Fonti",
+    "it": {"home": "Home", "today": "Malta oggi", "by": "Blue Pick · Di {a}, CompareMalta.ai", "photos": "Foto", "sources": "Fonti",
            "visit": "Sito web", "map": "Mappa", "read": "Leggi su CompareMalta.ai", "more": "Altro da Malta oggi"},
 }
 CSS = """.art-promo{background:#fff8ec;border:1px dashed #e3b86a;border-radius:16px;padding:16px;margin:12px 0}.art-spon-card{margin:28px 0 8px;padding:18px 22px;border:1px solid #c9d6ea;border-radius:16px;background:#f3f7fd}.art-hero{border-radius:18px;overflow:hidden;margin:18px 0 6px;aspect-ratio:16/10;background:#0d2a4a}.art-hero img,.art-item img{width:100%;height:100%;object-fit:cover;display:block}
@@ -294,7 +299,7 @@ def static_pages(seo):
             hero = a.get("hero_image")
             ld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": title, "description": summary,
                    "datePublished": a["date"], "dateModified": a.get("updated", a["date"]), "inLanguage": lang,
-                   "mainEntityOfPage": canonical, "author": {"@id": f"{seo.BASE}/#org"}, "publisher": seo.ORG,
+                   "mainEntityOfPage": canonical, "author": {"@type": "Person", "name": a["author"], "worksFor": {"@id": f"{seo.BASE}/#org"}}, "publisher": seo.ORG,
                    **({"image": f"{seo.BASE}/{hero}"} if hero else {})},
                   {"@context": "https://schema.org", "@type": "ItemList", "name": title, "itemListElement": items_ld},
                   {"@context": "https://schema.org", **seo.crumbs([(s["home"], seo.url(lang)), (s["today"], seo.url(lang)), (title, canonical)])}]
@@ -305,7 +310,7 @@ def static_pages(seo):
             spon_by = (' · ' + html.escape(_txt(spo["label"], lang)) + ' <a href="' + html.escape(spo["url"]) + '" rel="noopener sponsored" target="_blank">' + html.escape(spo["name"]) + '</a>') if spo else ""
             page += seo.topbar(lang, 3, alternates, [])
             page += f'''<main class="wrap seo-main"><p class="eyebrow">{html.escape(_txt(a.get("kicker"), lang) or s["today"])} · {seo.date_txt(a["date"], lang)}</p>
-<h1 class="seo-h1">{html.escape(title)}</h1><p class="seo-intro">{html.escape(summary)}</p><p class="seo-muted">{s["by"]}{spon_by}</p>
+<h1 class="seo-h1">{html.escape(title)}</h1><p class="seo-intro">{html.escape(summary)}</p><p class="seo-muted">{s["by"].format(a=html.escape(a["author"]))}{spon_by}</p>
 {f'<div class="art-hero"><img src="../../../{hero}" alt="{html.escape(title)}"></div><div class="art-credit">{_credit_txt(a.get("hero_credit"), lang)}</div>' if hero else ""}
 {"".join(f'<p class="art-body">{html.escape(p)}</p>' for p in _txt(a.get("intro"), lang).split(chr(10)) if p.strip())}
 {"".join(body)}
