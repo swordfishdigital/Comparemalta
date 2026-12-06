@@ -664,13 +664,14 @@
   "v": 2
  },
  "10-business-books-that-change-how-you-think/08": {
-  "query": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/",
+  "query": "File:Intel SB80486DX2-50.jpg",
   "credit": {
-   "site": "penguinrandomhouse.com",
-   "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/"
+   "author": "Mister rf",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Intel_SB80486DX2-50.jpg",
+   "file": "File:Intel SB80486DX2-50.jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "10-business-books-that-change-how-you-think/10": {
   "query": "File:Chess pieces close up.jpg",
@@ -699,5 +700,35 @@
   },
   "v": 3,
   "crop": null
+ },
+ "10-business-books-that-change-how-you-think/03": {
+  "query": "File:Omaha Skyline viewed from Harrah's, August 2026.jpg",
+  "credit": {
+   "author": "Hurstbergn",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Omaha_Skyline_viewed_from_Harrah%27s,_August_2026.jpg",
+   "file": "File:Omaha Skyline viewed from Harrah's, August 2026.jpg"
+  },
+  "v": 2
+ },
+ "10-business-books-that-change-how-you-think/04": {
+  "query": "File:Bieszczady - sunrise from Chatka Puchatka (1).jpg",
+  "credit": {
+   "author": "Pudelek",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bieszczady_-_sunrise_from_Chatka_Puchatka_(1).jpg",
+   "file": "File:Bieszczady - sunrise from Chatka Puchatka (1).jpg"
+  },
+  "v": 2
+ },
+ "10-business-books-that-change-how-you-think/06": {
+  "query": "File:Fork in the Coast Path - left to stay on the path, right for the road, Staddon Heights - geograph.org.uk - 7188261.jpg",
+  "credit": {
+   "author": "Ruth Sharville",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fork_in_the_Coast_Path_-_left_to_stay_on_the_path,_right_for_the_road,_Staddon_Heights_-_geograph.org.uk_-_7188261.jpg",
+   "file": "File:Fork in the Coast Path - left to stay on the path, right for the road, Staddon Heights - geograph.org.uk - 7188261.jpg"
+  },
+  "v": 2
  }
 }
