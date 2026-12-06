@@ -19,7 +19,7 @@ Dal futuro del denaro alle lettere di Buffett, il viaggio dell'eroe e il designe
 
 ## I dieci libri
 
-1. **Future Money: Fintech, AI and Web3** (#1 · Denaro e fintech), : Ronit Ghose guida il think tank Future of Finance di Citi, e il suo libro racconta come sta cambiando il denaro attraverso i fondatori che lo costruiscono, da Londra e Dubai a Lagos, Karachi e Hong Kong. Fintech, stablecoin, valute digitali delle banche centrali, AI e Web3 spiegati in modo semplice, senza clamore. Come cambia il tuo modo di pensare: Smetti di vedere il denaro come qualcosa delle banche e inizi a vederlo come software su cui chiunque può costruire.
+1. **Future Money: Fintech, AI and Web3** (#1 · Denaro e fintech), : Ronit Ghose ha guidato per anni il think tank Future of Finance di Citi, e il suo libro racconta come sta cambiando il denaro attraverso i fondatori che lo costruiscono, da Londra e Dubai a Lagos, Karachi e Hong Kong. Fintech, stablecoin, valute digitali delle banche centrali, AI e Web3 spiegati in modo semplice, senza clamore. Come cambia il tuo modo di pensare: Smetti di vedere il denaro come qualcosa delle banche e inizi a vederlo come software su cui chiunque può costruire.
 
    [Il libro](https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761)
    [L'autore](https://www.koganpage.com/author/ronit-ghose)

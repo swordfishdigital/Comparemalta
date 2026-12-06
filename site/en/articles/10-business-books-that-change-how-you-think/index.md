@@ -19,7 +19,7 @@ From the future of money to Buffett's letters, the hero's journey and the design
 
 ## The ten books
 
-1. **Future Money: Fintech, AI and Web3** (#1 · Money and fintech), : Ronit Ghose runs Citi's Future of Finance think tank, and his book tells the story of how money is changing through the founders building it, from London and Dubai to Lagos, Karachi and Hong Kong. Fintech, stablecoins, central bank digital currencies, AI and Web3 are all explained in plain language, with the hype stripped out. How it changes your thinking: You stop seeing money as something banks own and start seeing it as software anyone can build on.
+1. **Future Money: Fintech, AI and Web3** (#1 · Money and fintech), : Ronit Ghose led Citi's Future of Finance think tank for years, and his book tells the story of how money is changing through the founders building it, from London and Dubai to Lagos, Karachi and Hong Kong. Fintech, stablecoins, central bank digital currencies, AI and Web3 are all explained in plain language, with the hype stripped out. How it changes your thinking: You stop seeing money as something banks own and start seeing it as software anyone can build on.
 
    [About the book](https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761)
    [About the author](https://www.koganpage.com/author/ronit-ghose)

@@ -19,7 +19,7 @@ Mill-futur tal-flus għall-ittri ta' Buffett, il-vjaġġ tal-eroj u d-disinjatur
 
 ## L-għaxar kotba
 
-1. **Future Money: Fintech, AI and Web3** (#1 · Flus u fintech), : Ronit Ghose imexxi t-think tank Future of Finance ta' Citi, u l-ktieb tiegħu jirrakkonta kif il-flus qed jinbidlu permezz tal-fundaturi li qed jibnuhom, minn Londra u Dubai sa Lagos, Karachi u Hong Kong. Fintech, stablecoins, muniti diġitali tal-banek ċentrali, AI u Web3 huma spjegati b'lingwa sempliċi, mingħajr il-hype. Kif ibiddel il-mod kif taħseb: Tieqaf tara l-flus bħala xi ħaġa li tagħhom il-banek u tibda tarahom bħala software li kulħadd jista' jibni fuqu.
+1. **Future Money: Fintech, AI and Web3** (#1 · Flus u fintech), : Ronit Ghose mexxa t-think tank Future of Finance ta' Citi għal snin, u l-ktieb tiegħu jirrakkonta kif il-flus qed jinbidlu permezz tal-fundaturi li qed jibnuhom, minn Londra u Dubai sa Lagos, Karachi u Hong Kong. Fintech, stablecoins, muniti diġitali tal-banek ċentrali, AI u Web3 huma spjegati b'lingwa sempliċi, mingħajr il-hype. Kif ibiddel il-mod kif taħseb: Tieqaf tara l-flus bħala xi ħaġa li tagħhom il-banek u tibda tarahom bħala software li kulħadd jista' jibni fuqu.
 
    [Dwar il-ktieb](https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761)
    [Dwar l-awtur](https://www.koganpage.com/author/ronit-ghose)
