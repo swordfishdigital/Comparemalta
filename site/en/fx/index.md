@@ -20,7 +20,7 @@ We compare 65 FX & currency exchange from 10 providers in Malta, checked 6 Decem
 | PayPal | EUR → USD | 1,033.69 | 4.53% | €1.99 | 1.0358 | 4.34% | - | 4.2 |
 | Xoom | EUR → USD | 1,032.74 | 4.62% | €1.99 | 1.0348 | 4.43% | - | 4.1 |
 | Skrill | EUR → USD | 1,031.10 | 4.77% | €0 | 1.0311 | 4.77% | - | 3.8 |
-| Wise | EUR → GBP | 828.90 | 0.58% | €5.76 | 0.8337 | 0.00% | Instant | 9.9 |
+| Wise | EUR → GBP | 828.90 | 0.58% | €5.76 | 0.8337 | 0.00% | Minutes | 9.9 |
 | Instarem | EUR → GBP | 828.36 | 0.64% | €0 | 0.8284 | 0.64% | - | 9.8 |
 | Remitly | EUR → GBP | 825.85 | 0.94% | €1.99 | 0.8275 | 0.74% | - | 9.4 |
 | Western Union | EUR → GBP | 818.75 | 1.79% | €3.99 | 0.8220 | 1.40% | - | 8.2 |
@@ -66,10 +66,10 @@ We compare 65 FX & currency exchange from 10 providers in Malta, checked 6 Decem
 | Skrill | EUR → NPR | 157,846.10 | 2.00% | €0 | 157.8461 | 2.00% | - | 7.9 |
 | Xoom | EUR → NPR | 157,520.10 | 2.20% | €0 | 157.5201 | 2.20% | - | 7.6 |
 | Western Union | EUR → NPR | 157,486.11 | 2.23% | €2.99 | 157.9584 | 1.93% | - | 7.5 |
-| Wise | EUR → AUD | 1,635.58 | 0.54% | €5.36 | 1.6444 | 0.00% | Minutes | 10.0 |
+| Wise | EUR → AUD | 1,635.58 | 0.54% | €5.36 | 1.6444 | 0.00% | Instant | 10.0 |
 | Instarem | EUR → AUD | 1,631.83 | 0.76% | €0 | 1.6318 | 0.76% | - | 9.7 |
-| Remitly | EUR → AUD | 1,613.86 | 1.86% | €2.99 | 1.6187 | 1.56% | - | 8.1 |
 | Xoom | EUR → AUD | 1,613.58 | 1.87% | €1.99 | 1.6168 | 1.68% | - | 8.1 |
+| Remitly | EUR → AUD | 1,613.86 | 1.86% | €2.99 | 1.6187 | 1.56% | - | 8.1 |
 | Skrill | EUR → AUD | 1,612.00 | 1.97% | €0 | 1.6120 | 1.97% | - | 7.9 |
 | MoneyGram | EUR → AUD | 1,610.00 | 2.09% | €0 | 1.6100 | 2.09% | - | 7.7 |
 | OFX | EUR → AUD | 1,591.33 | 3.23% | €10.00 | 1.6074 | 2.25% | - | 6.1 |
