@@ -383,13 +383,12 @@
        "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
       }
      ],
-     "image_query": "File:Omaha Skyline viewed from Harrah's, August 2026.jpg",
+     "image_site": "https://covers.openlibrary.org/b/isbn/9780966446111-L.jpg?default=false",
+     "cover": true,
      "image": "article-img/10-business-books-that-change-how-you-think/03.jpg",
      "credit": {
-      "author": "Hurstbergn",
-      "license": "CC0",
-      "url": "https://commons.wikimedia.org/wiki/File:Omaha_Skyline_viewed_from_Harrah%27s,_August_2026.jpg",
-      "file": "File:Omaha Skyline viewed from Harrah's, August 2026.jpg"
+      "site": "panmacmillan.com",
+      "url": "https://panmacmillan.com/authors/lawrence-a-cunningham/the-essays-of-warren-buffett/9780966446142"
      }
     },
     {
@@ -432,13 +431,12 @@
        "url": "https://en.wikipedia.org/wiki/Joseph_Campbell"
       }
      ],
-     "image_query": "File:Bieszczady - sunrise from Chatka Puchatka (1).jpg",
+     "image_site": "https://covers.openlibrary.org/b/isbn/9781577315933-L.jpg?default=false",
+     "cover": true,
      "image": "article-img/10-business-books-that-change-how-you-think/04.jpg",
      "credit": {
-      "author": "Pudelek",
-      "license": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Bieszczady_-_sunrise_from_Chatka_Puchatka_(1).jpg",
-      "file": "File:Bieszczady - sunrise from Chatka Puchatka (1).jpg"
+      "site": "jcf.org",
+      "url": "https://www.jcf.org/product-page/the-hero-with-a-thousand-faces-ebook"
      }
     },
     {
@@ -530,13 +528,12 @@
        "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
       }
      ],
-     "image_query": "File:Fork in the Coast Path - left to stay on the path, right for the road, Staddon Heights - geograph.org.uk - 7188261.jpg",
+     "image_site": "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg?default=false",
+     "cover": true,
      "image": "article-img/10-business-books-that-change-how-you-think/06.jpg",
      "credit": {
-      "author": "Ruth Sharville",
-      "license": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Fork_in_the_Coast_Path_-_left_to_stay_on_the_path,_right_for_the_road,_Staddon_Heights_-_geograph.org.uk_-_7188261.jpg",
-      "file": "File:Fork in the Coast Path - left to stay on the path, right for the road, Staddon Heights - geograph.org.uk - 7188261.jpg"
+      "site": "penguin.co.uk",
+      "url": "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel"
      }
     },
     {
@@ -579,13 +576,12 @@
        "url": "https://en.wikipedia.org/wiki/Clayton_Christensen"
       }
      ],
-     "image_query": "File:Hard disk drive platter, Samsung MP0402H.jpg",
+     "image_site": "https://covers.openlibrary.org/b/isbn/9781633691780-L.jpg?default=false",
+     "cover": true,
      "image": "article-img/10-business-books-that-change-how-you-think/07.jpg",
      "credit": {
-      "author": "Mk2010",
-      "license": "CC BY 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg",
-      "file": "File:Hard disk drive platter, Samsung MP0402H.jpg"
+      "site": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma"
      }
     },
     {
