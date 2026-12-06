@@ -450,12 +450,12 @@
   "v": 2
  },
  "malta-digital-insurance-compared/01": {
-  "query": "Valletta street traditional Maltese balconies",
+  "query": "File:Malta - Valletta - Republic Street & Republic Square.jpg",
   "credit": {
-   "author": "Ppjink",
+   "author": "Txllxt TxllxT",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Maltese_Balconies_in_Valetta,_Malta_-_Pen_%26_ink_Drawing,_on_paper,_by_Peter_Pugh-Jones_(2018).jpg",
-   "file": "File:Maltese Balconies in Valetta, Malta - Pen & ink Drawing, on paper, by Peter Pugh-Jones (2018).jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Republic_Street_%26_Republic_Square.jpg",
+   "file": "File:Malta - Valletta - Republic Street & Republic Square.jpg"
   },
   "v": 2
  },
@@ -470,22 +470,22 @@
   "v": 2
  },
  "malta-digital-insurance-compared/03": {
-  "query": "Ta' Xbiex marina Malta",
+  "query": "File:Ta' Xbiex, Malta.JPG",
   "credit": {
-   "author": "Frank Vincentz",
+   "author": "UrbanMalta",
    "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Ta%27_Xbiex_-_Ix-Xatt_Ta%27_Xbiex_-_Msida_Marina_-_cats_15_ies.jpg",
-   "file": "File:Malta - Ta' Xbiex - Ix-Xatt Ta' Xbiex - Msida Marina - cats 15 ies.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Ta%27_Xbiex,_Malta.JPG",
+   "file": "File:Ta' Xbiex, Malta.JPG"
   },
   "v": 2
  },
  "malta-digital-insurance-compared/05": {
-  "query": "Birgu Malta street houses",
+  "query": "File:Townhouse in Zejtun.jpg",
   "credit": {
-   "author": "Continentaleurope",
+   "author": "Marika Caruana",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Siculo-Norman_House,_Birgu_07.jpg",
-   "file": "File:Siculo-Norman House, Birgu 07.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Townhouse_in_Zejtun.jpg",
+   "file": "File:Townhouse in Zejtun.jpg"
   },
   "v": 2
  },
@@ -516,6 +516,16 @@
    "license": "CC BY-SA 3.0",
    "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Pjazza_San_Publju_-_The_Granaries_%2B_Catholic_Institute_01_ies.jpg",
    "file": "File:Malta - Floriana - Pjazza San Publju - The Granaries + Catholic Institute 01 ies.jpg"
+  },
+  "v": 2
+ },
+ "malta-digital-insurance-compared/04": {
+  "query": "File:Malta - Msida+Pieta - Msida Marina (MSTHC) 01 ies.jpg",
+  "credit": {
+   "author": "Frank Vincentz",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Msida%2BPieta_-_Msida_Marina_(MSTHC)_01_ies.jpg",
+   "file": "File:Malta - Msida+Pieta - Msida Marina (MSTHC) 01 ies.jpg"
   },
   "v": 2
  }
