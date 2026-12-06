@@ -587,7 +587,13 @@
    "site": "wamo.io",
    "url": "https://wamo.io/business-debit-card"
   },
-  "v": 3
+  "v": 3,
+  "crop": [
+   0.612,
+   0.48,
+   0.97,
+   0.89
+  ]
  },
  "malta-supermarket-staples-price-check/08": {
   "query": "File:Fresh eggs carton and paper egg tray.jpg",
@@ -600,6 +606,15 @@
   "v": 2
  },
  "malta-supermarket-staples-price-check/09": {
+  "query": "https://assets.revolut.com/published-assets-v3/74f9f9ae-6874-47a1-b664-1f5d6db41eeb/8a9f6fc0-216b-430e-97a1-72fd7cb5fc00.png",
+  "credit": {
+   "site": "revolut.com",
+   "url": "https://www.revolut.com/en-MT/revolut-pro/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "malta-supermarket-staples-price-check/10": {
   "query": "File:LIDL in Qormi 01.jpg",
   "credit": {
    "author": "Continentaleurope",

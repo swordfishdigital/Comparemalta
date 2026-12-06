@@ -864,7 +864,13 @@
       "it": "Consiglio cashback per il tuo portafoglio · wamo"
      },
      "image_site": "https://framerusercontent.com/images/46ZmnCPaD4v48HHEDDiRvcMks.png",
-     "image_alt": "wamo Visa Business card and app",
+     "image_crop": [
+      0.612,
+      0.48,
+      0.97,
+      0.89
+     ],
+     "image_alt": "wamo Visa Business card",
      "text": {
       "en": "Run a business? Put the shop, the fuel and the bills on a wamo business card and get some of it back.",
       "mt": "Għandek negozju? Ħallas ix-xirjiet, il-fjuwil u l-kontijiet b'karta tan-negozju wamo u ħu parti minnhom lura.",
@@ -951,6 +957,60 @@
      }
     },
     {
+     "promo": true,
+     "name": "Revolut Pro and RevPoints",
+     "url": "https://www.revolut.com/en-MT/revolut-pro/",
+     "badge": {
+      "en": "Cashback tip for your pocket · Revolut",
+      "mt": "Suġġeriment ta' cashback għal butek · Revolut",
+      "it": "Consiglio cashback per il tuo portafoglio · Revolut"
+     },
+     "image_site": "https://assets.revolut.com/published-assets-v3/74f9f9ae-6874-47a1-b664-1f5d6db41eeb/8a9f6fc0-216b-430e-97a1-72fd7cb5fc00.png",
+     "image_alt": "Revolut Metal cards",
+     "text": {
+      "en": "Freelancer or sole trader? Revolut Pro pays cashback on Pro card spend, and every Revolut card earns RevPoints on everyday shopping.",
+      "mt": "Freelancer jew sole trader? Revolut Pro jagħti cashback fuq l-infiq bil-karta Pro, u kull karta Revolut taqla' RevPoints fuq ix-xiri ta' kuljum.",
+      "it": "Freelance o ditta individuale? Revolut Pro restituisce cashback sulla spesa con la carta Pro, e ogni carta Revolut accumula RevPoints sugli acquisti quotidiani."
+     },
+     "points": [
+      {
+       "en": "Revolut Pro: 0.4% cashback on the free plan, up to 1% on Ultra",
+       "mt": "Revolut Pro: 0.4% cashback fuq il-pjan b'xejn, sa 1% fuq Ultra",
+       "it": "Revolut Pro: 0,4% di cashback col piano gratuito, fino all'1% con Ultra"
+      },
+      {
+       "en": "RevPoints: 1 point per €10 on Standard, up to 1 per €1 on Ultra",
+       "mt": "RevPoints: punt għal kull €10 fuq Standard, sa punt għal kull €1 fuq Ultra",
+       "it": "RevPoints: 1 punto ogni €10 con Standard, fino a 1 ogni €1 con Ultra"
+      },
+      {
+       "en": "Plans from free; Metal €17.99 and Ultra €55 a month",
+       "mt": "Pjanijiet minn b'xejn; Metal €17.99 u Ultra €55 fix-xahar",
+       "it": "Piani da gratis; Metal €17,99 e Ultra €55 al mese"
+      }
+     ],
+     "fine": {
+      "en": "Revolut Pro is for freelancers; fees apply for acquiring features. Points and cashback on eligible card payments only. Terms apply.",
+      "mt": "Revolut Pro huwa għall-freelancers; japplikaw miżati għall-funzjonijiet tal-ħlas. Punti u cashback fuq ħlasijiet eliġibbli biss. Japplikaw termini.",
+      "it": "Revolut Pro è per i freelance; si applicano commissioni per l'incasso. Punti e cashback solo su pagamenti idonei. Si applicano termini."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "See Revolut Pro",
+        "mt": "Ara Revolut Pro",
+        "it": "Scopri Revolut Pro"
+       },
+       "url": "https://www.revolut.com/en-MT/revolut-pro/?utm_source=comparemalta&utm_medium=article&utm_campaign=supermarkets"
+      }
+     ],
+     "image": "article-img/malta-supermarket-staples-price-check/09.jpg",
+     "credit": {
+      "site": "revolut.com",
+      "url": "https://www.revolut.com/en-MT/revolut-pro/"
+     }
+    },
+    {
      "name": "Lidl",
      "url": "https://www.lidl.com.mt",
      "locality": "Stores across Malta",
@@ -984,7 +1044,7 @@
        "url": "https://www.lidl.com.mt"
       }
      ],
-     "image": "article-img/malta-supermarket-staples-price-check/09.jpg",
+     "image": "article-img/malta-supermarket-staples-price-check/10.jpg",
      "credit": {
       "author": "Continentaleurope",
       "license": "CC BY 4.0",
