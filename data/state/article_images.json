@@ -450,14 +450,12 @@
   "v": 2
  },
  "malta-digital-insurance-compared/01": {
-  "query": "File:Malta - Valletta - Republic Street & Republic Square.jpg",
+  "query": "https://www.laferla.com.mt",
   "credit": {
-   "author": "Txllxt TxllxT",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Republic_Street_%26_Republic_Square.jpg",
-   "file": "File:Malta - Valletta - Republic Street & Republic Square.jpg"
+   "site": "laferla.com.mt",
+   "url": "https://www.laferla.com.mt"
   },
-  "v": 2
+  "v": 3
  },
  "malta-digital-insurance-compared/02": {
   "query": "Floriana Malta street",
@@ -470,14 +468,12 @@
   "v": 2
  },
  "malta-digital-insurance-compared/03": {
-  "query": "File:Ta' Xbiex, Malta.JPG",
+  "query": "https://www.atlas.com.mt",
   "credit": {
-   "author": "UrbanMalta",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Ta%27_Xbiex,_Malta.JPG",
-   "file": "File:Ta' Xbiex, Malta.JPG"
+   "site": "atlas.com.mt",
+   "url": "https://www.atlas.com.mt"
   },
-  "v": 2
+  "v": 3
  },
  "malta-digital-insurance-compared/05": {
   "query": "File:Townhouse in Zejtun.jpg",

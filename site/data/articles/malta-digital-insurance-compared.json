@@ -201,12 +201,11 @@
       }
      ],
      "image_alt": "Laferla Insurance",
+     "image_site": "https://www.laferla.com.mt",
      "image": "article-img/malta-digital-insurance-compared/01.jpg",
      "credit": {
-      "author": "Txllxt TxllxT",
-      "license": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Republic_Street_%26_Republic_Square.jpg",
-      "file": "File:Malta - Valletta - Republic Street & Republic Square.jpg"
+      "site": "laferla.com.mt",
+      "url": "https://www.laferla.com.mt"
      }
     },
     {
@@ -243,6 +242,7 @@
       }
      ],
      "image_alt": "MAPFRE Middlesea",
+     "image_site": "https://www.mapfre.com.mt",
      "image": "article-img/malta-digital-insurance-compared/02.jpg",
      "credit": {
       "author": "Frank Vincentz",
@@ -285,12 +285,11 @@
       }
      ],
      "image_alt": "Atlas Insurance",
+     "image_site": "https://www.atlas.com.mt",
      "image": "article-img/malta-digital-insurance-compared/03.jpg",
      "credit": {
-      "author": "UrbanMalta",
-      "license": "CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Ta%27_Xbiex,_Malta.JPG",
-      "file": "File:Ta' Xbiex, Malta.JPG"
+      "site": "atlas.com.mt",
+      "url": "https://www.atlas.com.mt"
      }
     },
     {
@@ -327,6 +326,7 @@
       }
      ],
      "image_alt": "GasanMamo",
+     "image_site": "https://gasanmamo.com",
      "image": "article-img/malta-digital-insurance-compared/04.jpg",
      "credit": {
       "author": "Frank Vincentz",
@@ -369,6 +369,7 @@
       }
      ],
      "image_alt": "GO Insure",
+     "image_site": "https://www.go.com.mt/go-insure/",
      "image": "article-img/malta-digital-insurance-compared/05.jpg",
      "credit": {
       "author": "Marika Caruana",
@@ -411,6 +412,7 @@
       }
      ],
      "image_alt": "Revolut",
+     "image_site": "https://www.revolut.com/en-MT/",
      "image": "article-img/malta-digital-insurance-compared/06.jpg",
      "credit": {
       "author": "Savh",
@@ -453,6 +455,7 @@
       }
      ],
      "image_alt": "Elmo Insurance",
+     "image_site": "https://www.elmoinsurance.com",
      "image": "article-img/malta-digital-insurance-compared/07.jpg",
      "credit": {
       "author": "Txllxt TxllxT",
@@ -495,6 +498,7 @@
       }
      ],
      "image_alt": "Citadel Insurance",
+     "image_site": "https://www.citadelplc.com",
      "image": "article-img/malta-digital-insurance-compared/08.jpg",
      "credit": {
       "author": "Frank Vincentz",
