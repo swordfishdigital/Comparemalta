@@ -1,0 +1,566 @@
+{
+ "slug": "malta-digital-insurance-compared",
+ "date": "2026-12-07T04:00:00+00:00",
+ "author": "Kevin Falzon",
+ "home_pin_until": "2026-12-10",
+ "topic": {
+  "en": "Insurance",
+  "mt": "Assigurazzjoni",
+  "it": "Assicurazioni"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Malta's 8 best insurers to buy from online, compared",
+  "mt": "L-aqwa 8 assiguraturi f'Malta biex tixtri online, imqabbla",
+  "it": "Le 8 migliori assicurazioni a Malta da comprare online, a confronto"
+ },
+ "summary": {
+  "en": "We scored Malta's insurers on three things that matter when you apply from your phone: the digital experience, price and customer support.",
+  "mt": "Tajna punti lill-assiguraturi ta' Malta fuq tliet affarijiet li jgħoddu meta tapplika mill-mowbajl: l-esperjenza diġitali, il-prezz u l-appoġġ lill-klijent.",
+  "it": "Abbiamo dato un voto alle assicurazioni di Malta su tre aspetti che contano quando si compra dal telefono: esperienza digitale, prezzo e assistenza clienti."
+ },
+ "intro": {
+  "en": "Most people in Malta still renew their car or home insurance the way their parents did: a call, a branch visit, a form. But almost every insurer now lets you get a quote, and often buy, without leaving the sofa, and the gap between the best and the rest is wide.\nIn November the MFSA told insurers they must show customers clearer costs and better value for money. The easiest way to check you are getting it is to compare, so we looked at eight places where you can apply digitally and scored each out of 5 on the digital experience, price and customer support. Prices depend on your car, home and history, so treat our price score as a guide to published offers and discounts, and always get two or three quotes.",
+  "mt": "Il-biċċa l-kbira tan-nies f'Malta għadhom iġeddu l-assigurazzjoni tal-karozza jew tad-dar bħalma kienu jagħmlu l-ġenituri tagħhom: telefonata, żjara f'fergħa, formola. Iżda kważi kull assiguratur issa jħallik tieħu kwotazzjoni, u ħafna drabi tixtri, mingħajr ma titlaq mis-sufan, u d-differenza bejn l-aħjar u l-bqija hija kbira.\nF'Novembru l-MFSA qalet lill-assiguraturi li għandhom juru lill-klijenti spejjeż aktar ċari u valur aħjar għall-flus. L-aktar mod faċli biex tiċċekkja hu li tqabbel, għalhekk ħarisna lejn tmien postijiet fejn tista' tapplika b'mod diġitali u tajna punti minn 5 għall-esperjenza diġitali, il-prezz u l-appoġġ. Il-prezzijiet jiddependu mill-karozza, id-dar u l-istorja tiegħek, għalhekk ħu l-punt tal-prezz bħala gwida għall-offerti u l-iskontijiet ippubblikati, u dejjem ieħu żewġ jew tliet kwotazzjonijiet.",
+  "it": "A Malta la maggior parte delle persone rinnova ancora l'assicurazione auto o casa come facevano i genitori: una telefonata, una visita in filiale, un modulo. Eppure quasi ogni compagnia oggi permette di fare un preventivo, e spesso di comprare, senza alzarsi dal divano, e la distanza tra i migliori e gli altri è ampia.\nA novembre l'MFSA ha chiesto alle compagnie costi più chiari e un miglior rapporto qualità prezzo per i clienti. Il modo più semplice per verificarlo è confrontare, quindi abbiamo esaminato otto realtà dove si può fare domanda in digitale e dato un voto su 5 a esperienza digitale, prezzo e assistenza. I prezzi dipendono da auto, casa e storico, quindi il voto sul prezzo è una guida a offerte e sconti pubblicati: chiedi sempre due o tre preventivi."
+ },
+ "hero_query": "Sliema Tower Road Malta",
+ "sections": [
+  {
+   "heading": {
+    "en": "The scores",
+    "mt": "Il-punti",
+    "it": "I voti"
+   },
+   "intro": {
+    "en": "Scores out of 5. Overall is the simple average of the three.",
+    "mt": "Punti minn 5. L-Overall huwa l-medja sempliċi tat-tlieta.",
+    "it": "Voti su 5. Il totale è la media semplice dei tre."
+   },
+   "matrix": {
+    "max": 5,
+    "columns": [
+     {
+      "key": "dig",
+      "label": {
+       "en": "Digital experience",
+       "mt": "Esperjenza diġitali",
+       "it": "Esperienza digitale"
+      },
+      "help": {
+       "en": "Can you get a quote, buy, renew and claim online or in an app?",
+       "mt": "Tista' tieħu kwotazzjoni, tixtri, iġġedded u tagħmel claim online jew f'app?",
+       "it": "Si può fare preventivo, acquisto, rinnovo e sinistro online o in app?"
+      }
+     },
+     {
+      "key": "pri",
+      "label": {
+       "en": "Price",
+       "mt": "Prezz",
+       "it": "Prezzo"
+      },
+      "help": {
+       "en": "Published prices, online and new-car discounts, rewards; not a personal quote",
+       "mt": "Prezzijiet ippubblikati, skontijiet online u għal karozzi ġodda, premjijiet; mhux kwotazzjoni personali",
+       "it": "Prezzi pubblicati, sconti online e auto nuove, premi; non è un preventivo personale"
+      }
+     },
+     {
+      "key": "sup",
+      "label": {
+       "en": "Customer support",
+       "mt": "Appoġġ lill-klijent",
+       "it": "Assistenza clienti"
+      },
+      "help": {
+       "en": "24/7 lines, live chat, branches and public reviews",
+       "mt": "Linji 24/7, live chat, fergħat u reviews pubbliċi",
+       "it": "Linee 24/7, chat dal vivo, filiali e recensioni pubbliche"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "Laferla Insurance",
+      "url": "https://www.laferla.com.mt",
+      "scores": {
+       "dig": 5,
+       "pri": 4,
+       "sup": 4
+      }
+     },
+     {
+      "name": "MAPFRE Middlesea",
+      "url": "https://www.mapfre.com.mt",
+      "scores": {
+       "dig": 4,
+       "pri": 4,
+       "sup": 5
+      }
+     },
+     {
+      "name": "Atlas Insurance",
+      "url": "https://www.atlas.com.mt",
+      "scores": {
+       "dig": 4,
+       "pri": 4,
+       "sup": 5
+      }
+     },
+     {
+      "name": "GasanMamo",
+      "url": "https://gasanmamo.com",
+      "scores": {
+       "dig": 4,
+       "pri": 4,
+       "sup": 4
+      }
+     },
+     {
+      "name": "GO Insure",
+      "url": "https://www.go.com.mt/go-insure/",
+      "scores": {
+       "dig": 4,
+       "pri": 5,
+       "sup": 3
+      }
+     },
+     {
+      "name": "Revolut",
+      "url": "https://www.revolut.com/en-MT/",
+      "scores": {
+       "dig": 5,
+       "pri": 3,
+       "sup": 3
+      }
+     },
+     {
+      "name": "Elmo Insurance",
+      "url": "https://www.elmoinsurance.com",
+      "scores": {
+       "dig": 3,
+       "pri": 4,
+       "sup": 4
+      }
+     },
+     {
+      "name": "Citadel Insurance",
+      "url": "https://www.citadelplc.com",
+      "scores": {
+       "dig": 3,
+       "pri": 3,
+       "sup": 4
+      }
+     }
+    ]
+   }
+  },
+  {
+   "heading": {
+    "en": "Insurer by insurer",
+    "mt": "Assiguratur b'assiguratur",
+    "it": "Compagnia per compagnia"
+   },
+   "items": [
+    {
+     "name": "Laferla Insurance",
+     "url": "https://www.laferla.com.mt",
+     "locality": "Insurance agency",
+     "badge": {
+      "en": "Best digital journey",
+      "mt": "L-aħjar esperjenza diġitali",
+      "it": "Il miglior percorso digitale"
+     },
+     "cuisine": {
+      "en": "Motor, home, travel, health, pet",
+      "mt": "Mutur, dar, vjaġġar, saħħa, annimali",
+      "it": "Auto, casa, viaggio, salute, animali"
+     },
+     "image_query": "Valletta street traditional Maltese balconies",
+     "text": {
+      "en": "The most app-first name on the list. The Laferla app lets you get a quote, buy, manage your policies and submit a claim from your phone, and the help centre answers most questions without a call. On Trustpilot it scores about 4.3 out of 5, with reviewers praising fast replies and good prices. Laferla is an agency, so some policies are underwritten by a partner insurer and a few reviewers say claims can bounce between the two. For health cover it has direct settlement with Malta's private hospitals.",
+      "mt": "L-isem l-aktar mibni madwar l-app f'din il-lista. L-app ta' Laferla tħallik tieħu kwotazzjoni, tixtri, timmaniġġja l-poloz u tibgħat claim mill-mowbajl, u ċ-ċentru tal-għajnuna jwieġeb il-biċċa l-kbira tal-mistoqsijiet mingħajr telefonata. Fuq Trustpilot għandha madwar 4.3 minn 5, b'reviewers ifaħħru t-tweġibiet malajr u l-prezzijiet tajbin. Laferla hija aġenzija, għalhekk xi poloz huma sottoskritti minn assiguratur sieħeb u ftit reviewers jgħidu li l-claims jistgħu jmorru u jiġu bejn it-tnejn. Għas-saħħa għandha ħlas dirett mal-isptarijiet privati ta' Malta.",
+      "it": "Il nome più orientato all'app della lista. L'app di Laferla permette di fare un preventivo, comprare, gestire le polizze e aprire un sinistro dal telefono, e il centro assistenza risponde alla maggior parte delle domande senza chiamare. Su Trustpilot ha circa 4,3 su 5, con recensioni che lodano risposte rapide e buoni prezzi. Laferla è un'agenzia, quindi alcune polizze sono sottoscritte da una compagnia partner e alcune recensioni dicono che i sinistri possono rimbalzare tra le due. Per la salute ha il pagamento diretto con gli ospedali privati di Malta."
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Laferla Insurance",
+        "mt": "Mur fuq Laferla Insurance",
+        "it": "Vai su Laferla Insurance"
+       },
+       "url": "https://www.laferla.com.mt"
+      }
+     ],
+     "image_alt": "Laferla Insurance",
+     "image": "article-img/malta-digital-insurance-compared/01.jpg",
+     "credit": {
+      "author": "Ppjink",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Maltese_Balconies_in_Valetta,_Malta_-_Pen_%26_ink_Drawing,_on_paper,_by_Peter_Pugh-Jones_(2018).jpg",
+      "file": "File:Maltese Balconies in Valetta, Malta - Pen & ink Drawing, on paper, by Peter Pugh-Jones (2018).jpg"
+     }
+    },
+    {
+     "name": "MAPFRE Middlesea",
+     "url": "https://www.mapfre.com.mt",
+     "locality": "Insurer",
+     "badge": {
+      "en": "Widest online range",
+      "mt": "L-akbar għażla online",
+      "it": "La gamma online più ampia"
+     },
+     "cuisine": {
+      "en": "Motor, home, travel, health, boat, pet",
+      "mt": "Mutur, dar, vjaġġar, saħħa, dgħajsa, annimali",
+      "it": "Auto, casa, viaggio, salute, barca, animali"
+     },
+     "image_query": "Floriana Malta street",
+     "text": {
+      "en": "Malta's largest insurance group has a proper online contracting platform: you answer a few questions, see the premium and government duty, and buy motor or home cover on the spot. Renewals for motor, home, travel, health, boat and pet run through one payment portal, and the MyInsurance portal holds your policies. Price signals are good, with 25% off comprehensive cover on newly registered cars, and clients get discounts at over 200 outlets through the MAPFRE Plus app. Support is the strongest here: a 24/7 call centre and branches across Malta and Gozo.",
+      "mt": "L-akbar grupp tal-assigurazzjoni f'Malta għandu pjattaforma online sħiħa: twieġeb ftit mistoqsijiet, tara l-premium u d-dazju tal-gvern, u tixtri kopertura tal-mutur jew tad-dar minnufih. It-tiġdid tal-mutur, dar, vjaġġar, saħħa, dgħajsa u annimali jsir minn portal wieħed tal-ħlas, u l-portal MyInsurance iżomm il-poloz tiegħek. Is-sinjali tal-prezz huma tajbin, b'25% skont fuq kopertura komprensiva għal karozzi ġodda rreġistrati, u l-klijenti jieħdu skontijiet f'aktar minn 200 ħanut bl-app MAPFRE Plus. L-appoġġ hawn huwa l-aqwa: call centre 24/7 u fergħat madwar Malta u Għawdex.",
+      "it": "Il più grande gruppo assicurativo di Malta ha una vera piattaforma di sottoscrizione online: rispondi a poche domande, vedi premio e imposta governativa e compri subito la copertura auto o casa. I rinnovi di auto, casa, viaggio, salute, barca e animali passano da un unico portale di pagamento, e il portale MyInsurance raccoglie le tue polizze. Buoni segnali sul prezzo, con il 25% di sconto sulla kasko per auto di nuova immatricolazione, e sconti in oltre 200 negozi con l'app MAPFRE Plus. L'assistenza è la migliore: call centre 24/7 e filiali in tutta Malta e Gozo."
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to MAPFRE Middlesea",
+        "mt": "Mur fuq MAPFRE Middlesea",
+        "it": "Vai su MAPFRE Middlesea"
+       },
+       "url": "https://www.mapfre.com.mt"
+      }
+     ],
+     "image_alt": "MAPFRE Middlesea",
+     "image": "article-img/malta-digital-insurance-compared/02.jpg",
+     "credit": {
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Telghet_il-Kurcifiss_01_ies.jpg",
+      "file": "File:Malta - Floriana - Telghet il-Kurcifiss 01 ies.jpg"
+     }
+    },
+    {
+     "name": "Atlas Insurance",
+     "url": "https://www.atlas.com.mt",
+     "locality": "Insurer",
+     "badge": {
+      "en": "Best support",
+      "mt": "L-aħjar appoġġ",
+      "it": "La migliore assistenza"
+     },
+     "cuisine": {
+      "en": "Motor, home, travel, pet, boat, health",
+      "mt": "Mutur, dar, vjaġġar, annimali, dgħajsa, saħħa",
+      "it": "Auto, casa, viaggio, animali, barca, salute"
+     },
+     "image_query": "Ta' Xbiex marina Malta",
+     "text": {
+      "en": "Atlas sold the first travel insurance online in Malta back in 2007 and you can still buy travel cover in a few minutes on its site, with an online quote for landlords' HomeLet cover too. AtlasChat on the website gets you a person without a phone call, and 24/7 RoadAssist covers car breakdowns. For price, car cover includes free EU cover and roadside assistance, newly registered cars get 20% off and you collect Lava Rewards points on motor and home policies. Car and home quotes are more of a mix of online and branch.",
+      "mt": "Atlas biegħet l-ewwel assigurazzjoni tal-ivvjaġġar online f'Malta lura fl-2007 u għadek tista' tixtri kopertura tal-ivvjaġġar fi ftit minuti fuq is-sit, b'kwotazzjoni online għall-kopertura HomeLet għal sidien ukoll. AtlasChat fuq is-sit iwasslek għand persuna mingħajr telefonata, u l-24/7 RoadAssist ikopri ħsarat fit-triq. Fil-prezz, il-kopertura tal-karozza tinkludi kopertura fl-UE u assistenza fit-triq b'xejn, karozzi ġodda jieħdu 20% skont u tiġbor punti Lava Rewards fuq poloz tal-mutur u tad-dar. Il-kwotazzjonijiet tal-karozza u d-dar huma taħlita bejn online u fergħa.",
+      "it": "Atlas ha venduto la prima assicurazione viaggio online a Malta nel 2007 e ancora oggi si compra la copertura viaggio in pochi minuti sul sito, con un preventivo online anche per la polizza HomeLet dei proprietari. AtlasChat sul sito ti mette in contatto con una persona senza telefonare, e il RoadAssist 24/7 copre i guasti. Sul prezzo, la polizza auto include copertura UE e soccorso stradale gratuiti, le auto nuove hanno il 20% di sconto e accumuli punti Lava Rewards su auto e casa. I preventivi auto e casa sono un mix tra online e filiale."
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Atlas Insurance",
+        "mt": "Mur fuq Atlas Insurance",
+        "it": "Vai su Atlas Insurance"
+       },
+       "url": "https://www.atlas.com.mt"
+      }
+     ],
+     "image_alt": "Atlas Insurance",
+     "image": "article-img/malta-digital-insurance-compared/03.jpg",
+     "credit": {
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Ta%27_Xbiex_-_Ix-Xatt_Ta%27_Xbiex_-_Msida_Marina_-_cats_15_ies.jpg",
+      "file": "File:Malta - Ta' Xbiex - Ix-Xatt Ta' Xbiex - Msida Marina - cats 15 ies.jpg"
+     }
+    },
+    {
+     "name": "GasanMamo",
+     "url": "https://gasanmamo.com",
+     "locality": "Insurer",
+     "badge": {
+      "en": "Best for car claims",
+      "mt": "L-aħjar għal claims tal-karozza",
+      "it": "La migliore per i sinistri auto"
+     },
+     "cuisine": {
+      "en": "Motor, home, boat, travel",
+      "mt": "Mutur, dar, dgħajsa, vjaġġar",
+      "it": "Auto, casa, barca, viaggio"
+     },
+     "image_query": "Gzira seafront Manoel Island Malta",
+     "text": {
+      "en": "GasanMamo was the first insurer in Malta to let clients renew online, back in 2006. Today its client portal lets you pay, renew and manage policies and open and follow a claim, and the free Claim Easy app walks you through a car accident step by step, even letting you record your version by voice. On price, you get an extra 10% off when you hold both car and home cover with them, 20% off for newly registered cars and a free protected no claims discount. The new-car discount still needs a branch visit or a call.",
+      "mt": "GasanMamo kienet l-ewwel assiguratur f'Malta li ħalliet lill-klijenti jġeddu online, lura fl-2006. Illum il-portal tal-klijenti jħallik tħallas, iġġedded u timmaniġġja l-poloz u tiftaħ u ssegwi claim, u l-app b'xejn Claim Easy tgħinek pass pass f'inċident tal-karozza, anki billi tirrekordja l-verżjoni tiegħek bil-vuċi. Fil-prezz, tieħu 10% skont żejjed meta jkollok kopertura tal-karozza u tad-dar magħhom, 20% skont għal karozzi ġodda rreġistrati u no claims discount protett b'xejn. L-iskont tal-karozza l-ġdida għadu jeħtieġ żjara f'fergħa jew telefonata.",
+      "it": "GasanMamo è stata la prima compagnia a Malta a far rinnovare online, già nel 2006. Oggi il portale clienti permette di pagare, rinnovare e gestire le polizze e di aprire e seguire un sinistro, e l'app gratuita Claim Easy ti guida passo passo in caso di incidente, anche registrando la tua versione a voce. Sul prezzo, hai un ulteriore 10% di sconto se assicuri sia auto sia casa con loro, il 20% per le auto nuove e lo sconto no claims protetto gratis. Lo sconto auto nuova richiede ancora una filiale o una telefonata."
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to GasanMamo",
+        "mt": "Mur fuq GasanMamo",
+        "it": "Vai su GasanMamo"
+       },
+       "url": "https://gasanmamo.com"
+      }
+     ],
+     "image_alt": "GasanMamo"
+    },
+    {
+     "name": "GO Insure",
+     "url": "https://www.go.com.mt/go-insure/",
+     "locality": "GO with Atlas Insurance",
+     "badge": {
+      "en": "Simplest price",
+      "mt": "L-aktar prezz sempliċi",
+      "it": "Il prezzo più semplice"
+     },
+     "cuisine": {
+      "en": "Home contents",
+      "mt": "Kontenut tad-dar",
+      "it": "Contenuto della casa"
+     },
+     "image_query": "Birgu Malta street houses",
+     "text": {
+      "en": "The newest entry: GO, the telecoms company, now sells home contents insurance underwritten by Atlas. You apply online or in any GO outlet, pay a flat €7.50 a month plus a €13 yearly duty, and can cancel any time. It covers contents up to €30,000, including accidental damage to TVs, computers and game consoles. It is home contents only, and claims go to Atlas within 30 days, so think of it as an easy add-on rather than a full insurer.",
+      "mt": "L-aktar daħla ġdida: GO, il-kumpanija tat-telekomunikazzjoni, issa tbigħ assigurazzjoni tal-kontenut tad-dar sottoskritta minn Atlas. Tapplika online jew f'kull ħanut GO, tħallas €7.50 fix-xahar flimkien ma' dazju ta' €13 fis-sena, u tista' tikkanċella meta trid. Tkopri kontenut sa €30,000, inkluż ħsara aċċidentali lil televixins, kompjuters u game consoles. Hija għall-kontenut tad-dar biss, u l-claims imorru għand Atlas fi żmien 30 jum, għalhekk araha bħala żieda faċli aktar milli assiguratur sħiħ.",
+      "it": "La novità: GO, la compagnia telefonica, ora vende un'assicurazione sul contenuto della casa sottoscritta da Atlas. Si richiede online o in qualsiasi negozio GO, si pagano 7,50 € al mese più 13 € di imposta annuale e si può disdire quando si vuole. Copre il contenuto fino a 30.000 €, compresi i danni accidentali a TV, computer e console. È solo per il contenuto della casa e i sinistri vanno ad Atlas entro 30 giorni, quindi è un'aggiunta semplice più che un assicuratore completo."
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to GO Insure",
+        "mt": "Mur fuq GO Insure",
+        "it": "Vai su GO Insure"
+       },
+       "url": "https://www.go.com.mt/go-insure/"
+      }
+     ],
+     "image_alt": "GO Insure",
+     "image": "article-img/malta-digital-insurance-compared/05.jpg",
+     "credit": {
+      "author": "Continentaleurope",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Siculo-Norman_House,_Birgu_07.jpg",
+      "file": "File:Siculo-Norman House, Birgu 07.jpg"
+     }
+    },
+    {
+     "name": "Revolut",
+     "url": "https://www.revolut.com/en-MT/",
+     "locality": "Embedded in the app",
+     "badge": {
+      "en": "Best for travellers",
+      "mt": "L-aħjar għal min jivvjaġġa",
+      "it": "La migliore per chi viaggia"
+     },
+     "cuisine": {
+      "en": "Travel",
+      "mt": "Vjaġġar",
+      "it": "Viaggio"
+     },
+     "image_query": "Malta International Airport terminal",
+     "text": {
+      "en": "Fully digital and nothing to apply for: travel insurance comes with the Premium, Metal and Ultra plans for customers living in the EEA, and switches on automatically. Trips are covered when you pay for them with your Revolut account, and you manage the cover and claims in the app, with a partner insurer handling the claim itself. The catch is price: it is part of a monthly plan, so it is great value if you already pay for one and poor value if you only want travel cover.",
+      "mt": "Diġitali għal kollox u m'hemmx għalfejn tapplika: l-assigurazzjoni tal-ivvjaġġar tiġi mal-pjanijiet Premium, Metal u Ultra għal klijenti li jgħixu fiż-ŻEE, u tixgħel waħedha. Il-vjaġġi huma koperti meta tħallas għalihom bil-kont Revolut, u timmaniġġja l-kopertura u l-claims mill-app, b'assiguratur sieħeb jieħu ħsieb il-claim innifsu. Il-problema hija l-prezz: hija parti minn pjan ta' kull xahar, għalhekk hija valur tajjeb jekk diġà tħallas għal wieħed u valur ħażin jekk trid biss kopertura tal-ivvjaġġar.",
+      "it": "Tutto digitale e nessuna richiesta da fare: l'assicurazione viaggio è inclusa nei piani Premium, Metal e Ultra per chi vive nello SEE e si attiva da sola. I viaggi sono coperti se li paghi con il conto Revolut, e copertura e sinistri si gestiscono nell'app, con una compagnia partner che gestisce il sinistro. Il limite è il prezzo: fa parte di un piano mensile, quindi conviene se lo paghi già e non conviene se vuoi solo l'assicurazione viaggio."
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Revolut",
+        "mt": "Mur fuq Revolut",
+        "it": "Vai su Revolut"
+       },
+       "url": "https://www.revolut.com/en-MT/"
+      }
+     ],
+     "image_alt": "Revolut",
+     "image": "article-img/malta-digital-insurance-compared/06.jpg",
+     "credit": {
+      "author": "Savh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_Luqa_Airport_terminal_at_night.jpg",
+      "file": "File:Malta Luqa Airport terminal at night.jpg"
+     }
+    },
+    {
+     "name": "Elmo Insurance",
+     "url": "https://www.elmoinsurance.com",
+     "locality": "Insurer",
+     "badge": {
+      "en": "Good value car cover",
+      "mt": "Kopertura tal-karozza b'valur tajjeb",
+      "it": "Polizza auto conveniente"
+     },
+     "cuisine": {
+      "en": "Motor, home, travel, health, boat",
+      "mt": "Mutur, dar, vjaġġar, saħħa, dgħajsa",
+      "it": "Auto, casa, viaggio, salute, barca"
+     },
+     "image_query": "Swieqi Malta",
+     "text": {
+      "en": "Elmo was one of the first to let you get an instant car quote and buy the policy online, and you can still renew motor cover on its website. Live chat runs on the site during working hours, and its branch network keeps growing, with a new branch in Swieqi. Expats on Malta forums often report car quotes from Elmo that beat the big names. The app and self-service side is lighter than the leaders, so expect to finish some things by phone or in a branch.",
+      "mt": "Elmo kienet fost l-ewwel li ħallietek tieħu kwotazzjoni tal-karozza minnufih u tixtri l-polza online, u għadek tista' ġġedded il-kopertura tal-mutur fuq is-sit. Il-live chat jaħdem fuq is-sit fil-ħinijiet tax-xogħol, u n-netwerk tal-fergħat qed jikber, b'fergħa ġdida fis-Swieqi. Barranin fuq forums ta' Malta spiss jirrappurtaw kwotazzjonijiet tal-karozza minn Elmo orħos mill-ismijiet il-kbar. In-naħa tal-app u s-self-service hija eħfef mill-mexxejja, għalhekk stenna li tlesti xi affarijiet bit-telefon jew f'fergħa.",
+      "it": "Elmo è stata tra le prime a offrire un preventivo auto immediato e l'acquisto online, e sul sito si può ancora rinnovare la polizza auto. La chat dal vivo funziona negli orari d'ufficio e la rete di filiali cresce, con una nuova sede a Swieqi. Sui forum di expat a Malta molti riportano preventivi auto di Elmo più bassi dei grandi nomi. App e self service sono più leggeri rispetto ai leader, quindi qualcosa va chiuso al telefono o in filiale."
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Elmo Insurance",
+        "mt": "Mur fuq Elmo Insurance",
+        "it": "Vai su Elmo Insurance"
+       },
+       "url": "https://www.elmoinsurance.com"
+      }
+     ],
+     "image_alt": "Elmo Insurance",
+     "image": "article-img/malta-digital-insurance-compared/07.jpg",
+     "credit": {
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Is-Swieqi_-_Triq_L-Gharbiel.jpg",
+      "file": "File:Malta - Is-Swieqi - Triq L-Gharbiel.jpg"
+     }
+    },
+    {
+     "name": "Citadel Insurance",
+     "url": "https://www.citadelplc.com",
+     "locality": "Insurer",
+     "badge": {
+      "en": "Solid all-rounder",
+      "mt": "Għażla soda għal kollox",
+      "it": "Un buon tuttofare"
+     },
+     "cuisine": {
+      "en": "Motor, home, travel, health, life",
+      "mt": "Mutur, dar, vjaġġar, saħħa, ħajja",
+      "it": "Auto, casa, viaggio, salute, vita"
+     },
+     "image_query": "Floriana Granaries Malta",
+     "text": {
+      "en": "Citadel sells motor, home and travel cover directly on its website, lets you renew motor, home and marine policies and track a motor claim online, and has a mobile app plus live chat with a real person. It is also the only Maltese-owned composite insurer, so life, health and general cover sit under one roof. It ranks last here because its digital tools have not moved as fast as the leaders and it publishes fewer price offers, not because the cover is weak.",
+      "mt": "Citadel tbigħ kopertura tal-mutur, dar u vjaġġar direttament fuq is-sit, tħallik iġġedded poloz tal-mutur, dar u baħar u ssegwi claim tal-mutur online, u għandha app u live chat ma' persuna vera. Hija wkoll l-uniku assiguratur kompost ta' sidien Maltin, għalhekk ħajja, saħħa u kopertura ġenerali huma taħt saqaf wieħed. Hija l-aħħar hawn għax l-għodod diġitali tagħha ma mxewx malajr daqs il-mexxejja u tippubblika inqas offerti tal-prezz, mhux għax il-kopertura hija dgħajfa.",
+      "it": "Citadel vende polizze auto, casa e viaggio direttamente sul sito, permette di rinnovare auto, casa e nautica e di seguire un sinistro auto online, e ha un'app più la chat con una persona vera. È anche l'unica compagnia composita di proprietà maltese, quindi vita, salute e danni sono sotto lo stesso tetto. È ultima qui perché i suoi strumenti digitali non sono cresciuti alla stessa velocità dei leader e pubblica meno offerte di prezzo, non perché la copertura sia debole."
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Go to Citadel Insurance",
+        "mt": "Mur fuq Citadel Insurance",
+        "it": "Vai su Citadel Insurance"
+       },
+       "url": "https://www.citadelplc.com"
+      }
+     ],
+     "image_alt": "Citadel Insurance",
+     "image": "article-img/malta-digital-insurance-compared/08.jpg",
+     "credit": {
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Pjazza_San_Publju_-_The_Granaries_%2B_Catholic_Institute_01_ies.jpg",
+      "file": "File:Malta - Floriana - Pjazza San Publju - The Granaries + Catholic Institute 01 ies.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Our tip: get an online quote from two of the top four, then call the third with that number in hand. Many insurers will match or beat it to keep or win you. And if you are already paying for a Revolut plan, check whether its travel cover means you can drop a separate travel policy.",
+  "mt": "Il-parir tagħna: ieħu kwotazzjoni online minn tnejn mill-ewwel erbgħa, imbagħad ċempel lit-tielet b'dak in-numru f'idejk. Ħafna assiguraturi jaqblu miegħu jew jagħmlu aħjar biex iżommuk jew jirbħuk. U jekk diġà qed tħallas għal pjan Revolut, iċċekkja jekk il-kopertura tal-ivvjaġġar tiegħu tfissirx li tista' tneħħi polza separata tal-ivvjaġġar.",
+  "it": "Il nostro consiglio: fai un preventivo online con due delle prime quattro, poi chiama la terza con quel numero in mano. Molte compagnie lo eguagliano o lo battono pur di tenerti o conquistarti. E se paghi già un piano Revolut, controlla se la sua copertura viaggio ti permette di eliminare una polizza viaggio separata."
+ },
+ "sources": [
+  {
+   "name": "MAPFRE Malta: online motor quote",
+   "url": "https://getaquote.mapfre.com.mt/motor-quote.aspx"
+  },
+  {
+   "name": "MAPFRE Malta: 25% new vehicle discount",
+   "url": "https://www.mapfre.com.mt/individuals/motor-car-insurance/discount/"
+  },
+  {
+   "name": "MAPFRE Malta: payment portal",
+   "url": "https://www.mapfre.com.mt/payment-portal/"
+  },
+  {
+   "name": "Atlas: car insurance",
+   "url": "https://www.atlas.com.mt/insurance/motor/"
+  },
+  {
+   "name": "Atlas: HomeLet",
+   "url": "https://www.atlas.com.mt/insurance/homelet/"
+  },
+  {
+   "name": "GasanMamo: client portal",
+   "url": "https://gasanmamo.com/news/gasanmamo-insurance-launch-client-portal"
+  },
+  {
+   "name": "GasanMamo: SaveMore discount",
+   "url": "https://gasanmamo.com/savemore"
+  },
+  {
+   "name": "GO Insure",
+   "url": "https://www.go.com.mt/go-insure/"
+  },
+  {
+   "name": "Revolut: travel insurance eligibility",
+   "url": "https://help.revolut.com/en-CY/help/insurance-products/insuring-my-travel/before-going-abroad/do-i-need-to-tell-you-when-i-go-away-on-holiday/"
+  },
+  {
+   "name": "Laferla on Trustpilot",
+   "url": "https://uk.trustpilot.com/review/www.laferla.com.mt"
+  },
+  {
+   "name": "Malta Business Weekly: Citadel live chat",
+   "url": "https://maltabusinessweekly.com/citadel-insurance-launches-live-chat-service/9546/"
+  },
+  {
+   "name": "Business Now: MFSA on insurance value for money",
+   "url": "https://businessnow.mt/mfsa-finds-gaps-in-insurance-costs-and-customer-protection/"
+  }
+ ],
+ "preview": true,
+ "_preview": true,
+ "hero_image": "article-img/malta-digital-insurance-compared/hero.jpg",
+ "hero_credit": {
+  "author": "Txllxt TxllxT",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Sliema_-_Tower_Road_01.jpg",
+  "file": "File:Malta - Sliema - Tower Road 01.jpg"
+ }
+}
