@@ -7,6 +7,8 @@ on:
         description: "search terms, separated by |"
         required: true
         default: "minced beef|beef|chicken breast|eggs|rice"
+permissions:
+  contents: write
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -32,5 +34,10 @@ jobs:
           done
           for s in greens smart; do ./grocery --store "$s" categories --json > "out/${s}__categories.json" 2> "out/${s}__categories.err" || true; done
           ls -la out
-      - uses: actions/upload-artifact@v4
-        with: { name: price-scan, path: out }
+      - name: push results to the price-scan branch
+        run: |
+          cd out
+          git init -q -b price-scan
+          git config user.name "price-scan"; git config user.email "price-scan@users.noreply.github.com"
+          git add -A && git commit -qm "scan $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" price-scan
