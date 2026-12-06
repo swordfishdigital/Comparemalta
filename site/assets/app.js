@@ -463,6 +463,12 @@ const ADS = [
       mt: "L-aħħar film ta' wamo juri l-kont tan-negozju aġġornat: għaqqad il-kontijiet l-oħra tan-negozju f'post wieħed, ara l-ħlasijiet tal-POS jidħlu f'ħin reali u staqsi lill-assistent Oliva dwar il-finanzi tiegħek. Fil-klassifika tagħna ta' tmien kontijiet tan-negozju f'Malta, wamo ħareġ it-tieni u huwa l-irħas u l-aktar malajr biex tibda.",
       it: "L'ultimo film di wamo mostra il conto business rinnovato: collega gli altri conti aziendali in un unico posto, vedi gli accrediti POS in tempo reale e chiedi all'assistente Oliva delle tue finanze. Nella nostra classifica di otto conti business a Malta wamo è secondo ed è il più economico e il più rapido da aprire."},
     more: "#article/best-business-account-malta"},
+  {id: "welbees-double-cashback-2026", brand: "Welbee's Supermarket", yt: "yIrfE-Ye__k", published: "2026-12-02T13:06:00Z", len: "0:25",
+    title: {en: "Double Cashback is back at Welbee's", mt: "Id-Double Cashback reġa' lura għand Welbee's", it: "Torna il Double Cashback da Welbee's"},
+    take: {en: "From 4 to 27 December Welbee's doubles the cashback on your shop when you scan its loyalty card or app. A €50 to €99.99 shop normally earns €3, so €6 this month. In our 10-item basket check Welbee's came out €5.35 (15.7%) dearer than PAVI/PAMA, so the double cashback narrows the gap on a bigger shop rather than closing it.",
+      mt: "Mill-4 sas-27 ta' Diċembru Welbee's tirdoppja l-cashback fuq ix-xirja tiegħek meta tiskennja l-karta jew l-app tal-lealtà. Xirja ta' €50 sa €99.99 normalment tagħtik €3, għalhekk €6 dan ix-xahar. Fil-kontroll tagħna ta' basket ta' 10 prodotti Welbee's ħarġet €5.35 (15.7%) aktar għolja minn PAVI/PAMA, għalhekk id-double cashback inaqqas id-differenza fuq xirja akbar iżda ma jneħħihiex.",
+      it: "Dal 4 al 27 dicembre Welbee's raddoppia il cashback sulla spesa se scansioni la carta o l'app fedeltà. Una spesa da 50 a 99,99 € normalmente vale 3 €, quindi 6 € questo mese. Nel nostro confronto su un paniere di 10 prodotti Welbee's è risultato più caro di PAVI/PAMA di 5,35 € (15,7%), quindi il doppio cashback riduce la differenza su una spesa più grande ma non la annulla."},
+    more: "#groceries", more_label: {en: "Compare supermarkets", mt: "Qabbel is-supermarkets", it: "Confronta i supermercati"}},
 ];
 const AT = {en: {tag: "Ad watch", by: "Official ad by", take: "Blue's take", more: "Compare business accounts", play: "Play the ad"},
   mt: {tag: "Għajn fuq ir-reklami", by: "Reklam uffiċjali ta'", take: "Blue jgħid", more: "Qabbel il-kontijiet tan-negozju", play: "Ara r-reklam"},
@@ -473,14 +479,14 @@ const adCard = n => `
   <div class="ad-card" data-yt="${esc(n.yt)}">
     <button class="ad-vid" type="button" aria-label="${esc(at("play"))}: ${esc(tx(n.title))}"><img src="https://i.ytimg.com/vi/${esc(n.yt)}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ad-play">▶</span>${n.len ? `<span class="ad-len">${esc(n.len)}</span>` : ""}</button>
     <div class="ad-body"><div class="meta"><span class="ad-tag">${at("tag")}</span>${at("by")} ${esc(n.brand)} · ${ago(n.published)}</div>
-      <h3>${esc(tx(n.title))}</h3><p><b>${at("take")}:</b> ${esc(tx(n.take))}</p>${n.more ? `<a class="link" href="${esc(n.more)}">${at("more")} →</a>` : ""}</div>
+      <h3>${esc(tx(n.title))}</h3><p><b>${at("take")}:</b> ${esc(tx(n.take))}</p>${n.more ? `<a class="link" href="${esc(n.more)}">${n.more_label ? esc(tx(n.more_label)) : at("more")} →</a>` : ""}</div>
   </div>`;
 document.addEventListener("click", e => {
   const b = e.target.closest && e.target.closest(".ad-vid"); if (!b) return;
   const id = b.parentElement.dataset.yt;
   b.outerHTML = `<div class="ad-vid on"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 });
-const AD_SLOTS = [2, 5]; // 3rd and 6th item of the news stream
+const AD_SLOTS = [2, 5, 7]; // 3rd, 6th and 8th item of the news stream
 // the three newest articles always sit in the top ten, spaced out (2nd, 5th and 8th story); older ones fall in by date
 const ART_SLOTS = [1, 4, 7];
 function mixNews(items, arts) {
