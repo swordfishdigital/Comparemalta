@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:39:26+00:00",
+ "updated": "2026-12-06T12:46:34+00:00",
  "items": [
   {
    "id": "e2103f19f241",
@@ -33,6 +33,17 @@
    "image": "news-img/e9c2ca20a687.jpg",
    "topic": "Politics",
    "image_src": "https://cdn-attachments.timesofmalta.com/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1920x1280.png"
+  },
+  {
+   "id": "a7e44b97647d",
+   "title": "‘Democracy should not be taken for granted’: Borg pledges to defend it as PN prepares reforms",
+   "url": "https://newsbook.com.mt/en/democracy-should-not-be-taken-for-granted-borg-pledges-to-defend-it-as-pn-prepares-reforms/",
+   "source": "Newsbook",
+   "published": "2026-12-06T11:30:24+00:00",
+   "summary": "Alex Borg on Sunday described the 1986 murder of Raymond Caruana and the frame-up of Pietru Pawl Busuttil as “traumatic” events that however shaped Malta’s democracy. \nThe post ‘Democracy should not be taken for granted’",
+   "image": "news-img/a7e44b97647d.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26214656/Bagit-2027-Budget-Alex-Borg-Reazzjoni-4.jpg"
   },
   {
    "id": "177a24aa3dd3",
@@ -418,17 +429,6 @@
    "image": "news-img/c32dfa4f5569.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-59-1024x577.jpg"
-  },
-  {
-   "id": "00e5c4fbf35d",
-   "title": "ADPD accuses Caruana of using six-year-old report to justify ‘two-tier’ Budget",
-   "url": "https://newsbook.com.mt/en/adpd-accuses-caruana-of-using-six-year-old-report-to-justify-two-tier-budget/",
-   "source": "Newsbook",
-   "published": "2026-12-05T13:55:46+00:00",
-   "summary": "The Green Party has accused finance minister Clyde Caruana of using a six-year-old population report to justify a “two-tier” 2027 Budget that targets third-country nationals, arguing the government ignored its own warnin",
-   "image": "news-img/00e5c4fbf35d.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/30115004/Clyde-Caruana-jippubblika-r-rapport-dwar-il-popolazzjoni5-218x150.jpeg"
   },
   {
    "id": "1d0dc1e8a0fc",
