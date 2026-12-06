@@ -43,8 +43,8 @@ Confrontiamo 65 offerte di cambio valuta e trasferimenti di 10 fornitori a Malta
 | Western Union | EUR → TRY | 54.079,18 | 2,00% | €2,99 | 54,2414 | 1,71% | - | 7,9 |
 | OFX | EUR → TRY | 53.136,37 | 3,71% | €10,00 | 53,6731 | 2,74% | - | 5,4 |
 | Remitly | EUR → PHP | 68.911,86 | 0,61% | €0,99 | 68,9801 | 0,52% | - | 9,9 |
-| Wise | EUR → PHP | 68.830,15 | 0,73% | €7,32 | 69,3377 | 0,00% | Within 1 day | 9,7 |
 | Instarem | EUR → PHP | 68.803,14 | 0,77% | €0 | 68,8031 | 0,77% | - | 9,7 |
+| Wise | EUR → PHP | 68.830,15 | 0,73% | €7,32 | 69,3377 | 0,00% | Within 1 day | 9,7 |
 | MoneyGram | EUR → PHP | 68.660,00 | 0,98% | €0 | 68,6600 | 0,98% | - | 9,3 |
 | WorldRemit | EUR → PHP | 68.600,71 | 1,06% | €1,99 | 68,7375 | 0,87% | - | 9,2 |
 | Western Union | EUR → PHP | 68.153,23 | 1,71% | €0,99 | 68,2208 | 1,61% | - | 8,3 |
