@@ -154,6 +154,9 @@ def fmt(v, f, lang, yes="✓", no="✕"):
         return "∞" if v >= 999 else nf(v, 0, lang)
     if f == "bool":
         return yes if v else no
+    if f == "insp":  # insurance price: a published price, or how to get one
+        return {"online": {"en": "Online quote", "mt": "Kwotazzjoni online", "it": "Preventivo online"},
+                "request": {"en": "Quote on request", "mt": "Kwotazzjoni fuq talba", "it": "Preventivo su richiesta"}}.get(v, {}).get(lang, str(v))
     if f == "price":
         return "€" * int(v)
     if f == "amt":
