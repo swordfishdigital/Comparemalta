@@ -36,7 +36,7 @@ Inqabblu 65 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċ
 | OFX | EUR → CHF | 889.02 | 3.70% | €10.00 | 0.8980 | 2.73% | - | 5.4 |
 | PayPal | EUR → CHF | 877.25 | 4.98% | €1.99 | 0.8790 | 4.79% | - | 3.5 |
 | MoneyGram | EUR → CHF | 861.38 | 6.70% | €4.99 | 0.8657 | 6.23% | - | 1.0 |
-| Wise | EUR → TRY | 54,802.33 | 0.69% | €6.92 | 55.1842 | 0.00% | Minutes | 9.8 |
+| Wise | EUR → TRY | 54,802.33 | 0.69% | €6.92 | 55.1842 | 0.00% | Instant | 9.8 |
 | Instarem | EUR → TRY | 54,775.76 | 0.74% | €0 | 54.7758 | 0.74% | - | 9.7 |
 | MoneyGram | EUR → TRY | 54,565.91 | 1.12% | €1.99 | 54.6747 | 0.92% | - | 9.1 |
 | Remitly | EUR → TRY | 54,566.36 | 1.12% | €2.99 | 54.7300 | 0.82% | - | 9.1 |
@@ -66,7 +66,7 @@ Inqabblu 65 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċ
 | Skrill | EUR → NPR | 157,846.10 | 2.00% | €0 | 157.8461 | 2.00% | - | 7.9 |
 | Xoom | EUR → NPR | 157,520.10 | 2.20% | €0 | 157.5201 | 2.20% | - | 7.6 |
 | Western Union | EUR → NPR | 157,486.11 | 2.23% | €2.99 | 157.9584 | 1.93% | - | 7.5 |
-| Wise | EUR → AUD | 1,635.58 | 0.54% | €5.36 | 1.6444 | 0.00% | Instant | 10.0 |
+| Wise | EUR → AUD | 1,635.58 | 0.54% | €5.36 | 1.6444 | 0.00% | Minutes | 10.0 |
 | Instarem | EUR → AUD | 1,631.83 | 0.76% | €0 | 1.6318 | 0.76% | - | 9.7 |
 | Xoom | EUR → AUD | 1,613.58 | 1.87% | €1.99 | 1.6168 | 1.68% | - | 8.1 |
 | Remitly | EUR → AUD | 1,613.86 | 1.86% | €2.99 | 1.6187 | 1.56% | - | 8.1 |
