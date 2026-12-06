@@ -362,7 +362,7 @@ def static_pages(seo):
                   {"@context": "https://schema.org", "@type": "ItemList", "name": title, "itemListElement": items_ld},
                   {"@context": "https://schema.org", **seo.crumbs([(s["home"], seo.url(lang)), (s["today"], seo.url(lang)), (title, canonical)])}]
             page = seo.head(lang, f"{title} | CompareMalta.ai", summary, canonical, alternates, 3, ld, md_href=canonical + "index.md",
-                            image=hero or f"og/{lang}/articles.png", wh=(960, 600) if hero else (1200, 630), og_type="article")
+                            image=(f"{hero}?v=" + hashlib.md5(str(a.get("hero_query") or a.get("hero_photo")).encode()).hexdigest()[:8]) if hero else f"og/{lang}/articles.png", wh=(960, 600) if hero else (1200, 630), og_type="article")
             page = page.replace("</style>", CSS + "</style>", 1)
             spo = a.get("sponsor")
             spon_by = (' · ' + html.escape(_txt(spo["label"], lang)) + ' <a href="' + html.escape(spo["url"]) + '" rel="noopener sponsored" target="_blank">' + html.escape(spo["name"]) + '</a>') if spo else ""
