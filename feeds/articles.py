@@ -153,7 +153,7 @@ def _picture(slug, key, query, cache):
         return {}
 
 
-def _site_picture(slug, key, page, cache, home=None, crop=None):
+def _site_picture(slug, key, page, cache, home=None, crop=None, min_w=600):
     """The picture a company publishes for link previews (og:image) on its own page, with the site as credit."""
     dest = IMG / slug / f"{key}.jpg"
     ck = f"{slug}/{key}"
@@ -174,7 +174,7 @@ def _site_picture(slug, key, page, cache, home=None, crop=None):
                       if not re.search(r"logo|icon|sprite|favicon|avatar|flag|badge|payment|-\d{2}x\d{2}\.", u, re.I)]
         for u in dict.fromkeys(html.unescape(c) for c in cands):
             try:
-                _save(urljoin(page, u), dest, fit=True, min_w=600, crop=crop)
+                _save(urljoin(page, u), dest, fit=True, min_w=min_w, crop=crop)
             except Exception as e:  # noqa: BLE001  try the next candidate
                 log.info("articles: skip %s: %s", u, e)
                 continue
@@ -212,7 +212,7 @@ def load_all():
         for sec in a.get("sections", []):
             for it in sec.get("items", []):
                 n += 1
-                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, it.get("url"), it.get("image_crop"))) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
+                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, it.get("url"), it.get("image_crop"), 280 if it.get("cover") else 600)) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
         out.append(a)
     save_json(STATE / "article_images.json", cache)
     out.sort(key=lambda a: a["date"], reverse=True)

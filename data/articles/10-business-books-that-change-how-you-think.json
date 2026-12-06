@@ -378,7 +378,8 @@
        "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
       }
      ],
-     "image_query": "File:Omaha Skyline viewed from Harrah's, August 2026.jpg"
+     "image_site": "https://covers.openlibrary.org/b/isbn/9780966446111-L.jpg?default=false",
+     "cover": true
     },
     {
      "name": "The Hero with a Thousand Faces",
@@ -420,7 +421,8 @@
        "url": "https://en.wikipedia.org/wiki/Joseph_Campbell"
       }
      ],
-     "image_query": "File:Bieszczady - sunrise from Chatka Puchatka (1).jpg"
+     "image_site": "https://covers.openlibrary.org/b/isbn/9781577315933-L.jpg?default=false",
+     "cover": true
     },
     {
      "name": "Jony Ive: The Genius Behind Apple's Greatest Products",
@@ -504,7 +506,8 @@
        "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
       }
      ],
-     "image_query": "File:Fork in the Coast Path - left to stay on the path, right for the road, Staddon Heights - geograph.org.uk - 7188261.jpg"
+     "image_site": "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg?default=false",
+     "cover": true
     },
     {
      "name": "The Innovator's Dilemma",
@@ -546,7 +549,8 @@
        "url": "https://en.wikipedia.org/wiki/Clayton_Christensen"
       }
      ],
-     "image_query": "File:Hard disk drive platter, Samsung MP0402H.jpg"
+     "image_site": "https://covers.openlibrary.org/b/isbn/9781633691780-L.jpg?default=false",
+     "cover": true
     },
     {
      "name": "High Output Management",
