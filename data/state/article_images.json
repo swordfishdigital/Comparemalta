@@ -546,6 +546,14 @@
   "v": 2
  },
  "malta-supermarket-staples-price-check/03": {
+  "query": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-PAVI-PAMA-Card.png",
+  "credit": {
+   "site": "apsbank.com.mt",
+   "url": "https://www.apsbank.com.mt/pavi-pama/"
+  },
+  "v": 3
+ },
+ "malta-supermarket-staples-price-check/04": {
   "query": "File:Florenz fleischtheke.jpg",
   "credit": {
    "author": "Moritz Zimmermann",
@@ -555,7 +563,7 @@
   },
   "v": 2
  },
- "malta-supermarket-staples-price-check/04": {
+ "malta-supermarket-staples-price-check/05": {
   "query": "File:Food in Malta 24.jpg",
   "credit": {
    "author": "Continentaleurope",
@@ -565,7 +573,7 @@
   },
   "v": 2
  },
- "malta-supermarket-staples-price-check/05": {
+ "malta-supermarket-staples-price-check/06": {
   "query": "https://www.scotts.com.mt",
   "credit": {
    "site": "scotts.com.mt",
@@ -573,7 +581,15 @@
   },
   "v": 3
  },
- "malta-supermarket-staples-price-check/06": {
+ "malta-supermarket-staples-price-check/07": {
+  "query": "https://framerusercontent.com/images/46ZmnCPaD4v48HHEDDiRvcMks.png",
+  "credit": {
+   "site": "wamo.io",
+   "url": "https://wamo.io/business-debit-card"
+  },
+  "v": 3
+ },
+ "malta-supermarket-staples-price-check/08": {
   "query": "File:Fresh eggs carton and paper egg tray.jpg",
   "credit": {
    "author": "Peachyeung316",
@@ -583,7 +599,7 @@
   },
   "v": 2
  },
- "malta-supermarket-staples-price-check/07": {
+ "malta-supermarket-staples-price-check/09": {
   "query": "File:LIDL in Qormi 01.jpg",
   "credit": {
    "author": "Continentaleurope",
