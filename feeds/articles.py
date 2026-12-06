@@ -93,10 +93,10 @@ def _save(src_url, dest, fit=False, min_w=0):
             if plain:
                 canvas = Image.new("RGB", (960, 600), (255, 255, 255)); box = (760, 480)
             else:  # a soft, blurred copy of the photo fills the rest
-                cw, ch = (w, int(w / target)) if r > target else (int(h * target), h)
-                cov = img.resize((max(1, int(w * 960 / cw)), max(1, int(h * 600 / ch))))
+                k = max(960 / w, 600 / h)
+                cov = img.resize((max(960, round(w * k)), max(600, round(h * k))))
                 cov = cov.crop(((cov.width - 960) // 2, (cov.height - 600) // 2, (cov.width - 960) // 2 + 960, (cov.height - 600) // 2 + 600))
-                canvas = cov.filter(ImageFilter.GaussianBlur(28)); box = (960, 600)
+                canvas = cov.filter(ImageFilter.GaussianBlur(30)).point(lambda v: int(v * .85 + 30)); box = (960, 600)
             im = img.copy(); im.thumbnail(box, Image.LANCZOS)
             canvas.paste(im, ((960 - im.width) // 2, (600 - im.height) // 2))
             dest.parent.mkdir(parents=True, exist_ok=True)
