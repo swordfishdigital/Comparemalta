@@ -345,7 +345,7 @@
             }
           ],
           "image_alt": "GO Insure",
-          "image_site": "https://www.go.com.mt/go-insure/"
+          "image_site": "https://prodcms.go.com.mt/wp-content/uploads/2025/10/new-goinsure-desktop.jpg"
         },
         {
           "name": "Revolut",
@@ -361,7 +361,7 @@
             "mt": "Vjaġġar",
             "it": "Viaggio"
           },
-          "image_query": "Malta International Airport terminal",
+          "image_query": "File:Revolut card.jpg",
           "text": {
             "en": "Fully digital and nothing to apply for: travel insurance comes with the Premium, Metal and Ultra plans for customers living in the EEA, and switches on automatically. Trips are covered when you pay for them with your Revolut account, and you manage the cover and claims in the app, with a partner insurer handling the claim itself. The catch is price: it is part of a monthly plan, so it is great value if you already pay for one and poor value if you only want travel cover.",
             "mt": "Diġitali għal kollox u m'hemmx għalfejn tapplika: l-assigurazzjoni tal-ivvjaġġar tiġi mal-pjanijiet Premium, Metal u Ultra għal klijenti li jgħixu fiż-ŻEE, u tixgħel waħedha. Il-vjaġġi huma koperti meta tħallas għalihom bil-kont Revolut, u timmaniġġja l-kopertura u l-claims mill-app, b'assiguratur sieħeb jieħu ħsieb il-claim innifsu. Il-problema hija l-prezz: hija parti minn pjan ta' kull xahar, għalhekk hija valur tajjeb jekk diġà tħallas għal wieħed u valur ħażin jekk trid biss kopertura tal-ivvjaġġar.",
@@ -380,8 +380,7 @@
               "url": "https://www.revolut.com/en-MT/"
             }
           ],
-          "image_alt": "Revolut",
-          "image_site": "https://www.revolut.com/en-MT/"
+          "image_alt": "Revolut"
         },
         {
           "name": "Elmo Insurance",

@@ -73,7 +73,7 @@ def _named(name, url=None):
     return f'<a href="{html.escape(url)}" rel="noopener" target="_blank">{html.escape(name)}</a>' if url else html.escape(name)
 
 
-def _save(src_url, dest, fit=False):
+def _save(src_url, dest, fit=False, min_w=0):
     from PIL import Image
 
     img = Image.open(io.BytesIO(http_get(src_url, timeout=20).content))
@@ -81,6 +81,8 @@ def _save(src_url, dest, fit=False):
         img = img.convert("RGBA"); bg = Image.new("RGBA", img.size, (255, 255, 255, 255)); bg.alpha_composite(img); img = bg
     img = img.convert("RGB")
     w, h = img.size
+    if w < min_w:
+        raise ValueError(f"too small: {w}px")
     target = 16 / 10
     if fit and w / h < 1.3:  # logos and square cards: show whole, centred on a white 16:10 canvas
         img.thumbnail((int(600 * .8 * w / h) if w / h < 1 else 760, 480))
@@ -138,23 +140,34 @@ def _picture(slug, key, query, cache):
         return {}
 
 
-def _site_picture(slug, key, page, cache):
+def _site_picture(slug, key, page, cache, home=None):
     """The picture a company publishes for link previews (og:image) on its own page, with the site as credit."""
     dest = IMG / slug / f"{key}.jpg"
     ck = f"{slug}/{key}"
     hit = cache.get(ck)
-    credit = {"site": urlparse(page).netloc.removeprefix("www."), "url": page}
+    home = home or page
+    credit = {"site": urlparse(home).netloc.removeprefix("www."), "url": home}
     if hit and hit.get("query") == page and hit.get("v") == 3 and dest.exists():
         return {"image": f"article-img/{slug}/{key}.jpg", "credit": credit}
     try:
-        doc = http_get(page, timeout=20).text
-        m = (re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)(?::url)?["\'][^>]*content=["\']([^"\']+)', doc, re.I)
-             or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)', doc, re.I))
-        if not m:
-            return {}
-        _save(urljoin(page, html.unescape(m.group(1))), dest, fit=True)
-        cache[ck] = {"query": page, "credit": credit, "v": 3}
-        return {"image": f"article-img/{slug}/{key}.jpg", "credit": credit}
+        if re.search(r"\.(jpe?g|png|webp)(\?|$)", page, re.I):  # a direct image from the company's own site
+            cands = [page]
+        else:
+            doc = http_get(page, timeout=20).text
+            cands = re.findall(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)(?::url)?["\'][^>]*content=["\']([^"\']+)', doc, re.I)
+            cands += re.findall(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)', doc, re.I)
+            # then the page's own large pictures (hero banners), skipping logos and icons
+            cands += [u for u in re.findall(r'(?:src|data-src|srcset)=["\']([^"\' ]+\.(?:jpe?g|png|webp)[^"\' ]*)', doc, re.I)
+                      if not re.search(r"logo|icon|sprite|favicon|avatar|flag|badge|payment|-\d{2}x\d{2}\.", u, re.I)]
+        for u in dict.fromkeys(html.unescape(c) for c in cands):
+            try:
+                _save(urljoin(page, u), dest, fit=True, min_w=600)
+            except Exception as e:  # noqa: BLE001  try the next candidate
+                log.info("articles: skip %s: %s", u, e)
+                continue
+            cache[ck] = {"query": page, "credit": credit, "v": 3}
+            return {"image": f"article-img/{slug}/{key}.jpg", "credit": credit}
+        return {}
     except Exception as e:  # noqa: BLE001
         log.warning("articles: no site picture for %s (%s): %s", ck, page, e)
         return {}
@@ -186,7 +199,7 @@ def load_all():
         for sec in a.get("sections", []):
             for it in sec.get("items", []):
                 n += 1
-                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache)) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
+                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, it.get("url"))) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
         out.append(a)
     save_json(STATE / "article_images.json", cache)
     out.sort(key=lambda a: a["date"], reverse=True)
