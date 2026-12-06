@@ -2,6 +2,7 @@
 
 Gwidi, klassifiki u analiżi minn CompareMalta.ai biex tgħix, tiekol u tibbankja aħjar f'Malta.
 
+- [10 kotba tan-negozju li jibdlu l-mod kif taħseb](https://comparemalta.ai/mt/articles/10-business-books-that-change-how-you-think/) (2026-12-09): Mill-futur tal-flus għall-ittri ta' Buffett, il-vjaġġ tal-eroj u d-disinjatur wara l-iPhone: għaxar kotba li jistħoqqilhom il-btala tal-Milied, b'links għal kull ktieb u awtur.
 - [Ross, kapuljat, ċanga, tiġieġ, bajd: is-7 supermarkets il-kbar ta' Malta mqabbla fuq prezz u kwalità](https://comparemalta.ai/mt/articles/malta-supermarket-staples-price-check/) (2026-12-08): Ipprezzajna ħames prodotti ta' kuljum fl-akbar supermarkets ta' Malta u tajna punti lil kull wieħed fuq il-prezz, il-kwalità u l-għażla. L-orħos basket ma kienx fejn tistenna.
 - [L-aqwa 8 assiguraturi f'Malta biex tixtri online, imqabbla](https://comparemalta.ai/mt/articles/malta-digital-insurance-compared/) (2026-12-06): Tajna punti lill-assiguraturi ta' Malta fuq tliet affarijiet li jgħoddu meta tapplika mill-mowbajl: l-esperjenza diġitali, il-prezz u l-appoġġ lill-klijent.
 - [10 films u 10 serje x'tara dan ix-xitwa, nibdew b'wieħed Malti](https://comparemalta.ai/mt/articles/what-to-watch-10-films-10-series/) (2026-12-04): Il-lista ta' Blue għal-lejliet twal tax-xitwa: għaxar films u għaxar serje, mill-film Malti rebbieħ Żejtune u r-rebbieħ tal-Oscar One Battle After Another sa MobLand, Welcome to El Bulli u s-suċċess Tork Yeraltı.

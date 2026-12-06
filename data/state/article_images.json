@@ -623,5 +623,81 @@
    "file": "File:LIDL in Qormi 01.jpg"
   },
   "v": 2
+ },
+ "10-business-books-that-change-how-you-think/hero": {
+  "query": "File:Long Room Interior, Trinity College Dublin, Ireland - Diliff.jpg",
+  "credit": {
+   "author": "Diliff",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg",
+   "file": "File:Long Room Interior, Trinity College Dublin, Ireland - Diliff.jpg"
+  },
+  "v": 2
+ },
+ "10-business-books-that-change-how-you-think/01": {
+  "query": "https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761",
+  "credit": {
+   "site": "koganpage.com",
+   "url": "https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-business-books-that-change-how-you-think/05": {
+  "query": "File:IMac G3 Bondi Blue, three-quarters view.png",
+  "credit": {
+   "author": "David Fuchs",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:IMac_G3_Bondi_Blue,_three-quarters_view.png",
+   "file": "File:IMac G3 Bondi Blue, three-quarters view.png"
+  },
+  "v": 2
+ },
+ "10-business-books-that-change-how-you-think/07": {
+  "query": "File:Hard disk drive platter, Samsung MP0402H.jpg",
+  "credit": {
+   "author": "Mk2010",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg",
+   "file": "File:Hard disk drive platter, Samsung MP0402H.jpg"
+  },
+  "v": 2
+ },
+ "10-business-books-that-change-how-you-think/08": {
+  "query": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/",
+  "credit": {
+   "site": "penguinrandomhouse.com",
+   "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-business-books-that-change-how-you-think/10": {
+  "query": "File:Chess pieces close up.jpg",
+  "credit": {
+   "author": "Aaaatu",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg",
+   "file": "File:Chess pieces close up.jpg"
+  },
+  "v": 2
+ },
+ "10-business-books-that-change-how-you-think/11": {
+  "query": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/",
+  "credit": {
+   "site": "penguinrandomhouse.com",
+   "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-business-books-that-change-how-you-think/12": {
+  "query": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+  "credit": {
+   "site": "penguinrandomhouse.com",
+   "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/"
+  },
+  "v": 3,
+  "crop": null
  }
 }

@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [10 business books that will change how you think](https://comparemalta.ai/en/articles/10-business-books-that-change-how-you-think/) (2026-12-09): From the future of money to Buffett's letters, the hero's journey and the designer behind the iPhone: ten books worth your Christmas break, with links to every book and author.
 - [Rice, mince, beef, chicken, eggs: Malta's 7 big supermarkets compared on price and quality](https://comparemalta.ai/en/articles/malta-supermarket-staples-price-check/) (2026-12-08): We priced five everyday staples at Malta's biggest supermarkets and scored each one on price, quality and choice. The cheapest basket was not where you would expect.
 - [Malta's 8 best insurers to buy from online, compared](https://comparemalta.ai/en/articles/malta-digital-insurance-compared/) (2026-12-06): We scored Malta's insurers on three things that matter when you apply from your phone: the digital experience, price and customer support.
 - [10 films and 10 series to watch this winter, starting with a Maltese one](https://comparemalta.ai/en/articles/what-to-watch-10-films-10-series/) (2026-12-04): Blue's watchlist for the long winter evenings: ten films and ten series, from the award winning Maltese film Żejtune and the Oscar winner One Battle After Another to MobLand, Welcome to El Bulli and the Turkish hit Yeraltı.

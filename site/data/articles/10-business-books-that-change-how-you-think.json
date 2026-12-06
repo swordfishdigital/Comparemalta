@@ -1,0 +1,877 @@
+{
+ "slug": "10-business-books-that-change-how-you-think",
+ "date": "2026-12-09T06:00:00+00:00",
+ "preview": true,
+ "author": "Olivia Baron",
+ "home_pin_until": "2026-12-12",
+ "topic": {
+  "en": "Books",
+  "mt": "Kotba",
+  "it": "Libri"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "10 business books that will change how you think",
+  "mt": "10 kotba tan-negozju li jibdlu l-mod kif taħseb",
+  "it": "10 libri di business che cambiano il modo di pensare"
+ },
+ "summary": {
+  "en": "From the future of money to Buffett's letters, the hero's journey and the designer behind the iPhone: ten books worth your Christmas break, with links to every book and author.",
+  "mt": "Mill-futur tal-flus għall-ittri ta' Buffett, il-vjaġġ tal-eroj u d-disinjatur wara l-iPhone: għaxar kotba li jistħoqqilhom il-btala tal-Milied, b'links għal kull ktieb u awtur.",
+  "it": "Dal futuro del denaro alle lettere di Buffett, il viaggio dell'eroe e il designer dietro l'iPhone: dieci libri da leggere durante le vacanze di Natale, con i link a ogni libro e autore."
+ },
+ "intro": {
+  "en": "The best business books rarely give you a checklist. They change the questions you ask. We picked ten that do exactly that, mixing money and fintech, capital, management, design, decisions and one classic about myths that has shaped more pitches than any marketing manual.\nEach pick says who it is for and how it shifts your thinking. Links go to the publisher or the book's page, and to each author.",
+  "mt": "L-aqwa kotba tan-negozju rarament jagħtuk lista ta' kontroll. Jibdlu l-mistoqsijiet li tagħmel. Għażilna għaxra li jagħmlu eżatt hekk, b'taħlita ta' flus u fintech, kapital, tmexxija, disinn, deċiżjonijiet u klassiku wieħed dwar il-miti li sawwar aktar pitches minn kwalunkwe manwal tal-marketing.\nKull għażla tgħid għal min hi u kif tbiddel il-ħsieb tiegħek. Il-links imorru għand il-pubblikatur jew il-paġna tal-ktieb, u għal kull awtur.",
+  "it": "I migliori libri di business raramente danno una checklist. Cambiano le domande che ti fai. Ne abbiamo scelti dieci che fanno esattamente questo, tra denaro e fintech, capitale, management, design, decisioni e un classico sui miti che ha ispirato più pitch di qualsiasi manuale di marketing.\nOgni scelta dice a chi è adatta e come cambia il tuo modo di pensare. I link portano all'editore o alla pagina del libro, e a ogni autore."
+ },
+ "hero_query": "File:Long Room Interior, Trinity College Dublin, Ireland - Diliff.jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "The list at a glance",
+    "mt": "Il-lista f'daqqa t'għajn",
+    "it": "La lista in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Author",
+       "mt": "Awtur",
+       "it": "Autore"
+      }
+     },
+     {
+      "label": {
+       "en": "First published",
+       "mt": "L-ewwel pubblikazzjoni",
+       "it": "Prima edizione"
+      }
+     },
+     {
+      "label": {
+       "en": "Best for",
+       "mt": "L-aħjar għal",
+       "it": "Ideale per"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "Future Money: Fintech, AI and Web3",
+      "url": "https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761",
+      "cells": [
+       {
+        "p": "Ronit Ghose"
+       },
+       {
+        "p": "2024"
+       },
+       {
+        "p": {
+         "en": "Money and fintech",
+         "mt": "Flus u fintech",
+         "it": "Denaro e fintech"
+        }
+       }
+      ]
+     },
+     {
+      "name": "The Essays of Warren Buffett",
+      "url": "https://panmacmillan.com/authors/lawrence-a-cunningham/the-essays-of-warren-buffett/9780966446142",
+      "cells": [
+       {
+        "p": "Warren Buffett, edited by Lawrence A. Cunningham"
+       },
+       {
+        "p": "1997"
+       },
+       {
+        "p": {
+         "en": "Capital and judgement",
+         "mt": "Kapital u ġudizzju",
+         "it": "Capitale e giudizio"
+        }
+       }
+      ]
+     },
+     {
+      "name": "The Hero with a Thousand Faces",
+      "url": "https://www.jcf.org/product-page/the-hero-with-a-thousand-faces-ebook",
+      "cells": [
+       {
+        "p": "Joseph Campbell"
+       },
+       {
+        "p": "1949"
+       },
+       {
+        "p": {
+         "en": "Story and leadership",
+         "mt": "Storja u tmexxija",
+         "it": "Racconto e leadership"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Jony Ive: The Genius Behind Apple's Greatest Products",
+      "url": "https://www.penguinrandomhouse.com/books/313546/jony-ive-by-leander-kahney/9780804192651",
+      "cells": [
+       {
+        "p": "Leander Kahney"
+       },
+       {
+        "p": "2013"
+       },
+       {
+        "p": {
+         "en": "Design and product",
+         "mt": "Disinn u prodott",
+         "it": "Design e prodotto"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Thinking, Fast and Slow",
+      "url": "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel",
+      "cells": [
+       {
+        "p": "Daniel Kahneman"
+       },
+       {
+        "p": "2011"
+       },
+       {
+        "p": {
+         "en": "Decisions",
+         "mt": "Deċiżjonijiet",
+         "it": "Decisioni"
+        }
+       }
+      ]
+     },
+     {
+      "name": "The Innovator's Dilemma",
+      "url": "https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma",
+      "cells": [
+       {
+        "p": "Clayton M. Christensen"
+       },
+       {
+        "p": "1997"
+       },
+       {
+        "p": {
+         "en": "Strategy",
+         "mt": "Strateġija",
+         "it": "Strategia"
+        }
+       }
+      ]
+     },
+     {
+      "name": "High Output Management",
+      "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/",
+      "cells": [
+       {
+        "p": "Andrew S. Grove"
+       },
+       {
+        "p": "1983"
+       },
+       {
+        "p": {
+         "en": "Management",
+         "mt": "Tmexxija",
+         "it": "Management"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Poor Charlie's Almanack",
+      "url": "https://www.stripe.press/poor-charlies-almanack",
+      "cells": [
+       {
+        "p": "Charles T. Munger, edited by Peter D. Kaufman"
+       },
+       {
+        "p": "2005"
+       },
+       {
+        "p": {
+         "en": "Mental models",
+         "mt": "Mudelli mentali",
+         "it": "Modelli mentali"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Antifragile",
+      "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/",
+      "cells": [
+       {
+        "p": "Nassim Nicholas Taleb"
+       },
+       {
+        "p": "2012"
+       },
+       {
+        "p": {
+         "en": "Risk",
+         "mt": "Riskju",
+         "it": "Rischio"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Zero to One",
+      "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+      "cells": [
+       {
+        "p": "Peter Thiel with Blake Masters"
+       },
+       {
+        "p": "2014"
+       },
+       {
+        "p": {
+         "en": "Startups",
+         "mt": "Startups",
+         "it": "Startup"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "heading": {
+    "en": "The ten books",
+    "mt": "L-għaxar kotba",
+    "it": "I dieci libri"
+   },
+   "items": [
+    {
+     "name": "Future Money: Fintech, AI and Web3",
+     "url": "https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761",
+     "badge": {
+      "en": "#1 · Money and fintech",
+      "mt": "#1 · Flus u fintech",
+      "it": "#1 · Denaro e fintech"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Ronit Ghose · 2024",
+      "mt": "Ronit Ghose · 2024",
+      "it": "Ronit Ghose · 2024"
+     },
+     "text": {
+      "en": "Ronit Ghose runs Citi's Future of Finance think tank, and his book tells the story of how money is changing through the founders building it, from London and Dubai to Lagos, Karachi and Hong Kong. Fintech, stablecoins, central bank digital currencies, AI and Web3 are all explained in plain language, with the hype stripped out. How it changes your thinking: You stop seeing money as something banks own and start seeing it as software anyone can build on.",
+      "mt": "Ronit Ghose imexxi t-think tank Future of Finance ta' Citi, u l-ktieb tiegħu jirrakkonta kif il-flus qed jinbidlu permezz tal-fundaturi li qed jibnuhom, minn Londra u Dubai sa Lagos, Karachi u Hong Kong. Fintech, stablecoins, muniti diġitali tal-banek ċentrali, AI u Web3 huma spjegati b'lingwa sempliċi, mingħajr il-hype. Kif ibiddel il-mod kif taħseb: Tieqaf tara l-flus bħala xi ħaġa li tagħhom il-banek u tibda tarahom bħala software li kulħadd jista' jibni fuqu.",
+      "it": "Ronit Ghose guida il think tank Future of Finance di Citi, e il suo libro racconta come sta cambiando il denaro attraverso i fondatori che lo costruiscono, da Londra e Dubai a Lagos, Karachi e Hong Kong. Fintech, stablecoin, valute digitali delle banche centrali, AI e Web3 spiegati in modo semplice, senza clamore. Come cambia il tuo modo di pensare: Smetti di vedere il denaro come qualcosa delle banche e inizi a vederlo come software su cui chiunque può costruire."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "Future Money: Fintech, AI and Web3",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://www.koganpage.com/author/ronit-ghose"
+      }
+     ],
+     "image_site": "https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761",
+     "image": "article-img/10-business-books-that-change-how-you-think/01.jpg",
+     "credit": {
+      "site": "koganpage.com",
+      "url": "https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761"
+     }
+    },
+    {
+     "promo": true,
+     "name": "Fuze Business",
+     "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=books",
+     "badge": {
+      "en": "Sponsored · Fuze Business",
+      "mt": "Sponsorjat · Fuze Business",
+      "it": "Sponsorizzato · Fuze Business"
+     },
+     "video": "gBFAjw_T81E",
+     "text": {
+      "en": "Just read Future Money? Fuze Business puts it to work: one account to pay suppliers, collect from clients and convert between currencies and stablecoins, across 60+ jurisdictions and the hard to reach corridors banks often avoid.",
+      "mt": "Għadek kif qrajt Future Money? Fuze Business iħaddmu: kont wieħed biex tħallas il-fornituri, tiġbor mingħand il-klijenti u tikkonverti bejn muniti u stablecoins, f'aktar minn 60 ġurisdizzjoni u fil-kurituri diffiċli li l-banek ħafna drabi jevitaw.",
+      "it": "Hai appena letto Future Money? Fuze Business lo mette in pratica: un solo conto per pagare fornitori, incassare dai clienti e convertire tra valute e stablecoin, in oltre 60 giurisdizioni e nei corridoi difficili che le banche spesso evitano."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Discover Fuze Business",
+        "mt": "Skopri Fuze Business",
+        "it": "Scopri Fuze Business"
+       },
+       "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=books"
+      },
+      {
+       "label": {
+        "en": "Fuze on LinkedIn",
+        "mt": "Fuze fuq LinkedIn",
+        "it": "Fuze su LinkedIn"
+       },
+       "url": "https://www.linkedin.com/company/fuzehq"
+      }
+     ]
+    },
+    {
+     "name": "The Essays of Warren Buffett",
+     "url": "https://panmacmillan.com/authors/lawrence-a-cunningham/the-essays-of-warren-buffett/9780966446142",
+     "badge": {
+      "en": "#2 · Capital and judgement",
+      "mt": "#2 · Kapital u ġudizzju",
+      "it": "#2 · Capitale e giudizio"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Warren Buffett, edited by Lawrence A. Cunningham · 1997",
+      "mt": "Warren Buffett, edited by Lawrence A. Cunningham · 1997",
+      "it": "Warren Buffett, edited by Lawrence A. Cunningham · 1997"
+     },
+     "text": {
+      "en": "Buffett never wrote a business book, but his letters to Berkshire Hathaway shareholders are the closest thing. Lawrence Cunningham arranged them by theme: governance, buying businesses, valuation, accounting and what to do with spare cash. It is the book Buffett himself autographs most. How it changes your thinking: You learn to judge a business by its owner's earnings and its people, not by next quarter's headline.",
+      "mt": "Buffett qatt ma kiteb ktieb tan-negozju, iżda l-ittri tiegħu lill-azzjonisti ta' Berkshire Hathaway huma l-eqreb ħaġa. Lawrence Cunningham ġabarhom skont it-tema: governanza, xiri ta' negozji, valwazzjoni, kontabilità u x'tagħmel bil-flus żejda. Huwa l-ktieb li Buffett innifsu jiffirma l-aktar. Kif ibiddel il-mod kif taħseb: Titgħallem tiġġudika negozju mill-qligħ veru u min-nies tiegħu, mhux mill-aħbar tat-trimestru li ġej.",
+      "it": "Buffett non ha mai scritto un libro di business, ma le sue lettere agli azionisti di Berkshire Hathaway sono la cosa più vicina. Lawrence Cunningham le ha ordinate per tema: governance, acquisizioni, valutazione, contabilità e cosa fare con la liquidità in eccesso. È il libro che Buffett autografa più spesso. Come cambia il tuo modo di pensare: Impari a giudicare un'azienda dai suoi utili reali e dalle persone, non dal titolo del prossimo trimestre."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "The Essays of Warren Buffett",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://panmacmillan.com/authors/lawrence-a-cunningham/the-essays-of-warren-buffett/9780966446142"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+      }
+     ],
+     "image_site": "https://panmacmillan.com/authors/lawrence-a-cunningham/the-essays-of-warren-buffett/9780966446142"
+    },
+    {
+     "name": "The Hero with a Thousand Faces",
+     "url": "https://www.jcf.org/product-page/the-hero-with-a-thousand-faces-ebook",
+     "badge": {
+      "en": "#3 · Story and leadership",
+      "mt": "#3 · Storja u tmexxija",
+      "it": "#3 · Racconto e leadership"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Joseph Campbell · 1949",
+      "mt": "Joseph Campbell · 1949",
+      "it": "Joseph Campbell · 1949"
+     },
+     "text": {
+      "en": "Not a business book at all, which is the point. Campbell compared myths from across the world and found one shape underneath them: the hero's journey of a call, a trial, a crisis and a return with something new. Founders, marketers and filmmakers from George Lucas onwards have used it to understand why some stories move people. How it changes your thinking: Your company, your customer and your own career start to look like a journey with stages, not a straight line.",
+      "mt": "Mhux ktieb tan-negozju, u dan hu l-punt. Campbell qabbel miti minn madwar id-dinja u sab forma waħda taħthom: il-vjaġġ tal-eroj, b'sejħa, prova, kriżi u ritorn b'xi ħaġa ġdida. Fundaturi, nies tal-marketing u produtturi tal-films minn George Lucas 'il quddiem użawh biex jifhmu għaliex xi stejjer iqanqlu lin-nies. Kif ibiddel il-mod kif taħseb: Il-kumpanija, il-klijent u l-karriera tiegħek jibdew jidhru bħala vjaġġ bi stadji, mhux linja dritta.",
+      "it": "Non è affatto un libro di business, ed è proprio questo il punto. Campbell ha confrontato miti di tutto il mondo trovando una forma comune: il viaggio dell'eroe, con una chiamata, una prova, una crisi e un ritorno con qualcosa di nuovo. Fondatori, esperti di marketing e registi, da George Lucas in poi, lo usano per capire perché certe storie coinvolgono. Come cambia il tuo modo di pensare: La tua azienda, il cliente e la tua carriera iniziano a sembrare un viaggio a tappe, non una linea retta."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "The Hero with a Thousand Faces",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://www.jcf.org/product-page/the-hero-with-a-thousand-faces-ebook"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Joseph_Campbell"
+      }
+     ],
+     "image_site": "https://www.jcf.org/product-page/the-hero-with-a-thousand-faces-ebook"
+    },
+    {
+     "name": "Jony Ive: The Genius Behind Apple's Greatest Products",
+     "url": "https://www.penguinrandomhouse.com/books/313546/jony-ive-by-leander-kahney/9780804192651",
+     "badge": {
+      "en": "#4 · Design and product",
+      "mt": "#4 · Disinn u prodott",
+      "it": "#4 · Design e prodotto"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Leander Kahney · 2013",
+      "mt": "Leander Kahney · 2013",
+      "it": "Leander Kahney · 2013"
+     },
+     "text": {
+      "en": "Jony Ive has never written his own book, so this is the one to read: the first biography of the designer behind the iMac, iPod, iPhone and Apple Watch. Leander Kahney follows him from design school in Newcastle to Apple's studio and explains how his small team worked: obsessing over materials, prototyping endlessly and saying no to almost everything. How it changes your thinking: Design stops being decoration and becomes how the product works, down to the last screw.",
+      "mt": "Jony Ive qatt ma kiteb ktieb tiegħu, għalhekk dan hu l-ktieb li għandek taqra: l-ewwel bijografija tad-disinjatur wara l-iMac, l-iPod, l-iPhone u l-Apple Watch. Leander Kahney isegwih mill-iskola tad-disinn f'Newcastle sal-istudio ta' Apple u jispjega kif kien jaħdem it-tim żgħir tiegħu: ossessjoni bil-materjali, prototipi bla tmiem u le għal kważi kollox. Kif ibiddel il-mod kif taħseb: Id-disinn jieqaf ikun dekorazzjoni u jsir kif jaħdem il-prodott, sal-aħħar vit.",
+      "it": "Jony Ive non ha mai scritto un suo libro, quindi è questo quello da leggere: la prima biografia del designer dietro iMac, iPod, iPhone e Apple Watch. Leander Kahney lo segue dalla scuola di design a Newcastle allo studio di Apple e spiega come lavorava il suo piccolo team: ossessione per i materiali, prototipi infiniti e dire no a quasi tutto. Come cambia il tuo modo di pensare: Il design smette di essere decorazione e diventa come funziona il prodotto, fino all'ultima vite."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "Jony Ive: The Genius Behind Apple's Greatest Products",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://www.penguinrandomhouse.com/books/313546/jony-ive-by-leander-kahney/9780804192651"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Leander_Kahney"
+      }
+     ],
+     "image_query": "File:IMac G3 Bondi Blue, three-quarters view.png",
+     "image": "article-img/10-business-books-that-change-how-you-think/05.jpg",
+     "credit": {
+      "author": "David Fuchs",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:IMac_G3_Bondi_Blue,_three-quarters_view.png",
+      "file": "File:IMac G3 Bondi Blue, three-quarters view.png"
+     }
+    },
+    {
+     "name": "Thinking, Fast and Slow",
+     "url": "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel",
+     "badge": {
+      "en": "#5 · Decisions",
+      "mt": "#5 · Deċiżjonijiet",
+      "it": "#5 · Decisioni"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Daniel Kahneman · 2011",
+      "mt": "Daniel Kahneman · 2011",
+      "it": "Daniel Kahneman · 2011"
+     },
+     "text": {
+      "en": "The Nobel prize winning psychologist's summary of a lifetime of research into how we really decide. System 1 is fast, intuitive and often wrong; System 2 is slow, careful and lazy. Anchoring, loss aversion and overconfidence all show up in pricing, hiring and investment committees every week. How it changes your thinking: You start asking which system made your last big call, and you trust your gut a little less.",
+      "mt": "Is-sommarju tal-psikologu rebbieħ tal-Premju Nobel ta' ħajja sħiħa ta' riċerka dwar kif verament niddeċiedu. Is-Sistema 1 hija mgħaġġla, intwittiva u ħafna drabi żbaljata; is-Sistema 2 hija bil-mod, attenta u għażżiena. L-ankraġġ, il-biża' mit-telf u l-kunfidenza żejda jidhru fil-prezzijiet, fir-reklutaġġ u fil-kumitati tal-investiment kull ġimgħa. Kif ibiddel il-mod kif taħseb: Tibda tistaqsi liema sistema ħadet l-aħħar deċiżjoni kbira tiegħek, u tafda l-istint ftit inqas.",
+      "it": "La sintesi di una vita di ricerca dello psicologo premio Nobel su come decidiamo davvero. Il Sistema 1 è veloce, intuitivo e spesso sbagliato; il Sistema 2 è lento, attento e pigro. Ancoraggio, avversione alla perdita ed eccesso di fiducia compaiono ogni settimana in prezzi, assunzioni e comitati d'investimento. Come cambia il tuo modo di pensare: Inizi a chiederti quale sistema ha preso la tua ultima grande decisione, e ti fidi un po' meno dell'istinto."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "Thinking, Fast and Slow",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+      }
+     ],
+     "image_site": "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel"
+    },
+    {
+     "name": "The Innovator's Dilemma",
+     "url": "https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma",
+     "badge": {
+      "en": "#6 · Strategy",
+      "mt": "#6 · Strateġija",
+      "it": "#6 · Strategia"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Clayton M. Christensen · 1997",
+      "mt": "Clayton M. Christensen · 1997",
+      "it": "Clayton M. Christensen · 1997"
+     },
+     "text": {
+      "en": "Why do well run companies, doing everything their best customers ask, still get overtaken? The Harvard professor's answer, drawn from the disk drive industry, is disruptive innovation: cheaper, simpler products start at the bottom of the market and move up. Every bank watching neobanks and stablecoins is living this book. How it changes your thinking: Listening to your best customers can be exactly what puts you out of business.",
+      "mt": "Għaliex kumpaniji mmexxija tajjeb, li jagħmlu dak kollu li jitolbu l-aqwa klijenti tagħhom, xorta jinqabżu? It-tweġiba tal-professur ta' Harvard, meħuda mill-industrija tad-disk drives, hija l-innovazzjoni li tfixkel: prodotti orħos u aktar sempliċi jibdew mill-qiegħ tas-suq u jitilgħu. Kull bank li qed jara n-neobanks u l-istablecoins qed jgħix dan il-ktieb. Kif ibiddel il-mod kif taħseb: Li tisma' lill-aqwa klijenti tiegħek jista' jkun eżattament dak li jeqirdek.",
+      "it": "Perché aziende ben gestite, che fanno tutto ciò che chiedono i migliori clienti, vengono comunque superate? La risposta del professore di Harvard, tratta dall'industria dei dischi rigidi, è l'innovazione dirompente: prodotti più economici e semplici partono dal basso del mercato e salgono. Ogni banca che osserva neobanche e stablecoin sta vivendo questo libro. Come cambia il tuo modo di pensare: Ascoltare i migliori clienti può essere proprio ciò che ti fa chiudere."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "The Innovator's Dilemma",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Clayton_Christensen"
+      }
+     ],
+     "image_query": "File:Hard disk drive platter, Samsung MP0402H.jpg",
+     "image": "article-img/10-business-books-that-change-how-you-think/07.jpg",
+     "credit": {
+      "author": "Mk2010",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg",
+      "file": "File:Hard disk drive platter, Samsung MP0402H.jpg"
+     }
+    },
+    {
+     "name": "High Output Management",
+     "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/",
+     "badge": {
+      "en": "#7 · Management",
+      "mt": "#7 · Tmexxija",
+      "it": "#7 · Management"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Andrew S. Grove · 1983",
+      "mt": "Andrew S. Grove · 1983",
+      "it": "Andrew S. Grove · 1983"
+     },
+     "text": {
+      "en": "Intel's former CEO treats management like a production line: a manager's output is the output of the team. One to ones, meetings that earn their time, leading indicators and the objectives and key results (OKR) system that Google later made famous all start here. Short, practical and still the founders' favourite. How it changes your thinking: Your calendar becomes a tool with leverage, and every meeting has to prove its output.",
+      "mt": "L-eks CEO ta' Intel jittratta t-tmexxija bħal linja tal-produzzjoni: ir-riżultat ta' manager huwa r-riżultat tat-tim. Laqgħat wieħed ma' wieħed, laqgħat li jiswew il-ħin, indikaturi bikrin u s-sistema tal-OKR li Google aktar tard għamlet famuża kollha jibdew hawn. Qasir, prattiku u għadu l-favorit tal-fundaturi. Kif ibiddel il-mod kif taħseb: Il-kalendarju jsir għodda b'impatt, u kull laqgħa trid turi r-riżultat tagħha.",
+      "it": "L'ex CEO di Intel tratta il management come una linea di produzione: l'output di un manager è l'output del team. One to one, riunioni che valgono il loro tempo, indicatori anticipatori e il sistema OKR reso poi famoso da Google nascono tutti qui. Breve, pratico e ancora il preferito dei fondatori. Come cambia il tuo modo di pensare: Il calendario diventa uno strumento con leva, e ogni riunione deve dimostrare il proprio risultato."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "High Output Management",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Andrew_Grove"
+      }
+     ],
+     "image_site": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/",
+     "image": "article-img/10-business-books-that-change-how-you-think/08.jpg",
+     "credit": {
+      "site": "penguinrandomhouse.com",
+      "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/"
+     }
+    },
+    {
+     "promo": true,
+     "name": "Fuze Business",
+     "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=books",
+     "badge": {
+      "en": "Sponsored · Fuze Business",
+      "mt": "Sponsorjat · Fuze Business",
+      "it": "Sponsorizzato · Fuze Business"
+     },
+     "video": "Ew8gAskq2Jk",
+     "text": {
+      "en": "Grove would approve: Fuze Business says companies can go live in 48 hours, then pay, collect and convert from a single dashboard instead of juggling banks in every market.",
+      "mt": "Grove kien japprova: Fuze Business jgħid li l-kumpaniji jistgħu jibdew fi 48 siegħa, imbagħad iħallsu, jiġbru u jikkonvertu minn dashboard waħda minflok jiġġieldu ma' banek f'kull suq.",
+      "it": "Grove approverebbe: secondo Fuze Business le aziende possono partire in 48 ore, poi pagare, incassare e convertire da un'unica dashboard invece di destreggiarsi tra banche in ogni mercato."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Discover Fuze Business",
+        "mt": "Skopri Fuze Business",
+        "it": "Scopri Fuze Business"
+       },
+       "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=books"
+      },
+      {
+       "label": {
+        "en": "Fuze on LinkedIn",
+        "mt": "Fuze fuq LinkedIn",
+        "it": "Fuze su LinkedIn"
+       },
+       "url": "https://www.linkedin.com/company/fuzehq"
+      }
+     ]
+    },
+    {
+     "name": "Poor Charlie's Almanack",
+     "url": "https://www.stripe.press/poor-charlies-almanack",
+     "badge": {
+      "en": "#8 · Mental models",
+      "mt": "#8 · Mudelli mentali",
+      "it": "#8 · Modelli mentali"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Charles T. Munger, edited by Peter D. Kaufman · 2005",
+      "mt": "Charles T. Munger, edited by Peter D. Kaufman · 2005",
+      "it": "Charles T. Munger, edited by Peter D. Kaufman · 2005"
+     },
+     "text": {
+      "en": "Buffett's partner for half a century explains his latticework of mental models: borrow the big ideas from psychology, physics, biology and history, and check every decision against all of them. The talks are funny, blunt and full of inversion: work out how to fail, then avoid it. Stripe Press publishes it free to read online. How it changes your thinking: You stop asking how to win and start asking what would guarantee a loss.",
+      "mt": "Is-sieħeb ta' Buffett għal nofs seklu jispjega x-xibka tiegħu ta' mudelli mentali: issellef l-ideat il-kbar mill-psikoloġija, il-fiżika, il-bijoloġija u l-istorja, u ċċekkja kull deċiżjoni magħhom kollha. It-taħditiet huma umoristiċi, diretti u mimlijin inverżjoni: ara kif tfalli, imbagħad evitah. Stripe Press tippubblikah b'xejn biex taqrah online. Kif ibiddel il-mod kif taħseb: Tieqaf tistaqsi kif tirbaħ u tibda tistaqsi x'jiggarantixxi telfa.",
+      "it": "Il socio di Buffett per mezzo secolo spiega la sua rete di modelli mentali: prendere le grandi idee da psicologia, fisica, biologia e storia, e verificare ogni decisione con tutte. I discorsi sono divertenti, diretti e pieni di inversione: capire come fallire, poi evitarlo. Stripe Press lo pubblica gratis da leggere online. Come cambia il tuo modo di pensare: Smetti di chiederti come vincere e inizi a chiederti cosa garantirebbe una sconfitta."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "Poor Charlie's Almanack",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://www.stripe.press/poor-charlies-almanack"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Charlie_Munger"
+      }
+     ],
+     "image_query": "File:Chess pieces close up.jpg",
+     "image": "article-img/10-business-books-that-change-how-you-think/10.jpg",
+     "credit": {
+      "author": "Aaaatu",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg",
+      "file": "File:Chess pieces close up.jpg"
+     }
+    },
+    {
+     "name": "Antifragile",
+     "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/",
+     "badge": {
+      "en": "#9 · Risk",
+      "mt": "#9 · Riskju",
+      "it": "#9 · Rischio"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Nassim Nicholas Taleb · 2012",
+      "mt": "Nassim Nicholas Taleb · 2012",
+      "it": "Nassim Nicholas Taleb · 2012"
+     },
+     "text": {
+      "en": "Some things break under stress, some survive it, and some get stronger because of it. Taleb, a former options trader, argues that businesses, careers and economies should be built to gain from shocks: small bets with big upside, slack instead of tight efficiency, and owners with skin in the game. How it changes your thinking: Volatility stops being the enemy; fragility you cannot see becomes the thing to fear.",
+      "mt": "Xi affarijiet jinkisru taħt il-pressjoni, xi wħud jgħadduha, u xi wħud isiru aktar b'saħħithom minħabba fiha. Taleb, eks negozjant tal-options, isostni li n-negozji, il-karrieri u l-ekonomiji għandhom jinbnew biex jibbenefikaw mix-xokkijiet: imħatri żgħar b'potenzjal kbir, marġni minflok effiċjenza stretta, u sidien li jġorru r-riskju. Kif ibiddel il-mod kif taħseb: Il-volatilità tieqaf tkun l-għadu; il-fraġilità li ma tarahiex issir il-ħaġa li tibża' minnha.",
+      "it": "Alcune cose si rompono sotto stress, altre sopravvivono, altre ancora ne escono più forti. Taleb, ex trader di opzioni, sostiene che aziende, carriere ed economie vanno costruite per guadagnare dagli shock: piccole scommesse con grande potenziale, margini invece di efficienza estrema, e proprietari che rischiano in prima persona. Come cambia il tuo modo di pensare: La volatilità smette di essere il nemico; la fragilità che non vedi diventa ciò da temere."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "Antifragile",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb"
+      }
+     ],
+     "image_site": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/",
+     "image": "article-img/10-business-books-that-change-how-you-think/11.jpg",
+     "credit": {
+      "site": "penguinrandomhouse.com",
+      "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+     }
+    },
+    {
+     "name": "Zero to One",
+     "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+     "badge": {
+      "en": "#10 · Startups",
+      "mt": "#10 · Startups",
+      "it": "#10 · Startup"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Peter Thiel with Blake Masters · 2014",
+      "mt": "Peter Thiel with Blake Masters · 2014",
+      "it": "Peter Thiel with Blake Masters · 2014"
+     },
+     "text": {
+      "en": "Based on the PayPal cofounder's Stanford class on startups. Copying what works takes the world from 1 to n; creating something new takes it from 0 to 1. Thiel asks every founder one uncomfortable question: what important truth do very few people agree with you on? Short enough for a flight to London. How it changes your thinking: Competition starts to look like a trap, and being different looks safer than being better.",
+      "mt": "Ibbażat fuq il-kors ta' Stanford dwar startups tal-kofundatur ta' PayPal. Li tikkopja dak li jaħdem jieħu d-dinja minn 1 għal n; li toħloq xi ħaġa ġdida jeħodha minn 0 għal 1. Thiel jistaqsi lil kull fundatur mistoqsija waħda skomda: liema verità importanti ftit li xejn nies jaqblu miegħek dwarha? Qasir biżżejjed għal titjira lejn Londra. Kif ibiddel il-mod kif taħseb: Il-kompetizzjoni tibda tidher bħala nassa, u li tkun differenti jidher aktar sigur milli tkun aħjar.",
+      "it": "Basato sul corso di Stanford sulle startup del cofondatore di PayPal. Copiare ciò che funziona porta il mondo da 1 a n; creare qualcosa di nuovo lo porta da 0 a 1. Thiel pone a ogni fondatore una domanda scomoda: quale verità importante condividono con te pochissime persone? Abbastanza breve per un volo per Londra. Come cambia il tuo modo di pensare: La concorrenza inizia a sembrare una trappola, ed essere diversi più sicuro che essere migliori."
+     },
+     "no_map": true,
+     "schema_type": "Book",
+     "image_alt": "Zero to One",
+     "actions": [
+      {
+       "label": {
+        "en": "About the book",
+        "mt": "Dwar il-ktieb",
+        "it": "Il libro"
+       },
+       "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/"
+      },
+      {
+       "label": {
+        "en": "About the author",
+        "mt": "Dwar l-awtur",
+        "it": "L'autore"
+       },
+       "url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+      }
+     ],
+     "image_site": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+     "image": "article-img/10-business-books-that-change-how-you-think/12.jpg",
+     "credit": {
+      "site": "penguinrandomhouse.com",
+      "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/"
+     }
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Our take: if you only read one this winter, make it the one furthest from your day job. Bankers should read Campbell, designers should read Buffett, and everyone should read Kahneman before their next big decision.",
+  "mt": "Il-fehma tagħna: jekk se taqra wieħed biss dan ix-xitwa, agħżel dak l-aktar 'il bogħod mix-xogħol tiegħek. Il-bankiera għandhom jaqraw lil Campbell, id-disinjaturi lil Buffett, u kulħadd għandu jaqra lil Kahneman qabel id-deċiżjoni kbira li jmiss.",
+  "it": "Il nostro parere: se quest'inverno ne leggi uno solo, scegli quello più lontano dal tuo lavoro. I banchieri leggano Campbell, i designer Buffett, e tutti Kahneman prima della prossima grande decisione."
+ },
+ "sources": [
+  {
+   "name": "Future Money: Fintech, AI and Web3 (Ronit Ghose)",
+   "url": "https://www.koganpage.com/accounting-finance-banking/future-money-9781398612761"
+  },
+  {
+   "name": "The Essays of Warren Buffett (Warren Buffett, edited by Lawrence A. Cunningham)",
+   "url": "https://panmacmillan.com/authors/lawrence-a-cunningham/the-essays-of-warren-buffett/9780966446142"
+  },
+  {
+   "name": "The Hero with a Thousand Faces (Joseph Campbell)",
+   "url": "https://www.jcf.org/product-page/the-hero-with-a-thousand-faces-ebook"
+  },
+  {
+   "name": "Jony Ive: The Genius Behind Apple's Greatest Products (Leander Kahney)",
+   "url": "https://www.penguinrandomhouse.com/books/313546/jony-ive-by-leander-kahney/9780804192651"
+  },
+  {
+   "name": "Thinking, Fast and Slow (Daniel Kahneman)",
+   "url": "https://www.penguin.co.uk/books/56314/thinking-fast-and-slow-by-kahneman-daniel"
+  },
+  {
+   "name": "The Innovator's Dilemma (Clayton M. Christensen)",
+   "url": "https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma"
+  },
+  {
+   "name": "High Output Management (Andrew S. Grove)",
+   "url": "https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/"
+  },
+  {
+   "name": "Poor Charlie's Almanack (Charles T. Munger, edited by Peter D. Kaufman)",
+   "url": "https://www.stripe.press/poor-charlies-almanack"
+  },
+  {
+   "name": "Antifragile (Nassim Nicholas Taleb)",
+   "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+  },
+  {
+   "name": "Zero to One (Peter Thiel with Blake Masters)",
+   "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/"
+  },
+  {
+   "name": "Fuze Business",
+   "url": "https://www.fuzebusiness.com/"
+  }
+ ],
+ "sponsor": {
+  "name": "Fuze Business",
+  "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=books",
+  "label": {
+   "en": "Powered by",
+   "mt": "Powered by",
+   "it": "Powered by"
+  },
+  "cta": {
+   "en": "Discover Fuze Business",
+   "mt": "Skopri Fuze Business",
+   "it": "Scopri Fuze Business"
+  },
+  "text": {
+   "en": "This reading list is brought to you by Fuze Business, the B2B account from Fuze for cross-border payments. Pay suppliers, collect from clients and convert between currencies and stablecoins from one account, across 60+ jurisdictions.",
+   "mt": "Din il-lista tal-qari tasal għandek minn Fuze Business, il-kont B2B ta' Fuze għal pagamenti bejn il-pajjiżi. Ħallas il-fornituri, iġbor mingħand il-klijenti u kkonverti bejn muniti u stablecoins minn kont wieħed, f'aktar minn 60 ġurisdizzjoni.",
+   "it": "Questa lista di lettura vi è offerta da Fuze Business, il conto B2B di Fuze per i pagamenti internazionali. Paga i fornitori, incassa dai clienti e converti tra valute e stablecoin da un unico conto, in oltre 60 giurisdizioni."
+  },
+  "logo_url": "https://www.fuzebusiness.com/logo-dark.png",
+  "logo": "article-img/10-business-books-that-change-how-you-think/sponsor-logo.png"
+ },
+ "_preview": true,
+ "hero_image": "article-img/10-business-books-that-change-how-you-think/hero.jpg",
+ "hero_credit": {
+  "author": "Diliff",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg",
+  "file": "File:Long Room Interior, Trinity College Dublin, Ireland - Diliff.jpg"
+ }
+}
