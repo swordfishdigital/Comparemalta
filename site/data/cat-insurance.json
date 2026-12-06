@@ -1,6 +1,6 @@
 {
  "slug": "insurance",
- "updated": "2026-12-06T12:32:33+00:00",
+ "updated": "2026-12-06T12:34:29+00:00",
  "items": [
   {
    "provider": "MAPFRE Malta",
@@ -55,6 +55,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.elmoinsurance.com",
+   "apply_url": "https://www.elmoinsurance.com",
    "logo": "logos/elmoinsurance.com.png",
    "logo_light": false
   },
@@ -70,6 +71,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.citadelplc.com",
+   "apply_url": "https://www.citadelplc.com",
    "logo": "logos/citadelplc.com.png",
    "logo_light": false
   },
@@ -85,6 +87,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.laferla.com.mt",
+   "apply_url": "https://www.laferla.com.mt",
    "logo": "logos/laferla.com.mt.png",
    "logo_light": false
   },
@@ -128,6 +131,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/",
+   "apply_url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/",
    "logo": "logos/atlas.com.mt.png",
    "logo_light": false
   },
@@ -143,6 +147,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://gasanmamo.com",
+   "apply_url": "https://gasanmamo.com",
    "logo": "logos/gasanmamo.com.png",
    "logo_light": false
   },
@@ -158,6 +163,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.laferla.com.mt",
+   "apply_url": "https://www.laferla.com.mt",
    "logo": "logos/laferla.com.mt.png",
    "logo_light": false
   },
@@ -172,6 +178,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.citadelplc.com",
+   "apply_url": "https://www.citadelplc.com",
    "logo": "logos/citadelplc.com.png",
    "logo_light": false
   },
@@ -186,6 +193,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.atlas.com.mt/insurance/travel/",
+   "apply_url": "https://www.atlas.com.mt/insurance/travel/",
    "logo": "logos/atlas.com.mt.png",
    "logo_light": false
   },
@@ -231,6 +239,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.laferla.com.mt",
+   "apply_url": "https://www.laferla.com.mt",
    "logo": "logos/laferla.com.mt.png",
    "logo_light": false
   },
@@ -245,6 +254,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.citadelplc.com",
+   "apply_url": "https://www.citadelplc.com",
    "logo": "logos/citadelplc.com.png",
    "logo_light": false
   },
@@ -339,6 +349,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://www.atlas.com.mt",
+   "apply_url": "https://www.atlas.com.mt",
    "logo": "logos/atlas.com.mt.png",
    "logo_light": false
   },
@@ -354,6 +365,7 @@
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
    "source_url": "https://gasanmamo.com",
+   "apply_url": "https://gasanmamo.com",
    "logo": "logos/gasanmamo.com.png",
    "logo_light": false
   },
