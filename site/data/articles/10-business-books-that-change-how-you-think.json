@@ -638,40 +638,6 @@
      }
     },
     {
-     "promo": true,
-     "name": "Fuze Business",
-     "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=books",
-     "badge": {
-      "en": "Sponsored · Fuze Business",
-      "mt": "Sponsorjat · Fuze Business",
-      "it": "Sponsorizzato · Fuze Business"
-     },
-     "video": "Ew8gAskq2Jk",
-     "text": {
-      "en": "Grove would approve: Fuze Business says companies can go live in 48 hours, then pay, collect and convert from a single dashboard instead of juggling banks in every market.",
-      "mt": "Grove kien japprova: Fuze Business jgħid li l-kumpaniji jistgħu jibdew fi 48 siegħa, imbagħad iħallsu, jiġbru u jikkonvertu minn dashboard waħda minflok jiġġieldu ma' banek f'kull suq.",
-      "it": "Grove approverebbe: secondo Fuze Business le aziende possono partire in 48 ore, poi pagare, incassare e convertire da un'unica dashboard invece di destreggiarsi tra banche in ogni mercato."
-     },
-     "actions": [
-      {
-       "label": {
-        "en": "Discover Fuze Business",
-        "mt": "Skopri Fuze Business",
-        "it": "Scopri Fuze Business"
-       },
-       "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=books"
-      },
-      {
-       "label": {
-        "en": "Fuze on LinkedIn",
-        "mt": "Fuze fuq LinkedIn",
-        "it": "Fuze su LinkedIn"
-       },
-       "url": "https://www.linkedin.com/company/fuzehq"
-      }
-     ]
-    },
-    {
      "name": "Poor Charlie's Almanack",
      "url": "https://www.stripe.press/poor-charlies-almanack",
      "badge": {
@@ -712,7 +678,7 @@
       }
      ],
      "image_query": "File:Chess pieces close up.jpg",
-     "image": "article-img/10-business-books-that-change-how-you-think/10.jpg",
+     "image": "article-img/10-business-books-that-change-how-you-think/09.jpg",
      "credit": {
       "author": "Aaaatu",
       "license": "CC BY-SA 4.0",
@@ -761,7 +727,7 @@
       }
      ],
      "image_site": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/",
-     "image": "article-img/10-business-books-that-change-how-you-think/11.jpg",
+     "image": "article-img/10-business-books-that-change-how-you-think/10.jpg",
      "credit": {
       "site": "penguinrandomhouse.com",
       "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
@@ -808,7 +774,7 @@
       }
      ],
      "image_site": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
-     "image": "article-img/10-business-books-that-change-how-you-think/12.jpg",
+     "image": "article-img/10-business-books-that-change-how-you-think/11.jpg",
      "credit": {
       "site": "penguinrandomhouse.com",
       "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/"

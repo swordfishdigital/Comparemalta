@@ -674,20 +674,19 @@
   "v": 2
  },
  "10-business-books-that-change-how-you-think/10": {
-  "query": "File:Chess pieces close up.jpg",
-  "credit": {
-   "author": "Aaaatu",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg",
-   "file": "File:Chess pieces close up.jpg"
-  },
-  "v": 2
- },
- "10-business-books-that-change-how-you-think/11": {
   "query": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/",
   "credit": {
    "site": "penguinrandomhouse.com",
    "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-business-books-that-change-how-you-think/11": {
+  "query": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/",
+  "credit": {
+   "site": "penguinrandomhouse.com",
+   "url": "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/"
   },
   "v": 3,
   "crop": null
@@ -728,6 +727,16 @@
    "license": "CC BY-SA 2.0",
    "url": "https://commons.wikimedia.org/wiki/File:Fork_in_the_Coast_Path_-_left_to_stay_on_the_path,_right_for_the_road,_Staddon_Heights_-_geograph.org.uk_-_7188261.jpg",
    "file": "File:Fork in the Coast Path - left to stay on the path, right for the road, Staddon Heights - geograph.org.uk - 7188261.jpg"
+  },
+  "v": 2
+ },
+ "10-business-books-that-change-how-you-think/09": {
+  "query": "File:Chess pieces close up.jpg",
+  "credit": {
+   "author": "Aaaatu",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg",
+   "file": "File:Chess pieces close up.jpg"
   },
   "v": 2
  }
