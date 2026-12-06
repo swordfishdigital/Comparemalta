@@ -532,6 +532,42 @@ async function topTableHtml() {
       ${ctaCell(r, spec.cat, i === 0)}</tr>`).join("")}
   </tbody></table>`;
 }
+/* home hero: Blue's line first, then ads, news and Blue Picks in a fixed order, a new slide every 8 seconds.
+   Ads are labelled as ads; an ad plays in place (nothing loads from YouTube until the visitor presses play). */
+const HR = {en: {ad: "Ad", news: "News", pick: "Blue Pick", play: "Play the ad"}, mt: {ad: "Reklam", news: "Aħbarijiet", pick: "Blue Pick", play: "Ara r-reklam"},
+  it: {ad: "Pubblicità", news: "Notizie", pick: "Blue Pick", play: "Guarda lo spot"}};
+function heroSlides(items, arts) {
+  const h = HR[lang] || HR.en, ads = adItems(), A = artItems(arts).filter(a => a.image), N = items.filter(n => n.kind !== "article" && n.image);
+  const seq = [["blue"], ["ad", ads[0]], ["news", N[0]], ["pick", A[0]], ["ad", ads[1]], ["news", N[1]], ["pick", A[1]], ["ad", ads[2]]].filter(([k, x]) => k === "blue" || x);
+  const box = (eb, title) => `<div class="says"><p class="eyebrow">${eb}</p><p>${esc(title)}</p></div>`;
+  const img = src => `<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`;
+  const slides = seq.map(([k, x], i) => {
+    const on = i === 0 ? " on" : "";
+    if (k === "blue") return `<div class="hs hs-blue${on}">${V.hero()}<div class="says"><p class="eyebrow">${t("says")}</p><p>“${t("quote")}”</p></div></div>`;
+    if (k === "ad") return `<div class="hs hs-ad${on}" data-yt="${esc(x.yt)}" data-tr="hero_ad_${esc(x.id)}">${img(`https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg`)}<button class="hs-play" type="button" aria-label="${esc(h.play)}: ${esc(tx(x.title))}">▶</button>${box(`<span class="hs-tag">${h.ad}</span> · ${esc(x.brand)}`, tx(x.title))}</div>`;
+    if (k === "news") return `<a class="hs${on}" ${nLink(x)} data-tr="hero_news">${img(x.image)}${box(`${h.news} · ${esc(x.source || "")}`, x.title)}</a>`;
+    return `<a class="hs${on}" href="${esc(x.url)}" data-tr="hero_pick">${img(x.image)}${box(h.pick, x.title)}</a>`;
+  });
+  setTimeout(heroRotate, 0);
+  return slides.join("") + (slides.length > 1 ? `<div class="hs-dots">${slides.map((_, i) => `<button type="button" class="${i ? "" : "on"}" aria-label="${i + 1}"></button>`).join("")}</div>` : "");
+}
+function heroRotate() {
+  const root = $("#heroRot"); if (!root || root.dataset.go) return;
+  root.dataset.go = 1;
+  const S = [...root.querySelectorAll(".hs")], dots = [...root.querySelectorAll(".hs-dots button")];
+  if (S.length < 2) return;
+  let i = 0, hold = false, stop = false;
+  const show = n => { i = (n + S.length) % S.length; S.forEach((s, j) => s.classList.toggle("on", j === i)); dots.forEach((d, j) => d.classList.toggle("on", j === i)); };
+  const timer = setInterval(() => { if (!document.body.contains(root)) return clearInterval(timer); if (!hold && !stop && !document.hidden) show(i + 1); }, 8000);
+  root.addEventListener("mouseenter", () => hold = true); root.addEventListener("mouseleave", () => hold = false);
+  dots.forEach((d, j) => d.onclick = e => { e.preventDefault(); show(j); });
+  root.querySelectorAll(".hs-ad").forEach(sl => sl.onclick = () => {
+    if (sl.querySelector("iframe")) return;
+    stop = true;
+    sl.insertAdjacentHTML("afterbegin", `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(sl.dataset.yt)}?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`);
+    sl.classList.add("playing");
+  });
+}
 async function pageHome() {
   const [news, mk, fx, st, arts] = await Promise.all([get("news"), get("markets"), get("fx"), get("status"), get("articles")]);
   const items = news?.items || [];
@@ -552,7 +588,7 @@ async function pageHome() {
       <form class="search" id="heroForm"><input id="heroQ" placeholder="${t("ph")}" autocomplete="off"><button class="btn navy">${t("compare")}</button></form>
       <div class="chips">${t("chips").map(c => `<button class="chip" type="button" data-q="${esc(c)}">${esc(c)}</button>`).join("")}</div>
     </div>
-    <div class="hero-card">${V.hero()}<div class="says"><p class="eyebrow">${t("says")}</p><p>“${t("quote")}”</p></div></div>
+    <div class="hero-card" id="heroRot">${heroSlides(items, arts)}</div>
   </section>
 
   <section class="section doors" style="padding-top:20px">
