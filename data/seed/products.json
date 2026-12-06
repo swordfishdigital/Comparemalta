@@ -825,7 +825,8 @@
    "url": "https://www.elmoinsurance.com",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.elmoinsurance.com"
+   "source_url": "https://www.elmoinsurance.com",
+   "apply_url": "https://www.elmoinsurance.com"
   },
   {
    "provider": "Citadel Insurance",
@@ -838,7 +839,8 @@
    "url": "https://www.citadelplc.com",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.citadelplc.com"
+   "source_url": "https://www.citadelplc.com",
+   "apply_url": "https://www.citadelplc.com"
   },
   {
    "provider": "Laferla Insurance",
@@ -851,7 +853,8 @@
    "url": "https://www.laferla.com.mt",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.laferla.com.mt"
+   "source_url": "https://www.laferla.com.mt",
+   "apply_url": "https://www.laferla.com.mt"
   },
   {
    "provider": "GO Insure",
@@ -888,7 +891,8 @@
    "url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/"
+   "source_url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/",
+   "apply_url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/"
   },
   {
    "provider": "GasanMamo",
@@ -901,7 +905,8 @@
    "url": "https://gasanmamo.com",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://gasanmamo.com"
+   "source_url": "https://gasanmamo.com",
+   "apply_url": "https://gasanmamo.com"
   },
   {
    "provider": "Laferla Insurance",
@@ -914,7 +919,8 @@
    "url": "https://www.laferla.com.mt",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.laferla.com.mt"
+   "source_url": "https://www.laferla.com.mt",
+   "apply_url": "https://www.laferla.com.mt"
   },
   {
    "provider": "Citadel Insurance",
@@ -926,7 +932,8 @@
    "url": "https://www.citadelplc.com",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.citadelplc.com"
+   "source_url": "https://www.citadelplc.com",
+   "apply_url": "https://www.citadelplc.com"
   },
   {
    "provider": "Atlas Insurance",
@@ -938,7 +945,8 @@
    "url": "https://www.atlas.com.mt/insurance/travel/",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.atlas.com.mt/insurance/travel/"
+   "source_url": "https://www.atlas.com.mt/insurance/travel/",
+   "apply_url": "https://www.atlas.com.mt/insurance/travel/"
   },
   {
    "provider": "MAPFRE Malta",
@@ -977,7 +985,8 @@
    "url": "https://www.laferla.com.mt",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.laferla.com.mt"
+   "source_url": "https://www.laferla.com.mt",
+   "apply_url": "https://www.laferla.com.mt"
   },
   {
    "provider": "Citadel Insurance",
@@ -989,7 +998,8 @@
    "url": "https://www.citadelplc.com",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.citadelplc.com"
+   "source_url": "https://www.citadelplc.com",
+   "apply_url": "https://www.citadelplc.com"
   },
   {
    "provider": "Atlas Insurance",
@@ -1069,7 +1079,8 @@
    "url": "https://www.atlas.com.mt",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://www.atlas.com.mt"
+   "source_url": "https://www.atlas.com.mt",
+   "apply_url": "https://www.atlas.com.mt"
   },
   {
    "provider": "GasanMamo",
@@ -1082,7 +1093,8 @@
    "url": "https://gasanmamo.com",
    "checked": "2026-12-06T12:00:00+00:00",
    "demo": false,
-   "source_url": "https://gasanmamo.com"
+   "source_url": "https://gasanmamo.com",
+   "apply_url": "https://gasanmamo.com"
   },
   {
    "provider": "Elmo Insurance",
