@@ -38,8 +38,8 @@ Confrontiamo 65 offerte di cambio valuta e trasferimenti di 10 fornitori a Malta
 | MoneyGram | EUR → CHF | 861,38 | 6,70% | €4,99 | 0,8657 | 6,23% | - | 1,0 |
 | Wise | EUR → TRY | 54.802,33 | 0,69% | €6,92 | 55,1842 | 0,00% | Minutes | 9,8 |
 | Instarem | EUR → TRY | 54.775,76 | 0,74% | €0 | 54,7758 | 0,74% | - | 9,7 |
-| Remitly | EUR → TRY | 54.566,36 | 1,12% | €2,99 | 54,7300 | 0,82% | - | 9,1 |
 | MoneyGram | EUR → TRY | 54.565,91 | 1,12% | €1,99 | 54,6747 | 0,92% | - | 9,1 |
+| Remitly | EUR → TRY | 54.566,36 | 1,12% | €2,99 | 54,7300 | 0,82% | - | 9,1 |
 | Western Union | EUR → TRY | 54.079,18 | 2,00% | €2,99 | 54,2414 | 1,71% | - | 7,9 |
 | OFX | EUR → TRY | 53.136,37 | 3,71% | €10,00 | 53,6731 | 2,74% | - | 5,4 |
 | Remitly | EUR → PHP | 68.911,86 | 0,61% | €0,99 | 68,9801 | 0,52% | - | 9,9 |
@@ -52,8 +52,8 @@ Confrontiamo 65 offerte di cambio valuta e trasferimenti di 10 fornitori a Malta
 | PayPal | EUR → PHP | 65.821,75 | 5,07% | €3,99 | 66,0854 | 4,69% | - | 3,4 |
 | OFX | EUR → PHP | 65.747,88 | 5,18% | €10,00 | 66,4120 | 4,22% | - | 3,2 |
 | Instarem | EUR → INR | 100.062,73 | 0,62% | €0 | 100,0627 | 0,62% | - | 9,9 |
-| Remitly | EUR → INR | 100.020,04 | 0,66% | €2,99 | 100,3200 | 0,36% | - | 9,8 |
 | Wise | EUR → INR | 100.008,42 | 0,67% | €6,70 | 100,6830 | 0,00% | Minutes | 9,8 |
+| Remitly | EUR → INR | 100.020,04 | 0,66% | €2,99 | 100,3200 | 0,36% | - | 9,8 |
 | Skrill | EUR → INR | 99.864,20 | 0,81% | €0 | 99,8642 | 0,81% | - | 9,6 |
 | MoneyGram | EUR → INR | 99.810,00 | 0,87% | €0 | 99,8100 | 0,87% | - | 9,5 |
 | Western Union | EUR → INR | 99.735,04 | 0,94% | €1,99 | 99,9339 | 0,74% | - | 9,4 |

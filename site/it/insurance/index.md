@@ -4,7 +4,7 @@ _Aggiornato il 6 dicembre 2026 · https://comparemalta.ai/it/insurance/_
 
 ## Risposta rapida
 
-Confrontiamo 26 offerte di assicurazioni di 9 fornitori a Malta, verificate il 6 dicembre 2026. La maggior parte delle compagnie a Malta non pubblica i prezzi: il premio dipende da te, dall'auto, dalla casa o dall'animale. Mostriamo un prezzo solo dove la compagnia lo pubblica, quindi chiedi due o tre preventivi. Coperture, franchigie ed esclusioni cambiano, quindi non diamo un punteggio complessivo. Alcuni valori sono dati di esempio finché non colleghiamo il feed live di quel fornitore; verifica con il fornitore prima di decidere.
+Confrontiamo 26 offerte di assicurazioni di 9 fornitori a Malta, verificate il 6 dicembre 2026. La maggior parte delle compagnie a Malta non pubblica i prezzi: il premio dipende da te, dall'auto, dalla casa o dall'animale. Mostriamo un prezzo solo dove la compagnia lo pubblica, quindi chiedi due o tre preventivi. Coperture, franchigie ed esclusioni cambiano, quindi non diamo un punteggio complessivo.
 
 ## Confronto completo
 
@@ -56,6 +56,9 @@ Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pag
 
 - https://gasanmamo.com
 - https://gasanmamo.com/personal/car-and-motor-insurance
+- https://getaquote.mapfre.com.mt/home-quote.aspx
+- https://getaquote.mapfre.com.mt/motor-quote.aspx
+- https://getaquote.mapfre.com.mt/travel-quote.aspx
 - https://www.atlas.com.mt
 - https://www.atlas.com.mt/insurance/health/malta-cover
 - https://www.atlas.com.mt/insurance/home/home-insurance-cover/
@@ -68,8 +71,5 @@ Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pag
 - https://www.go.com.mt/go-insure/
 - https://www.laferla.com.mt
 - https://www.mapfre.com.mt
-- https://www.mapfre.com.mt/individuals/home-insurance/
-- https://www.mapfre.com.mt/individuals/motor-car-insurance/
 - https://www.mapfre.com.mt/individuals/pet-insurance/
-- https://www.mapfre.com.mt/individuals/travel-insurance/
 - https://www.revolut.com/en-MT/our-pricing-plans

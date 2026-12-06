@@ -4,7 +4,7 @@ _Updated 6 December 2026 · https://comparemalta.ai/en/insurance/_
 
 ## Quick answer
 
-We compare 26 insurance from 9 providers in Malta, checked 6 December 2026. Most insurers in Malta do not publish prices: your premium depends on you, your car, home or pet. We show a price only where the insurer publishes one, so get two or three quotes. Cover, excess and exclusions differ, so we do not give an overall score. Some figures are sample data while the live feed for that provider is being connected; check with the provider before you decide.
+We compare 26 insurance from 9 providers in Malta, checked 6 December 2026. Most insurers in Malta do not publish prices: your premium depends on you, your car, home or pet. We show a price only where the insurer publishes one, so get two or three quotes. Cover, excess and exclusions differ, so we do not give an overall score.
 
 ## Full comparison
 
@@ -56,6 +56,9 @@ Every day. Our feeds read the providers' websites each morning; this page was la
 
 - https://gasanmamo.com
 - https://gasanmamo.com/personal/car-and-motor-insurance
+- https://getaquote.mapfre.com.mt/home-quote.aspx
+- https://getaquote.mapfre.com.mt/motor-quote.aspx
+- https://getaquote.mapfre.com.mt/travel-quote.aspx
 - https://www.atlas.com.mt
 - https://www.atlas.com.mt/insurance/health/malta-cover
 - https://www.atlas.com.mt/insurance/home/home-insurance-cover/
@@ -68,8 +71,5 @@ Every day. Our feeds read the providers' websites each morning; this page was la
 - https://www.go.com.mt/go-insure/
 - https://www.laferla.com.mt
 - https://www.mapfre.com.mt
-- https://www.mapfre.com.mt/individuals/home-insurance/
-- https://www.mapfre.com.mt/individuals/motor-car-insurance/
 - https://www.mapfre.com.mt/individuals/pet-insurance/
-- https://www.mapfre.com.mt/individuals/travel-insurance/
 - https://www.revolut.com/en-MT/our-pricing-plans

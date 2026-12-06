@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:30:32+00:00",
+ "updated": "2026-12-06T12:32:33+00:00",
  "config": {
   "business-accounts": {
    "title": "İşletme Hesapları",
@@ -1126,7 +1126,10 @@
     "mt": "Il-biċċa l-kbira tal-assiguraturi f'Malta ma jippubblikawx prezzijiet: il-premium jiddependi minnek, mill-karozza, id-dar jew l-annimal tiegħek. Nuru prezz biss fejn l-assiguratur jippubblika wieħed, għalhekk ieħu żewġ jew tliet kwotazzjonijiet. Il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk ma nagħtux score ġenerali.",
     "it": "La maggior parte delle compagnie a Malta non pubblica i prezzi: il premio dipende da te, dall'auto, dalla casa o dall'animale. Mostriamo un prezzo solo dove la compagnia lo pubblica, quindi chiedi due o tre preventivi. Coperture, franchigie ed esclusioni cambiano, quindi non diamo un punteggio complessivo."
    },
-   "highlights": []
+   "highlights": [],
+   "sort_asc": [
+    "price_txt"
+   ]
   },
   "investing": {
    "title": "Yatırım Platformları",
@@ -1460,7 +1463,7 @@
    "count": 26,
    "best": "MAPFRE Malta",
    "providers": 9,
-   "live": 0
+   "live": 26
   },
   {
    "slug": "investing",
@@ -1488,6 +1491,6 @@
   "products": 105,
   "providers": 39,
   "categories": 15,
-  "live": 17
+  "live": 43
  }
 }

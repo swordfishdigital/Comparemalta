@@ -4,7 +4,7 @@ _Aġġornat 6 Diċembru 2026 · https://comparemalta.ai/mt/insurance/_
 
 ## Tweġiba qasira
 
-Inqabblu 26 prodotti ta' Assigurazzjoni minn 9-il fornitur f'Malta, iċċekkjati 6 Diċembru 2026. Il-biċċa l-kbira tal-assiguraturi f'Malta ma jippubblikawx prezzijiet: il-premium jiddependi minnek, mill-karozza, id-dar jew l-annimal tiegħek. Nuru prezz biss fejn l-assiguratur jippubblika wieħed, għalhekk ieħu żewġ jew tliet kwotazzjonijiet. Il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk ma nagħtux score ġenerali. Xi figuri huma data ta' kampjun sakemm jitqabbad il-feed live ta' dak il-fornitur; iċċekkja mal-fornitur qabel tiddeċiedi.
+Inqabblu 26 prodotti ta' Assigurazzjoni minn 9-il fornitur f'Malta, iċċekkjati 6 Diċembru 2026. Il-biċċa l-kbira tal-assiguraturi f'Malta ma jippubblikawx prezzijiet: il-premium jiddependi minnek, mill-karozza, id-dar jew l-annimal tiegħek. Nuru prezz biss fejn l-assiguratur jippubblika wieħed, għalhekk ieħu żewġ jew tliet kwotazzjonijiet. Il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk ma nagħtux score ġenerali.
 
 ## Paragun sħiħ
 
@@ -56,6 +56,9 @@ Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-pa�
 
 - https://gasanmamo.com
 - https://gasanmamo.com/personal/car-and-motor-insurance
+- https://getaquote.mapfre.com.mt/home-quote.aspx
+- https://getaquote.mapfre.com.mt/motor-quote.aspx
+- https://getaquote.mapfre.com.mt/travel-quote.aspx
 - https://www.atlas.com.mt
 - https://www.atlas.com.mt/insurance/health/malta-cover
 - https://www.atlas.com.mt/insurance/home/home-insurance-cover/
@@ -68,8 +71,5 @@ Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-pa�
 - https://www.go.com.mt/go-insure/
 - https://www.laferla.com.mt
 - https://www.mapfre.com.mt
-- https://www.mapfre.com.mt/individuals/home-insurance/
-- https://www.mapfre.com.mt/individuals/motor-car-insurance/
 - https://www.mapfre.com.mt/individuals/pet-insurance/
-- https://www.mapfre.com.mt/individuals/travel-insurance/
 - https://www.revolut.com/en-MT/our-pricing-plans
