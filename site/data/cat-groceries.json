@@ -1,6 +1,6 @@
 {
  "slug": "groceries",
- "updated": "2026-12-06T13:08:57+00:00",
+ "updated": "2026-12-06T13:25:27+00:00",
  "items": [
   {
    "provider": "Lidl",
@@ -127,8 +127,7 @@
    "checked": "2026-11-22T09:40:00+00:00",
    "demo": false,
    "logo": "logos/wolt.com.png",
-   "logo_light": false,
-   "url_ok": false
+   "logo_light": false
   }
  ]
 }
