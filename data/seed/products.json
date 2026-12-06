@@ -787,7 +787,10 @@
    "buy_online": true,
    "deal": "25% off comprehensive cover on newly registered cars; 24/7 call centre",
    "url": "https://www.mapfre.com.mt/individuals/motor-car-insurance/",
-   "apply_url": "https://getaquote.mapfre.com.mt/motor-quote.aspx"
+   "apply_url": "https://getaquote.mapfre.com.mt/motor-quote.aspx",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://getaquote.mapfre.com.mt/motor-quote.aspx"
   },
   {
    "provider": "Atlas Insurance",
@@ -795,7 +798,10 @@
    "product": "Car insurance",
    "price_txt": "request",
    "deal": "20% off newly registered cars; free EU cover and 24h roadside assistance; Lava Rewards points",
-   "url": "https://www.atlas.com.mt/insurance/motor/"
+   "url": "https://www.atlas.com.mt/insurance/motor/",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.atlas.com.mt/insurance/motor/"
   },
   {
    "provider": "GasanMamo",
@@ -804,7 +810,10 @@
    "price_txt": "request",
    "claims_online": true,
    "deal": "20% off newly registered cars; extra 10% with a home policy; Claim Easy accident app",
-   "url": "https://gasanmamo.com/personal/car-and-motor-insurance"
+   "url": "https://gasanmamo.com/personal/car-and-motor-insurance",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://gasanmamo.com/personal/car-and-motor-insurance"
   },
   {
    "provider": "Elmo Insurance",
@@ -813,7 +822,10 @@
    "price_txt": "online",
    "buy_online": true,
    "deal": "Instant online quote; live chat in office hours",
-   "url": "https://www.elmoinsurance.com"
+   "url": "https://www.elmoinsurance.com",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.elmoinsurance.com"
   },
   {
    "provider": "Citadel Insurance",
@@ -823,7 +835,10 @@
    "buy_online": true,
    "claims_online": true,
    "deal": "Track a motor claim online; app and live chat",
-   "url": "https://www.citadelplc.com"
+   "url": "https://www.citadelplc.com",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.citadelplc.com"
   },
   {
    "provider": "Laferla Insurance",
@@ -833,7 +848,10 @@
    "buy_online": true,
    "claims_online": true,
    "deal": "Quote, buy and claim in the Laferla app",
-   "url": "https://www.laferla.com.mt"
+   "url": "https://www.laferla.com.mt",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.laferla.com.mt"
   },
   {
    "provider": "GO Insure",
@@ -842,7 +860,10 @@
    "price_txt": "€7.50/month + €13 duty a year",
    "buy_online": true,
    "deal": "Contents up to €30,000; cancel any time",
-   "url": "https://www.go.com.mt/go-insure/"
+   "url": "https://www.go.com.mt/go-insure/",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.go.com.mt/go-insure/"
   },
   {
    "provider": "MAPFRE Malta",
@@ -852,7 +873,10 @@
    "buy_online": true,
    "deal": "Buildings and contents; 24/7 call centre",
    "url": "https://www.mapfre.com.mt/individuals/home-insurance/",
-   "apply_url": "https://getaquote.mapfre.com.mt/home-quote.aspx"
+   "apply_url": "https://getaquote.mapfre.com.mt/home-quote.aspx",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://getaquote.mapfre.com.mt/home-quote.aspx"
   },
   {
    "provider": "Atlas Insurance",
@@ -861,7 +885,10 @@
    "price_txt": "online",
    "buy_online": true,
    "deal": "Buildings, contents or both; HomeLet cover for landlords; Lava Rewards points",
-   "url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/"
+   "url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.atlas.com.mt/insurance/home/home-insurance-cover/"
   },
   {
    "provider": "GasanMamo",
@@ -871,7 +898,10 @@
    "buy_online": true,
    "claims_online": true,
    "deal": "Extra 10% off with a GasanMamo car policy",
-   "url": "https://gasanmamo.com"
+   "url": "https://gasanmamo.com",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://gasanmamo.com"
   },
   {
    "provider": "Laferla Insurance",
@@ -881,7 +911,10 @@
    "buy_online": true,
    "claims_online": true,
    "deal": "Landlord cover for owners living abroad; buy in the app",
-   "url": "https://www.laferla.com.mt"
+   "url": "https://www.laferla.com.mt",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.laferla.com.mt"
   },
   {
    "provider": "Citadel Insurance",
@@ -890,7 +923,10 @@
    "price_txt": "online",
    "buy_online": true,
    "deal": "Buy and renew on the website",
-   "url": "https://www.citadelplc.com"
+   "url": "https://www.citadelplc.com",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.citadelplc.com"
   },
   {
    "provider": "Atlas Insurance",
@@ -899,7 +935,10 @@
    "price_txt": "online",
    "buy_online": true,
    "deal": "Last-minute cover; annual multi-trip option",
-   "url": "https://www.atlas.com.mt/insurance/travel/"
+   "url": "https://www.atlas.com.mt/insurance/travel/",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.atlas.com.mt/insurance/travel/"
   },
   {
    "provider": "MAPFRE Malta",
@@ -909,7 +948,10 @@
    "buy_online": true,
    "deal": "Low Cost, Economy and Club levels",
    "url": "https://www.mapfre.com.mt/individuals/travel-insurance/",
-   "apply_url": "https://getaquote.mapfre.com.mt/travel-quote.aspx"
+   "apply_url": "https://getaquote.mapfre.com.mt/travel-quote.aspx",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://getaquote.mapfre.com.mt/travel-quote.aspx"
   },
   {
    "provider": "Revolut",
@@ -919,7 +961,10 @@
    "buy_online": true,
    "claims_online": true,
    "deal": "Switches on for trips paid with Revolut; claims in the app",
-   "url": "https://www.revolut.com/en-MT/our-pricing-plans"
+   "url": "https://www.revolut.com/en-MT/our-pricing-plans",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.revolut.com/en-MT/our-pricing-plans"
   },
   {
    "provider": "Laferla Insurance",
@@ -929,7 +974,10 @@
    "buy_online": true,
    "claims_online": true,
    "deal": "Buy and claim in the app",
-   "url": "https://www.laferla.com.mt"
+   "url": "https://www.laferla.com.mt",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.laferla.com.mt"
   },
   {
    "provider": "Citadel Insurance",
@@ -938,7 +986,10 @@
    "price_txt": "online",
    "buy_online": true,
    "deal": "Buy on the website or in the app",
-   "url": "https://www.citadelplc.com"
+   "url": "https://www.citadelplc.com",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.citadelplc.com"
   },
   {
    "provider": "Atlas Insurance",
@@ -947,7 +998,10 @@
    "price_txt": "request",
    "buy_online": false,
    "deal": "Plans for Malta residents and for work permits",
-   "url": "https://www.atlas.com.mt/insurance/health/malta-cover"
+   "url": "https://www.atlas.com.mt/insurance/health/malta-cover",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.atlas.com.mt/insurance/health/malta-cover"
   },
   {
    "provider": "Bupa Malta",
@@ -956,7 +1010,10 @@
    "price_txt": "request",
    "buy_online": false,
    "deal": "Estimated quote online; direct settlement with hospitals in the Bupa network",
-   "url": "https://www.bupaglobal.com/en/private-health-insurance/mt"
+   "url": "https://www.bupaglobal.com/en/private-health-insurance/mt",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.bupaglobal.com/en/private-health-insurance/mt"
   },
   {
    "provider": "Laferla Insurance",
@@ -965,7 +1022,10 @@
    "price_txt": "request",
    "claims_online": true,
    "deal": "Plans for residence, work and nomad permits; direct settlement with Malta's private hospitals",
-   "url": "https://www.laferla.com.mt"
+   "url": "https://www.laferla.com.mt",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.laferla.com.mt"
   },
   {
    "provider": "MAPFRE Malta",
@@ -973,7 +1033,10 @@
    "product": "Health insurance",
    "price_txt": "request",
    "deal": "Renew online through the payment portal",
-   "url": "https://www.mapfre.com.mt"
+   "url": "https://www.mapfre.com.mt",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.mapfre.com.mt"
   },
   {
    "provider": "Atlas Insurance",
@@ -981,7 +1044,10 @@
    "product": "Pet insurance",
    "price_txt": "request",
    "deal": "Essential and Premier plans; Premier pays vet treatment up to €2,000 a year",
-   "url": "https://www.atlas.com.mt/insurance/pet/pet-cover/"
+   "url": "https://www.atlas.com.mt/insurance/pet/pet-cover/",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.atlas.com.mt/insurance/pet/pet-cover/"
   },
   {
    "provider": "MAPFRE Malta",
@@ -989,7 +1055,10 @@
    "product": "Pet insurance",
    "price_txt": "request",
    "deal": "Vet fees up to €1,000 a year; optional EU travel cover",
-   "url": "https://www.mapfre.com.mt/individuals/pet-insurance/"
+   "url": "https://www.mapfre.com.mt/individuals/pet-insurance/",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.mapfre.com.mt/individuals/pet-insurance/"
   },
   {
    "provider": "Atlas Insurance",
@@ -997,7 +1066,10 @@
    "product": "Boat insurance",
    "price_txt": "online",
    "deal": "Online boat quote in two steps",
-   "url": "https://www.atlas.com.mt"
+   "url": "https://www.atlas.com.mt",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.atlas.com.mt"
   },
   {
    "provider": "GasanMamo",
@@ -1007,7 +1079,10 @@
    "buy_online": true,
    "claims_online": true,
    "deal": "Buy and renew online",
-   "url": "https://gasanmamo.com"
+   "url": "https://gasanmamo.com",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://gasanmamo.com"
   },
   {
    "provider": "Elmo Insurance",
@@ -1015,7 +1090,10 @@
    "product": "NautiSure",
    "price_txt": "request",
    "deal": "Live chat in office hours",
-   "url": "https://www.elmoinsurance.com"
+   "url": "https://www.elmoinsurance.com",
+   "checked": "2026-12-06T12:00:00+00:00",
+   "demo": false,
+   "source_url": "https://www.elmoinsurance.com"
   }
  ],
  "investing": [

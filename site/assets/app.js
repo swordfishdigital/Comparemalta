@@ -686,7 +686,7 @@ function bindTable(cfg, items, slug, view) {
   view = view || cfg.columns;
   const pos = cfg.calc === "pos", noScore = !!cfg.no_score;
   let key = pos ? "your_cost" : noScore ? ((cfg.highlights || [])[0] || {}).key || view[2].key : "score";
-  const lowKeys = new Set([...cfg.score.filter(s => s.dir === "low").map(s => s.key), ...(cfg.highlights || []).filter(h => h.dir === "low").map(h => h.key), "your_cost", "first_year"]);
+  const lowKeys = new Set([...cfg.score.filter(s => s.dir === "low").map(s => s.key), ...(cfg.highlights || []).filter(h => h.dir === "low").map(h => h.key), "your_cost", "first_year", ...(cfg.sort_asc || [])]);
   let dir = key === "score" ? -1 : lowKeys.has(key) ? 1 : -1;
   const keyCol = pos ? "your_cost" : ((cfg.score.find(s => view.some(c => c.key === s.key && c.fmt && c.fmt !== "bool")) || (cfg.highlights || [])[0] || {}).key);
   const seg = cfg.segment, filters = cfg.filters || [];
