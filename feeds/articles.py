@@ -15,7 +15,7 @@ import html
 import io
 import re
 from datetime import datetime, timezone
-from urllib.parse import quote
+from urllib.parse import quote, urljoin, urlparse
 
 from .common import OUT, ROOT, STATE, http_get, load_json, log, now_iso, save_json
 
@@ -73,12 +73,22 @@ def _named(name, url=None):
     return f'<a href="{html.escape(url)}" rel="noopener" target="_blank">{html.escape(name)}</a>' if url else html.escape(name)
 
 
-def _save(src_url, dest):
+def _save(src_url, dest, fit=False):
     from PIL import Image
 
-    img = Image.open(io.BytesIO(http_get(src_url, timeout=20).content)).convert("RGB")
+    img = Image.open(io.BytesIO(http_get(src_url, timeout=20).content))
+    if img.mode in ("RGBA", "LA", "P"):
+        img = img.convert("RGBA"); bg = Image.new("RGBA", img.size, (255, 255, 255, 255)); bg.alpha_composite(img); img = bg
+    img = img.convert("RGB")
     w, h = img.size
     target = 16 / 10
+    if fit and w / h < 1.3:  # logos and square cards: show whole, centred on a white 16:10 canvas
+        img.thumbnail((int(600 * .8 * w / h) if w / h < 1 else 760, 480))
+        canvas = Image.new("RGB", (960, 600), (255, 255, 255))
+        canvas.paste(img, ((960 - img.width) // 2, (600 - img.height) // 2))
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        canvas.save(dest, "JPEG", quality=85, optimize=True, progressive=True)
+        return
     if w / h > target:
         nw = int(h * target); img = img.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
     else:
@@ -128,6 +138,28 @@ def _picture(slug, key, query, cache):
         return {}
 
 
+def _site_picture(slug, key, page, cache):
+    """The picture a company publishes for link previews (og:image) on its own page, with the site as credit."""
+    dest = IMG / slug / f"{key}.jpg"
+    ck = f"{slug}/{key}"
+    hit = cache.get(ck)
+    credit = {"site": urlparse(page).netloc.removeprefix("www."), "url": page}
+    if hit and hit.get("query") == page and hit.get("v") == 3 and dest.exists():
+        return {"image": f"article-img/{slug}/{key}.jpg", "credit": credit}
+    try:
+        doc = http_get(page, timeout=20).text
+        m = (re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)(?::url)?["\'][^>]*content=["\']([^"\']+)', doc, re.I)
+             or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)', doc, re.I))
+        if not m:
+            return {}
+        _save(urljoin(page, html.unescape(m.group(1))), dest, fit=True)
+        cache[ck] = {"query": page, "credit": credit, "v": 3}
+        return {"image": f"article-img/{slug}/{key}.jpg", "credit": credit}
+    except Exception as e:  # noqa: BLE001
+        log.warning("articles: no site picture for %s (%s): %s", ck, page, e)
+        return {}
+
+
 def load_all():
     """Published articles, newest first, with pictures resolved."""
     cache = load_json(STATE / "article_images.json", {})
@@ -154,7 +186,7 @@ def load_all():
         for sec in a.get("sections", []):
             for it in sec.get("items", []):
                 n += 1
-                it.update(_picture(slug, f"{n:02d}", it.get("image_query"), cache))
+                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache)) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
         out.append(a)
     save_json(STATE / "article_images.json", cache)
     out.sort(key=lambda a: a["date"], reverse=True)
@@ -212,6 +244,8 @@ def _credit_txt(c, lang):
         return ""
     if c.get("own"):
         return f'{L[lang]["photos"]}: CompareMalta.ai'
+    if c.get("site"):
+        return f'{L[lang]["photos"]}: <a href="{html.escape(c["url"])}" rel="noopener" target="_blank">{html.escape(c["site"])}</a>'
     lic = html.escape(c.get("license", ""))
     return f'{L[lang]["photos"]}: <a href="{html.escape(c.get("url") or "#")}" rel="nofollow noopener" target="_blank">{html.escape(c.get("author", ""))}</a>, {lic}, Wikimedia Commons'
 

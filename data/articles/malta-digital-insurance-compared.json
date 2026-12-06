@@ -200,7 +200,8 @@
               "url": "https://www.laferla.com.mt"
             }
           ],
-          "image_alt": "Laferla Insurance"
+          "image_alt": "Laferla Insurance",
+          "image_site": "https://www.laferla.com.mt"
         },
         {
           "name": "MAPFRE Middlesea",
@@ -235,7 +236,8 @@
               "url": "https://www.mapfre.com.mt"
             }
           ],
-          "image_alt": "MAPFRE Middlesea"
+          "image_alt": "MAPFRE Middlesea",
+          "image_site": "https://www.mapfre.com.mt"
         },
         {
           "name": "Atlas Insurance",
@@ -270,7 +272,8 @@
               "url": "https://www.atlas.com.mt"
             }
           ],
-          "image_alt": "Atlas Insurance"
+          "image_alt": "Atlas Insurance",
+          "image_site": "https://www.atlas.com.mt"
         },
         {
           "name": "GasanMamo",
@@ -305,7 +308,8 @@
               "url": "https://gasanmamo.com"
             }
           ],
-          "image_alt": "GasanMamo"
+          "image_alt": "GasanMamo",
+          "image_site": "https://gasanmamo.com"
         },
         {
           "name": "GO Insure",
@@ -340,7 +344,8 @@
               "url": "https://www.go.com.mt/go-insure/"
             }
           ],
-          "image_alt": "GO Insure"
+          "image_alt": "GO Insure",
+          "image_site": "https://www.go.com.mt/go-insure/"
         },
         {
           "name": "Revolut",
@@ -375,7 +380,8 @@
               "url": "https://www.revolut.com/en-MT/"
             }
           ],
-          "image_alt": "Revolut"
+          "image_alt": "Revolut",
+          "image_site": "https://www.revolut.com/en-MT/"
         },
         {
           "name": "Elmo Insurance",
@@ -410,7 +416,8 @@
               "url": "https://www.elmoinsurance.com"
             }
           ],
-          "image_alt": "Elmo Insurance"
+          "image_alt": "Elmo Insurance",
+          "image_site": "https://www.elmoinsurance.com"
         },
         {
           "name": "Citadel Insurance",
@@ -445,7 +452,8 @@
               "url": "https://www.citadelplc.com"
             }
           ],
-          "image_alt": "Citadel Insurance"
+          "image_alt": "Citadel Insurance",
+          "image_site": "https://www.citadelplc.com"
         }
       ]
     }
