@@ -1,0 +1,36 @@
+name: price-scan
+# One-off and repeatable supermarket price scan for Blue Pick articles (Malta online catalogues via jgalea/grocery-cli).
+on:
+  workflow_dispatch:
+    inputs:
+      terms:
+        description: "search terms, separated by |"
+        required: true
+        default: "minced beef|beef|chicken breast|eggs|rice"
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-go@v5
+        with: { go-version: "1.26.x" }
+      - name: build grocery-cli
+        run: |
+          git clone --depth 1 https://github.com/jgalea/grocery-cli gc
+          cd gc && go build -o ../grocery ./cmd/grocery
+      - name: scan
+        env:
+          TERMS: ${{ github.event.inputs.terms }}
+        run: |
+          mkdir -p out
+          ./grocery stores --json > out/stores.json || true
+          IFS='|' read -ra T <<< "$TERMS"
+          for s in pavipama welbees scotts spar savemart convenienceshop; do
+            for t in "${T[@]}"; do
+              f="out/${s}__$(echo "$t" | tr ' ' '_').json"
+              ./grocery --store "$s" search "$t" --limit 40 --json > "$f" 2> "$f.err" || true
+            done
+          done
+          for s in greens smart; do ./grocery --store "$s" categories --json > "out/${s}__categories.json" 2> "out/${s}__categories.err" || true; done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: price-scan, path: out }
