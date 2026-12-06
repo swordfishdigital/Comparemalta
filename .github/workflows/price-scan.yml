@@ -7,6 +7,10 @@ on:
         description: "search terms, separated by |"
         required: true
         default: "minced beef|beef|chicken breast|eggs|rice"
+      cats:
+        description: "category listings as store:id, separated by |"
+        required: false
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -22,6 +26,7 @@ jobs:
       - name: scan
         env:
           TERMS: ${{ github.event.inputs.terms }}
+          CATS: ${{ github.event.inputs.cats }}
         run: |
           mkdir -p out
           ./grocery stores --json > out/stores.json || true
@@ -33,6 +38,13 @@ jobs:
             done
           done
           for s in greens smart; do ./grocery --store "$s" categories --json > "out/${s}__categories.json" 2> "out/${s}__categories.err" || true; done
+          IFS='|' read -ra C <<< "$CATS"
+          for c in "${C[@]}"; do
+            [ -z "$c" ] && continue
+            s="${c%%:*}"; id="${c#*:}"
+            f="out/${s}__cat__$(echo "$id" | tr ' /&' '___').json"
+            ./grocery --store "$s" categories --id "$id" --limit 2000 --json > "$f" 2> "$f.err" || true
+          done
           ls -la out
       - name: push results to the price-scan branch
         run: |
