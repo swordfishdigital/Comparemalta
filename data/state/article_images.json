@@ -514,5 +514,77 @@
    "url": "https://www.elmoinsurance.com"
   },
   "v": 3
+ },
+ "malta-supermarket-staples-price-check/hero": {
+  "query": "supermarket butcher meat counter",
+  "credit": {
+   "author": "Corpse Reviver",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Supermarket_in_Japan_05.jpg",
+   "file": "File:Interior of Supermarket in Japan 05.jpg"
+  },
+  "v": 2
+ },
+ "malta-supermarket-staples-price-check/01": {
+  "query": "https://www.greens.com.mt",
+  "credit": {
+   "site": "greens.com.mt",
+   "url": "https://www.greens.com.mt"
+  },
+  "v": 3
+ },
+ "malta-supermarket-staples-price-check/02": {
+  "query": "supermarket Malta Qormi",
+  "credit": {
+   "author": "Continentaleurope",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:LIDL_in_Qormi_03.jpg",
+   "file": "File:LIDL in Qormi 03.jpg"
+  },
+  "v": 2
+ },
+ "malta-supermarket-staples-price-check/03": {
+  "query": "SPAR supermarket",
+  "credit": {
+   "author": "茅野ふたば",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:SPAR_supermarket,_Dongguan,_Guangdong_China_(February_15,_2025).jpg",
+   "file": "File:SPAR supermarket, Dongguan, Guangdong China (February 15, 2025).jpg"
+  },
+  "v": 2
+ },
+ "malta-supermarket-staples-price-check/04": {
+  "query": "https://savemart.com.mt",
+  "credit": {
+   "site": "savemart.com.mt",
+   "url": "https://savemart.com.mt"
+  },
+  "v": 3
+ },
+ "malta-supermarket-staples-price-check/05": {
+  "query": "https://www.scotts.com.mt",
+  "credit": {
+   "site": "scotts.com.mt",
+   "url": "https://www.scotts.com.mt"
+  },
+  "v": 3
+ },
+ "malta-supermarket-staples-price-check/06": {
+  "query": "convenience store Malta",
+  "credit": {
+   "author": "Tyler A",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Stewart%27s_Headquarters_in_Malta,_New_York.jpg",
+   "file": "File:Stewart's Headquarters in Malta, New York.jpg"
+  },
+  "v": 2
+ },
+ "malta-supermarket-staples-price-check/07": {
+  "query": "https://www.lidl.com.mt",
+  "credit": {
+   "site": "lidl.com.mt",
+   "url": "https://www.lidl.com.mt"
+  },
+  "v": 3
  }
 }

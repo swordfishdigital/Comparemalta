@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [Rice, mince, beef, chicken, eggs: Malta's 7 big supermarkets compared on price and quality](https://comparemalta.ai/en/articles/malta-supermarket-staples-price-check/) (2026-12-08): We priced five everyday staples at Malta's biggest supermarkets and scored each one on price, quality and choice. The cheapest basket was not where you would expect.
 - [Malta's 8 best insurers to buy from online, compared](https://comparemalta.ai/en/articles/malta-digital-insurance-compared/) (2026-12-06): We scored Malta's insurers on three things that matter when you apply from your phone: the digital experience, price and customer support.
 - [10 films and 10 series to watch this winter, starting with a Maltese one](https://comparemalta.ai/en/articles/what-to-watch-10-films-10-series/) (2026-12-04): Blue's watchlist for the long winter evenings: ten films and ten series, from the award winning Maltese film Żejtune and the Oscar winner One Battle After Another to MobLand, Welcome to El Bulli and the Turkish hit Yeraltı.
 - [Malta's 20 biggest foreign communities and the news sites they read](https://comparemalta.ai/en/articles/malta-foreign-communities-news/) (2026-12-04): Almost a third of Malta's residents are not Maltese. Here are the 20 largest foreign communities in the workforce, from India, Nepal and the Philippines to Italy, Türkiye and Sweden, with the news sites each one follows in its own language.
