@@ -486,15 +486,14 @@ document.addEventListener("click", e => {
   const id = b.parentElement.dataset.yt;
   b.outerHTML = `<div class="ad-vid on"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 });
-const AD_SLOTS = [2, 5, 7]; // 3rd, 6th and 8th item of the news stream
-// the three newest articles always sit in the top ten, spaced out (2nd, 5th and 8th story); older ones fall in by date
-const ART_SLOTS = [1, 4, 7];
+// final places in the news stream (0-based): Blue's three newest articles 2nd, 7th and 9th, the ads 3rd, 6th and 8th, so all six sit in the top ten
+const ART_SLOTS = [1, 6, 8], AD_SLOTS = [2, 5, 7];
 function mixNews(items, arts) {
   const A = artItems(arts);
   const pinned = A.slice(0, ART_SLOTS.length);
   const out = [...items, ...A.slice(ART_SLOTS.length)].sort((a, b) => String(b.published).localeCompare(String(a.published)));
-  pinned.forEach((a, i) => out.splice(Math.min(ART_SLOTS[i], out.length), 0, a));
-  adItems().slice(0, AD_SLOTS.length).forEach((a, i) => out.splice(Math.min(AD_SLOTS[i], out.length), 0, a));
+  const place = [...pinned.map((x, i) => [ART_SLOTS[i], x]), ...adItems().slice(0, AD_SLOTS.length).map((x, i) => [AD_SLOTS[i], x])].sort((p, q) => p[0] - q[0]);
+  place.forEach(([at, x]) => out.splice(Math.min(at, out.length), 0, x));  // ascending, so every item lands exactly on its slot
   return out;
 }
 const bluePick = n => `
