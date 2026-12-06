@@ -544,7 +544,7 @@ function heroSlides(items, arts) {
   const slides = seq.map(([k, x], i) => {
     const on = i === 0 ? " on" : "";
     if (k === "blue") return `<div class="hs hs-blue${on}">${V.hero()}<div class="says"><p class="eyebrow">${t("says")}</p><p>“${t("quote")}”</p></div></div>`;
-    if (k === "ad") return `<div class="hs hs-ad${on}" data-yt="${esc(x.yt)}" data-tr="hero_ad_${esc(x.id)}">${img(`https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg`)}<button class="hs-play" type="button" aria-label="${esc(h.play)}: ${esc(tx(x.title))}">▶</button>${box(`<span class="hs-tag">${h.ad}</span> · ${esc(x.brand)}`, tx(x.title))}</div>`;
+    if (k === "ad") return `<div class="hs hs-ad${on}" data-yt="${esc(x.yt)}" data-tr="hero_ad_${esc(x.id)}"><img src="https://i.ytimg.com/vi/${esc(x.yt)}/hq720.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(!/hqdefault/.test(this.src))this.src=this.src.replace('hq720','hqdefault')"><button class="hs-play" type="button" aria-label="${esc(h.play)}: ${esc(tx(x.title))}">▶</button>${box(`<span class="hs-tag">${h.ad}</span> · ${esc(x.brand)}`, tx(x.title))}</div>`;
     if (k === "news") return `<a class="hs${on}" ${nLink(x)} data-tr="hero_news">${img(x.image)}${box(`${h.news} · ${esc(x.source || "")}`, x.title)}</a>`;
     return `<a class="hs${on}" href="${esc(x.url)}" data-tr="hero_pick">${img(x.image)}${box(h.pick, x.title)}</a>`;
   });
