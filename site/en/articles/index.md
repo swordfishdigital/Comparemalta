@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [Malta's 8 best insurers to buy from online, compared](https://comparemalta.ai/en/articles/malta-digital-insurance-compared/) (2026-12-07): We scored Malta's insurers on three things that matter when you apply from your phone: the digital experience, price and customer support.
 - [10 films and 10 series to watch this winter, starting with a Maltese one](https://comparemalta.ai/en/articles/what-to-watch-10-films-10-series/) (2026-12-04): Blue's watchlist for the long winter evenings: ten films and ten series, from the award winning Maltese film Żejtune and the Oscar winner One Battle After Another to MobLand, Welcome to El Bulli and the Turkish hit Yeraltı.
 - [Malta's 20 biggest foreign communities and the news sites they read](https://comparemalta.ai/en/articles/malta-foreign-communities-news/) (2026-12-04): Almost a third of Malta's residents are not Maltese. Here are the 20 largest foreign communities in the workforce, from India, Nepal and the Philippines to Italy, Türkiye and Sweden, with the news sites each one follows in its own language.
 - [Malta's 10 best fintechs right now, from Revolut to Moneybase](https://comparemalta.ai/en/articles/best-fintechs-malta/) (2026-12-03): Ten apps and providers that make money simpler in Malta: everyday accounts, a home grown investing app, business accounts, card payments and regulated crypto. Every one is licensed in the EU, and most from right here by the MFSA.
