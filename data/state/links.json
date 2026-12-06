@@ -194,5 +194,85 @@
  "https://wolt.com/en/mlt/malta": {
   "ok": false,
   "checked": "2026-11-29T13:21:02+00:00"
+ },
+ "https://www.go.com.mt/go-insure/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:31+00:00"
+ },
+ "https://www.mapfre.com.mt": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:31+00:00"
+ },
+ "https://www.atlas.com.mt/insurance/pet/pet-cover/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:31+00:00"
+ },
+ "https://www.mapfre.com.mt/individuals/motor-car-insurance/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:31+00:00"
+ },
+ "https://gasanmamo.com/personal/car-and-motor-insurance": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.mapfre.com.mt/individuals/home-insurance/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.atlas.com.mt/insurance/travel/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.mapfre.com.mt/individuals/travel-insurance/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.atlas.com.mt/insurance/home/home-insurance-cover/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.bupaglobal.com/en/private-health-insurance/mt": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.laferla.com.mt": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://getaquote.mapfre.com.mt/home-quote.aspx": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.atlas.com.mt/insurance/health/malta-cover": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://getaquote.mapfre.com.mt/motor-quote.aspx": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.citadelplc.com": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.atlas.com.mt/insurance/motor/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://gasanmamo.com": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://getaquote.mapfre.com.mt/travel-quote.aspx": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.mapfre.com.mt/individuals/pet-insurance/": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
+ },
+ "https://www.revolut.com/en-MT/our-pricing-plans": {
+  "ok": true,
+  "checked": "2026-12-06T12:30:32+00:00"
  }
 }

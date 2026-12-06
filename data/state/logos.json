@@ -213,5 +213,25 @@
   "ok": true,
   "src": "https://wolt-com-static-assets.wolt.com/apple-icon-180x180.png",
   "checked": "2026-11-29T13:20:35+00:00"
+ },
+ "bupaglobal.com": {
+  "ok": false,
+  "src": null,
+  "checked": "2026-12-06T12:30:23+00:00"
+ },
+ "citadelplc.com": {
+  "ok": true,
+  "src": "https://www.citadelplc.com/wp-content/uploads/2021/08/cropped-favicon-180x180.png",
+  "checked": "2026-12-06T12:30:23+00:00"
+ },
+ "laferla.com.mt": {
+  "ok": true,
+  "src": "https://laferla.com.mt/favicon.ico?0ba69e17412dad44",
+  "checked": "2026-12-06T12:30:23+00:00"
+ },
+ "mapfre.com.mt": {
+  "ok": true,
+  "src": "https://mapfre.com.mt/media/favicon.png",
+  "checked": "2026-12-06T12:30:23+00:00"
  }
 }

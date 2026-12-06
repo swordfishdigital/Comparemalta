@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:00:46+00:00",
+ "updated": "2026-12-06T12:30:32+00:00",
  "config": {
   "business-accounts": {
    "title": "İşletme Hesapları",
@@ -1047,51 +1047,86 @@
      "label": "Sigortacı"
     },
     {
-     "key": "type",
-     "label": "Tür"
-    },
-    {
      "key": "product",
      "label": "Ürün"
     },
     {
-     "key": "from_price",
-     "label": "Başlangıç/yıl",
-     "fmt": "eur0"
+     "key": "price_txt",
+     "label": "Fiyat",
+     "fmt": "insp"
     },
     {
-     "key": "online_quote",
-     "label": "Online teklif",
+     "key": "buy_online",
+     "label": "Online satın al",
      "fmt": "bool"
+    },
+    {
+     "key": "claims_online",
+     "label": "Online hasar",
+     "fmt": "bool"
+    },
+    {
+     "key": "deal",
+     "label": "Öne çıkan"
     }
    ],
    "score": [],
-   "intro_en": "Car, home and health insurance starting prices.",
+   "intro_en": "Car, home, travel, health, pet and boat insurance in Malta: who lets you buy and claim online, published prices and offers, with a link to each insurer.",
    "title_mt": "Assigurazzjoni",
-   "intro_mt": "Prezzijiet tal-bidu għall-assigurazzjoni tal-karozza, tad-dar u tas-saħħa.",
+   "intro_mt": "Assigurazzjoni tal-karozza, dar, vjaġġar, saħħa, annimali u dgħajsa f'Malta: min iħallik tixtri u tagħmel claim online, prezzijiet u offerti ppubblikati, b'link għal kull assiguratur.",
    "title_it": "Assicurazioni",
-   "intro_it": "Prezzi di partenza per assicurazioni auto, casa e salute.",
+   "intro_it": "Assicurazioni auto, casa, viaggio, salute, animali e barca a Malta: chi permette di comprare e aprire sinistri online, prezzi e offerte pubblicati, con il link a ogni compagnia.",
    "segment": {
     "key": "type",
-    "all": false
+    "all": false,
+    "order": [
+     "Car",
+     "Home",
+     "Travel",
+     "Health",
+     "Pet",
+     "Boat"
+    ],
+    "labels": {
+     "Car": {
+      "en": "Car",
+      "mt": "Karozza",
+      "it": "Auto"
+     },
+     "Home": {
+      "en": "Home",
+      "mt": "Dar",
+      "it": "Casa"
+     },
+     "Travel": {
+      "en": "Travel",
+      "mt": "Vjaġġar",
+      "it": "Viaggio"
+     },
+     "Health": {
+      "en": "Health",
+      "mt": "Saħħa",
+      "it": "Salute"
+     },
+     "Pet": {
+      "en": "Pet",
+      "mt": "Annimali",
+      "it": "Animali"
+     },
+     "Boat": {
+      "en": "Boat",
+      "mt": "Dgħajsa",
+      "it": "Barca"
+     }
+    }
    },
    "no_score": true,
    "caveat": {
-    "en": "Starting prices only. Cover, excess and exclusions differ between policies, so we do not give insurance an overall score. Read the policy wording before you choose.",
-    "mt": "Prezzijiet tal-bidu biss. Il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk ma nagħtux score ġenerali lill-assigurazzjoni. Aqra l-kundizzjonijiet tal-polza qabel tagħżel.",
-    "it": "Solo prezzi di partenza. Coperture, franchigie ed esclusioni cambiano da polizza a polizza, quindi non diamo un punteggio complessivo. Leggi le condizioni prima di scegliere."
+    "en": "Most insurers in Malta do not publish prices: your premium depends on you, your car, home or pet. We show a price only where the insurer publishes one, so get two or three quotes. Cover, excess and exclusions differ, so we do not give an overall score.",
+    "mt": "Il-biċċa l-kbira tal-assiguraturi f'Malta ma jippubblikawx prezzijiet: il-premium jiddependi minnek, mill-karozza, id-dar jew l-annimal tiegħek. Nuru prezz biss fejn l-assiguratur jippubblika wieħed, għalhekk ieħu żewġ jew tliet kwotazzjonijiet. Il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk ma nagħtux score ġenerali.",
+    "it": "La maggior parte delle compagnie a Malta non pubblica i prezzi: il premio dipende da te, dall'auto, dalla casa o dall'animale. Mostriamo un prezzo solo dove la compagnia lo pubblica, quindi chiedi due o tre preventivi. Coperture, franchigie ed esclusioni cambiano, quindi non diamo un punteggio complessivo."
    },
-   "highlights": [
-    {
-     "key": "from_price",
-     "dir": "low",
-     "label": {
-      "en": "Lowest starting price",
-      "mt": "L-inqas prezz tal-bidu",
-      "it": "Prezzo di partenza più basso"
-     }
-    }
-   ]
+   "highlights": []
   },
   "investing": {
    "title": "Yatırım Platformları",
@@ -1422,9 +1457,9 @@
   },
   {
    "slug": "insurance",
-   "count": 5,
-   "best": "GasanMamo",
-   "providers": 5,
+   "count": 26,
+   "best": "MAPFRE Malta",
+   "providers": 9,
    "live": 0
   },
   {
@@ -1450,8 +1485,8 @@
   }
  ],
  "coverage": {
-  "products": 84,
-  "providers": 36,
+  "products": 105,
+  "providers": 39,
   "categories": 15,
   "live": 17
  }
