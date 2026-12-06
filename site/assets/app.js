@@ -463,7 +463,7 @@ const ADS = [
       mt: "L-aħħar film ta' wamo juri l-kont tan-negozju aġġornat: għaqqad il-kontijiet l-oħra tan-negozju f'post wieħed, ara l-ħlasijiet tal-POS jidħlu f'ħin reali u staqsi lill-assistent Oliva dwar il-finanzi tiegħek. Fil-klassifika tagħna ta' tmien kontijiet tan-negozju f'Malta, wamo ħareġ it-tieni u huwa l-irħas u l-aktar malajr biex tibda.",
       it: "L'ultimo film di wamo mostra il conto business rinnovato: collega gli altri conti aziendali in un unico posto, vedi gli accrediti POS in tempo reale e chiedi all'assistente Oliva delle tue finanze. Nella nostra classifica di otto conti business a Malta wamo è secondo ed è il più economico e il più rapido da aprire."},
     more: "#article/best-business-account-malta"},
-  {id: "welbees-double-cashback-2026", brand: "Welbee's Supermarket", yt: "yIrfE-Ye__k", published: "2026-12-02T13:06:00Z", len: "0:25",
+  {id: "welbees-double-cashback-2026", brand: "Welbee's Supermarket", yt: "UmCQcjaIrbY", published: "2026-12-01T08:00:00Z", len: "0:31",
     title: {en: "Double Cashback is back at Welbee's", mt: "Id-Double Cashback reġa' lura għand Welbee's", it: "Torna il Double Cashback da Welbee's"},
     take: {en: "From 4 to 27 December Welbee's doubles the cashback on your shop when you scan its loyalty card or app. A €50 to €99.99 shop normally earns €3, so €6 this month. In our 10-item basket check Welbee's came out €5.35 (15.7%) dearer than PAVI/PAMA, so the double cashback narrows the gap on a bigger shop rather than closing it.",
       mt: "Mill-4 sas-27 ta' Diċembru Welbee's tirdoppja l-cashback fuq ix-xirja tiegħek meta tiskennja l-karta jew l-app tal-lealtà. Xirja ta' €50 sa €99.99 normalment tagħtik €3, għalhekk €6 dan ix-xahar. Fil-kontroll tagħna ta' basket ta' 10 prodotti Welbee's ħarġet €5.35 (15.7%) aktar għolja minn PAVI/PAMA, għalhekk id-double cashback inaqqas id-differenza fuq xirja akbar iżda ma jneħħihiex.",
@@ -537,7 +537,10 @@ async function topTableHtml() {
 const HR = {en: {ad: "Ad", news: "News", pick: "Blue Pick", play: "Play the ad"}, mt: {ad: "Reklam", news: "Aħbarijiet", pick: "Blue Pick", play: "Ara r-reklam"},
   it: {ad: "Pubblicità", news: "Notizie", pick: "Blue Pick", play: "Guarda lo spot"}};
 function heroSlides(items, arts) {
-  const h = HR[lang] || HR.en, ads = adItems(), A = artItems(arts).filter(a => a.image), N = items.filter(n => n.kind !== "article" && n.image);
+  const h = HR[lang] || HR.en, ads = adItems(), A = artItems(arts).filter(a => a.image);
+  // the banner carries light news only: no politics, war or crime
+  const heavy = /\b(politic\w*|PN|PL|Labour|Nationalist|Abela|Delia|Borg|minist\w*|parliament\w*|MPs?|PM|elect\w*|government|opposition|president|party|democra\w*|Meloni|Le Pen|Trump|Putin|Israel\w*|Hamas|Gaza|Ukrain\w*|Russia\w*|war|militar\w*|army|kill\w*|murder\w*|dead|death|died|court|police|arrest\w*|charged|crime|attack\w*|shoot\w*|stab\w*)\b/i;
+  const N = items.filter(n => n.kind !== "article" && n.image && n.topic !== "Politics" && !heavy.test(n.title + " " + (n.summary || "")));
   const seq = [["blue"], ["ad", ads[0]], ["news", N[0]], ["pick", A[0]], ["ad", ads[1]], ["news", N[1]], ["pick", A[1]], ["ad", ads[2]]].filter(([k, x]) => k === "blue" || x);
   const box = (eb, title) => `<div class="says"><p class="eyebrow">${eb}</p><p>${esc(title)}</p></div>`;
   const img = src => `<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`;
