@@ -73,10 +73,12 @@ def _named(name, url=None):
     return f'<a href="{html.escape(url)}" rel="noopener" target="_blank">{html.escape(name)}</a>' if url else html.escape(name)
 
 
-def _save(src_url, dest, fit=False, min_w=0):
+def _save(src_url, dest, fit=False, min_w=0, crop=None):
     from PIL import Image
 
     img = Image.open(io.BytesIO(http_get(src_url, timeout=20).content))
+    if crop:  # [x0, y0, x1, y1] as fractions of the picture, to cut one element (a card) out of a larger visual
+        W, H = img.size; img = img.crop((round(crop[0] * W), round(crop[1] * H), round(crop[2] * W), round(crop[3] * H)))
     if img.mode in ("RGBA", "LA", "P"):
         img = img.convert("RGBA"); bg = Image.new("RGBA", img.size, (255, 255, 255, 255)); bg.alpha_composite(img); img = bg
     img = img.convert("RGB")
@@ -151,14 +153,14 @@ def _picture(slug, key, query, cache):
         return {}
 
 
-def _site_picture(slug, key, page, cache, home=None):
+def _site_picture(slug, key, page, cache, home=None, crop=None):
     """The picture a company publishes for link previews (og:image) on its own page, with the site as credit."""
     dest = IMG / slug / f"{key}.jpg"
     ck = f"{slug}/{key}"
     hit = cache.get(ck)
     home = home or page
     credit = {"site": urlparse(home).netloc.removeprefix("www."), "url": home}
-    if hit and hit.get("query") == page and hit.get("v") == 3 and dest.exists():
+    if hit and hit.get("query") == page and hit.get("v") == 3 and hit.get("crop") == crop and dest.exists():
         return {"image": f"article-img/{slug}/{key}.jpg", "credit": credit}
     try:
         if re.search(r"\.(jpe?g|png|webp)(\?|$)", page, re.I):  # a direct image from the company's own site
@@ -172,11 +174,11 @@ def _site_picture(slug, key, page, cache, home=None):
                       if not re.search(r"logo|icon|sprite|favicon|avatar|flag|badge|payment|-\d{2}x\d{2}\.", u, re.I)]
         for u in dict.fromkeys(html.unescape(c) for c in cands):
             try:
-                _save(urljoin(page, u), dest, fit=True, min_w=600)
+                _save(urljoin(page, u), dest, fit=True, min_w=600, crop=crop)
             except Exception as e:  # noqa: BLE001  try the next candidate
                 log.info("articles: skip %s: %s", u, e)
                 continue
-            cache[ck] = {"query": page, "credit": credit, "v": 3}
+            cache[ck] = {"query": page, "credit": credit, "v": 3, "crop": crop}
             return {"image": f"article-img/{slug}/{key}.jpg", "credit": credit}
         return {}
     except Exception as e:  # noqa: BLE001
@@ -210,7 +212,7 @@ def load_all():
         for sec in a.get("sections", []):
             for it in sec.get("items", []):
                 n += 1
-                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, it.get("url"))) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
+                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, it.get("url"), it.get("image_crop"))) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
         out.append(a)
     save_json(STATE / "article_images.json", cache)
     out.sort(key=lambda a: a["date"], reverse=True)

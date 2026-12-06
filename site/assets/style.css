@@ -585,3 +585,7 @@ tr.best td{background:rgba(43,76,196,.04)}
 @media (max-width:560px){.art-promo.art-tip{grid-template-columns:84px 1fr;gap:10px}}
 .art-tip .ph{aspect-ratio:4/3;background:#fff}.art-tip .ph img{object-fit:cover;padding:0}.art-promo.art-tip{grid-template-columns:150px 1fr}
 @media (max-width:560px){.art-promo.art-tip{grid-template-columns:96px 1fr}}
+.art-promo.art-tip{border:2px solid transparent;background:linear-gradient(#fff8ec,#fff8ec) padding-box,linear-gradient(90deg,#ff2d55,#ff9500,#ffd60a,#34c759,#00c7ff,#5e5ce6,#bf5af2,#ff2d55) border-box;background-size:100% 100%,300% 100%;animation:tipflow 6s linear infinite,tipglow 6s linear infinite}
+@keyframes tipflow{from{background-position:0 0,0 0}to{background-position:0 0,300% 0}}
+@keyframes tipglow{0%,100%{box-shadow:0 0 14px rgba(255,45,85,.35)}25%{box-shadow:0 0 16px rgba(255,214,10,.4)}50%{box-shadow:0 0 16px rgba(0,199,255,.4)}75%{box-shadow:0 0 16px rgba(191,90,242,.4)}}
+@media (prefers-reduced-motion:reduce){.art-promo.art-tip{animation:none}}
