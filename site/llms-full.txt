@@ -516,8 +516,8 @@ We compare 65 FX & currency exchange from 10 providers in Malta, checked 6 Decem
 | Western Union | EUR → TRY | 54,079.18 | 2.00% | €2.99 | 54.2414 | 1.71% | - | 7.9 |
 | OFX | EUR → TRY | 53,136.37 | 3.71% | €10.00 | 53.6731 | 2.74% | - | 5.4 |
 | Remitly | EUR → PHP | 68,911.86 | 0.61% | €0.99 | 68.9801 | 0.52% | - | 9.9 |
-| Instarem | EUR → PHP | 68,803.14 | 0.77% | €0 | 68.8031 | 0.77% | - | 9.7 |
 | Wise | EUR → PHP | 68,830.15 | 0.73% | €7.32 | 69.3377 | 0.00% | Within 1 day | 9.7 |
+| Instarem | EUR → PHP | 68,803.14 | 0.77% | €0 | 68.8031 | 0.77% | - | 9.7 |
 | MoneyGram | EUR → PHP | 68,660.00 | 0.98% | €0 | 68.6600 | 0.98% | - | 9.3 |
 | WorldRemit | EUR → PHP | 68,600.71 | 1.06% | €1.99 | 68.7375 | 0.87% | - | 9.2 |
 | Western Union | EUR → PHP | 68,153.23 | 1.71% | €0.99 | 68.2208 | 1.61% | - | 8.3 |
@@ -525,8 +525,8 @@ We compare 65 FX & currency exchange from 10 providers in Malta, checked 6 Decem
 | PayPal | EUR → PHP | 65,821.75 | 5.07% | €3.99 | 66.0854 | 4.69% | - | 3.4 |
 | OFX | EUR → PHP | 65,747.88 | 5.18% | €10.00 | 66.4120 | 4.22% | - | 3.2 |
 | Instarem | EUR → INR | 100,062.73 | 0.62% | €0 | 100.0627 | 0.62% | - | 9.9 |
-| Remitly | EUR → INR | 100,020.04 | 0.66% | €2.99 | 100.3200 | 0.36% | - | 9.8 |
 | Wise | EUR → INR | 100,008.42 | 0.67% | €6.70 | 100.6830 | 0.00% | Minutes | 9.8 |
+| Remitly | EUR → INR | 100,020.04 | 0.66% | €2.99 | 100.3200 | 0.36% | - | 9.8 |
 | Skrill | EUR → INR | 99,864.20 | 0.81% | €0 | 99.8642 | 0.81% | - | 9.6 |
 | MoneyGram | EUR → INR | 99,810.00 | 0.87% | €0 | 99.8100 | 0.87% | - | 9.5 |
 | Western Union | EUR → INR | 99,735.04 | 0.94% | €1.99 | 99.9339 | 0.74% | - | 9.4 |
@@ -541,8 +541,8 @@ We compare 65 FX & currency exchange from 10 providers in Malta, checked 6 Decem
 | Western Union | EUR → NPR | 157,486.11 | 2.23% | €2.99 | 157.9584 | 1.93% | - | 7.5 |
 | Wise | EUR → AUD | 1,635.58 | 0.54% | €5.36 | 1.6444 | 0.00% | Minutes | 10.0 |
 | Instarem | EUR → AUD | 1,631.83 | 0.76% | €0 | 1.6318 | 0.76% | - | 9.7 |
-| Remitly | EUR → AUD | 1,613.86 | 1.86% | €2.99 | 1.6187 | 1.56% | - | 8.1 |
 | Xoom | EUR → AUD | 1,613.58 | 1.87% | €1.99 | 1.6168 | 1.68% | - | 8.1 |
+| Remitly | EUR → AUD | 1,613.86 | 1.86% | €2.99 | 1.6187 | 1.56% | - | 8.1 |
 | Skrill | EUR → AUD | 1,612.00 | 1.97% | €0 | 1.6120 | 1.97% | - | 7.9 |
 | MoneyGram | EUR → AUD | 1,610.00 | 2.09% | €0 | 1.6100 | 2.09% | - | 7.7 |
 | OFX | EUR → AUD | 1,591.33 | 3.23% | €10.00 | 1.6074 | 2.25% | - | 6.1 |
