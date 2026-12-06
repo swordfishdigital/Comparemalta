@@ -516,50 +516,54 @@
   "v": 3
  },
  "malta-supermarket-staples-price-check/hero": {
-  "query": "supermarket butcher meat counter",
+  "query": "File:Turku Markthalle 04.JPG",
   "credit": {
-   "author": "Corpse Reviver",
+   "author": "Hajotthu",
    "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Supermarket_in_Japan_05.jpg",
-   "file": "File:Interior of Supermarket in Japan 05.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Turku_Markthalle_04.JPG",
+   "file": "File:Turku Markthalle 04.JPG"
   },
   "v": 2
  },
  "malta-supermarket-staples-price-check/01": {
-  "query": "https://www.greens.com.mt",
+  "query": "File:Malta - Is-Swieqi - Triq L-Gharbiel.jpg",
   "credit": {
-   "site": "greens.com.mt",
-   "url": "https://www.greens.com.mt"
+   "author": "Txllxt TxllxT",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Is-Swieqi_-_Triq_L-Gharbiel.jpg",
+   "file": "File:Malta - Is-Swieqi - Triq L-Gharbiel.jpg"
   },
-  "v": 3
+  "v": 2
  },
  "malta-supermarket-staples-price-check/02": {
-  "query": "supermarket Malta Qormi",
+  "query": "File:PAMA supermarket.jpg",
   "credit": {
    "author": "Continentaleurope",
-   "license": "CC BY 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:LIDL_in_Qormi_03.jpg",
-   "file": "File:LIDL in Qormi 03.jpg"
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:PAMA_supermarket.jpg",
+   "file": "File:PAMA supermarket.jpg"
   },
   "v": 2
  },
  "malta-supermarket-staples-price-check/03": {
-  "query": "SPAR supermarket",
+  "query": "File:Florenz fleischtheke.jpg",
   "credit": {
-   "author": "茅野ふたば",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:SPAR_supermarket,_Dongguan,_Guangdong_China_(February_15,_2025).jpg",
-   "file": "File:SPAR supermarket, Dongguan, Guangdong China (February 15, 2025).jpg"
+   "author": "Moritz Zimmermann",
+   "license": "CC BY-SA 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Florenz_fleischtheke.jpg",
+   "file": "File:Florenz fleischtheke.jpg"
   },
   "v": 2
  },
  "malta-supermarket-staples-price-check/04": {
-  "query": "https://savemart.com.mt",
+  "query": "File:Food in Malta 24.jpg",
   "credit": {
-   "site": "savemart.com.mt",
-   "url": "https://savemart.com.mt"
+   "author": "Continentaleurope",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Food_in_Malta_24.jpg",
+   "file": "File:Food in Malta 24.jpg"
   },
-  "v": 3
+  "v": 2
  },
  "malta-supermarket-staples-price-check/05": {
   "query": "https://www.scotts.com.mt",
@@ -570,21 +574,23 @@
   "v": 3
  },
  "malta-supermarket-staples-price-check/06": {
-  "query": "convenience store Malta",
+  "query": "File:Fresh eggs carton and paper egg tray.jpg",
   "credit": {
-   "author": "Tyler A",
+   "author": "Peachyeung316",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Stewart%27s_Headquarters_in_Malta,_New_York.jpg",
-   "file": "File:Stewart's Headquarters in Malta, New York.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Fresh_eggs_carton_and_paper_egg_tray.jpg",
+   "file": "File:Fresh eggs carton and paper egg tray.jpg"
   },
   "v": 2
  },
  "malta-supermarket-staples-price-check/07": {
-  "query": "https://www.lidl.com.mt",
+  "query": "File:LIDL in Qormi 01.jpg",
   "credit": {
-   "site": "lidl.com.mt",
-   "url": "https://www.lidl.com.mt"
+   "author": "Continentaleurope",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:LIDL_in_Qormi_01.jpg",
+   "file": "File:LIDL in Qormi 01.jpg"
   },
-  "v": 3
+  "v": 2
  }
 }
