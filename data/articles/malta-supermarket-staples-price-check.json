@@ -25,9 +25,9 @@
   "it": "Abbiamo confrontato i prezzi di cinque prodotti base nei più grandi supermercati di Malta e dato un voto a ciascuno su prezzo, qualità e scelta. Il carrello più economico non era dove ci si aspetta."
  },
  "intro": {
-  "en": "Food prices are the cost of living most people feel every week. So we did the simplest test we could think of: one kilo of rice, one kilo of beef mince, one kilo of beef for broth, one kilo of chicken breast and fifteen eggs, priced at Malta's seven biggest supermarket names on 6 December 2026.\nWe used each store's own website and the cheapest fresh option it sells, and we also compared identical branded packs so you can see like-for-like gaps. Prices change with weekly offers and can differ between branches, and two chains could not be priced online, which we explain below. Then we scored each supermarket out of 5 on price, quality and choice.",
-  "mt": "Il-prezzijiet tal-ikel huma l-ispiża tal-ħajja li ħafna nies iħossu kull ġimgħa. Għalhekk għamilna l-aktar test sempliċi: kilo ross, kilo kapuljat taċ-ċanga, kilo ċanga għall-brodu, kilo sider tat-tiġieġ u ħmistax-il bajda, ipprezzati fl-akbar seba' ismijiet tas-supermarkets f'Malta fis-6 ta' Diċembru 2026.\nUżajna l-website ta' kull ħanut u l-orħos għażla friska li jbigħ, u qabbilna wkoll pakketti identiċi tal-istess marka biex tara d-differenzi veri. Il-prezzijiet jinbidlu mal-offerti tal-ġimgħa u jistgħu jvarjaw minn fergħa għal oħra, u żewġ ktajjen ma setgħux jiġu pprezzati online, kif nispjegaw hawn taħt. Imbagħad tajna punti minn 5 lil kull supermarket fuq il-prezz, il-kwalità u l-għażla.",
-  "it": "I prezzi del cibo sono il costo della vita che si sente ogni settimana. Così abbiamo fatto il test più semplice: un chilo di riso, un chilo di macinato di manzo, un chilo di manzo per brodo, un chilo di petto di pollo e quindici uova, con i prezzi dei sette più grandi supermercati di Malta al 6 dicembre 2026.\nAbbiamo usato il sito di ogni negozio e l'opzione fresca più economica in vendita, e confrontato anche confezioni identiche di marca per vedere le differenze a parità di prodotto. I prezzi cambiano con le offerte settimanali e possono variare tra punti vendita, e due catene non si potevano prezzare online, come spieghiamo sotto. Poi abbiamo dato a ogni supermercato un voto su 5 per prezzo, qualità e scelta."
+  "en": "Food prices are the cost of living most people feel every week. So we did the simplest test we could think of: one kilo of rice, one kilo of beef mince, one kilo of beef for broth, one kilo of chicken breast and fifteen eggs, priced at Malta's seven biggest supermarket names on 6 December 2026.\nWe used each store's own website and the cheapest fresh option it sells, and we also compared identical branded packs so you can see like-for-like gaps. Prices change with weekly offers and can differ between branches, and two chains do not publish full price lists online, which we explain below. Then we scored each supermarket out of 5 on price, quality and choice.",
+  "mt": "Il-prezzijiet tal-ikel huma l-ispiża tal-ħajja li ħafna nies iħossu kull ġimgħa. Għalhekk għamilna l-aktar test sempliċi: kilo ross, kilo kapuljat taċ-ċanga, kilo ċanga għall-brodu, kilo sider tat-tiġieġ u ħmistax-il bajda, ipprezzati fl-akbar seba' ismijiet tas-supermarkets f'Malta fis-6 ta' Diċembru 2026.\nUżajna l-website ta' kull ħanut u l-orħos għażla friska li jbigħ, u qabbilna wkoll pakketti identiċi tal-istess marka biex tara d-differenzi veri. Il-prezzijiet jinbidlu mal-offerti tal-ġimgħa u jistgħu jvarjaw minn fergħa għal oħra, u żewġ ktajjen ma jippubblikawx il-lista sħiħa tal-prezzijiet online, kif nispjegaw hawn taħt. Imbagħad tajna punti minn 5 lil kull supermarket fuq il-prezz, il-kwalità u l-għażla.",
+  "it": "I prezzi del cibo sono il costo della vita che si sente ogni settimana. Così abbiamo fatto il test più semplice: un chilo di riso, un chilo di macinato di manzo, un chilo di manzo per brodo, un chilo di petto di pollo e quindici uova, con i prezzi dei sette più grandi supermercati di Malta al 6 dicembre 2026.\nAbbiamo usato il sito di ogni negozio e l'opzione fresca più economica in vendita, e confrontato anche confezioni identiche di marca per vedere le differenze a parità di prodotto. I prezzi cambiano con le offerte settimanali e possono variare tra punti vendita, e due catene non pubblicano online il listino completo, come spieghiamo sotto. Poi abbiamo dato a ogni supermercato un voto su 5 per prezzo, qualità e scelta."
  },
  "hero_query": "File:Turku Markthalle 04.JPG",
  "sections": [
@@ -139,8 +139,7 @@
       "sum": 36.95,
       "best": [
        1,
-       2,
-       4
+       2
       ]
      },
      {
@@ -170,7 +169,6 @@
       ],
       "sum": 41.48,
       "best": [
-       0,
        3
       ]
      },
@@ -228,9 +226,7 @@
        }
       ],
       "sum": 48.44,
-      "best": [
-       4
-      ]
+      "best": []
      },
      {
       "name": "Savemart",
@@ -258,9 +254,7 @@
        }
       ],
       "sum": 48.58,
-      "best": [
-       4
-      ]
+      "best": []
      },
      {
       "name": "Welbee's",
@@ -268,7 +262,7 @@
       "cells": [
        {
         "p": null,
-        "n": "Website blocked our check"
+        "n": "Full price list not online"
        },
        {
         "p": null
@@ -277,42 +271,52 @@
         "p": null
        },
        {
-        "p": null
+        "p": "€9.99/kg",
+        "n": "Fresh breast, Wolt listing"
        },
        {
         "p": null
        }
       ],
-      "sum": null
+      "sum": null,
+      "best": []
      },
      {
       "name": "Lidl",
       "url": "https://www.lidl.com.mt",
       "cells": [
        {
+        "p": "€1.45/kg",
+        "n": "Carosio parboiled 2kg, €2.89"
+       },
+       {
+        "p": "€16.48/kg",
+        "n": "Scottona 400g; €12.48 with Lidl Plus"
+       },
+       {
         "p": null,
-        "n": "No online prices in Malta"
+        "n": "Not listed online"
        },
        {
-        "p": null
+        "p": null,
+        "n": "Not listed online"
        },
        {
-        "p": null
-       },
-       {
-        "p": null
-       },
-       {
-        "p": null
+        "p": "€2.75",
+        "n": "30 eggs €5.49, per 15"
        }
       ],
-      "sum": null
+      "sum": null,
+      "best": [
+       0,
+       4
+      ]
      }
     ],
     "note": {
-     "en": "Prices from each store's website on 6 December 2026, Greens at its Swieqi branch. Offers marked. Welbee's and Lidl could not be priced online.",
-     "mt": "Prezzijiet mill-website ta' kull ħanut fis-6 ta' Diċembru 2026, Greens fil-fergħa tas-Swieqi. L-offerti huma mmarkati. Welbee's u Lidl ma setgħux jiġu pprezzati online.",
-     "it": "Prezzi dai siti dei negozi al 6 dicembre 2026, Greens nel punto vendita di Swieqi. Offerte indicate. Welbee's e Lidl non si potevano prezzare online."
+     "en": "Prices from each store's website on 6 December 2026, Greens at its Swieqi branch. Offers marked. Welbee's and Lidl do not publish full price lists online, so they have no basket total.",
+     "mt": "Prezzijiet mill-website ta' kull ħanut fis-6 ta' Diċembru 2026, Greens fil-fergħa tas-Swieqi. L-offerti huma mmarkati. Welbee's u Lidl ma jippubblikawx il-lista sħiħa tal-prezzijiet online, għalhekk m'għandhomx total.",
+     "it": "Prezzi dai siti dei negozi al 6 dicembre 2026, Greens nel punto vendita di Swieqi. Offerte indicate. Welbee's e Lidl non pubblicano online il listino completo, quindi non hanno un totale."
     }
    }
   },
@@ -572,7 +576,7 @@
       "name": "Lidl",
       "url": "https://www.lidl.com.mt",
       "scores": {
-       "pri": 4,
+       "pri": 5,
        "qua": 3,
        "onl": 2
       }
@@ -638,9 +642,9 @@
       "it": "Grandi negozi a Qormi e Mosta, macelleria e pescheria"
      },
      "text": {
-      "en": "Cheapest rice in our check (Eurico long grain at €1.79) and cheapest fresh chicken breast (€7.49 a kilo on offer), and the lowest price on Tilda Easy Cook. Its Chef Choice range covers fresh shank and topside, and frozen beef mince at €10.49 a kilo is a solid budget pick. Fresh minced beef from the counter is not sold online, so our mince price uses the Dewfresh pack. Huge range, parking and a clear online shop with price per kilo on every item.",
-      "mt": "L-orħos ross fil-kontroll tagħna (Eurico long grain b'€1.79) u l-orħos sider tat-tiġieġ frisk (€7.49 il-kilo offerta), u l-orħos prezz fuq Tilda Easy Cook. Il-firxa Chef Choice tkopri garetta u topside friski, u l-kapuljat iffriżat b'€10.49 il-kilo huwa għażla tajba għall-baġit. Il-kapuljat frisk mill-counter ma jinbiegħx online, għalhekk il-prezz tagħna juża l-pakkett Dewfresh. Firxa enormi, parkeġġ u ħanut online ċar bil-prezz kull kilo fuq kull oġġett.",
-      "it": "Il riso più economico della verifica (Eurico a grana lunga a €1,79) e il petto di pollo fresco più economico (€7,49 al chilo in offerta), oltre al prezzo più basso su Tilda Easy Cook. La linea Chef Choice copre stinco e fesa freschi, e il macinato surgelato a €10,49 al chilo è una buona scelta low cost. Il macinato fresco del banco non si vende online, quindi il nostro prezzo usa la confezione Dewfresh. Assortimento enorme, parcheggio e negozio online chiaro con prezzo al chilo su ogni prodotto."
+      "en": "Cheapest rice of the five full-range stores (Eurico long grain at €1.79) and cheapest fresh chicken breast (€7.49 a kilo on offer), and the lowest price on Tilda Easy Cook. Its Chef Choice range covers fresh shank and topside, and frozen beef mince at €10.49 a kilo is a solid budget pick. Fresh minced beef from the counter is not sold online, so our mince price uses the Dewfresh pack. Huge range, parking and a clear online shop with price per kilo on every item.",
+      "mt": "L-orħos ross fost il-ħames ħwienet b'firxa sħiħa (Eurico long grain b'€1.79) u l-orħos sider tat-tiġieġ frisk (€7.49 il-kilo offerta), u l-orħos prezz fuq Tilda Easy Cook. Il-firxa Chef Choice tkopri garetta u topside friski, u l-kapuljat iffriżat b'€10.49 il-kilo huwa għażla tajba għall-baġit. Il-kapuljat frisk mill-counter ma jinbiegħx online, għalhekk il-prezz tagħna juża l-pakkett Dewfresh. Firxa enormi, parkeġġ u ħanut online ċar bil-prezz kull kilo fuq kull oġġett.",
+      "it": "Il riso più economico tra i cinque negozi ad assortimento completo (Eurico a grana lunga a €1,79) e il petto di pollo fresco più economico (€7,49 al chilo in offerta), oltre al prezzo più basso su Tilda Easy Cook. La linea Chef Choice copre stinco e fesa freschi, e il macinato surgelato a €10,49 al chilo è una buona scelta low cost. Il macinato fresco del banco non si vende online, quindi il nostro prezzo usa la confezione Dewfresh. Assortimento enorme, parcheggio e negozio online chiaro con prezzo al chilo su ogni prodotto."
      },
      "image_query": "File:PAMA supermarket.jpg",
      "image_alt": "PAVI / PAMA",
@@ -779,9 +783,9 @@
       "it": "Negozi di quartiere, cashback nell'app"
      },
      "text": {
-      "en": "Welbee's has around ten neighbourhood stores, a good bakery and an app with points and cashback. Its website blocked our automated price check this week, so it is not in the table. An independent basket comparison by Jean Galea found Welbee's about 16% dearer than the cheapest store; cashback offers can narrow that gap if you shop there often.",
-      "mt": "Welbee's għandu madwar għaxar ħwienet fl-irħula, forn tajjeb u app b'punti u cashback. Il-website tiegħu imblokkat il-kontroll awtomatiku tal-prezzijiet tagħna din il-ġimgħa, għalhekk mhux fit-tabella. Paragun indipendenti ta' basket minn Jean Galea sab li Welbee's huwa madwar 16% aktar għali mill-orħos ħanut; l-offerti ta' cashback jistgħu jnaqqsu d-differenza jekk tixtri hemm spiss.",
-      "it": "Welbee's ha una decina di negozi di quartiere, una buona panetteria e un'app con punti e cashback. Questa settimana il suo sito ha bloccato la nostra verifica automatica dei prezzi, quindi non è in tabella. Un confronto indipendente di Jean Galea ha trovato Welbee's circa il 16% più caro del negozio più economico; il cashback può ridurre la differenza se ci si fa la spesa spesso."
+      "en": "Welbee's has around ten neighbourhood stores, a good bakery and an app with points and cashback. Its full price list is not published online, so we could only check what it lists on Wolt, where fresh chicken breast costs €9.99 a kilo, in line with SPAR and Savemart. An independent basket comparison by Jean Galea found Welbee's about 16% dearer than the cheapest store; cashback offers can narrow that gap if you shop there often.",
+      "mt": "Welbee's għandu madwar għaxar ħwienet fl-irħula, forn tajjeb u app b'punti u cashback. Il-lista sħiħa tal-prezzijiet tiegħu mhix ippubblikata online, għalhekk stajna niċċekkjaw biss dak li jelenka fuq Wolt, fejn is-sider tat-tiġieġ frisk jiswa €9.99 il-kilo, qrib SPAR u Savemart. Paragun indipendenti ta' basket minn Jean Galea sab li Welbee's huwa madwar 16% aktar għali mill-orħos ħanut; l-offerti ta' cashback jistgħu jnaqqsu d-differenza jekk tixtri hemm spiss.",
+      "it": "Welbee's ha una decina di negozi di quartiere, una buona panetteria e un'app con punti e cashback. Il listino completo non è pubblicato online, quindi abbiamo potuto verificare solo quanto elencato su Wolt, dove il petto di pollo fresco costa €9,99 al chilo, in linea con SPAR e Savemart. Un confronto indipendente di Jean Galea ha trovato Welbee's circa il 16% più caro del negozio più economico; il cashback può ridurre la differenza se ci si fa la spesa spesso."
      },
      "image_query": "File:Fresh eggs carton and paper egg tray.jpg",
      "image_alt": "Welbee's",
@@ -814,9 +818,9 @@
       "it": "Discount, carne preconfezionata"
      },
      "text": {
-      "en": "Lidl is widely seen as Malta's cheapest supermarket for own-brand staples, but it does not publish its Malta prices online, so we could not check them the same way. There is no butcher counter: meat is pre-packed, with a smaller choice of local products. If price is all that matters and you are happy with own brands, it is worth comparing in store against Greens and PAVI.",
-      "mt": "Lidl huwa meqjus b'mod wiesa' bħala l-orħos supermarket f'Malta għall-prodotti bażiċi tal-marka tiegħu, iżda ma jippubblikax il-prezzijiet ta' Malta online, għalhekk ma stajniex niċċekkjawhom bl-istess mod. M'hemmx counter tal-bajjar: il-laħam huwa ppakkjat, b'għażla iżgħar ta' prodotti lokali. Jekk il-prezz huwa l-uniku ħaġa li jgħodd u int kuntent bil-marki tiegħu, ta' min tqabbel fil-ħanut ma' Greens u PAVI.",
-      "it": "Lidl è considerato da molti il supermercato più economico di Malta per i prodotti base a marchio proprio, ma non pubblica online i prezzi per Malta, quindi non abbiamo potuto verificarli allo stesso modo. Non c'è banco macelleria: la carne è preconfezionata, con meno prodotti locali. Se conta solo il prezzo e i marchi propri vanno bene, vale la pena confrontare in negozio con Greens e PAVI."
+      "en": "Lidl only lists its weekly range online, not every shelf price, but what it does list is hard to beat: Carosio parboiled rice works out at €1.45 a kilo in a 2kg bag, and 30 fresh eggs cost €5.49, so €2.75 for 15, the cheapest eggs in our check. Scottona beef mince is €16.48 a kilo, or €12.48 with the Lidl Plus app this week. Fresh chicken breast and beef for broth were not listed online. There is no butcher counter: meat is pre-packed, with a smaller choice of local products.",
+      "mt": "Lidl jelenka online biss il-firxa tal-ġimgħa, mhux kull prezz fuq l-ixkaffa, iżda dak li jelenka diffiċli tegħlbu: ir-ross parboiled Carosio jiġi €1.45 il-kilo f'borża ta' 2kg, u 30 bajda friska jiswew €5.49, jiġifieri €2.75 għal 15, l-orħos bajd fil-kontroll tagħna. Il-kapuljat taċ-ċanga Scottona huwa €16.48 il-kilo, jew €12.48 bl-app Lidl Plus din il-ġimgħa. Is-sider tat-tiġieġ frisk u ċ-ċanga għall-brodu ma kinux elenkati online. M'hemmx counter tal-bajjar: il-laħam huwa ppakkjat, b'għażla iżgħar ta' prodotti lokali.",
+      "it": "Lidl elenca online solo l'assortimento settimanale, non ogni prezzo a scaffale, ma quello che elenca è difficile da battere: il riso parboiled Carosio costa €1,45 al chilo nel sacco da 2kg, e 30 uova fresche costano €5,49, quindi €2,75 per 15, le uova più economiche della verifica. Il macinato di manzo Scottona costa €16,48 al chilo, o €12,48 con l'app Lidl Plus questa settimana. Petto di pollo fresco e manzo per brodo non erano elencati online. Non c'è banco macelleria: la carne è preconfezionata, con meno prodotti locali."
      },
      "image_query": "File:LIDL in Qormi 01.jpg",
      "image_alt": "Lidl",
@@ -837,9 +841,9 @@
   }
  ],
  "outro": {
-  "en": "Our take: for a weekly shop of basics, Greens' butcher and PAVI/PAMA's everyday prices are hard to beat, and the gap to the rest is about €6 to €12 on this small basket alone. Branded packs cost almost the same everywhere, so the real savings are on fresh meat. Buy the cheaper cuts for broth and stews, watch the weekly offers, and use family packs if you have the freezer space.",
-  "mt": "Il-fehma tagħna: għal xirja tal-ġimgħa ta' affarijiet bażiċi, il-bajjar ta' Greens u l-prezzijiet ta' kuljum ta' PAVI/PAMA huma diffiċli biex tegħlibhom, u d-differenza mal-bqija hija ta' madwar €6 sa €12 fuq dan il-basket żgħir biss. Il-pakketti tal-marka jiswew kważi l-istess kullimkien, għalhekk l-iffrankar veru huwa fuq il-laħam frisk. Ixtri l-qatgħat orħos għall-brodu u l-istuffati, segwi l-offerti tal-ġimgħa, u uża l-pakketti tal-familja jekk għandek spazju fil-friża.",
-  "it": "Il nostro parere: per la spesa settimanale di base, la macelleria di Greens e i prezzi quotidiani di PAVI/PAMA sono difficili da battere, e la differenza con gli altri è di circa €6 a €12 solo su questo piccolo carrello. Le confezioni di marca costano quasi uguale ovunque, quindi il vero risparmio è sulla carne fresca. Comprate i tagli più economici per brodi e spezzatini, seguite le offerte settimanali e usate le confezioni famiglia se avete spazio nel congelatore."
+  "en": "Our take: for a weekly shop of basics, Greens' butcher and PAVI/PAMA's everyday prices are hard to beat, with Lidl worth a stop for rice and eggs, and the gap to the rest is about €6 to €12 on this small basket alone. Branded packs cost almost the same everywhere, so the real savings are on fresh meat. Buy the cheaper cuts for broth and stews, watch the weekly offers, and use family packs if you have the freezer space.",
+  "mt": "Il-fehma tagħna: għal xirja tal-ġimgħa ta' affarijiet bażiċi, il-bajjar ta' Greens u l-prezzijiet ta' kuljum ta' PAVI/PAMA huma diffiċli biex tegħlibhom, u Lidl jiswa żjara għar-ross u l-bajd, u d-differenza mal-bqija hija ta' madwar €6 sa €12 fuq dan il-basket żgħir biss. Il-pakketti tal-marka jiswew kważi l-istess kullimkien, għalhekk l-iffrankar veru huwa fuq il-laħam frisk. Ixtri l-qatgħat orħos għall-brodu u l-istuffati, segwi l-offerti tal-ġimgħa, u uża l-pakketti tal-familja jekk għandek spazju fil-friża.",
+  "it": "Il nostro parere: per la spesa settimanale di base, la macelleria di Greens e i prezzi quotidiani di PAVI/PAMA sono difficili da battere, con Lidl conveniente per riso e uova, e la differenza con gli altri è di circa €6 a €12 solo su questo piccolo carrello. Le confezioni di marca costano quasi uguale ovunque, quindi il vero risparmio è sulla carne fresca. Comprate i tagli più economici per brodi e spezzatini, seguite le offerte settimanali e usate le confezioni famiglia se avete spazio nel congelatore."
  },
  "sources": [
   {
@@ -877,6 +881,14 @@
   {
    "name": "Jean Galea: Malta supermarket price comparison",
    "url": "https://jeangalea.com/malta-supermarket-price-comparison/"
+  },
+  {
+   "name": "Lidl Malta: search",
+   "url": "https://www.lidl.com.mt/q/search?q=minced%20beef"
+  },
+  {
+   "name": "Welbee's on Wolt",
+   "url": "https://wolt.com/en/mlt/malta/brand/welbees"
   },
   {
    "name": "grocery-cli by Jean Galea (price scanner)",
