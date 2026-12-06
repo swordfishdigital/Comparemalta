@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-06T11:52:23+00:00",
+ "updated": "2026-12-06T12:00:38+00:00",
  "items": [
+  {
+   "slug": "malta-digital-insurance-compared",
+   "date": "2026-12-06T12:00:00+00:00",
+   "topic": {
+    "en": "Insurance",
+    "mt": "Assigurazzjoni",
+    "it": "Assicurazioni"
+   },
+   "title": {
+    "en": "Malta's 8 best insurers to buy from online, compared",
+    "mt": "L-aqwa 8 assiguraturi f'Malta biex tixtri online, imqabbla",
+    "it": "Le 8 migliori assicurazioni a Malta da comprare online, a confronto"
+   },
+   "summary": {
+    "en": "We scored Malta's insurers on three things that matter when you apply from your phone: the digital experience, price and customer support.",
+    "mt": "Tajna punti lill-assiguraturi ta' Malta fuq tliet affarijiet li jgħoddu meta tapplika mill-mowbajl: l-esperjenza diġitali, il-prezz u l-appoġġ lill-klijent.",
+    "it": "Abbiamo dato un voto alle assicurazioni di Malta su tre aspetti che contano quando si compra dal telefono: esperienza digitale, prezzo e assistenza clienti."
+   },
+   "hero_image": "article-img/malta-digital-insurance-compared/hero.jpg",
+   "hero_credit": {
+    "author": "Txllxt TxllxT",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Portomaso_Marina_09.jpg",
+    "file": "File:Malta - St. Julian's - Portomaso Marina 09.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-10",
+   "sponsor": null,
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "what-to-watch-10-films-10-series",
    "date": "2026-12-04T13:15:00+00:00",
