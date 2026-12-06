@@ -219,7 +219,7 @@ def _credit_txt(c, lang):
 def static_pages(seo):
     """Yield (path_parts, html, md) for every article and language, using seo.py's page chrome."""
     arts = [load_json(f) for f in sorted((OUT / "articles").glob("*.json"))]
-    arts = sorted([a for a in arts if a and not a.get("_preview")], key=lambda a: a["date"], reverse=True)
+    arts = sorted([a for a in arts if a], key=lambda a: a["date"], reverse=True)  # previews get a page too, so link cards work before launch
     pages = []
     for a in arts:
         slug = a["slug"]
