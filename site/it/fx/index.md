@@ -52,8 +52,8 @@ Confrontiamo 65 offerte di cambio valuta e trasferimenti di 10 fornitori a Malta
 | PayPal | EUR → PHP | 65.821,75 | 5,07% | €3,99 | 66,0854 | 4,69% | - | 3,4 |
 | OFX | EUR → PHP | 65.747,88 | 5,18% | €10,00 | 66,4120 | 4,22% | - | 3,2 |
 | Instarem | EUR → INR | 100.062,73 | 0,62% | €0 | 100,0627 | 0,62% | - | 9,9 |
-| Wise | EUR → INR | 100.008,42 | 0,67% | €6,70 | 100,6830 | 0,00% | Minutes | 9,8 |
 | Remitly | EUR → INR | 100.020,04 | 0,66% | €2,99 | 100,3200 | 0,36% | - | 9,8 |
+| Wise | EUR → INR | 100.008,42 | 0,67% | €6,70 | 100,6830 | 0,00% | Minutes | 9,8 |
 | Skrill | EUR → INR | 99.864,20 | 0,81% | €0 | 99,8642 | 0,81% | - | 9,6 |
 | MoneyGram | EUR → INR | 99.810,00 | 0,87% | €0 | 99,8100 | 0,87% | - | 9,5 |
 | Western Union | EUR → INR | 99.735,04 | 0,94% | €1,99 | 99,9339 | 0,74% | - | 9,4 |
@@ -68,8 +68,8 @@ Confrontiamo 65 offerte di cambio valuta e trasferimenti di 10 fornitori a Malta
 | Western Union | EUR → NPR | 157.486,11 | 2,23% | €2,99 | 157,9584 | 1,93% | - | 7,5 |
 | Wise | EUR → AUD | 1.635,58 | 0,54% | €5,36 | 1,6444 | 0,00% | Minutes | 10,0 |
 | Instarem | EUR → AUD | 1.631,83 | 0,76% | €0 | 1,6318 | 0,76% | - | 9,7 |
-| Xoom | EUR → AUD | 1.613,58 | 1,87% | €1,99 | 1,6168 | 1,68% | - | 8,1 |
 | Remitly | EUR → AUD | 1.613,86 | 1,86% | €2,99 | 1,6187 | 1,56% | - | 8,1 |
+| Xoom | EUR → AUD | 1.613,58 | 1,87% | €1,99 | 1,6168 | 1,68% | - | 8,1 |
 | Skrill | EUR → AUD | 1.612,00 | 1,97% | €0 | 1,6120 | 1,97% | - | 7,9 |
 | MoneyGram | EUR → AUD | 1.610,00 | 2,09% | €0 | 1,6100 | 2,09% | - | 7,7 |
 | OFX | EUR → AUD | 1.591,33 | 3,23% | €10,00 | 1,6074 | 2,25% | - | 6,1 |

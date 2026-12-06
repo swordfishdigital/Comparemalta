@@ -458,14 +458,12 @@
   "v": 3
  },
  "malta-digital-insurance-compared/02": {
-  "query": "Floriana Malta street",
+  "query": "https://www.mapfre.com.mt/media/mapfre-malta.jpg",
   "credit": {
-   "author": "Frank Vincentz",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Telghet_il-Kurcifiss_01_ies.jpg",
-   "file": "File:Malta - Floriana - Telghet il-Kurcifiss 01 ies.jpg"
+   "site": "mapfre.com.mt",
+   "url": "https://www.mapfre.com.mt"
   },
-  "v": 2
+  "v": 3
  },
  "malta-digital-insurance-compared/03": {
   "query": "https://www.atlas.com.mt/wp-content/uploads/2024/03/Motor-travel-bottom-banner.jpg",
@@ -498,6 +496,22 @@
   "credit": {
    "site": "citadelplc.com",
    "url": "https://www.citadelplc.com"
+  },
+  "v": 3
+ },
+ "malta-digital-insurance-compared/04": {
+  "query": "https://www.gasanmamo.com/wp-content/uploads/2026/09/GMI-Head-Office-Night-720x800.png",
+  "credit": {
+   "site": "gasanmamo.com",
+   "url": "https://gasanmamo.com"
+  },
+  "v": 3
+ },
+ "malta-digital-insurance-compared/07": {
+  "query": "https://www.elmoinsurance.com/sites/default/files/Elmo%20Insurance_360%20Campaign_Banner_Homepage%202.jpg",
+  "credit": {
+   "site": "elmoinsurance.com",
+   "url": "https://www.elmoinsurance.com"
   },
   "v": 3
  }
