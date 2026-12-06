@@ -327,9 +327,11 @@ def static_pages(seo):
                     md.append("")
                 for it in sec.get("items", []):
                     if it.get("promo"):
-                        pv = html.escape(it["video"]); pn = html.escape(_txt(it["name"], lang))
+                        pv = html.escape(it.get("video") or ""); pn = html.escape(_txt(it["name"], lang))
+                        pts = "".join(f"<li>{html.escape(_txt(x, lang))}</li>" for x in it.get("points", []))
+                        pts = (f"<ul>{pts}</ul>" if pts else "") + (f'<p class="seo-muted">{html.escape(_txt(it["fine"], lang))}</p>' if it.get("fine") else "")
                         pacts = "".join(f'<a class="btn blue" href="{html.escape(x["url"])}" rel="noopener sponsored" target="_blank">{html.escape(_txt(x["label"], lang))} ↗</a> ' for x in it.get("actions", []))
-                        body.append(f'<aside class="art-item art-promo"><div class="ph"><a href="https://www.youtube.com/watch?v={pv}" rel="noopener sponsored" target="_blank"><img src="https://i.ytimg.com/vi/{pv}/hqdefault.jpg" alt="{pn}" loading="lazy" referrerpolicy="no-referrer"></a></div><div><p class="seo-muted"><b>{html.escape(_txt(it.get("badge"), lang))}</b></p><h3>{_named(pn, it.get("url"))}</h3><p class="art-body">{html.escape(_txt(it.get("text"), lang))}</p><p>{pacts}</p></div></aside>')
+                        body.append(f'<aside class="art-item art-promo">{f'<div class="ph"><a href="https://www.youtube.com/watch?v={pv}" rel="noopener sponsored" target="_blank"><img src="https://i.ytimg.com/vi/{pv}/hqdefault.jpg" alt="{pn}" loading="lazy" referrerpolicy="no-referrer"></a></div>' if pv else (f'<div class="ph"><img src="../../../{it["image"]}" alt="{pn}" loading="lazy"></div>' if it.get("image") else "")}<div><p class="seo-muted"><b>{html.escape(_txt(it.get("badge"), lang))}</b></p><h3>{_named(pn, it.get("url"))}</h3><p class="art-body">{html.escape(_txt(it.get("text"), lang))}</p>{pts}<p>{pacts}</p></div></aside>')
                         continue
                     rank += 1
                     # names and places may be plain text or {"en":..,"mt":..,"it":..}

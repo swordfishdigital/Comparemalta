@@ -662,6 +662,65 @@
      ]
     },
     {
+     "promo": true,
+     "name": "APS PAVI-PAMA Credit Card",
+     "url": "https://www.apsbank.com.mt/pavi-pama/",
+     "badge": {
+      "en": "Ad · APS Bank",
+      "mt": "Reklam · APS Bank",
+      "it": "Pubblicità · APS Bank"
+     },
+     "image_site": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-PAVI-PAMA-Card.png",
+     "image_alt": "APS PAVI-PAMA Visa Credit Card",
+     "text": {
+      "en": "Shop at PAVI or PAMA every week? This free Visa credit card from APS Bank earns double points on your PAVI-PAMA loyalty card and cashback on everything else you buy.",
+      "mt": "Tixtri minn PAVI jew PAMA kull ġimgħa? Din il-karta tal-kreditu Visa b'xejn minn APS Bank taqla' punti doppji fuq il-karta tal-lealtà PAVI-PAMA u cashback fuq kull xirja oħra.",
+      "it": "Fai la spesa da PAVI o PAMA ogni settimana? Questa carta di credito Visa gratuita di APS Bank fa guadagnare punti doppi sulla carta fedeltà PAVI-PAMA e cashback su tutti gli altri acquisti."
+     },
+     "points": [
+      {
+       "en": "Double PAVI-PAMA loyalty points when you pay with the card at the till",
+       "mt": "Punti doppji tal-lealtà PAVI-PAMA meta tħallas bil-karta fil-kaxxa",
+       "it": "Punti fedeltà PAVI-PAMA doppi pagando con la carta alla cassa"
+      },
+      {
+       "en": "500 bonus points when you sign up",
+       "mt": "500 punt bonus meta tapplika",
+       "it": "500 punti bonus all'iscrizione"
+      },
+      {
+       "en": "Cashback of €0.01 for every €10, credited straight to your card account",
+       "mt": "Cashback ta' €0.01 għal kull €10, jidħol dritt fil-kont tal-karta",
+       "it": "Cashback di €0,01 ogni €10, accreditato subito sul conto carta"
+      },
+      {
+       "en": "No annual fee, purchase protection insurance, contactless up to €50",
+       "mt": "L-ebda miżata annwali, assigurazzjoni fuq ix-xiri, contactless sa €50",
+       "it": "Nessuna quota annuale, assicurazione sugli acquisti, contactless fino a €50"
+      },
+      {
+       "en": "Apply at the PAVI-PAMA exit, Monday to Saturday, 08:30 to 18:30",
+       "mt": "Applika fl-ħruġ ta' PAVI-PAMA, mit-Tnejn sas-Sibt, 08:30 sa 18:30",
+       "it": "Richiedila all'uscita di PAVI-PAMA, dal lunedì al sabato, 08:30 alle 18:30"
+      }
+     ],
+     "fine": {
+      "en": "APR 9.10%. You need a PAVI-PAMA loyalty card and the myAPS app. Double points do not apply at self-checkout. Terms apply.",
+      "mt": "APR 9.10%. Trid karta tal-lealtà PAVI-PAMA u l-app myAPS. Il-punti doppji ma japplikawx fis-self-checkout. Japplikaw termini.",
+      "it": "TAEG 9,10%. Servono la carta fedeltà PAVI-PAMA e l'app myAPS. I punti doppi non valgono alle casse automatiche. Si applicano termini."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "See the APS PAVI-PAMA card",
+        "mt": "Ara l-karta APS PAVI-PAMA",
+        "it": "Scopri la carta APS PAVI-PAMA"
+       },
+       "url": "https://www.apsbank.com.mt/pavi-pama/?utm_source=comparemalta&utm_medium=article&utm_campaign=supermarkets"
+      }
+     ]
+    },
+    {
      "name": "SPAR Malta",
      "url": "https://shop.spar.com.mt",
      "locality": "Stores across Malta",
@@ -764,6 +823,65 @@
         "it": "Fai la spesa da Scotts"
        },
        "url": "https://www.scotts.com.mt"
+      }
+     ]
+    },
+    {
+     "promo": true,
+     "name": "wamo Visa Business card",
+     "url": "https://wamo.io/business-debit-card",
+     "badge": {
+      "en": "Ad · wamo",
+      "mt": "Reklam · wamo",
+      "it": "Pubblicità · wamo"
+     },
+     "image_site": "https://framerusercontent.com/images/46ZmnCPaD4v48HHEDDiRvcMks.png",
+     "image_alt": "wamo Visa Business card and app",
+     "text": {
+      "en": "Run a business? Put the shop, the fuel and the bills on a wamo business card and get some of it back.",
+      "mt": "Għandek negozju? Ħallas ix-xirjiet, il-fjuwil u l-kontijiet b'karta tan-negozju wamo u ħu parti minnhom lura.",
+      "it": "Hai un'attività? Paga spesa, carburante e bollette con una carta business wamo e recuperane una parte."
+     },
+     "points": [
+      {
+       "en": "Up to 1% cashback on eligible card purchases",
+       "mt": "Sa 1% cashback fuq xirjiet eliġibbli bil-karta",
+       "it": "Fino all'1% di cashback sugli acquisti idonei con carta"
+      },
+      {
+       "en": "Extra 5% back on utility, telecom and postal bills",
+       "mt": "5% oħra lura fuq kontijiet tad-dawl u l-ilma, telekomunikazzjoni u posta",
+       "it": "Un ulteriore 5% su bollette, telefonia e spese postali"
+      },
+      {
+       "en": "10% back on flights, up to €100 a month, until 31 December 2026",
+       "mt": "10% lura fuq titjiriet, sa €100 fix-xahar, sal-31 ta' Diċembru 2026",
+       "it": "10% sui voli, fino a €100 al mese, fino al 31 dicembre 2026"
+      },
+      {
+       "en": "Virtual and physical Visa Business cards with spending controls",
+       "mt": "Karti Visa Business virtwali u fiżiċi b'kontroll fuq l-infiq",
+       "it": "Carte Visa Business virtuali e fisiche con controllo della spesa"
+      },
+      {
+       "en": "Open your account in about 10 minutes, no branch visit",
+       "mt": "Iftaħ il-kont f'madwar 10 minuti, mingħajr ma tmur fergħa",
+       "it": "Apri il conto in circa 10 minuti, senza andare in filiale"
+      }
+     ],
+     "fine": {
+      "en": "For businesses. Cashback rate depends on your plan; campaign offers can change. Terms apply.",
+      "mt": "Għan-negozji. Ir-rata tal-cashback tiddependi mill-pjan; l-offerti jistgħu jinbidlu. Japplikaw termini.",
+      "it": "Per aziende. Il cashback dipende dal piano; le offerte possono cambiare. Si applicano termini."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Get a wamo card",
+        "mt": "Ikseb karta wamo",
+        "it": "Richiedi una carta wamo"
+       },
+       "url": "https://wamo.io/business-debit-card?utm_source=comparemalta&utm_medium=article&utm_campaign=supermarkets"
       }
      ]
     },

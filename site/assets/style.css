@@ -580,3 +580,4 @@ tr.best td{background:rgba(43,76,196,.04)}
 .ad-vid.on{position:relative}
 
 .art-pt td,.art-pt th{text-align:left;vertical-align:top;white-space:nowrap}.art-pt td small,.art-pt th small{display:block;font-size:11px;opacity:.7;font-weight:400;white-space:normal;max-width:150px}.art-pt td.best{background:#e6f6ec;font-weight:700}.art-pt td.tot{font-weight:700}
+.art-pts{margin:0 0 10px;padding-left:18px}.art-pts li{margin:3px 0;font-size:15px}.art-promo .ph img{background:#fff}
