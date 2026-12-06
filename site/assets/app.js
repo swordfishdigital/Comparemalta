@@ -552,7 +552,7 @@ function heroSlides(items, arts) {
     return `<a class="hs${on}" href="${esc(x.url)}" data-tr="hero_pick">${img(x.image)}${box(h.pick, x.title)}</a>`;
   });
   setTimeout(heroRotate, 0);
-  return slides.join("") + (slides.length > 1 ? `<div class="hs-dots">${slides.map((_, i) => `<button type="button" class="${i ? "" : "on"}" aria-label="${i + 1}"></button>`).join("")}</div>` : "");
+  return slides.join("") + (slides.length > 1 ? `<button type="button" class="hs-arr prev" aria-label="Previous">‹</button><button type="button" class="hs-arr next" aria-label="Next">›</button><div class="hs-dots">${slides.map((_, i) => `<button type="button" class="${i ? "" : "on"}" aria-label="${i + 1}"></button>`).join("")}</div>` : "");
 }
 function heroRotate(tries = 0) {
   const root = $("#heroRot"); if (!root) { if (tries < 50) setTimeout(() => heroRotate(tries + 1), 200); return; }  // the page is still being built
@@ -561,10 +561,15 @@ function heroRotate(tries = 0) {
   const S = [...root.querySelectorAll(".hs")], dots = [...root.querySelectorAll(".hs-dots button")];
   if (S.length < 2) return;
   let i = 0, hold = false, stop = false;
-  const show = n => { i = (n + S.length) % S.length; S.forEach((s, j) => s.classList.toggle("on", j === i)); dots.forEach((d, j) => d.classList.toggle("on", j === i)); };
-  const timer = setInterval(() => { if (!document.body.contains(root)) return clearInterval(timer); if (!hold && !stop && !document.hidden) show(i + 1); }, 8000);
+  const show = n => { i = (n + S.length) % S.length; root.querySelectorAll(".hs-ad.playing").forEach(sl => { sl.querySelector("iframe")?.remove(); sl.classList.remove("playing"); }); stop = false; S.forEach((s, j) => s.classList.toggle("on", j === i)); dots.forEach((d, j) => d.classList.toggle("on", j === i)); };
+  let last = Date.now();
+  const timer = setInterval(() => { if (!document.body.contains(root)) return clearInterval(timer); if (hold || stop || document.hidden) { last = Date.now(); return; } if (Date.now() - last >= 8000) { show(i + 1); last = Date.now(); } }, 500);
   root.addEventListener("mouseenter", () => hold = true); root.addEventListener("mouseleave", () => hold = false);
-  dots.forEach((d, j) => d.onclick = e => { e.preventDefault(); show(j); });
+  dots.forEach((d, j) => d.onclick = e => { e.preventDefault(); show(j); last = Date.now(); });
+  // arrows for anyone who does not want to wait; the 8-second clock restarts after each manual step
+  const step = d => e => { e.preventDefault(); e.stopPropagation(); show(i + d); last = Date.now(); };
+  root.querySelector(".hs-arr.prev").onclick = step(-1); root.querySelector(".hs-arr.next").onclick = step(1);
+  root.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1)(e); if (e.key === "ArrowRight") step(1)(e); });
   root.querySelectorAll(".hs-ad").forEach(sl => sl.onclick = () => {
     if (sl.querySelector("iframe")) return;
     stop = true;
