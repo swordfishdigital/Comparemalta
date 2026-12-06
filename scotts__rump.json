@@ -1,0 +1,29 @@
+[
+  {
+    "id": "5140017",
+    "name": "LAKELAND TRAD ROUND CRUMPETS X6",
+    "price": 2.99,
+    "currency": "EUR",
+    "category": "Pastries &amp; Pies",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/lakeland-trad-round-crumpets-x6/"
+  },
+  {
+    "id": "5140016",
+    "name": "WARBURTONS CRUMPETS X6",
+    "price": 3.13,
+    "currency": "EUR",
+    "category": "Pastries &amp; Pies",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/warburtons-crumpets-x6/"
+  },
+  {
+    "id": "5142263",
+    "name": "MPOINT FRESH ANGUS BEEF RUMP",
+    "price": 11.93,
+    "currency": "EUR",
+    "category": "Beef",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/mpoint-fresh-angus-beef-rump/"
+  }
+]

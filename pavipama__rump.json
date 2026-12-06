@@ -1,0 +1,25 @@
+[
+  {
+    "id": "5060123290127",
+    "name": "BURCO TOASTER CRUMPETS 42",
+    "price": 4.79,
+    "pricePerUnit": 11.41,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "Lake land",
+    "category": "PIZZA",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/128375.jpg"
+  },
+  {
+    "id": "2020011",
+    "name": "FRESH BEEF RUMP HEART HALF XKG V.P",
+    "price": 15.99,
+    "pricePerUnit": 15.99,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "CHEFS CHOICE",
+    "available": false,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/2115621.jpg"
+  }
+]

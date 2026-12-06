@@ -1,0 +1,29 @@
+[
+  {
+    "id": "5136644",
+    "name": "TILDA BASMATI RICE 1KG",
+    "price": 6.39,
+    "currency": "EUR",
+    "category": "Rice &amp; Cous Cous",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/tilda-basmati-rice-1kg/"
+  },
+  {
+    "id": "5136632",
+    "name": "TILDA PREFLUFFED RICE 1KG RED",
+    "price": 3.44,
+    "currency": "EUR",
+    "category": "Rice &amp; Cous Cous",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/tilda-prefluffed-rice-1kg-red/"
+  },
+  {
+    "id": "5136624",
+    "name": "TILDA L/GRAIN RICE 1KG GREEN",
+    "price": 3.39,
+    "currency": "EUR",
+    "category": "Rice &amp; Cous Cous",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/tilda-l-grain-rice-1kg-green/"
+  }
+]

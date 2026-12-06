@@ -1,0 +1,16 @@
+[
+  {
+    "id": "6001242",
+    "name": "AMADORI FRESH CHICKEN BREAST SLICED 400gr",
+    "price": 6.5,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "40107",
+    "name": "FRESH CHICKEN BREAST x KG",
+    "price": 9.5,
+    "currency": "EUR",
+    "available": true
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "4003410",
+    "name": "COUNTRY GARLIC MINCED FLAP JAR (M) 300gr",
+    "price": 5.75,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4000878",
+    "name": "COUNTRY MINCED GARLIC 40gr",
+    "price": 0.85,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4003257",
+    "name": "COUNTRY MINCED ONION",
+    "price": 0.58,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4003478",
+    "name": "COUNTRY MINCED ONION FLAP JAR M 250gr",
+    "price": 5.85,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "40010",
+    "name": "FRESH LIMOUSINE MINCED x KG",
+    "price": 14.25,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "40072",
+    "name": "FRESH PORK MINCED X KG",
+    "price": 6.95,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4003806",
+    "name": "SCHWARTZ GARLIC MINCED 46gr",
+    "price": 3.89,
+    "currency": "EUR",
+    "available": true
+  }
+]

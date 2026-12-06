@@ -1,0 +1,414 @@
+[
+  {
+    "id": "4382086",
+    "name": "Le Naturelle Bio Organic Eggs 6 Pieces",
+    "price": 3.29,
+    "currency": "EUR",
+    "brand": "LE NATURELLE",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "4382078",
+    "name": "San Gakbu Farm Eggs Class A 6 Pieces",
+    "price": 1.76,
+    "currency": "EUR",
+    "brand": "SAN GAKBU FARM",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "4382079",
+    "name": "San Gakbu Farm Eggs Class A 15 Pieces",
+    "price": 3.95,
+    "currency": "EUR",
+    "brand": "SAN GAKBU FARM",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "4382080",
+    "name": "Le Naturelle Free Range Fresh Eggs 6 Pieces",
+    "price": 2.29,
+    "currency": "EUR",
+    "brand": "LE NATURELLE",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "4382081",
+    "name": "Le Naturelle White Egg Liquid 500Ml",
+    "price": 3.19,
+    "pricePerUnit": 6.38,
+    "unit": "L",
+    "currency": "EUR",
+    "brand": "LE NATURELLE",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "9209926",
+    "name": "Damel Jelly Happy Eggs 80G",
+    "price": 1.09,
+    "pricePerUnit": 13.625,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "DAMEL",
+    "category": "Chocolate & Sweets",
+    "available": true
+  },
+  {
+    "id": "4380725",
+    "name": "Kinder Surprise Egg 20G",
+    "price": 1.49,
+    "pricePerUnit": 74.5,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "Kinder",
+    "category": "Chocolate & Sweets",
+    "available": true
+  },
+  {
+    "id": "4335527",
+    "name": "Coca Cola Zero 500Ml X12",
+    "price": 1.49,
+    "pricePerUnit": 2.98,
+    "unit": "L",
+    "currency": "EUR",
+    "brand": "COCA COLA",
+    "category": "Water, Ice, Beverages",
+    "available": true
+  },
+  {
+    "id": "4382495",
+    "name": "Johny Bee Dipper Worms 60G X12",
+    "price": 2.75,
+    "pricePerUnit": 45.833333333333336,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "Johny Bee",
+    "category": "Chocolate & Sweets",
+    "available": true
+  },
+  {
+    "id": "4381559",
+    "name": "Organix Mini Raisins Pack 14G X12",
+    "price": 5.99,
+    "pricePerUnit": 427.8571428571429,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "Organix",
+    "category": "Baby & Child",
+    "available": true
+  },
+  {
+    "id": "4381028",
+    "name": "Premier Selection Quick Cook Egg Noodles 350G",
+    "price": 1.79,
+    "pricePerUnit": 5.114285714285715,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "PREMIER selection",
+    "category": "Pantry",
+    "available": true
+  },
+  {
+    "id": "4381965",
+    "name": "La Vache Qui Rit Processed Cheese 12 Portions 200G",
+    "price": 3.59,
+    "pricePerUnit": 17.95,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "LA VACHE QUI RIT",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4381981",
+    "name": "Zott Cheese Toast 12 Slices 200G",
+    "price": 2.69,
+    "pricePerUnit": 13.45,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "ZOTT",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4381984",
+    "name": "Zott Hamburger 12 Slices Cheese 200G",
+    "price": 2.69,
+    "currency": "EUR",
+    "brand": "ZOTT",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4380151",
+    "name": "Freshco Cheddar Cheese",
+    "price": 14.45,
+    "currency": "EUR",
+    "brand": "Freshco",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4381975",
+    "name": "Exquisa Cottage Cheese 200G",
+    "price": 2.29,
+    "pricePerUnit": 11.45,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "EXQUISA",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4381986",
+    "name": "Leerdammer Emmental Slices Light 100G",
+    "price": 3.79,
+    "pricePerUnit": 37.9,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "LEERDAMMER",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4381987",
+    "name": "La Vache Qui Rit Cheddar Cheese Slices 10 Slices 200G",
+    "price": 2.69,
+    "pricePerUnit": 13.45,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "LA VACHE QUI RIT",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4382036",
+    "name": "Redelmar Lumpfish Caviar 50G",
+    "price": 3.19,
+    "pricePerUnit": 63.8,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "REDELMAR",
+    "category": "Deli Meat",
+    "available": true
+  },
+  {
+    "id": "4382046",
+    "name": "Kerrygold Spreadable Butter With Olive Oil 212G",
+    "price": 4.59,
+    "pricePerUnit": 21.650943396226413,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "KERRYGOLD",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "4382059",
+    "name": "I Can't Believe It's Not Butter Spread Gold 450G",
+    "price": 2.99,
+    "pricePerUnit": 6.644444444444445,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "I Can't Believe It's Not Butter",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "4382064",
+    "name": "Lurpak Soft Butter Unsalted 250G",
+    "price": 5.28,
+    "pricePerUnit": 21.12,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "LURPAK",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "4382077",
+    "name": "I Can't Believe It's Not Butter Original Spread 500G",
+    "price": 3.59,
+    "pricePerUnit": 7.18,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "I Can't Believe It's Not Butter",
+    "category": "Milk, Dairy & Eggs",
+    "available": true
+  },
+  {
+    "id": "4382102",
+    "name": "Zott Yoghurt Jogobella Light 150G",
+    "price": 0.59,
+    "pricePerUnit": 3.933333333333333,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "ZOTT",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4382104",
+    "name": "Benna Yogurt Vanilla 150Ml",
+    "price": 0.53,
+    "pricePerUnit": 3.5333333333333337,
+    "unit": "L",
+    "currency": "EUR",
+    "brand": "BENNA",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4382114",
+    "name": "Zott Monte Chocolate 55G X4",
+    "price": 2.79,
+    "pricePerUnit": 50.72727272727273,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "ZOTT",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4382117",
+    "name": "Zott Zottis Dessert Chocolate 115G",
+    "price": 2.59,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "ZOTT",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4382119",
+    "name": "Muller Protein Dessert Chocolate 200G",
+    "price": 2.19,
+    "pricePerUnit": 10.95,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "MULLER",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4382121",
+    "name": "Zott Zottis Vanille 115G",
+    "price": 2.59,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "ZOTT",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4382125",
+    "name": "Zott Monte Snack 29G X4",
+    "price": 2.29,
+    "pricePerUnit": 78.9655172413793,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "ZOTT",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4382129",
+    "name": "Zott Monte Snack 29G X8",
+    "price": 4.29,
+    "pricePerUnit": 147.9310344827586,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "ZOTT",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4334737",
+    "name": "Freshco Sliced Cheddar",
+    "price": 15.75,
+    "currency": "EUR",
+    "brand": "Freshco",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4334738",
+    "name": "Freshco Cheddar Cheese Lactose Free",
+    "price": 19.8,
+    "currency": "EUR",
+    "brand": "Freshco",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4334739",
+    "name": "Freshco Mature Cheddar",
+    "price": 22.75,
+    "currency": "EUR",
+    "brand": "Freshco",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4334742",
+    "name": "Freshco Edam Square",
+    "price": 15.75,
+    "currency": "EUR",
+    "brand": "Freshco",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4334746",
+    "name": "Freshco Emmenthal Cheese",
+    "price": 17.85,
+    "currency": "EUR",
+    "brand": "Freshco",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4334751",
+    "name": "Freshco Red Leicester",
+    "price": 22.7,
+    "currency": "EUR",
+    "brand": "Freshco",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4334753",
+    "name": "Freshco Grated Cheese",
+    "price": 18.35,
+    "currency": "EUR",
+    "brand": "Freshco",
+    "category": "Cheese",
+    "available": true
+  },
+  {
+    "id": "4335111",
+    "name": "Delta Natural Greek Yogurt 0% Fat 500G",
+    "price": 3.75,
+    "pricePerUnit": 7.5,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "DELTA",
+    "category": "Yogurts",
+    "available": true
+  },
+  {
+    "id": "4335179",
+    "name": "Benna Yogurt Strawberry Lactose Free 150Ml",
+    "price": 0.64,
+    "pricePerUnit": 4.266666666666667,
+    "unit": "L",
+    "currency": "EUR",
+    "brand": "BENNA",
+    "category": "Yogurts",
+    "available": true
+  }
+]

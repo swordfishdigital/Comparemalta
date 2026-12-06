@@ -1,0 +1,37 @@
+[
+  {
+    "id": "40307",
+    "name": "FRESH BEEF BRAGIOLI x KG",
+    "price": 15.45,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "40002",
+    "name": "FRESH BEEF FOR BROTH x KG",
+    "price": 16.95,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "40289",
+    "name": "FRESH BEEF KEBAB x KG",
+    "price": 19.5,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "40006",
+    "name": "FRESH BEEF KNUCKLE x KG",
+    "price": 19.5,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "11000515",
+    "name": "PRINCESS LIFESTYLE FRESH BEEF LIVER & CHICKEN PATE' CAT 400gr",
+    "price": 1.15,
+    "currency": "EUR",
+    "available": true
+  }
+]

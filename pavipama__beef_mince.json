@@ -1,0 +1,49 @@
+[
+  {
+    "id": "5350206117640",
+    "name": "CHEF CHOICE FROZEN BEEF MINCE X400G",
+    "price": 5.25,
+    "pricePerUnit": 5.25,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "CHEF CHOICE",
+    "category": "BEEF",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/414533.jpg"
+  },
+  {
+    "id": "2712745",
+    "name": "CHEF CHOICE FROZEN BEEF MINCE XKG PACKED OFFER",
+    "price": 10.49,
+    "pricePerUnit": 10.49,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "CHEF CHOICE",
+    "category": "BEEF",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/466998.jpg"
+  },
+  {
+    "id": "2020019",
+    "name": "FROZEN BEEF MINCE PACKED X KG SAVE E2.63/KG",
+    "price": 10.49,
+    "pricePerUnit": 10.49,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "CHEFS CHOICE",
+    "available": false,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/2115738.jpg"
+  },
+  {
+    "id": "5030756005856",
+    "name": "PIES MINCE BEEF & ONION CARTON 213G",
+    "price": 3.55,
+    "pricePerUnit": 16.67,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "PUKKA",
+    "category": "PIES",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/262866.jpg"
+  }
+]

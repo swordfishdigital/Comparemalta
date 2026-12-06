@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3521",
+    "name": "DEW FRESH BEEF BURGERS *12 680GR",
+    "price": 8.7,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/3521"
+  },
+  {
+    "id": "3520",
+    "name": "DEW FRESH BEEF MINCE 400GR",
+    "price": 5.49,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/3520"
+  },
+  {
+    "id": "86658",
+    "name": "Local fresh beef cubes",
+    "price": 2,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86658"
+  },
+  {
+    "id": "86656",
+    "name": "Local fresh beef for broad",
+    "price": 1.65,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86656"
+  },
+  {
+    "id": "86389",
+    "name": "Local fresh beef liver",
+    "price": 0.85,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86389"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "7000513",
+    "name": "FROZEN BEEF & PORK MINCE XKG (approx 800gr/pkt)",
+    "price": 7.99,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "7000942",
+    "name": "FROZEN CHICKEN BREAST MINCE XKG (approx 600gr/pkt)",
+    "price": 5.84,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4003410",
+    "name": "COUNTRY GARLIC MINCED FLAP JAR (M) 300gr",
+    "price": 5.75,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4000878",
+    "name": "COUNTRY MINCED GARLIC 40gr",
+    "price": 0.85,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4003257",
+    "name": "COUNTRY MINCED ONION",
+    "price": 0.58,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4003478",
+    "name": "COUNTRY MINCED ONION FLAP JAR M 250gr",
+    "price": 5.85,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "7000063",
+    "name": "DEWFRESH MINCE BEEF 400gr",
+    "price": 5.55,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "7000719",
+    "name": "DEWFRESH MINCE PORK 400gr",
+    "price": 3.65,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "40010",
+    "name": "FRESH LIMOUSINE MINCED x KG",
+    "price": 14.25,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "40072",
+    "name": "FRESH PORK MINCED X KG",
+    "price": 6.95,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "13001228",
+    "name": "ICELAND MINCE PIES X6",
+    "price": 2.99,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "13001086",
+    "name": "LAJKU MINCE PIES LARGE",
+    "price": 4.5,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "7002508",
+    "name": "QUORN MEAT FREE MINCE 500gr",
+    "price": 5.99,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4003806",
+    "name": "SCHWARTZ GARLIC MINCED 46gr",
+    "price": 3.89,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4003717",
+    "name": "SCHWARTZ SAVOURY MINCE 35gr",
+    "price": 2.65,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "7001389",
+    "name": "THE BEYOND MINCE 250gr",
+    "price": 4.99,
+    "currency": "EUR",
+    "available": true
+  }
+]

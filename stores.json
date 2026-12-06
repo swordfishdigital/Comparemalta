@@ -1,0 +1,419 @@
+[
+  {
+    "Key": "alcampo",
+    "Label": "Alcampo",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "ssr",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "aldi",
+    "Label": "ALDI España",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "algolia",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product",
+      "categories"
+    ]
+  },
+  {
+    "Key": "ametller",
+    "Label": "Ametller Origen",
+    "Country": "ES",
+    "Langs": [
+      "ca",
+      "es"
+    ],
+    "Backend": "scapi",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product",
+      "categories"
+    ]
+  },
+  {
+    "Key": "auchan",
+    "Label": "Auchan",
+    "Country": "PT",
+    "Langs": [
+      "pt"
+    ],
+    "Backend": "ssr",
+    "Caps": [
+      "search",
+      "batch",
+      "cart"
+    ]
+  },
+  {
+    "Key": "bonpreu",
+    "Label": "Bonpreu i Esclat",
+    "Country": "ES",
+    "Langs": [
+      "ca",
+      "es"
+    ],
+    "Backend": "utls",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product",
+      "categories",
+      "cart"
+    ]
+  },
+  {
+    "Key": "consum",
+    "Label": "Consum",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product"
+    ]
+  },
+  {
+    "Key": "continente",
+    "Label": "Continente",
+    "Country": "PT",
+    "Langs": [
+      "pt"
+    ],
+    "Backend": "ssr",
+    "Caps": [
+      "search",
+      "batch",
+      "cart"
+    ]
+  },
+  {
+    "Key": "convenienceshop",
+    "Label": "The Convenience Shop (Malta)",
+    "Country": "MT",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "dia",
+    "Label": "DIA",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "edeka24",
+    "Label": "Edeka24",
+    "Country": "DE",
+    "Langs": [
+      "de"
+    ],
+    "Backend": "html",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "eroski",
+    "Label": "Eroski",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "html",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "gadis",
+    "Label": "Gadis",
+    "Country": "ES",
+    "Langs": [
+      "es",
+      "gl"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product",
+      "categories"
+    ]
+  },
+  {
+    "Key": "greens",
+    "Label": "Greens (Malta)",
+    "Country": "MT",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "categories",
+      "cart"
+    ]
+  },
+  {
+    "Key": "iceland",
+    "Label": "Iceland",
+    "Country": "UK",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "algolia",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product"
+    ]
+  },
+  {
+    "Key": "lidl-es",
+    "Label": "Lidl España",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "lidl-pt",
+    "Label": "Lidl Portugal",
+    "Country": "PT",
+    "Langs": [
+      "pt"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "makro",
+    "Label": "Makro España",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product",
+      "categories"
+    ]
+  },
+  {
+    "Key": "masymas",
+    "Label": "masymas",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "ssr",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "mercadona",
+    "Label": "Mercadona",
+    "Country": "ES",
+    "Langs": [
+      "es"
+    ],
+    "Backend": "algolia+rest",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product",
+      "categories",
+      "cart"
+    ]
+  },
+  {
+    "Key": "morrisons",
+    "Label": "Morrisons",
+    "Country": "UK",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "pavipama",
+    "Label": "PAVI/PAMA (Malta)",
+    "Country": "MT",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "rest",
+    "Caps": [
+      "search",
+      "batch",
+      "categories",
+      "cart"
+    ]
+  },
+  {
+    "Key": "pingodoce",
+    "Label": "Pingo Doce",
+    "Country": "PT",
+    "Langs": [
+      "pt"
+    ],
+    "Backend": "ssr",
+    "Caps": [
+      "search",
+      "batch",
+      "cart"
+    ]
+  },
+  {
+    "Key": "sainsburys",
+    "Label": "Sainsbury's",
+    "Country": "UK",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "cookie+rest",
+    "Caps": [
+      "search",
+      "batch",
+      "product",
+      "cart"
+    ]
+  },
+  {
+    "Key": "savemart",
+    "Label": "Savemart (Malta)",
+    "Country": "MT",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "html",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "scotts",
+    "Label": "Scotts (Malta)",
+    "Country": "MT",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "woocommerce",
+    "Caps": [
+      "search",
+      "batch",
+      "total",
+      "product",
+      "categories",
+      "cart"
+    ]
+  },
+  {
+    "Key": "smart",
+    "Label": "Smart Supermarket (Malta)",
+    "Country": "MT",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "html",
+    "Caps": [
+      "categories"
+    ]
+  },
+  {
+    "Key": "spar",
+    "Label": "SPAR (Malta)",
+    "Country": "MT",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "html",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  },
+  {
+    "Key": "tesco",
+    "Label": "Tesco",
+    "Country": "UK",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "cookie+graphql",
+    "Caps": [
+      "search",
+      "batch",
+      "product",
+      "categories",
+      "cart"
+    ]
+  },
+  {
+    "Key": "welbees",
+    "Label": "Welbee's (Malta)",
+    "Country": "MT",
+    "Langs": [
+      "en"
+    ],
+    "Backend": "html",
+    "Caps": [
+      "search",
+      "batch"
+    ]
+  }
+]

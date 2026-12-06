@@ -1,0 +1,242 @@
+[
+  {
+    "id": "111568",
+    "name": "BARUNS MINCE PIES 5PCS",
+    "price": 2.95,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/111568"
+  },
+  {
+    "id": "111834",
+    "name": "BARUNS MINCE PIES 5PCS",
+    "price": 2.95,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/111834"
+  },
+  {
+    "id": "86408",
+    "name": "Chicken Mince APPROX 500GM",
+    "price": 4.75,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86408"
+  },
+  {
+    "id": "20194",
+    "name": "COUNTRY FINEST SELECTION GARLIC MINCED 300GR",
+    "price": 5.39,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/20194"
+  },
+  {
+    "id": "4572",
+    "name": "COUNTRY SMALL TUB MINCED GARLIC 40GR",
+    "price": 0.9,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/4572"
+  },
+  {
+    "id": "44981",
+    "name": "COUNTRY SMALL TUB ONION MINCED 25GR",
+    "price": 0.58,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/44981"
+  },
+  {
+    "id": "3520",
+    "name": "DEW FRESH BEEF MINCE 400GR",
+    "price": 5.49,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/3520"
+  },
+  {
+    "id": "89442",
+    "name": "DEW FRESH PORK MINCE 400GR",
+    "price": 3.5,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/89442"
+  },
+  {
+    "id": "110755",
+    "name": "DEWFRESH CHICKEN MINCE 500G",
+    "price": 4.35,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/110755"
+  },
+  {
+    "id": "91339",
+    "name": "EMM SPITERI MINCEPIES *6",
+    "price": 4.45,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/91339"
+  },
+  {
+    "id": "86547",
+    "name": "Frozen Knuckle Minced",
+    "price": 1.55,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86547"
+  },
+  {
+    "id": "86548",
+    "name": "Frozen Regular Mince Beef",
+    "price": 1.45,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86548"
+  },
+  {
+    "id": "109202",
+    "name": "GOLDEN HARVEST MINCE PIE 95G",
+    "price": 1.6,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/109202"
+  },
+  {
+    "id": "84715",
+    "name": "golden harvest mince pies *12",
+    "price": 3.99,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/84715"
+  },
+  {
+    "id": "4634",
+    "name": "GOOD EARTH NATURAL FOODS NATURAL SOYA MINCE 250GR",
+    "price": 2.25,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/4634"
+  },
+  {
+    "id": "94558",
+    "name": "HUNTLEY&PALMERS 6 DEEP FILLED LUXURY MINCE PIES",
+    "price": 5.15,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/94558"
+  },
+  {
+    "id": "107883",
+    "name": "IMPROVE MINCER 1.2L",
+    "price": 22.99000018,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/107883"
+  },
+  {
+    "id": "86479",
+    "name": "Knuckle Minced x 4kg (Eur14/kg)",
+    "price": 56,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86479"
+  },
+  {
+    "id": "91488",
+    "name": "KTC MINCED GINGER PASTE 210GR",
+    "price": 2.74,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/91488"
+  },
+  {
+    "id": "93613",
+    "name": "KTC MINCED GINGER&GARLIC PASTE 210GR",
+    "price": 2.69,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/93613"
+  },
+  {
+    "id": "98370",
+    "name": "LAMB BRAND ONION MINCED 35G",
+    "price": 1.35,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/98370"
+  },
+  {
+    "id": "86492",
+    "name": "Lamb mince APPOX 500GM",
+    "price": 6.3,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86492"
+  },
+  {
+    "id": "86469",
+    "name": "Local fresh mince beef",
+    "price": 1.65,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86469"
+  },
+  {
+    "id": "86419",
+    "name": "Local Pork Mince",
+    "price": 0.64,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86419"
+  },
+  {
+    "id": "86601",
+    "name": "Local Pork Mince x 4kg (Eur6/kg)",
+    "price": 24,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86601"
+  },
+  {
+    "id": "105541",
+    "name": "Mayor zalza bolognese with minced meat 2*200g 35c off",
+    "price": 2.89,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/105541"
+  },
+  {
+    "id": "5999",
+    "name": "Mayor zalza bolognese with minced meat 200g",
+    "price": 1.63,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/5999"
+  },
+  {
+    "id": "5996",
+    "name": "Mayor zalza bolognese with minced meat 410g",
+    "price": 2.39,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/5996"
+  },
+  {
+    "id": "86606",
+    "name": "Milk Fed Veal Mince",
+    "price": 2.4,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86606"
+  },
+  {
+    "id": "356",
+    "name": "Minced Garlic",
+    "price": 1.5,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/356"
+  }
+]

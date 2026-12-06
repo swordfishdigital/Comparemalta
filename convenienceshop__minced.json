@@ -1,0 +1,46 @@
+[
+  {
+    "id": "4380493",
+    "name": "Mayor Zalza Bolognese With Minced Meat 200G",
+    "price": 1.68,
+    "pricePerUnit": 8.399999999999999,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "mayor",
+    "category": "Condiments, Oils & Spices",
+    "available": true
+  },
+  {
+    "id": "4380494",
+    "name": "Mayor Zalza Bolognese With Minced Meat 400G",
+    "price": 2.48,
+    "pricePerUnit": 6.199999999999999,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "mayor",
+    "category": "Condiments, Oils & Spices",
+    "available": true
+  },
+  {
+    "id": "4382246",
+    "name": "The Meat Company Minced Chicken Breast 400G",
+    "price": 4.4,
+    "pricePerUnit": 11,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "The Meat Company",
+    "category": "Meat and Poultry",
+    "available": true
+  },
+  {
+    "id": "4335265",
+    "name": "Dewfresh Pork Mince 400G",
+    "price": 3.8,
+    "pricePerUnit": 9.499999999999998,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "DewFresh",
+    "category": "Meat and Poultry",
+    "available": true
+  }
+]

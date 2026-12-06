@@ -1,0 +1,83 @@
+[
+  {
+    "id": "5135851",
+    "name": "SCHWARTZ MINCED GARLIC 41G",
+    "price": 4.05,
+    "currency": "EUR",
+    "category": "Spices &amp; Seasoning",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/schwartz-minced-garlic-41g/"
+  },
+  {
+    "id": "5135747",
+    "name": "COUNTRY DRUM MINCED GARLIC 40G",
+    "price": 0.9,
+    "currency": "EUR",
+    "category": "Spices &amp; Seasoning",
+    "available": false,
+    "url": "https://www.scotts.com.mt/product/country-drum-minced-garlic-40g/"
+  },
+  {
+    "id": "5142744",
+    "name": "FRAY BENTOS MINCED BEEF &#038; ONION 425G",
+    "price": 6.49,
+    "currency": "EUR",
+    "category": "Meat",
+    "available": false,
+    "url": "https://www.scotts.com.mt/product/fray-bentos-minced-beef-onion-425g/"
+  },
+  {
+    "id": "5135062",
+    "name": "ROBERTSONS MINCEMEAT 411G",
+    "price": 2.89,
+    "currency": "EUR",
+    "category": "Baking Ingredients",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/robertsons-mincemeat-411g/"
+  },
+  {
+    "id": "5140023",
+    "name": "PUKKA MINCED BEEF &#038; ONION PIES 213G",
+    "price": 3.99,
+    "currency": "EUR",
+    "category": "Pastries &amp; Pies",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/pukka-minced-beef-onion-pies-213g/"
+  },
+  {
+    "id": "5139962",
+    "name": "DEWFRESH MINCE PORK 400G",
+    "price": 3.69,
+    "currency": "EUR",
+    "category": "Meat &amp; Poultry",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/dewfresh-mince-pork-400g/"
+  },
+  {
+    "id": "5139880",
+    "name": "DEWFRESH MINCE GROUND BEEF 400G",
+    "price": 5.79,
+    "currency": "EUR",
+    "category": "Meat &amp; Poultry",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/dewfresh-mince-ground-beef-400g/"
+  },
+  {
+    "id": "5142424",
+    "name": "MPOINT FRESH LOCAL MINCED PORK",
+    "price": 4.48,
+    "currency": "EUR",
+    "category": "Pork",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/mpoint-fresh-local-minced-pork/"
+  },
+  {
+    "id": "5142311",
+    "name": "MPOINT FRESH MINCED BEEF",
+    "price": 7.3,
+    "currency": "EUR",
+    "category": "Beef",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/mpoint-fresh-minced-beef/"
+  }
+]

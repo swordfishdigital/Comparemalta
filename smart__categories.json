@@ -1,0 +1,46 @@
+[
+  {
+    "id": "10-55",
+    "name": "Baby"
+  },
+  {
+    "id": "10-10",
+    "name": "Bakery"
+  },
+  {
+    "id": "10-15",
+    "name": "Drinks"
+  },
+  {
+    "id": "10-20",
+    "name": "Food Cupboard"
+  },
+  {
+    "id": "10-25",
+    "name": "Fresh Food"
+  },
+  {
+    "id": "10-30",
+    "name": "Frozen Food"
+  },
+  {
+    "id": "10-60",
+    "name": "General"
+  },
+  {
+    "id": "10-35",
+    "name": "Health and Beauty"
+  },
+  {
+    "id": "10-40",
+    "name": "Home"
+  },
+  {
+    "id": "10-45",
+    "name": "Household"
+  },
+  {
+    "id": "10-50",
+    "name": "Pets"
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "2712113",
+    "name": "CHEF CHOICE FRESH CHICKEN BREAST BBQ XKG",
+    "price": 9.99,
+    "pricePerUnit": 9.99,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "CHEF CHOICE",
+    "category": "POULTRY",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/792.jpg"
+  },
+  {
+    "id": "2712198",
+    "name": "CHEF CHOICE FRESH CHICKEN BREAST ESCALOPES XKG",
+    "price": 9.49,
+    "pricePerUnit": 9.49,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "CHEF CHOICE",
+    "category": "POULTRY",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/555.jpg"
+  },
+  {
+    "id": "2712196",
+    "name": "CHEF CHOICE FRESH CHICKEN BREAST XKG OFFER",
+    "price": 7.49,
+    "pricePerUnit": 7.49,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "CHEF CHOICE",
+    "category": "POULTRY",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/788.jpg"
+  },
+  {
+    "id": "5350205188627",
+    "name": "CHIC BRST MARNTE",
+    "price": 9.49,
+    "pricePerUnit": 9.49,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "DEWFRESH",
+    "category": "CHICKEN",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/443803.jpg"
+  },
+  {
+    "id": "5350205000684",
+    "name": "CHICKEN ROASTED BREAST STRIPS 900G",
+    "price": 9.59,
+    "pricePerUnit": 8.88,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "DEWFRESH",
+    "category": "CHICKEN",
+    "available": true
+  }
+]

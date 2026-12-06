@@ -1,0 +1,26 @@
+[
+  {
+    "id": "5350460999914",
+    "name": "AVE MARIA EGGS X15",
+    "price": 4.33,
+    "pricePerUnit": 4.33,
+    "unit": "PZ",
+    "currency": "EUR",
+    "brand": "FNV",
+    "category": "EGGS",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/470976.jpg"
+  },
+  {
+    "id": "5350475999954",
+    "name": "EGGS X15",
+    "price": 4.35,
+    "pricePerUnit": 4.35,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "ANGLU XERRI",
+    "category": "EGGS",
+    "available": false,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/2132701.jpg"
+  }
+]

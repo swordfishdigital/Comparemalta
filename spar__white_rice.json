@@ -1,0 +1,23 @@
+[
+  {
+    "id": "4010394",
+    "name": "SPAR No1 LONG GRAIN WHITE RICE 1kg",
+    "price": 2.49,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4010395",
+    "name": "SPAR No1 LONG GRAIN WHITE RICE X4 400gr",
+    "price": 1.35,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4001987",
+    "name": "BLUE DRAGON WHITE RICE VINEGAR 150ml",
+    "price": 2.65,
+    "currency": "EUR",
+    "available": true
+  }
+]

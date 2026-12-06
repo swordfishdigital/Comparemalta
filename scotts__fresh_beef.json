@@ -1,0 +1,20 @@
+[
+  {
+    "id": "5142287",
+    "name": "MPOINT FRESH BEEF TAGLIATA",
+    "price": 14.43,
+    "currency": "EUR",
+    "category": "Beef",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/mpoint-fresh-beef-tagliata/"
+  },
+  {
+    "id": "5142279",
+    "name": "MPOINT FRESH BEEF BURGER",
+    "price": 8.98,
+    "currency": "EUR",
+    "category": "Beef",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/mpoint-fresh-beef-burger/"
+  }
+]

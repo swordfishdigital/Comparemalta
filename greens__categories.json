@@ -1,0 +1,98 @@
+[
+  {
+    "id": "Delicatessen",
+    "name": "Delicatessen"
+  },
+  {
+    "id": "Baby",
+    "name": "Baby"
+  },
+  {
+    "id": "Household",
+    "name": "Household"
+  },
+  {
+    "id": "Fruits And Vegetables",
+    "name": "Fruits And Vegetables"
+  },
+  {
+    "id": "Butcher",
+    "name": "Butcher"
+  },
+  {
+    "id": "Bakery",
+    "name": "Bakery"
+  },
+  {
+    "id": "Groceries",
+    "name": "Groceries"
+  },
+  {
+    "id": "Personal Care",
+    "name": "Personal Care"
+  },
+  {
+    "id": "Cosmetics",
+    "name": "Cosmetics"
+  },
+  {
+    "id": "Beverages",
+    "name": "Beverages"
+  },
+  {
+    "id": "Confectionery",
+    "name": "Confectionery"
+  },
+  {
+    "id": "Chilled And Dairy",
+    "name": "Chilled And Dairy"
+  },
+  {
+    "id": "Pets",
+    "name": "Pets"
+  },
+  {
+    "id": "Frozen Foods",
+    "name": "Frozen Foods"
+  },
+  {
+    "id": "Health",
+    "name": "Health"
+  },
+  {
+    "id": "Flowers And Plants",
+    "name": "Flowers And Plants"
+  },
+  {
+    "id": "Fish",
+    "name": "Fish"
+  },
+  {
+    "id": "Home Garden",
+    "name": "Home Garden"
+  },
+  {
+    "id": "Condiments And Seasoning",
+    "name": "Condiments And Seasoning"
+  },
+  {
+    "id": "New",
+    "name": "New"
+  },
+  {
+    "id": "Bakery/confectionery",
+    "name": "Bakery/confectionery"
+  },
+  {
+    "id": "Wine Cellar",
+    "name": "Wine Cellar"
+  },
+  {
+    "id": "Fruits & Vegetables",
+    "name": "Fruits & Vegetables"
+  },
+  {
+    "id": "Cheese Counter",
+    "name": "Cheese Counter"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "5350804010558",
+    "name": "COUNTRY MINCED GARLIC 25G",
+    "price": 0.85,
+    "pricePerUnit": 21.25,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "COUNTRY PRODUCTS",
+    "category": "HERBS & SPICES",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/43294.jpg"
+  },
+  {
+    "id": "5350804011463",
+    "name": "COUNTRY MINCED ONION  DRU",
+    "price": 0.56,
+    "pricePerUnit": 14,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "COUNTRY PRODUCTS",
+    "category": "HERBS & SPICES",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/275249.jpg"
+  },
+  {
+    "id": "5350804021462",
+    "name": "COUNTRY MINCED ONION FLAP",
+    "price": 5.49,
+    "pricePerUnit": 21.96,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "COUNTRY PRODUCTS",
+    "category": "HERBS & SPICES",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/97552.jpg"
+  },
+  {
+    "id": "50020287",
+    "name": "GARLIC MINCED 41",
+    "price": 3.59,
+    "pricePerUnit": 87.57,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "SCHWARTZ",
+    "category": "HERBS & SPICES",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/1573.jpg"
+  },
+  {
+    "id": "8853662040752",
+    "name": "MINCED GARLIC IN OIL 195G",
+    "price": 3.39,
+    "pricePerUnit": 17.39,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "EXOTIC FOOD",
+    "category": "INTERNATIONAL CUISINE",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/129813.jpg"
+  },
+  {
+    "id": "8853662040776",
+    "name": "MINCED GINGER IN OIL 195G",
+    "price": 3.39,
+    "pricePerUnit": 17.39,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "EXOTIC FOOD",
+    "category": "INTERNATIONAL CUISINE",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/129814.jpg"
+  },
+  {
+    "id": "5902898824803",
+    "name": "MINCED GINGER PASTE 120G",
+    "price": 1.39,
+    "pricePerUnit": 11.59,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "HOUSE OF ASIA",
+    "category": "INTERNATIONAL CUISINE",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/2109697.jpg"
+  },
+  {
+    "id": "5701977150730",
+    "name": "NATURLI SHAPE ME! MINCED 300G",
+    "price": 3.49,
+    "pricePerUnit": 11.64,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "ORKLA",
+    "category": "FROZEN",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/2060623.jpg"
+  }
+]

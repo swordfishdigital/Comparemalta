@@ -1,0 +1,62 @@
+[
+  {
+    "id": "2712302",
+    "name": "CHEF CHOICE FROZEN BEEF MINUTE STEAK XKG OFFER",
+    "price": 15.99,
+    "pricePerUnit": 15.99,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "CHEF CHOICE",
+    "category": "BEEF",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/614.jpg"
+  },
+  {
+    "id": "5350205188474",
+    "name": "RETAIL STEAK BEE",
+    "price": 5.45,
+    "pricePerUnit": 13.63,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "DEWFRESH",
+    "category": "BEEF",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/436025.jpg"
+  },
+  {
+    "id": "5350205000882",
+    "name": "RETAIL STEAK BEEF BURGER 2 X 200G 50C OFF",
+    "price": 4.95,
+    "pricePerUnit": 12.38,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "DEWFRESH",
+    "category": "BEEF",
+    "available": false,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/2125383.jpg"
+  },
+  {
+    "id": "5350205188429",
+    "name": "STEAK BURGERS 6X200G",
+    "price": 16.15,
+    "pricePerUnit": 13.46,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "DEWFRESH",
+    "category": "BEEF",
+    "available": true,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/2025817.jpg"
+  },
+  {
+    "id": "5350205000905",
+    "name": "STEAK BURGERS 6X200G 50C OFF",
+    "price": 15.65,
+    "pricePerUnit": 13.05,
+    "unit": "KG",
+    "currency": "EUR",
+    "brand": "DEWFRESH",
+    "category": "BEEF",
+    "available": false,
+    "url": "https://pavipama.com.mt/resources/01/ecommerce/products/2125380.jpg"
+  }
+]

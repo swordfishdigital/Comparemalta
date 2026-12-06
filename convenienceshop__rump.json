@@ -1,0 +1,24 @@
+[
+  {
+    "id": "4334989",
+    "name": "Bacardi Rum Carta Blanca 700Ml",
+    "price": 17.35,
+    "pricePerUnit": 24.78571428571429,
+    "unit": "L",
+    "currency": "EUR",
+    "brand": "BACARDI",
+    "category": "Spirits",
+    "available": true
+  },
+  {
+    "id": "9458671",
+    "name": "Beast Pharm Pump Supplement Sour Cherry 450G",
+    "price": 41.99,
+    "pricePerUnit": 93.31111111111112,
+    "unit": "Kg",
+    "currency": "EUR",
+    "brand": "BEAST PHARM",
+    "category": "Fitness",
+    "available": true
+  }
+]

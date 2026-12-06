@@ -1,0 +1,93 @@
+[
+  {
+    "id": "4002344",
+    "name": "SPAR ARBORIO RICE 1kg",
+    "price": 4.19,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4010394",
+    "name": "SPAR No1 LONG GRAIN WHITE RICE 1kg",
+    "price": 2.49,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4000399",
+    "name": "SPAR PARBOILED RICE 1kg",
+    "price": 3.15,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4007920",
+    "name": "ELLEBI THAIBONNET PARBOILED RICE 1kg",
+    "price": 2.75,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4013251",
+    "name": "ETE ARBORIO RICE 1kg",
+    "price": 3.99,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4013253",
+    "name": "ETE PARBOILED RICE 1kg",
+    "price": 3.19,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4005750",
+    "name": "LAILA BASMATI RICE 1kg",
+    "price": 4.49,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4010788",
+    "name": "LAL QILLA 1121 MAJESTIC BASMATI RICE 1kg",
+    "price": 3.65,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4000401",
+    "name": "SPAR PREMIUM CARNAROLI RICE 1kg",
+    "price": 3.99,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4000394",
+    "name": "TILDA BASMATI RICE 1kg",
+    "price": 5.85,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4000395",
+    "name": "TILDA EASY COOK LONG GRAIN RICE 1kg",
+    "price": 3.25,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4001224",
+    "name": "TILDA LONG GRAIN RICE 1kg",
+    "price": 3.25,
+    "currency": "EUR",
+    "available": true
+  },
+  {
+    "id": "4001221",
+    "name": "TILDA WHOLEGRAIN BASMATI RICE 1kg",
+    "price": 5.85,
+    "currency": "EUR",
+    "available": true
+  }
+]

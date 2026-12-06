@@ -1,0 +1,82 @@
+[
+  {
+    "id": "140459",
+    "name": "3 Star Danish Salami - 80g",
+    "price": 1.84,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=140459"
+  },
+  {
+    "id": "63660",
+    "name": "3-Star Pepperoni Hot - 150 g",
+    "price": 3.6,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=63660"
+  },
+  {
+    "id": "91116",
+    "name": "3-Star Pizza Pepperoni - 170 g",
+    "price": 3.74,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=91116"
+  },
+  {
+    "id": "91119",
+    "name": "3-Star SalamiDanish - 200 g",
+    "price": 3.89,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=91119"
+  },
+  {
+    "id": "91115",
+    "name": "3-Star SalamiThe Danish Choice - 150 g",
+    "price": 2.93,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=91115"
+  },
+  {
+    "id": "234618",
+    "name": "7 Days Bake Rolls Pizza €0.99c 80g",
+    "price": 0.99,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=234618"
+  },
+  {
+    "id": "235482",
+    "name": "7 Days Bake Rolls Plain 80Gr",
+    "price": 1.15,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=235482"
+  },
+  {
+    "id": "234627",
+    "name": "7 Days Bake Rolls Tom Oliv 80g €0.99",
+    "price": 0.99,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=234627"
+  },
+  {
+    "id": "234589",
+    "name": "7 Days Croissant Oreo 60g",
+    "price": 1.15,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=234589"
+  },
+  {
+    "id": "234902",
+    "name": "7 Days Mini Crois Vanilla Strawb 185g",
+    "price": 2.93,
+    "currency": "EUR",
+    "available": true,
+    "url": "http://smart.com.mt/forms/ProductDetails.aspx?pid=234902"
+  }
+]

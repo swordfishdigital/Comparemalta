@@ -1,0 +1,26 @@
+[
+  {
+    "id": "86442",
+    "name": "Local Pork Topside/Knk",
+    "price": 0.725,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86442"
+  },
+  {
+    "id": "86554",
+    "name": "Local Pork Topside/Knk x4Kg (Eur7kg)",
+    "price": 28,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86554"
+  },
+  {
+    "id": "86675",
+    "name": "Milk Fed Veal Topside",
+    "price": 2.85,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/86675"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "5136663",
+    "name": "UNCLE BENS RICE LONG GRAIN 1KG",
+    "price": 5.95,
+    "currency": "EUR",
+    "category": "Rice &amp; Cous Cous",
+    "available": false,
+    "url": "https://www.scotts.com.mt/product/uncle-bens-rice-long-grain-1kg/"
+  },
+  {
+    "id": "5136646",
+    "name": "UNCLE BENS RICE LONG GRAIN 500G",
+    "price": 3.2,
+    "currency": "EUR",
+    "category": "Rice &amp; Cous Cous",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/uncle-bens-rice-long-grain-500g/"
+  },
+  {
+    "id": "5136645",
+    "name": "RISO SCOTTI 1KG LONG GRAIN PAR BOILED",
+    "price": 3.35,
+    "currency": "EUR",
+    "category": "Rice &amp; Cous Cous",
+    "available": false,
+    "url": "https://www.scotts.com.mt/product/riso-scotti-1kg-long-grain-par-boiled/"
+  },
+  {
+    "id": "5136643",
+    "name": "X-TRA LONG GRAIN RICE 908G",
+    "price": 2.45,
+    "currency": "EUR",
+    "category": "Rice &amp; Cous Cous",
+    "available": true,
+    "url": "https://www.scotts.com.mt/product/x-tra-long-grain-rice-908g/"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "87534",
+    "name": "DEWFRESH CHICKEN BREAST MARINATED 1KG",
+    "price": 10.35,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/87534"
+  },
+  {
+    "id": "91583",
+    "name": "Fresh Chicken Breast 3Kg (Eur8.25/Kg)",
+    "price": 24.75,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/91583"
+  },
+  {
+    "id": "91579",
+    "name": "Fresh Chicken Breast 5Kg (Eur8/Kg)",
+    "price": 40,
+    "currency": "EUR",
+    "available": true,
+    "url": "https://savemart.com.mt/product/91579"
+  }
+]
