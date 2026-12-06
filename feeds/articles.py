@@ -84,13 +84,24 @@ def _save(src_url, dest, fit=False, min_w=0):
     if w < min_w:
         raise ValueError(f"too small: {w}px")
     target = 16 / 10
-    if fit and w / h < 1.3:  # logos and square cards: show whole, centred on a white 16:10 canvas
-        img.thumbnail((int(600 * .8 * w / h) if w / h < 1 else 760, 480))
-        canvas = Image.new("RGB", (960, 600), (255, 255, 255))
-        canvas.paste(img, ((960 - img.width) // 2, (600 - img.height) // 2))
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        canvas.save(dest, "JPEG", quality=85, optimize=True, progressive=True)
-        return
+    if fit:
+        r = w / h
+        px = [img.getpixel(p) for p in ((2, 2), (w - 3, 2), (2, h - 3), (w - 3, h - 3))]
+        plain = all(min(c) > 235 for c in px)  # logo or card on white
+        if plain or not 1.3 <= r <= 2.0:  # show the whole picture on a 16:10 canvas instead of cropping it
+            from PIL import ImageFilter
+            if plain:
+                canvas = Image.new("RGB", (960, 600), (255, 255, 255)); box = (760, 480)
+            else:  # a soft, blurred copy of the photo fills the rest
+                cw, ch = (w, int(w / target)) if r > target else (int(h * target), h)
+                cov = img.resize((max(1, int(w * 960 / cw)), max(1, int(h * 600 / ch))))
+                cov = cov.crop(((cov.width - 960) // 2, (cov.height - 600) // 2, (cov.width - 960) // 2 + 960, (cov.height - 600) // 2 + 600))
+                canvas = cov.filter(ImageFilter.GaussianBlur(28)); box = (960, 600)
+            im = img.copy(); im.thumbnail(box, Image.LANCZOS)
+            canvas.paste(im, ((960 - im.width) // 2, (600 - im.height) // 2))
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            canvas.save(dest, "JPEG", quality=84, optimize=True, progressive=True)
+            return
     if w / h > target:
         nw = int(h * target); img = img.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
     else:
