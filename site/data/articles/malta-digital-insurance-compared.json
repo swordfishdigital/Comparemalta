@@ -329,10 +329,8 @@
      "image_site": "https://gasanmamo.com",
      "image": "article-img/malta-digital-insurance-compared/04.jpg",
      "credit": {
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Msida%2BPieta_-_Msida_Marina_(MSTHC)_01_ies.jpg",
-      "file": "File:Malta - Msida+Pieta - Msida Marina (MSTHC) 01 ies.jpg"
+      "site": "gasanmamo.com",
+      "url": "https://gasanmamo.com"
      }
     },
     {
@@ -369,13 +367,11 @@
       }
      ],
      "image_alt": "GO Insure",
-     "image_site": "https://www.go.com.mt/go-insure/",
+     "image_site": "https://prodcms.go.com.mt/wp-content/uploads/2025/10/new-goinsure-desktop.jpg",
      "image": "article-img/malta-digital-insurance-compared/05.jpg",
      "credit": {
-      "author": "Marika Caruana",
-      "license": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Townhouse_in_Zejtun.jpg",
-      "file": "File:Townhouse in Zejtun.jpg"
+      "site": "go.com.mt",
+      "url": "https://www.go.com.mt/go-insure/"
      }
     },
     {
@@ -392,7 +388,7 @@
       "mt": "Vjaġġar",
       "it": "Viaggio"
      },
-     "image_query": "Malta International Airport terminal",
+     "image_query": "File:Revolut card.jpg",
      "text": {
       "en": "Fully digital and nothing to apply for: travel insurance comes with the Premium, Metal and Ultra plans for customers living in the EEA, and switches on automatically. Trips are covered when you pay for them with your Revolut account, and you manage the cover and claims in the app, with a partner insurer handling the claim itself. The catch is price: it is part of a monthly plan, so it is great value if you already pay for one and poor value if you only want travel cover.",
       "mt": "Diġitali għal kollox u m'hemmx għalfejn tapplika: l-assigurazzjoni tal-ivvjaġġar tiġi mal-pjanijiet Premium, Metal u Ultra għal klijenti li jgħixu fiż-ŻEE, u tixgħel waħedha. Il-vjaġġi huma koperti meta tħallas għalihom bil-kont Revolut, u timmaniġġja l-kopertura u l-claims mill-app, b'assiguratur sieħeb jieħu ħsieb il-claim innifsu. Il-problema hija l-prezz: hija parti minn pjan ta' kull xahar, għalhekk hija valur tajjeb jekk diġà tħallas għal wieħed u valur ħażin jekk trid biss kopertura tal-ivvjaġġar.",
@@ -412,13 +408,12 @@
       }
      ],
      "image_alt": "Revolut",
-     "image_site": "https://www.revolut.com/en-MT/",
      "image": "article-img/malta-digital-insurance-compared/06.jpg",
      "credit": {
-      "author": "Savh",
-      "license": "CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Malta_Luqa_Airport_terminal_at_night.jpg",
-      "file": "File:Malta Luqa Airport terminal at night.jpg"
+      "author": "JFD~nlwiki",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Revolut_card.jpg",
+      "file": "File:Revolut card.jpg"
      }
     },
     {
@@ -458,10 +453,8 @@
      "image_site": "https://www.elmoinsurance.com",
      "image": "article-img/malta-digital-insurance-compared/07.jpg",
      "credit": {
-      "author": "Txllxt TxllxT",
-      "license": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Is-Swieqi_-_Triq_L-Gharbiel.jpg",
-      "file": "File:Malta - Is-Swieqi - Triq L-Gharbiel.jpg"
+      "site": "elmoinsurance.com",
+      "url": "https://www.elmoinsurance.com"
      }
     },
     {
@@ -501,10 +494,8 @@
      "image_site": "https://www.citadelplc.com",
      "image": "article-img/malta-digital-insurance-compared/08.jpg",
      "credit": {
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Pjazza_San_Publju_-_The_Granaries_%2B_Catholic_Institute_01_ies.jpg",
-      "file": "File:Malta - Floriana - Pjazza San Publju - The Granaries + Catholic Institute 01 ies.jpg"
+      "site": "citadelplc.com",
+      "url": "https://www.citadelplc.com"
      }
     }
    ]

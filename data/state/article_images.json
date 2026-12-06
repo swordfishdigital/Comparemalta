@@ -476,53 +476,45 @@
   "v": 3
  },
  "malta-digital-insurance-compared/05": {
-  "query": "File:Townhouse in Zejtun.jpg",
+  "query": "https://prodcms.go.com.mt/wp-content/uploads/2025/10/new-goinsure-desktop.jpg",
   "credit": {
-   "author": "Marika Caruana",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Townhouse_in_Zejtun.jpg",
-   "file": "File:Townhouse in Zejtun.jpg"
+   "site": "go.com.mt",
+   "url": "https://www.go.com.mt/go-insure/"
   },
-  "v": 2
+  "v": 3
  },
  "malta-digital-insurance-compared/06": {
-  "query": "Malta International Airport terminal",
+  "query": "File:Revolut card.jpg",
   "credit": {
-   "author": "Savh",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_Luqa_Airport_terminal_at_night.jpg",
-   "file": "File:Malta Luqa Airport terminal at night.jpg"
+   "author": "JFD~nlwiki",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Revolut_card.jpg",
+   "file": "File:Revolut card.jpg"
   },
   "v": 2
  },
  "malta-digital-insurance-compared/07": {
-  "query": "Swieqi Malta",
+  "query": "https://www.elmoinsurance.com",
   "credit": {
-   "author": "Txllxt TxllxT",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Is-Swieqi_-_Triq_L-Gharbiel.jpg",
-   "file": "File:Malta - Is-Swieqi - Triq L-Gharbiel.jpg"
+   "site": "elmoinsurance.com",
+   "url": "https://www.elmoinsurance.com"
   },
-  "v": 2
+  "v": 3
  },
  "malta-digital-insurance-compared/08": {
-  "query": "Floriana Granaries Malta",
+  "query": "https://www.citadelplc.com",
   "credit": {
-   "author": "Frank Vincentz",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Pjazza_San_Publju_-_The_Granaries_%2B_Catholic_Institute_01_ies.jpg",
-   "file": "File:Malta - Floriana - Pjazza San Publju - The Granaries + Catholic Institute 01 ies.jpg"
+   "site": "citadelplc.com",
+   "url": "https://www.citadelplc.com"
   },
-  "v": 2
+  "v": 3
  },
  "malta-digital-insurance-compared/04": {
-  "query": "File:Malta - Msida+Pieta - Msida Marina (MSTHC) 01 ies.jpg",
+  "query": "https://gasanmamo.com",
   "credit": {
-   "author": "Frank Vincentz",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Msida%2BPieta_-_Msida_Marina_(MSTHC)_01_ies.jpg",
-   "file": "File:Malta - Msida+Pieta - Msida Marina (MSTHC) 01 ies.jpg"
+   "site": "gasanmamo.com",
+   "url": "https://gasanmamo.com"
   },
-  "v": 2
+  "v": 3
  }
 }
