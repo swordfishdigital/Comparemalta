@@ -698,11 +698,6 @@
        "it": "Punti fedeltà PAVI-PAMA doppi pagando con la carta alla cassa"
       },
       {
-       "en": "500 bonus points when you sign up",
-       "mt": "500 punt bonus meta tapplika",
-       "it": "500 punti bonus all'iscrizione"
-      },
-      {
        "en": "Cashback of €0.01 for every €10, credited straight to your card account",
        "mt": "Cashback ta' €0.01 għal kull €10, jidħol dritt fil-kont tal-karta",
        "it": "Cashback di €0,01 ogni €10, accreditato subito sul conto carta"
@@ -711,17 +706,12 @@
        "en": "No annual fee, purchase protection insurance, contactless up to €50",
        "mt": "L-ebda miżata annwali, assigurazzjoni fuq ix-xiri, contactless sa €50",
        "it": "Nessuna quota annuale, assicurazione sugli acquisti, contactless fino a €50"
-      },
-      {
-       "en": "Apply at the PAVI-PAMA exit, Monday to Saturday, 08:30 to 18:30",
-       "mt": "Applika fl-ħruġ ta' PAVI-PAMA, mit-Tnejn sas-Sibt, 08:30 sa 18:30",
-       "it": "Richiedila all'uscita di PAVI-PAMA, dal lunedì al sabato, 08:30 alle 18:30"
       }
      ],
      "fine": {
-      "en": "APR 9.10%. You need a PAVI-PAMA loyalty card and the myAPS app. Double points do not apply at self-checkout. Terms apply.",
-      "mt": "APR 9.10%. Trid karta tal-lealtà PAVI-PAMA u l-app myAPS. Il-punti doppji ma japplikawx fis-self-checkout. Japplikaw termini.",
-      "it": "TAEG 9,10%. Servono la carta fedeltà PAVI-PAMA e l'app myAPS. I punti doppi non valgono alle casse automatiche. Si applicano termini."
+      "en": "APR 9.10%. Needs a PAVI-PAMA loyalty card and the myAPS app. No double points at self-checkout. Terms apply.",
+      "mt": "APR 9.10%. Trid karta tal-lealtà PAVI-PAMA u l-app myAPS. L-ebda punti doppji fis-self-checkout. Japplikaw termini.",
+      "it": "TAEG 9,10%. Servono la carta fedeltà PAVI-PAMA e l'app myAPS. Niente punti doppi alle casse automatiche. Si applicano termini."
      },
      "actions": [
       {
@@ -895,20 +885,10 @@
        "en": "10% back on flights, up to €100 a month, until 31 December 2026",
        "mt": "10% lura fuq titjiriet, sa €100 fix-xahar, sal-31 ta' Diċembru 2026",
        "it": "10% sui voli, fino a €100 al mese, fino al 31 dicembre 2026"
-      },
-      {
-       "en": "Virtual and physical Visa Business cards with spending controls",
-       "mt": "Karti Visa Business virtwali u fiżiċi b'kontroll fuq l-infiq",
-       "it": "Carte Visa Business virtuali e fisiche con controllo della spesa"
-      },
-      {
-       "en": "Open your account in about 10 minutes, no branch visit",
-       "mt": "Iftaħ il-kont f'madwar 10 minuti, mingħajr ma tmur fergħa",
-       "it": "Apri il conto in circa 10 minuti, senza andare in filiale"
       }
      ],
      "fine": {
-      "en": "For businesses. Cashback rate depends on your plan; campaign offers can change. Terms apply.",
+      "en": "For businesses. Cashback rate depends on your plan; offers can change. Terms apply.",
       "mt": "Għan-negozji. Ir-rata tal-cashback tiddependi mill-pjan; l-offerti jistgħu jinbidlu. Japplikaw termini.",
       "it": "Per aziende. Il cashback dipende dal piano; le offerte possono cambiare. Si applicano termini."
      },
