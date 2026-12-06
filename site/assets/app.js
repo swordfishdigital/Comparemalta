@@ -551,8 +551,9 @@ function heroSlides(items, arts) {
   setTimeout(heroRotate, 0);
   return slides.join("") + (slides.length > 1 ? `<div class="hs-dots">${slides.map((_, i) => `<button type="button" class="${i ? "" : "on"}" aria-label="${i + 1}"></button>`).join("")}</div>` : "");
 }
-function heroRotate() {
-  const root = $("#heroRot"); if (!root || root.dataset.go) return;
+function heroRotate(tries = 0) {
+  const root = $("#heroRot"); if (!root) { if (tries < 50) setTimeout(() => heroRotate(tries + 1), 200); return; }  // the page is still being built
+  if (root.dataset.go) return;
   root.dataset.go = 1;
   const S = [...root.querySelectorAll(".hs")], dots = [...root.querySelectorAll(".hs-dots button")];
   if (S.length < 2) return;
