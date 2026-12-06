@@ -294,6 +294,23 @@ def static_pages(seo):
                 if sec.get("intro"):
                     body.append(f'<p class="art-body">{html.escape(_txt(sec["intro"], lang))}</p>')
                 md += [f"## {h}", ""]
+                tb = sec.get("table")
+                if tb:
+                    def _cell(c):
+                        v = c if isinstance(c, dict) and "en" not in c else {"p": c}
+                        return ("n/a" if v.get("p") is None else _txt(v["p"], lang)), _txt(v.get("n"), lang) if v.get("n") else ""
+                    th = "".join(f'<th>{html.escape(_txt(c["label"], lang))}<br><small>{html.escape(_txt(c.get("sub"), lang) if c.get("sub") else "")}</small></th>' for c in tb["columns"])
+                    if tb.get("total"): th += f'<th>{html.escape(_txt(tb["total"], lang))}</th>'
+                    trs = ""
+                    for r in tb["rows"]:
+                        tds = "".join(f'<td{" class=best" if i in r.get("best", []) else ""}>{html.escape(_cell(c)[0])}<br><small>{html.escape(_cell(c)[1])}</small></td>' for i, c in enumerate(r["cells"]))
+                        if tb.get("total"): tds += f'<td class="tot">{"n/a" if r.get("sum") is None else "€%.2f" % r["sum"]}</td>'
+                        trs += f'<tr><td><b>{_named(_txt(r["name"], lang), r.get("url"))}</b></td>{tds}</tr>'
+                    body.append(f'<div class="seo-scroll"><table class="art-mx"><thead><tr><th></th>{th}</tr></thead><tbody>{trs}</tbody></table></div>')
+                    if tb.get("note"): body.append(f'<p class="seo-muted">{html.escape(_txt(tb["note"], lang))}</p>')
+                    md += ["| | " + " | ".join(_txt(c["label"], lang) for c in tb["columns"]) + (" | " + _txt(tb["total"], lang) if tb.get("total") else "") + " |", "|---" * (len(tb["columns"]) + 1 + bool(tb.get("total"))) + "|"]
+                    md += [f"| {_txt(r['name'], lang)} | " + " | ".join(_cell(c)[0] for c in r["cells"]) + ((" | n/a" if r.get("sum") is None else " | €%.2f" % r["sum"]) if tb.get("total") else "") + " |" for r in tb["rows"]]
+                    md.append("")
                 mx = sec.get("matrix")
                 if mx:
                     cols, top = mx["columns"], mx.get("max", 5)

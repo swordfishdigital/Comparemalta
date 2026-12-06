@@ -578,3 +578,5 @@ tr.best td{background:rgba(43,76,196,.04)}
 .hs-close{position:absolute;top:12px;left:12px;z-index:6;border:0;border-radius:999px;background:rgba(13,42,74,.9);color:#fff;font:600 13px/1 var(--sans,inherit);padding:9px 14px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .hs-close:hover{background:var(--navy)}
 .ad-vid.on{position:relative}
+
+.art-pt td,.art-pt th{text-align:left;vertical-align:top;white-space:nowrap}.art-pt td small,.art-pt th small{display:block;font-size:11px;opacity:.7;font-weight:400;white-space:normal;max-width:150px}.art-pt td.best{background:#e6f6ec;font-weight:700}.art-pt td.tot{font-weight:700}
