@@ -29,7 +29,21 @@
   "mt": "Ir-Regolament tal-UE dwar is-Swieq tal-Kripto-Assi (MiCA) issa daħal fis-seħħ għal kollox. Il-perjodu ta' tranżizzjoni ntemm fl-1 ta' Lulju 2026, għalhekk kull ditta li toffri servizzi tal-crypto lin-nies f'Malta teħtieġ liċenzja MiCA, jew mill-MFSA hawn jew minn regolatur ieħor tal-UE b'passaport għal Malta. L-Att MiCA ta' Malta (Kap. 647) ipoġġi lill-MFSA responsabbli lokalment.\nLiċenzja tfisser li d-ditta trid iżżomm il-muniti tiegħek separati minn tagħha, iżżomm kapital, tittratta l-ilmenti u tispjega t-tariffi. Ma tipproteġikx mit-tnaqqis fil-prezz, u l-crypto mhix depożitu bankarju, għalhekk il-garanzija tad-depożiti ma tapplikax. Hawn taħt hemm disa' pjattaformi liċenzjati li jservu lil Malta, b'punti fuq il-liċenzja, il-faċilità u l-għażla tal-muniti.",
   "it": "Il Regolamento UE sui mercati delle cripto-attività (MiCA) è ora pienamente in vigore. Il periodo transitorio è terminato il 1° luglio 2026, quindi chi offre servizi crypto a persone a Malta deve avere una licenza MiCA, rilasciata dall'MFSA o da un altro regolatore UE con passaporto per Malta. Il MiCA Act maltese (Cap. 647) affida all'MFSA la vigilanza locale.\nLa licenza obbliga a tenere le tue monete separate da quelle della società, mantenere capitale, gestire i reclami e spiegare le commissioni. Non ti protegge dai cali di prezzo, e le crypto non sono un deposito bancario, quindi la garanzia sui depositi non si applica. Ecco nove piattaforme autorizzate che servono Malta, con voti su licenza, facilità d'uso e scelta di monete."
  },
- "hero_query": "File:Pexels-moose-photos-1037915.jpg",
+ "hero_photo": "hero-malta.jpg",
+ "hero_credit": {
+  "parts": [
+   {
+    "author": "Björn S.",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_on_the_Grand_Harbour_from_the_Upper_Barrakka_Gardens_-_panoramio_(2).jpg"
+   },
+   {
+    "author": "Moose Photos",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pexels-moose-photos-1037915.jpg"
+   }
+  ]
+ },
  "sections": [
   {
    "heading": {

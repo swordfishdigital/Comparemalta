@@ -203,7 +203,7 @@ def load_all():
         if not a.get("author"):  # team editor; set "author" in the JSON, otherwise one is picked from the slug
             a["author"] = AUTHORS[int(hashlib.md5(slug.encode()).hexdigest(), 16) % len(AUTHORS)]
         if a.get("hero_photo"):  # our own photo, kept in site/article-img/<slug>/
-            a.update(hero_image=f"article-img/{slug}/{a['hero_photo']}", hero_credit={"own": True, "author": "CompareMalta.ai"})
+            a.update(hero_image=f"article-img/{slug}/{a['hero_photo']}", hero_credit=a.get("hero_credit") or {"own": True, "author": "CompareMalta.ai"})
         else:
             a.update({f"hero_{k}": v for k, v in _picture(slug, "hero", a.get("hero_query"), cache).items()})
             if a.get("hero_image"):  # version the URL so a changed hero is not served from browser or CDN cache
@@ -270,6 +270,9 @@ CSS = """.art-promo{background:#fff8ec;border:1px dashed #e3b86a;border-radius:1
 def _credit_txt(c, lang):
     if not c:
         return ""
+    if c.get("parts"):
+        ps = " · ".join(f'<a href="{html.escape(p["url"])}" rel="nofollow noopener" target="_blank">{html.escape(p["author"])}</a>, {html.escape(p["license"])}' for p in c["parts"])
+        return f'{L[lang]["photos"]}: CompareMalta.ai · {ps} (Wikimedia Commons)'
     if c.get("own"):
         return f'{L[lang]["photos"]}: CompareMalta.ai'
     if c.get("site"):

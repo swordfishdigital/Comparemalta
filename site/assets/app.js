@@ -1066,7 +1066,7 @@ async function pageBlog() {
 async function pageArticle(slug) {
   const a = await get("articles/" + slug);
   if (!a) return `<div class="wrap"><div class="page-head"><h1>${t("artNotFound")}</h1><p><a class="link" href="#news">${t("artBack")} →</a></p></div></div>`;
-  const credit = c => c && c.own ? `<div class="art-credit">${t("artPhotos")}: CompareMalta.ai</div>` : c && c.site ? `<div class="art-credit">${t("artPhotos")}: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.site)}</a></div>` : c ? `<div class="art-credit">${t("artPhotos")}: <a href="${esc(c.url || "#")}" target="_blank" rel="noopener nofollow">${esc(c.author)}</a>, ${esc(c.license)}, Wikimedia Commons</div>` : "";
+  const credit = c => c && c.parts ? `<div class="art-credit">${t("artPhotos")}: CompareMalta.ai · ${c.parts.map(p => `<a href="${esc(p.url)}" target="_blank" rel="noopener nofollow">${esc(p.author)}</a>, ${esc(p.license)}`).join(" · ")} (Wikimedia Commons)</div>` : c && c.own ? `<div class="art-credit">${t("artPhotos")}: CompareMalta.ai</div>` : c && c.site ? `<div class="art-credit">${t("artPhotos")}: <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.site)}</a></div>` : c ? `<div class="art-credit">${t("artPhotos")}: <a href="${esc(c.url || "#")}" target="_blank" rel="noopener nofollow">${esc(c.author)}</a>, ${esc(c.license)}, Wikimedia Commons</div>` : "";
   const named = (n, u) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>` : esc(n);
   const maps = it => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${it.name}, ${it.locality || ""}, Malta`);
   let rank = 0;
