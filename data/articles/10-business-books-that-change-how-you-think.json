@@ -465,7 +465,11 @@
        "url": "https://en.wikipedia.org/wiki/Leander_Kahney"
       }
      ],
-     "image_query": "File:IMac G3 Bondi Blue, three-quarters view.png"
+     "image": "article-img/10-business-books-that-change-how-you-think/ive-cover.jpg",
+     "credit": {
+      "site": "penguin.co.uk",
+      "url": "https://www.penguin.co.uk/"
+     }
     },
     {
      "name": "Thinking, Fast and Slow",
