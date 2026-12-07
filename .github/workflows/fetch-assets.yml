@@ -1,0 +1,28 @@
+name: fetch-assets
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "space separated URLs to download"
+        required: true
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          mkdir out && cd out
+          i=0
+          for u in $URLS; do i=$((i+1)); curl -sSL -A "CompareMaltaBot/1.0 (https://comparemalta.ai)" -o "f$i.$(echo "$u" | sed -E 's/.*\.([a-zA-Z]+)(\?.*)?$/\1/')" "$u"; done
+          ls -la
+      - name: Push to assets branch
+        run: |
+          cd out
+          git init -q -b assets
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A && git commit -qm "assets $(date -u +%FT%TZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" assets
