@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:57:14+00:00",
+ "updated": "2026-12-07T13:00:48+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -22,70 +22,70 @@
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25855.31,
-   "change_pct": 1.9
+   "price": 25840.07,
+   "change_pct": 1.84
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10976.17,
-   "change_pct": 2.63
+   "price": 10974.01,
+   "change_pct": 2.61
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8371.26,
-   "change_pct": 1.87
+   "price": 8366.42,
+   "change_pct": 1.81
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6198.37,
-   "change_pct": 0.99
+   "price": 6194.72,
+   "change_pct": 0.93
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 10736.41,
-   "change_pct": -3.63
+   "price": 10741.92,
+   "change_pct": -3.58
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3783.8,
-   "change_pct": 2.83
+   "price": 3783.2,
+   "change_pct": 2.82
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 91.89,
-   "change_pct": -3.61
+   "price": 91.91,
+   "change_pct": -3.59
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0867,
-   "change_pct": -0.15
+   "price": 1.0866,
+   "change_pct": -0.16
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 43106,
-   "change_pct": -0.18
+   "price": 43066,
+   "change_pct": 0.26
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1344.56,
-   "change_pct": 1.17
+   "price": 1344.09,
+   "change_pct": 1.45
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 56.59,
-   "change_pct": -0.47
+   "price": 56.53,
+   "change_pct": -0.35
   }
  ],
  "mse": [
