@@ -826,5 +826,14 @@
   },
   "v": 3,
   "crop": null
+ },
+ "buy-crypto-safely-malta-mica/10": {
+  "query": "https://www.fuzebusiness.com/og-default.png",
+  "credit": {
+   "site": "fuzebusiness.com",
+   "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto"
+  },
+  "v": 3,
+  "crop": null
  }
 }
