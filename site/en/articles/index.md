@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [Where to buy crypto safely in Malta: 9 MiCA-licensed platforms](https://comparemalta.ai/en/articles/buy-crypto-safely-malta-mica/) (2026-12-10): Since July 2026 only MiCA-licensed firms may sell crypto to people in Malta. We picked nine that hold the licence, from Maltese MFSA names to the big European exchanges, and show how to check any app yourself.
 - [10 business books that will change how you think](https://comparemalta.ai/en/articles/10-business-books-that-change-how-you-think/) (2026-12-09): From the future of money to Buffett's letters, the hero's journey and the designer behind the iPhone: ten books worth your Christmas break, with links to every book and author.
 - [Rice, mince, beef, chicken, eggs: Malta's 7 big supermarkets compared on price and quality](https://comparemalta.ai/en/articles/malta-supermarket-staples-price-check/) (2026-12-08): We priced five everyday staples at Malta's biggest supermarkets and scored each one on price, quality and choice. The cheapest basket was not where you would expect.
 - [Malta's 8 best insurers to buy from online, compared](https://comparemalta.ai/en/articles/malta-digital-insurance-compared/) (2026-12-06): We scored Malta's insurers on three things that matter when you apply from your phone: the digital experience, price and customer support.

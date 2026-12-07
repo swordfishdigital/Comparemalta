@@ -1,0 +1,775 @@
+{
+ "slug": "buy-crypto-safely-malta-mica",
+ "date": "2026-12-10T06:00:00+00:00",
+ "preview": true,
+ "author": "Hiero Sanchez",
+ "home_pin_until": "2026-12-13",
+ "topic": {
+  "en": "Crypto",
+  "mt": "Crypto",
+  "it": "Crypto"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Where to buy crypto safely in Malta: 9 MiCA-licensed platforms",
+  "mt": "Fejn tixtri crypto b'mod sigur f'Malta: 9 pjattaformi b'liċenzja MiCA",
+  "it": "Dove comprare crypto in sicurezza a Malta: 9 piattaforme con licenza MiCA"
+ },
+ "summary": {
+  "en": "Since July 2026 only MiCA-licensed firms may sell crypto to people in Malta. We picked nine that hold the licence, from Maltese MFSA names to the big European exchanges, and show how to check any app yourself.",
+  "mt": "Minn Lulju 2026 ditti b'liċenzja MiCA biss jistgħu jbigħu crypto lin-nies f'Malta. Għażilna disgħa li għandhom il-liċenzja, minn ismijiet Maltin tal-MFSA sal-exchanges Ewropej il-kbar, u nuruk kif tiċċekkja kull app inti stess.",
+  "it": "Da luglio 2026 solo le società con licenza MiCA possono vendere crypto a chi vive a Malta. Ne abbiamo scelte nove che hanno la licenza, dai nomi maltesi dell'MFSA ai grandi exchange europei, e spieghiamo come verificare tu stesso qualsiasi app."
+ },
+ "intro": {
+  "en": "The EU's Markets in Crypto-Assets Regulation (MiCA) is now fully in force. The transition period ended on 1 July 2026, so any firm offering crypto services to people in Malta needs a MiCA licence, either from the MFSA here or from another EU regulator and passported to Malta. Malta's own MiCA Act (Cap. 647) puts the MFSA in charge locally.\nA licence means the firm must keep your coins separate from its own, hold capital, handle complaints and explain fees. It does not protect you from price falls, and crypto is not a bank deposit, so the deposit guarantee does not apply. Below are nine licensed platforms that serve Malta, scored on licence, ease of use and choice of coins.",
+  "mt": "Ir-Regolament tal-UE dwar is-Swieq tal-Kripto-Assi (MiCA) issa daħal fis-seħħ għal kollox. Il-perjodu ta' tranżizzjoni ntemm fl-1 ta' Lulju 2026, għalhekk kull ditta li toffri servizzi tal-crypto lin-nies f'Malta teħtieġ liċenzja MiCA, jew mill-MFSA hawn jew minn regolatur ieħor tal-UE b'passaport għal Malta. L-Att MiCA ta' Malta (Kap. 647) ipoġġi lill-MFSA responsabbli lokalment.\nLiċenzja tfisser li d-ditta trid iżżomm il-muniti tiegħek separati minn tagħha, iżżomm kapital, tittratta l-ilmenti u tispjega t-tariffi. Ma tipproteġikx mit-tnaqqis fil-prezz, u l-crypto mhix depożitu bankarju, għalhekk il-garanzija tad-depożiti ma tapplikax. Hawn taħt hemm disa' pjattaformi liċenzjati li jservu lil Malta, b'punti fuq il-liċenzja, il-faċilità u l-għażla tal-muniti.",
+  "it": "Il Regolamento UE sui mercati delle cripto-attività (MiCA) è ora pienamente in vigore. Il periodo transitorio è terminato il 1° luglio 2026, quindi chi offre servizi crypto a persone a Malta deve avere una licenza MiCA, rilasciata dall'MFSA o da un altro regolatore UE con passaporto per Malta. Il MiCA Act maltese (Cap. 647) affida all'MFSA la vigilanza locale.\nLa licenza obbliga a tenere le tue monete separate da quelle della società, mantenere capitale, gestire i reclami e spiegare le commissioni. Non ti protegge dai cali di prezzo, e le crypto non sono un deposito bancario, quindi la garanzia sui depositi non si applica. Ecco nove piattaforme autorizzate che servono Malta, con voti su licenza, facilità d'uso e scelta di monete."
+ },
+ "hero_query": "File:Close-up of a Bitcoin physical coin in a womans hand and a laptop on her lap.jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "Who holds the licence",
+    "mt": "Min għandu l-liċenzja",
+    "it": "Chi ha la licenza"
+   },
+   "intro": {
+    "en": "The licensed EU entity, its home regulator and the date it was authorised, from ESMA's MiCA register. This is the company you actually sign up with.",
+    "mt": "L-entità liċenzjata tal-UE, ir-regolatur tagħha u d-data tal-awtorizzazzjoni, mir-reġistru MiCA tal-ESMA. Din hija l-kumpanija li fil-fatt tiffirma magħha.",
+    "it": "L'entità UE autorizzata, il suo regolatore e la data di autorizzazione, dal registro MiCA dell'ESMA. È la società con cui ti registri davvero."
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Licensed entity",
+       "mt": "Entità liċenzjata",
+       "it": "Entità autorizzata"
+      }
+     },
+     {
+      "label": {
+       "en": "Regulator",
+       "mt": "Regolatur",
+       "it": "Regolatore"
+      }
+     },
+     {
+      "label": {
+       "en": "Licensed since",
+       "mt": "Liċenzjata minn",
+       "it": "Autorizzata dal"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "Bitpanda",
+      "url": "https://www.bitpanda.com",
+      "cells": [
+       {
+        "p": "Bitpanda GmbH (Austria) and BP23 CA Limited (Malta)"
+       },
+       {
+        "p": "FMA Austria and MFSA Malta"
+       },
+       {
+        "p": "Jan and Apr 2025"
+       }
+      ]
+     },
+     {
+      "name": "Coinbase",
+      "url": "https://www.coinbase.com",
+      "cells": [
+       {
+        "p": "Coinbase Luxembourg S.A."
+       },
+       {
+        "p": "CSSF Luxembourg"
+       },
+       {
+        "p": "20 Jun 2025"
+       }
+      ]
+     },
+     {
+      "name": "Kraken",
+      "url": "https://www.kraken.com",
+      "cells": [
+       {
+        "p": "Payward Europe Solutions Limited"
+       },
+       {
+        "p": "Central Bank of Ireland"
+       },
+       {
+        "p": "25 Jun 2025"
+       }
+      ]
+     },
+     {
+      "name": "Bitstamp",
+      "url": "https://www.bitstamp.net",
+      "cells": [
+       {
+        "p": "Bitstamp Europe S.A."
+       },
+       {
+        "p": "CSSF Luxembourg"
+       },
+       {
+        "p": "May 2025"
+       }
+      ]
+     },
+     {
+      "name": "Crypto.com",
+      "url": "https://crypto.com/eea",
+      "cells": [
+       {
+        "p": "Foris DAX MT Limited"
+       },
+       {
+        "p": "MFSA Malta"
+       },
+       {
+        "p": "27 Jan 2025"
+       }
+      ]
+     },
+     {
+      "name": "OKX",
+      "url": "https://www.okx.com",
+      "cells": [
+       {
+        "p": "OKX Europe Limited"
+       },
+       {
+        "p": "MFSA Malta"
+       },
+       {
+        "p": "27 Jan 2025"
+       }
+      ]
+     },
+     {
+      "name": "Gemini",
+      "url": "https://www.gemini.com",
+      "cells": [
+       {
+        "p": "Gemini Intergalactic EU Ltd"
+       },
+       {
+        "p": "MFSA Malta"
+       },
+       {
+        "p": "21 Aug 2025"
+       }
+      ]
+     },
+     {
+      "name": "Revolut",
+      "url": "https://www.revolut.com/en-MT/crypto/",
+      "cells": [
+       {
+        "p": "Revolut Digital Assets (Europe) Ltd"
+       },
+       {
+        "p": "CySEC Cyprus"
+       },
+       {
+        "p": "20 Oct 2025"
+       }
+      ]
+     },
+     {
+      "name": "Calamatta Cuschieri",
+      "url": "https://cc.com.mt",
+      "cells": [
+       {
+        "p": "Calamatta Cuschieri Investment Services Limited"
+       },
+       {
+        "p": "MFSA Malta"
+       },
+       {
+        "p": "3 Mar 2026"
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Register checked on 7 December 2026. Licences can change; always check the register before you deposit.",
+     "mt": "Ir-reġistru ċċekkjat fis-7 ta' Diċembru 2026. Il-liċenzji jistgħu jinbidlu; dejjem iċċekkja r-reġistru qabel tiddepożita.",
+     "it": "Registro verificato il 7 dicembre 2026. Le licenze possono cambiare; controlla sempre il registro prima di depositare."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "The scores",
+    "mt": "Il-punti",
+    "it": "I voti"
+   },
+   "intro": {
+    "en": "Scores out of 5. All nine hold a MiCA licence; ease of use and choice of coins are our view of the retail apps.",
+    "mt": "Punti minn 5. Id-disgħa kollha għandhom liċenzja MiCA; il-faċilità u l-għażla tal-muniti huma l-fehma tagħna tal-apps retail.",
+    "it": "Voti su 5. Tutte e nove hanno una licenza MiCA; facilità d'uso e scelta di monete sono il nostro giudizio sulle app retail."
+   },
+   "matrix": {
+    "max": 5,
+    "columns": [
+     {
+      "key": "lic",
+      "label": {
+       "en": "Licence",
+       "mt": "Liċenzja",
+       "it": "Licenza"
+      },
+      "help": {
+       "en": "MiCA CASP licence in the ESMA register",
+       "mt": "Liċenzja MiCA CASP fir-reġistru tal-ESMA",
+       "it": "Licenza MiCA CASP nel registro ESMA"
+      }
+     },
+     {
+      "key": "ease",
+      "label": {
+       "en": "Ease of use",
+       "mt": "Faċilità",
+       "it": "Facilità d'uso"
+      },
+      "help": {
+       "en": "How easy it is to buy your first bitcoin",
+       "mt": "Kemm hu faċli tixtri l-ewwel bitcoin",
+       "it": "Quanto è facile comprare il primo bitcoin"
+      }
+     },
+     {
+      "key": "choice",
+      "label": {
+       "en": "Choice",
+       "mt": "Għażla",
+       "it": "Scelta"
+      },
+      "help": {
+       "en": "Range of coins and features",
+       "mt": "Firxa ta' muniti u funzjonijiet",
+       "it": "Gamma di monete e funzioni"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "Bitpanda",
+      "url": "https://www.bitpanda.com",
+      "scores": {
+       "lic": 5,
+       "ease": 5,
+       "choice": 4
+      }
+     },
+     {
+      "name": "Coinbase",
+      "url": "https://www.coinbase.com",
+      "scores": {
+       "lic": 5,
+       "ease": 5,
+       "choice": 4
+      }
+     },
+     {
+      "name": "Kraken",
+      "url": "https://www.kraken.com",
+      "scores": {
+       "lic": 5,
+       "ease": 4,
+       "choice": 4
+      }
+     },
+     {
+      "name": "Bitstamp",
+      "url": "https://www.bitstamp.net",
+      "scores": {
+       "lic": 5,
+       "ease": 4,
+       "choice": 3
+      }
+     },
+     {
+      "name": "Crypto.com",
+      "url": "https://crypto.com/eea",
+      "scores": {
+       "lic": 5,
+       "ease": 4,
+       "choice": 5
+      }
+     },
+     {
+      "name": "OKX",
+      "url": "https://www.okx.com",
+      "scores": {
+       "lic": 5,
+       "ease": 3,
+       "choice": 5
+      }
+     },
+     {
+      "name": "Gemini",
+      "url": "https://www.gemini.com",
+      "scores": {
+       "lic": 5,
+       "ease": 4,
+       "choice": 3
+      }
+     },
+     {
+      "name": "Revolut",
+      "url": "https://www.revolut.com/en-MT/crypto/",
+      "scores": {
+       "lic": 5,
+       "ease": 5,
+       "choice": 3
+      }
+     },
+     {
+      "name": "Calamatta Cuschieri",
+      "url": "https://cc.com.mt",
+      "scores": {
+       "lic": 5,
+       "ease": 3,
+       "choice": 2
+      }
+     }
+    ]
+   }
+  },
+  {
+   "heading": {
+    "en": "Platform by platform",
+    "mt": "Pjattaforma b'pjattaforma",
+    "it": "Piattaforma per piattaforma"
+   },
+   "items": [
+    {
+     "name": "Bitpanda",
+     "url": "https://www.bitpanda.com",
+     "locality": "Vienna · licensed in Malta",
+     "badge": {
+      "en": "Best for beginners",
+      "mt": "L-aħjar għal min għadu jibda",
+      "it": "Il migliore per chi inizia"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Bitpanda GmbH (Austria) and BP23 CA Limited (Malta) · FMA Austria and MFSA Malta",
+      "mt": "Bitpanda GmbH (Austria) and BP23 CA Limited (Malta) · FMA Austria and MFSA Malta",
+      "it": "Bitpanda GmbH (Austria) and BP23 CA Limited (Malta) · FMA Austria and MFSA Malta"
+     },
+     "text": {
+      "en": "Europe's own crypto broker, with MiCA licences in both Austria and Malta. The app is built for first time buyers: buy from €1, set up a monthly savings plan in bitcoin or a basket of coins, and keep shares, ETFs and metals in the same place. You buy from Bitpanda at a quoted price rather than on an order book, so check the spread on larger amounts.",
+      "mt": "Il-broker tal-crypto Ewropew, b'liċenzji MiCA kemm fl-Awstrija kif ukoll f'Malta. L-app hija magħmula għal min jixtri għall-ewwel darba: ixtri minn €1, waqqaf pjan ta' tfaddil ta' kull xahar f'bitcoin jew f'basket ta' muniti, u żomm ishma, ETFs u metalli fl-istess post. Tixtri mingħand Bitpanda bi prezz kwotat u mhux fuq order book, għalhekk iċċekkja l-ispread fuq ammonti akbar.",
+      "it": "Il broker crypto europeo, con licenze MiCA sia in Austria sia a Malta. L'app è pensata per chi compra la prima volta: acquisti da €1, piani di accumulo mensili in bitcoin o in un paniere di monete, e azioni, ETF e metalli nello stesso posto. Si compra da Bitpanda a un prezzo quotato e non su un order book, quindi controlla lo spread sugli importi più alti."
+     },
+     "image_site": "https://www.bitpanda.com",
+     "image_alt": "Bitpanda",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Bitpanda",
+        "mt": "Żur Bitpanda",
+        "it": "Vai su Bitpanda"
+       },
+       "url": "https://www.bitpanda.com"
+      }
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/01.jpg",
+     "credit": {
+      "site": "bitpanda.com",
+      "url": "https://www.bitpanda.com"
+     }
+    },
+    {
+     "name": "Coinbase",
+     "url": "https://www.coinbase.com",
+     "locality": "Luxembourg · passported to Malta",
+     "badge": {
+      "en": "Best for trust and simplicity",
+      "mt": "L-aħjar għall-fiduċja u s-sempliċità",
+      "it": "Il migliore per fiducia e semplicità"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Coinbase Luxembourg S.A. · CSSF Luxembourg",
+      "mt": "Coinbase Luxembourg S.A. · CSSF Luxembourg",
+      "it": "Coinbase Luxembourg S.A. · CSSF Luxembourg"
+     },
+     "text": {
+      "en": "The largest listed crypto company in the US runs its EU business from Luxembourg under MiCA and passports it across the EU. The simple buy screen is easy but costs more; the Advanced trade screen in the same app has much lower trading fees. Strong security record and clear reporting for tax time.",
+      "mt": "L-akbar kumpanija tal-crypto kkwotata fl-Istati Uniti tmexxi n-negozju tagħha fl-UE mil-Lussemburgu taħt MiCA u tgħaddih lill-UE kollha. L-iskrin tax-xiri sempliċi huwa faċli iżda jiswa aktar; l-iskrin Advanced fl-istess app għandu tariffi ferm inqas. Rekord tajjeb fis-sigurtà u rapporti ċari għat-taxxa.",
+      "it": "La più grande società crypto quotata negli Stati Uniti gestisce il business UE dal Lussemburgo sotto MiCA, con passaporto in tutta l'UE. La schermata di acquisto semplice è facile ma costa di più; quella Advanced nella stessa app ha commissioni molto più basse. Ottimo storico di sicurezza e report chiari per le tasse."
+     },
+     "image_site": "https://www.coinbase.com",
+     "image_alt": "Coinbase",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Coinbase",
+        "mt": "Żur Coinbase",
+        "it": "Vai su Coinbase"
+       },
+       "url": "https://www.coinbase.com"
+      }
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/02.jpg",
+     "credit": {
+      "site": "coinbase.com",
+      "url": "https://www.coinbase.com"
+     }
+    },
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com",
+     "locality": "Dublin · passported to Malta",
+     "badge": {
+      "en": "Best for low fees",
+      "mt": "L-aħjar għal tariffi baxxi",
+      "it": "Il migliore per commissioni basse"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Payward Europe Solutions Limited · Central Bank of Ireland",
+      "mt": "Payward Europe Solutions Limited · Central Bank of Ireland",
+      "it": "Payward Europe Solutions Limited · Central Bank of Ireland"
+     },
+     "text": {
+      "en": "One of the oldest exchanges, licensed under MiCA by the Central Bank of Ireland. Kraken Pro gives a proper order book with low maker and taker fees and euro deposits by SEPA, which makes it one of the cheapest ways to buy bitcoin in larger amounts. The plain Kraken app is there for simple buys.",
+      "mt": "Waħda mill-eqdem exchanges, b'liċenzja MiCA mill-Bank Ċentrali tal-Irlanda. Kraken Pro jagħti order book veru b'tariffi baxxi u depożiti SEPA fl-ewro, u dan jagħmlu wieħed mill-irħas modi biex tixtri bitcoin f'ammonti akbar. L-app sempliċi ta' Kraken hija għal xiri faċli.",
+      "it": "Uno degli exchange più longevi, con licenza MiCA della Banca Centrale d'Irlanda. Kraken Pro offre un vero order book con commissioni maker e taker basse e depositi SEPA in euro, uno dei modi più economici per comprare bitcoin in importi elevati. L'app Kraken semplice serve per acquisti rapidi."
+     },
+     "image_site": "https://www.kraken.com",
+     "image_alt": "Kraken",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Kraken",
+        "mt": "Żur Kraken",
+        "it": "Vai su Kraken"
+       },
+       "url": "https://www.kraken.com"
+      }
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/03.jpg",
+     "credit": {
+      "site": "kraken.com",
+      "url": "https://www.kraken.com"
+     }
+    },
+    {
+     "name": "Bitstamp",
+     "url": "https://www.bitstamp.net",
+     "locality": "Luxembourg · passported to Malta",
+     "badge": {
+      "en": "Best for long-term holders",
+      "mt": "L-aħjar għal min iżomm fit-tul",
+      "it": "Il migliore per chi detiene a lungo"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Bitstamp Europe S.A. · CSSF Luxembourg",
+      "mt": "Bitstamp Europe S.A. · CSSF Luxembourg",
+      "it": "Bitstamp Europe S.A. · CSSF Luxembourg"
+     },
+     "text": {
+      "en": "Europe's oldest running exchange, now owned by Robinhood, was the first in Luxembourg to receive a MiCA licence and also holds an EU MiFID licence. A focused list of major coins, an order book with fair fees and a long, clean track record make it a calm choice for people who buy and hold.",
+      "mt": "L-eqdem exchange Ewropea li għadha topera, issa proprjetà ta' Robinhood, kienet l-ewwel fil-Lussemburgu li ħadet liċenzja MiCA u għandha wkoll liċenzja MiFID tal-UE. Lista ffukata ta' muniti ewlenin, order book b'tariffi ġusti u storja twila u nadifa jagħmluha għażla kalma għal min jixtri u jżomm.",
+      "it": "Il più antico exchange europeo ancora attivo, oggi di Robinhood, è stato il primo in Lussemburgo a ottenere una licenza MiCA e ha anche una licenza MiFID UE. Una lista mirata di monete principali, un order book con commissioni corrette e una lunga storia pulita lo rendono una scelta tranquilla per chi compra e mantiene."
+     },
+     "image_site": "https://www.bitstamp.net",
+     "image_alt": "Bitstamp",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Bitstamp",
+        "mt": "Żur Bitstamp",
+        "it": "Vai su Bitstamp"
+       },
+       "url": "https://www.bitstamp.net"
+      }
+     ]
+    },
+    {
+     "name": "Crypto.com",
+     "url": "https://crypto.com/eea",
+     "locality": "Malta · MFSA licence",
+     "badge": {
+      "en": "Best Malta-licensed app",
+      "mt": "L-aħjar app b'liċenzja Maltija",
+      "it": "La migliore app con licenza maltese"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Foris DAX MT Limited · MFSA Malta",
+      "mt": "Foris DAX MT Limited · MFSA Malta",
+      "it": "Foris DAX MT Limited · MFSA Malta"
+     },
+     "text": {
+      "en": "Licensed by the MFSA in Malta on the first day MiCA licences were handed out, and also an e-money institution with a Maltese payment licence for its stablecoin services. The app covers hundreds of coins, a Visa card and euro transfers in and out, all under a Maltese entity, so complaints go to a regulator in Birkirkara rather than abroad.",
+      "mt": "B'liċenzja mill-MFSA f'Malta mill-ewwel jum li ngħataw il-liċenzji MiCA, u wkoll istituzzjoni tal-flus elettroniċi b'liċenzja Maltija tal-pagamenti għas-servizzi tal-istablecoins. L-app tkopri mijiet ta' muniti, karta Visa u trasferimenti fl-ewro, kollha taħt entità Maltija, għalhekk l-ilmenti jmorru għand regolatur f'Birkirkara u mhux barra.",
+      "it": "Autorizzata dall'MFSA a Malta dal primo giorno di rilascio delle licenze MiCA, è anche istituto di moneta elettronica con licenza di pagamento maltese per i servizi stablecoin. L'app copre centinaia di monete, una carta Visa e bonifici in euro, tutto sotto un'entità maltese, quindi i reclami vanno a un regolatore a Birkirkara e non all'estero."
+     },
+     "image_site": "https://crypto.com/eea",
+     "image_alt": "Crypto.com",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Crypto.com",
+        "mt": "Żur Crypto.com",
+        "it": "Vai su Crypto.com"
+       },
+       "url": "https://crypto.com/eea"
+      }
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/05.jpg",
+     "credit": {
+      "site": "crypto.com",
+      "url": "https://crypto.com/eea"
+     }
+    },
+    {
+     "name": "OKX",
+     "url": "https://www.okx.com",
+     "locality": "Malta · MFSA licence",
+     "badge": {
+      "en": "Best for active traders",
+      "mt": "L-aħjar għal min jinnegozja ħafna",
+      "it": "Il migliore per trader attivi"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "OKX Europe Limited · MFSA Malta",
+      "mt": "OKX Europe Limited · MFSA Malta",
+      "it": "OKX Europe Limited · MFSA Malta"
+     },
+     "text": {
+      "en": "OKX runs its European business from Malta with an MFSA MiCA licence that includes operating a trading platform, so you trade on a full order book with low fees and a wide list of coins. It is built for people who trade often; leveraged products follow Malta's tight CFD rules for retail, which is a good thing.",
+      "mt": "OKX tmexxi n-negozju Ewropew tagħha minn Malta b'liċenzja MiCA tal-MFSA li tinkludi t-tħaddim ta' pjattaforma tan-negozjar, għalhekk tinnegozja fuq order book sħiħ b'tariffi baxxi u lista wiesgħa ta' muniti. Hija magħmula għal min jinnegozja spiss; prodotti b'ingranaġġ isegwu r-regoli stretti ta' Malta dwar is-CFDs għall-klijenti retail, u din ħaġa tajba.",
+      "it": "OKX gestisce il business europeo da Malta con una licenza MiCA dell'MFSA che include la gestione di una piattaforma di negoziazione: si opera su un order book completo con commissioni basse e molte monete. È pensato per chi fa trading spesso; i prodotti con leva seguono le rigide regole maltesi sui CFD per i clienti retail, ed è un bene."
+     },
+     "image_site": "https://www.okx.com",
+     "image_alt": "OKX",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit OKX",
+        "mt": "Żur OKX",
+        "it": "Vai su OKX"
+       },
+       "url": "https://www.okx.com"
+      }
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/06.jpg",
+     "credit": {
+      "site": "okx.com",
+      "url": "https://www.okx.com"
+     }
+    },
+    {
+     "name": "Gemini",
+     "url": "https://www.gemini.com",
+     "locality": "Malta · MFSA licence",
+     "badge": {
+      "en": "Best for security",
+      "mt": "L-aħjar għas-sigurtà",
+      "it": "Il migliore per la sicurezza"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Gemini Intergalactic EU Ltd · MFSA Malta",
+      "mt": "Gemini Intergalactic EU Ltd · MFSA Malta",
+      "it": "Gemini Intergalactic EU Ltd · MFSA Malta"
+     },
+     "text": {
+      "en": "Founded by the Winklevoss twins with a compliance first reputation, Gemini holds its EU MiCA licence from the MFSA and supports euro and sterling for Maltese customers. Expect fewer coins than the big trading platforms but strong custody, SOC 2 audits and a clean, simple app.",
+      "mt": "Imwaqqfa mill-ġemellli Winklevoss b'reputazzjoni ta' konformità l-ewwel, Gemini għandha l-liċenzja MiCA tal-UE mill-MFSA u tappoġġja l-ewro u l-isterlina għall-klijenti Maltin. Stenna inqas muniti mill-pjattaformi l-kbar iżda kustodja b'saħħitha, verifiki SOC 2 u app nadifa u sempliċi.",
+      "it": "Fondata dai gemelli Winklevoss con una reputazione di conformità prima di tutto, Gemini ha la licenza MiCA UE dell'MFSA e supporta euro e sterline per i clienti maltesi. Meno monete delle grandi piattaforme di trading ma custodia solida, audit SOC 2 e un'app pulita e semplice."
+     },
+     "image_site": "https://www.gemini.com",
+     "image_alt": "Gemini",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Gemini",
+        "mt": "Żur Gemini",
+        "it": "Vai su Gemini"
+       },
+       "url": "https://www.gemini.com"
+      }
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/07.jpg",
+     "credit": {
+      "site": "gemini.com",
+      "url": "https://www.gemini.com"
+     }
+    },
+    {
+     "name": "Revolut",
+     "url": "https://www.revolut.com/en-MT/crypto/",
+     "locality": "Cyprus · passported to Malta",
+     "badge": {
+      "en": "Best if you already use Revolut",
+      "mt": "L-aħjar jekk diġà tuża Revolut",
+      "it": "Il migliore se usi già Revolut"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Revolut Digital Assets (Europe) Ltd · CySEC Cyprus",
+      "mt": "Revolut Digital Assets (Europe) Ltd · CySEC Cyprus",
+      "it": "Revolut Digital Assets (Europe) Ltd · CySEC Cyprus"
+     },
+     "text": {
+      "en": "Crypto sits inside the Revolut app many people in Malta already use for everyday spending, now under a MiCA licence from Cyprus that includes running a trading platform. Very convenient for small amounts. Fees depend on your plan, and you can withdraw coins to your own wallet, which matters if you plan to hold.",
+      "mt": "Il-crypto tinsab fl-app ta' Revolut li ħafna nies f'Malta diġà jużaw għall-infiq ta' kuljum, issa taħt liċenzja MiCA minn Ċipru li tinkludi t-tħaddim ta' pjattaforma tan-negozjar. Konvenjenti ħafna għal ammonti żgħar. It-tariffi jiddependu mill-pjan, u tista' toħroġ il-muniti lejn il-wallet tiegħek, li hu importanti jekk se żżommhom.",
+      "it": "Le crypto sono nell'app Revolut che molti a Malta usano già ogni giorno, ora sotto una licenza MiCA cipriota che include la gestione di una piattaforma di negoziazione. Molto comoda per piccoli importi. Le commissioni dipendono dal piano, e puoi prelevare le monete sul tuo wallet, importante se intendi detenerle."
+     },
+     "image_site": "https://www.revolut.com/en-MT/crypto/",
+     "image_alt": "Revolut",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Revolut",
+        "mt": "Żur Revolut",
+        "it": "Vai su Revolut"
+       },
+       "url": "https://www.revolut.com/en-MT/crypto/"
+      }
+     ]
+    },
+    {
+     "name": "Calamatta Cuschieri",
+     "url": "https://cc.com.mt",
+     "locality": "Malta · MFSA licence",
+     "badge": {
+      "en": "Best local name",
+      "mt": "L-aħjar isem lokali",
+      "it": "Il miglior nome locale"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Calamatta Cuschieri Investment Services Limited · MFSA Malta",
+      "mt": "Calamatta Cuschieri Investment Services Limited · MFSA Malta",
+      "it": "Calamatta Cuschieri Investment Services Limited · MFSA Malta"
+     },
+     "text": {
+      "en": "Malta's largest independent investment firm, the group behind Moneybase, received an MFSA MiCA licence in March 2026 covering custody, a trading platform and crypto to euro exchange. If you prefer a Maltese firm with branches and advisers you can meet, ask them about their crypto offer before you sign up abroad.",
+      "mt": "L-akbar ditta indipendenti tal-investiment f'Malta, il-grupp wara Moneybase, ħadet liċenzja MiCA tal-MFSA f'Marzu 2026 li tkopri kustodja, pjattaforma tan-negozjar u bdil ta' crypto f'ewro. Jekk tippreferi ditta Maltija b'fergħat u konsulenti li tista' tiltaqa' magħhom, staqsihom dwar l-offerta tal-crypto qabel tiffirma barra.",
+      "it": "La più grande società d'investimento indipendente di Malta, il gruppo dietro Moneybase, ha ottenuto a marzo 2026 una licenza MiCA dell'MFSA per custodia, piattaforma di negoziazione e cambio crypto in euro. Se preferisci una società maltese con filiali e consulenti da incontrare, chiedi della loro offerta crypto prima di iscriverti all'estero."
+     },
+     "image_site": "https://cc.com.mt",
+     "image_alt": "Calamatta Cuschieri",
+     "no_map": true,
+     "schema_type": "Organization",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Calamatta Cuschieri",
+        "mt": "Żur Calamatta Cuschieri",
+        "it": "Vai su Calamatta Cuschieri"
+       },
+       "url": "https://cc.com.mt"
+      }
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/09.jpg",
+     "credit": {
+      "site": "cc.com.mt",
+      "url": "https://cc.com.mt"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "How to check any crypto app yourself",
+    "mt": "Kif tiċċekkja kull app tal-crypto inti stess",
+    "it": "Come verificare da solo qualsiasi app crypto"
+   },
+   "intro": {
+    "en": "1. Find the legal entity in the app's terms (for example Coinbase Luxembourg S.A.), not just the brand. 2. Search that name in ESMA's MiCA register or the MFSA Financial Services Register. 3. Check the MFSA warnings list for clones using a real firm's name. 4. Be wary of anyone who contacts you first, promises fixed returns or asks you to move coins to a new wallet. 5. Keep only what you trade on an exchange and move long-term holdings to a wallet you control. 6. Crypto gains can be taxable in Malta; keep your statements.",
+    "mt": "1. Sib l-entità legali fit-termini tal-app (pereżempju Coinbase Luxembourg S.A.), mhux l-isem tad-ditta biss. 2. Fittex dak l-isem fir-reġistru MiCA tal-ESMA jew fir-Reġistru tas-Servizzi Finanzjarji tal-MFSA. 3. Iċċekkja l-lista tat-twissijiet tal-MFSA għal kloni li jużaw l-isem ta' ditta vera. 4. Oqgħod attent minn min jikkuntattjak l-ewwel, iwiegħed qligħ fiss jew jitolbok tmexxi l-muniti lejn wallet ġdid. 5. Żomm fuq exchange biss dak li tinnegozja u mexxi dak li se żżomm fit-tul lejn wallet li tikkontrolla inti. 6. Il-qligħ mill-crypto jista' jkun taxxabbli f'Malta; żomm ir-rendikonti tiegħek.",
+    "it": "1. Trova l'entità legale nei termini dell'app (ad esempio Coinbase Luxembourg S.A.), non solo il marchio. 2. Cerca quel nome nel registro MiCA dell'ESMA o nel Financial Services Register dell'MFSA. 3. Controlla la lista di avvisi dell'MFSA per cloni che usano il nome di società reali. 4. Diffida di chi ti contatta per primo, promette rendimenti fissi o chiede di spostare monete su un nuovo wallet. 5. Tieni sull'exchange solo ciò che negozi e sposta ciò che detieni a lungo su un wallet che controlli tu. 6. Le plusvalenze crypto possono essere tassabili a Malta; conserva gli estratti."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Our take: for a first purchase, Bitpanda, Coinbase or Revolut are the easiest; for low fees on bigger amounts, Kraken Pro or Bitstamp; if you want your provider supervised in Malta, Crypto.com, OKX, Gemini or Calamatta Cuschieri. Whatever you choose, only invest what you can afford to lose. This is information, not investment advice.",
+  "mt": "Il-fehma tagħna: għall-ewwel xirja, Bitpanda, Coinbase jew Revolut huma l-aktar faċli; għal tariffi baxxi fuq ammonti akbar, Kraken Pro jew Bitstamp; jekk trid il-fornitur tiegħek sorveljat f'Malta, Crypto.com, OKX, Gemini jew Calamatta Cuschieri. Tkun xi tkun l-għażla, investi biss dak li tiflaħ titlef. Din hija informazzjoni, mhux parir ta' investiment.",
+  "it": "Il nostro parere: per un primo acquisto, Bitpanda, Coinbase o Revolut sono le più semplici; per commissioni basse su importi elevati, Kraken Pro o Bitstamp; se vuoi un fornitore vigilato a Malta, Crypto.com, OKX, Gemini o Calamatta Cuschieri. Qualunque scelta, investi solo ciò che puoi permetterti di perdere. Questa è informazione, non consulenza finanziaria."
+ },
+ "sources": [
+  {
+   "name": "ESMA: MiCA and the interim register",
+   "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+  },
+  {
+   "name": "MFSA Financial Services Register",
+   "url": "https://www.mfsa.mt/financial-services-register/"
+  },
+  {
+   "name": "MFSA Dear CEO letter on the end of the MiCA transition (June 2026)",
+   "url": "https://www.mfsa.mt/wp-content/uploads/2026/06/Dear-CEO-Letter-VFA-Licence-and-Transition-to-CASP-under-the-Markets-in-Crypto-Assets-Act-MiCA-Act.pdf"
+  },
+  {
+   "name": "ESMA statement on the end of MiCA transitional periods",
+   "url": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+  },
+  {
+   "name": "Markets in Crypto-Assets Act, Cap. 647",
+   "url": "https://legislation.mt/getpdf/68341a5a39743822ec62afa1"
+  },
+  {
+   "name": "Bitstamp's Luxembourg MiCA licence (Luxembourg for Finance)",
+   "url": "https://www.luxembourgforfinance.com/?p=19546"
+  },
+  {
+   "name": "Crypto.com Limited Financial Institution licence",
+   "url": "https://crypto.com/company-news/cryptocom-receives-limited-financial-institutions-licence-in-europe"
+  },
+  {
+   "name": "Gemini in Malta",
+   "url": "https://www.gemini.com/areas-of-availability/malta"
+  },
+  {
+   "name": "Calamatta Cuschieri CASP entry",
+   "url": "https://paymentproviders.io/registry/mica/391200EKTIW0OR813R66"
+  }
+ ],
+ "_preview": true,
+ "hero_image": "article-img/buy-crypto-safely-malta-mica/hero.jpg",
+ "hero_credit": {
+  "author": "Shixart1985",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_Bitcoin_physical_coin_in_a_womans_hand_and_a_laptop_on_her_lap.jpg",
+  "file": "File:Close-up of a Bitcoin physical coin in a womans hand and a laptop on her lap.jpg"
+ }
+}

@@ -2,6 +2,7 @@
 
 Gwidi, klassifiki u analiżi minn CompareMalta.ai biex tgħix, tiekol u tibbankja aħjar f'Malta.
 
+- [Fejn tixtri crypto b'mod sigur f'Malta: 9 pjattaformi b'liċenzja MiCA](https://comparemalta.ai/mt/articles/buy-crypto-safely-malta-mica/) (2026-12-10): Minn Lulju 2026 ditti b'liċenzja MiCA biss jistgħu jbigħu crypto lin-nies f'Malta. Għażilna disgħa li għandhom il-liċenzja, minn ismijiet Maltin tal-MFSA sal-exchanges Ewropej il-kbar, u nuruk kif tiċċekkja kull app inti stess.
 - [10 kotba tan-negozju li jibdlu l-mod kif taħseb](https://comparemalta.ai/mt/articles/10-business-books-that-change-how-you-think/) (2026-12-09): Mill-futur tal-flus għall-ittri ta' Buffett, il-vjaġġ tal-eroj u d-disinjatur wara l-iPhone: għaxar kotba li jistħoqqilhom il-btala tal-Milied, b'links għal kull ktieb u awtur.
 - [Ross, kapuljat, ċanga, tiġieġ, bajd: is-7 supermarkets il-kbar ta' Malta mqabbla fuq prezz u kwalità](https://comparemalta.ai/mt/articles/malta-supermarket-staples-price-check/) (2026-12-08): Ipprezzajna ħames prodotti ta' kuljum fl-akbar supermarkets ta' Malta u tajna punti lil kull wieħed fuq il-prezz, il-kwalità u l-għażla. L-orħos basket ma kienx fejn tistenna.
 - [L-aqwa 8 assiguraturi f'Malta biex tixtri online, imqabbla](https://comparemalta.ai/mt/articles/malta-digital-insurance-compared/) (2026-12-06): Tajna punti lill-assiguraturi ta' Malta fuq tliet affarijiet li jgħoddu meta tapplika mill-mowbajl: l-esperjenza diġitali, il-prezz u l-appoġġ lill-klijent.

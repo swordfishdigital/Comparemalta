@@ -735,5 +735,78 @@
    "file": "File:Chess pieces close up.jpg"
   },
   "v": 2
+ },
+ "buy-crypto-safely-malta-mica/hero": {
+  "query": "File:Close-up of a Bitcoin physical coin in a womans hand and a laptop on her lap.jpg",
+  "credit": {
+   "author": "Shixart1985",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_Bitcoin_physical_coin_in_a_womans_hand_and_a_laptop_on_her_lap.jpg",
+   "file": "File:Close-up of a Bitcoin physical coin in a womans hand and a laptop on her lap.jpg"
+  },
+  "v": 2
+ },
+ "buy-crypto-safely-malta-mica/01": {
+  "query": "https://www.bitpanda.com",
+  "credit": {
+   "site": "bitpanda.com",
+   "url": "https://www.bitpanda.com"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "buy-crypto-safely-malta-mica/02": {
+  "query": "https://www.coinbase.com",
+  "credit": {
+   "site": "coinbase.com",
+   "url": "https://www.coinbase.com"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "buy-crypto-safely-malta-mica/03": {
+  "query": "https://www.kraken.com",
+  "credit": {
+   "site": "kraken.com",
+   "url": "https://www.kraken.com"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "buy-crypto-safely-malta-mica/05": {
+  "query": "https://crypto.com/eea",
+  "credit": {
+   "site": "crypto.com",
+   "url": "https://crypto.com/eea"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "buy-crypto-safely-malta-mica/06": {
+  "query": "https://www.okx.com",
+  "credit": {
+   "site": "okx.com",
+   "url": "https://www.okx.com"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "buy-crypto-safely-malta-mica/07": {
+  "query": "https://www.gemini.com",
+  "credit": {
+   "site": "gemini.com",
+   "url": "https://www.gemini.com"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "buy-crypto-safely-malta-mica/09": {
+  "query": "https://cc.com.mt",
+  "credit": {
+   "site": "cc.com.mt",
+   "url": "https://cc.com.mt"
+  },
+  "v": 3,
+  "crop": null
  }
 }

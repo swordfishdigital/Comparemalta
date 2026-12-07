@@ -2,6 +2,7 @@
 
 Guide, classifiche e approfondimenti di CompareMalta.ai per vivere, mangiare e gestire i soldi meglio a Malta.
 
+- [Dove comprare crypto in sicurezza a Malta: 9 piattaforme con licenza MiCA](https://comparemalta.ai/it/articles/buy-crypto-safely-malta-mica/) (2026-12-10): Da luglio 2026 solo le società con licenza MiCA possono vendere crypto a chi vive a Malta. Ne abbiamo scelte nove che hanno la licenza, dai nomi maltesi dell'MFSA ai grandi exchange europei, e spieghiamo come verificare tu stesso qualsiasi app.
 - [10 libri di business che cambiano il modo di pensare](https://comparemalta.ai/it/articles/10-business-books-that-change-how-you-think/) (2026-12-09): Dal futuro del denaro alle lettere di Buffett, il viaggio dell'eroe e il designer dietro l'iPhone: dieci libri da leggere durante le vacanze di Natale, con i link a ogni libro e autore.
 - [Riso, macinato, manzo, pollo, uova: i 7 grandi supermercati di Malta a confronto su prezzo e qualità](https://comparemalta.ai/it/articles/malta-supermarket-staples-price-check/) (2026-12-08): Abbiamo confrontato i prezzi di cinque prodotti base nei più grandi supermercati di Malta e dato un voto a ciascuno su prezzo, qualità e scelta. Il carrello più economico non era dove ci si aspetta.
 - [Le 8 migliori assicurazioni a Malta da comprare online, a confronto](https://comparemalta.ai/it/articles/malta-digital-insurance-compared/) (2026-12-06): Abbiamo dato un voto alle assicurazioni di Malta su tre aspetti che contano quando si compra dal telefono: esperienza digitale, prezzo e assistenza clienti.
