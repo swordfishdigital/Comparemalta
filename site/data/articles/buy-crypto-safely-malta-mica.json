@@ -496,7 +496,7 @@
       "mt": "L-eqdem exchange Ewropea li għadha topera, issa proprjetà ta' Robinhood, kienet l-ewwel fil-Lussemburgu li ħadet liċenzja MiCA u għandha wkoll liċenzja MiFID tal-UE. Lista ffukata ta' muniti ewlenin, order book b'tariffi ġusti u storja twila u nadifa jagħmluha għażla kalma għal min jixtri u jżomm.",
       "it": "Il più antico exchange europeo ancora attivo, oggi di Robinhood, è stato il primo in Lussemburgo a ottenere una licenza MiCA e ha anche una licenza MiFID UE. Una lista mirata di monete principali, un order book con commissioni corrette e una lunga storia pulita lo rendono una scelta tranquilla per chi compra e mantiene."
      },
-     "image_site": "https://www.bitstamp.net",
+     "image_site": "https://assets.bitstamp.net/msc/_ipx/enlarge_true&f_png&fit_cover&q_85&s_1200x630/bitstampImageUrl/meta_homepage_coc2_cfc323ece4.png",
      "image_alt": "Bitstamp",
      "no_map": true,
      "schema_type": "Organization",
@@ -509,7 +509,12 @@
        },
        "url": "https://www.bitstamp.net"
       }
-     ]
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/04.jpg",
+     "credit": {
+      "site": "bitstamp.net",
+      "url": "https://www.bitstamp.net"
+     }
     },
     {
      "name": "Crypto.com",
@@ -651,7 +656,7 @@
       "mt": "Il-crypto tinsab fl-app ta' Revolut li ħafna nies f'Malta diġà jużaw għall-infiq ta' kuljum, issa taħt liċenzja MiCA minn Ċipru li tinkludi t-tħaddim ta' pjattaforma tan-negozjar. Konvenjenti ħafna għal ammonti żgħar. It-tariffi jiddependu mill-pjan, u tista' toħroġ il-muniti lejn il-wallet tiegħek, li hu importanti jekk se żżommhom.",
       "it": "Le crypto sono nell'app Revolut che molti a Malta usano già ogni giorno, ora sotto una licenza MiCA cipriota che include la gestione di una piattaforma di negoziazione. Molto comoda per piccoli importi. Le commissioni dipendono dal piano, e puoi prelevare le monete sul tuo wallet, importante se intendi detenerle."
      },
-     "image_site": "https://www.revolut.com/en-MT/crypto/",
+     "image_site": "https://assets.revolut.com/published-assets-v3/74f9f9ae-6874-47a1-b664-1f5d6db41eeb/8a9f6fc0-216b-430e-97a1-72fd7cb5fc00.png",
      "image_alt": "Revolut",
      "no_map": true,
      "schema_type": "Organization",
@@ -664,7 +669,12 @@
        },
        "url": "https://www.revolut.com/en-MT/crypto/"
       }
-     ]
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/08.jpg",
+     "credit": {
+      "site": "revolut.com",
+      "url": "https://www.revolut.com/en-MT/crypto/"
+     }
     },
     {
      "name": "Calamatta Cuschieri",

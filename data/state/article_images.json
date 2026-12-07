@@ -808,5 +808,23 @@
   },
   "v": 3,
   "crop": null
+ },
+ "buy-crypto-safely-malta-mica/04": {
+  "query": "https://assets.bitstamp.net/msc/_ipx/enlarge_true&f_png&fit_cover&q_85&s_1200x630/bitstampImageUrl/meta_homepage_coc2_cfc323ece4.png",
+  "credit": {
+   "site": "bitstamp.net",
+   "url": "https://www.bitstamp.net"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "buy-crypto-safely-malta-mica/08": {
+  "query": "https://assets.revolut.com/published-assets-v3/74f9f9ae-6874-47a1-b664-1f5d6db41eeb/8a9f6fc0-216b-430e-97a1-72fd7cb5fc00.png",
+  "credit": {
+   "site": "revolut.com",
+   "url": "https://www.revolut.com/en-MT/crypto/"
+  },
+  "v": 3,
+  "crop": null
  }
 }
