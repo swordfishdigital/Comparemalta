@@ -656,7 +656,7 @@
       "mt": "Il-crypto tinsab fl-app ta' Revolut li ħafna nies f'Malta diġà jużaw għall-infiq ta' kuljum, issa taħt liċenzja MiCA minn Ċipru li tinkludi t-tħaddim ta' pjattaforma tan-negozjar. Konvenjenti ħafna għal ammonti żgħar. It-tariffi jiddependu mill-pjan, u tista' toħroġ il-muniti lejn il-wallet tiegħek, li hu importanti jekk se żżommhom.",
       "it": "Le crypto sono nell'app Revolut che molti a Malta usano già ogni giorno, ora sotto una licenza MiCA cipriota che include la gestione di una piattaforma di negoziazione. Molto comoda per piccoli importi. Le commissioni dipendono dal piano, e puoi prelevare le monete sul tuo wallet, importante se intendi detenerle."
      },
-     "image_site": "https://assets.revolut.com/published-assets-v3/74f9f9ae-6874-47a1-b664-1f5d6db41eeb/8a9f6fc0-216b-430e-97a1-72fd7cb5fc00.png",
+     "image_site": "https://assets.revolut.com/published-assets-v3/9fcd6edb-4bfe-44b8-8217-7723ba33e808/f7ffaf31-b9ed-4e60-b052-bee84fefb1d2.png",
      "image_alt": "Revolut",
      "no_map": true,
      "schema_type": "Organization",
@@ -715,6 +715,46 @@
       "site": "cc.com.mt",
       "url": "https://cc.com.mt"
      }
+    },
+    {
+     "name": "Fuze Business",
+     "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto",
+     "locality": "Dubai · Switzerland",
+     "badge": {
+      "en": "B2B alternative for businesses",
+      "mt": "Alternattiva B2B għan-negozji",
+      "it": "Alternativa B2B per le aziende"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "VARA Dubai, UAE central bank, SO-FIT Switzerland · not on the MiCA register",
+      "mt": "VARA Dubai, bank ċentrali tal-UAE, SO-FIT Żvizzera · mhux fir-reġistru MiCA",
+      "it": "VARA Dubai, banca centrale EAU, SO-FIT Svizzera · non nel registro MiCA"
+     },
+     "image_site": "https://www.fuzebusiness.com/og-default.png",
+     "image_alt": "Fuze Business",
+     "no_map": true,
+     "schema_type": "Organization",
+     "text": {
+      "en": "Not for personal buying, but worth knowing if you run a company. Fuze Business is a B2B account to pay suppliers, collect from clients and convert between currencies and stablecoins across 60+ jurisdictions, built for trade corridors in the Gulf, Africa and Asia that banks often find hard to serve. Fuze is licensed by Dubai's VARA and the UAE central bank and is a Swiss financial intermediary affiliated with SO-FIT. It is not on the EU MiCA register, so ask Fuze which entity would onboard your company.",
+      "mt": "Mhux għax-xiri personali, iżda ta' min tkun taf bih jekk tmexxi kumpanija. Fuze Business huwa kont B2B biex tħallas fornituri, tiġbor mingħand klijenti u tikkonverti bejn muniti u stablecoins f'aktar minn 60 ġurisdizzjoni, magħmul għal kurituri tal-kummerċ fil-Golf, l-Afrika u l-Asja li l-banek ħafna drabi jsibuhom diffiċli. Fuze għandu liċenzja mill-VARA ta' Dubai u mill-bank ċentrali tal-UAE u huwa intermedjarju finanzjarju Żvizzeru affiljat ma' SO-FIT. Mhux fir-reġistru MiCA tal-UE, għalhekk staqsi lil Fuze liema entità tieħu l-kumpanija tiegħek.",
+      "it": "Non per acquisti personali, ma utile da conoscere se gestisci un'azienda. Fuze Business è un conto B2B per pagare fornitori, incassare dai clienti e convertire tra valute e stablecoin in oltre 60 giurisdizioni, pensato per i corridoi commerciali di Golfo, Africa e Asia che le banche spesso faticano a servire. Fuze ha licenze della VARA di Dubai e della banca centrale degli EAU ed è intermediario finanziario svizzero affiliato a SO-FIT. Non è nel registro MiCA UE, quindi chiedi a Fuze quale entità accoglierebbe la tua azienda."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Visit Fuze Business",
+        "mt": "Żur Fuze Business",
+        "it": "Vai su Fuze Business"
+       },
+       "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto"
+      }
+     ],
+     "image": "article-img/buy-crypto-safely-malta-mica/10.jpg",
+     "credit": {
+      "site": "fuzebusiness.com",
+      "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto"
+     }
     }
    ]
   },
@@ -729,64 +769,6 @@
     "mt": "1. Sib l-entità legali fit-termini tal-app (pereżempju Coinbase Luxembourg S.A.), mhux l-isem tad-ditta biss. 2. Fittex dak l-isem fir-reġistru MiCA tal-ESMA jew fir-Reġistru tas-Servizzi Finanzjarji tal-MFSA. 3. Iċċekkja l-lista tat-twissijiet tal-MFSA għal kloni li jużaw l-isem ta' ditta vera. 4. Oqgħod attent minn min jikkuntattjak l-ewwel, iwiegħed qligħ fiss jew jitolbok tmexxi l-muniti lejn wallet ġdid. 5. Żomm fuq exchange biss dak li tinnegozja u mexxi dak li se żżomm fit-tul lejn wallet li tikkontrolla inti. 6. Il-qligħ mill-crypto jista' jkun taxxabbli f'Malta; żomm ir-rendikonti tiegħek.",
     "it": "1. Trova l'entità legale nei termini dell'app (ad esempio Coinbase Luxembourg S.A.), non solo il marchio. 2. Cerca quel nome nel registro MiCA dell'ESMA o nel Financial Services Register dell'MFSA. 3. Controlla la lista di avvisi dell'MFSA per cloni che usano il nome di società reali. 4. Diffida di chi ti contatta per primo, promette rendimenti fissi o chiede di spostare monete su un nuovo wallet. 5. Tieni sull'exchange solo ciò che negozi e sposta ciò che detieni a lungo su un wallet che controlli tu. 6. Le plusvalenze crypto possono essere tassabili a Malta; conserva gli estratti."
    }
-  },
-  {
-   "heading": {
-    "en": "For businesses",
-    "mt": "Għan-negozji",
-    "it": "Per le aziende"
-   },
-   "items": [
-    {
-     "promo": true,
-     "name": "Fuze Business",
-     "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto",
-     "badge": {
-      "en": "For businesses · B2B alternative",
-      "mt": "Għan-negozji · alternattiva B2B",
-      "it": "Per le aziende · alternativa B2B"
-     },
-     "image_site": "https://www.fuzebusiness.com/og-default.png",
-     "image_alt": "Fuze Business",
-     "text": {
-      "en": "The nine platforms above are built for individuals. If you run a company that pays suppliers or collects from clients in the Gulf, Africa or Asia, Fuze Business is a B2B account for paying, collecting and converting between currencies and stablecoins across 60+ jurisdictions.",
-      "mt": "Id-disa' pjattaformi ta' hawn fuq huma magħmula għall-individwi. Jekk tmexxi kumpanija li tħallas fornituri jew tiġbor mingħand klijenti fil-Golf, l-Afrika jew l-Asja, Fuze Business huwa kont B2B biex tħallas, tiġbor u tikkonverti bejn muniti u stablecoins f'aktar minn 60 ġurisdizzjoni.",
-      "it": "Le nove piattaforme sopra sono pensate per i privati. Se gestisci un'azienda che paga fornitori o incassa da clienti nel Golfo, in Africa o in Asia, Fuze Business è un conto B2B per pagare, incassare e convertire tra valute e stablecoin in oltre 60 giurisdizioni."
-     },
-     "points": [
-      {
-       "en": "Licensed by Dubai's VARA and the UAE central bank, and a Swiss financial intermediary affiliated with SO-FIT",
-       "mt": "Liċenzjat mill-VARA ta' Dubai u mill-bank ċentrali tal-UAE, u intermedjarju finanzjarju Żvizzeru affiljat ma' SO-FIT",
-       "it": "Autorizzato dalla VARA di Dubai e dalla banca centrale degli EAU, e intermediario finanziario svizzero affiliato a SO-FIT"
-      },
-      {
-       "en": "Built for corridors that banks often find hard to serve",
-       "mt": "Magħmul għal kurituri li l-banek ħafna drabi jsibuhom diffiċli",
-       "it": "Pensato per corridoi che le banche spesso faticano a servire"
-      },
-      {
-       "en": "Not on the EU MiCA register: ask Fuze which entity would onboard your company",
-       "mt": "Mhux fir-reġistru MiCA tal-UE: staqsi lil Fuze liema entità tieħu l-kumpanija tiegħek",
-       "it": "Non è nel registro MiCA UE: chiedi a Fuze quale entità accoglierebbe la tua azienda"
-      }
-     ],
-     "actions": [
-      {
-       "label": {
-        "en": "Discover Fuze Business",
-        "mt": "Skopri Fuze Business",
-        "it": "Scopri Fuze Business"
-       },
-       "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto"
-      }
-     ],
-     "image": "article-img/buy-crypto-safely-malta-mica/10.jpg",
-     "credit": {
-      "site": "fuzebusiness.com",
-      "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto"
-     }
-    }
-   ]
   }
  ],
  "outro": {

@@ -59,9 +59,10 @@ Da luglio 2026 solo le società con licenza MiCA possono vendere crypto a chi vi
 9. **Calamatta Cuschieri** (Il miglior nome locale), Malta · MFSA licence: La più grande società d'investimento indipendente di Malta, il gruppo dietro Moneybase, ha ottenuto a marzo 2026 una licenza MiCA dell'MFSA per custodia, piattaforma di negoziazione e cambio crypto in euro. Se preferisci una società maltese con filiali e consulenti da incontrare, chiedi della loro offerta crypto prima di iscriverti all'estero.
 
    [Vai su Calamatta Cuschieri](https://cc.com.mt)
-## Come verificare da solo qualsiasi app crypto
+10. **Fuze Business** (Alternativa B2B per le aziende), Dubai · Switzerland: Non per acquisti personali, ma utile da conoscere se gestisci un'azienda. Fuze Business è un conto B2B per pagare fornitori, incassare dai clienti e convertire tra valute e stablecoin in oltre 60 giurisdizioni, pensato per i corridoi commerciali di Golfo, Africa e Asia che le banche spesso faticano a servire. Fuze ha licenze della VARA di Dubai e della banca centrale degli EAU ed è intermediario finanziario svizzero affiliato a SO-FIT. Non è nel registro MiCA UE, quindi chiedi a Fuze quale entità accoglierebbe la tua azienda.
 
-## Per le aziende
+   [Vai su Fuze Business](https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto)
+## Come verificare da solo qualsiasi app crypto
 
 Il nostro parere: per un primo acquisto, Bitpanda, Coinbase o Revolut sono le più semplici; per commissioni basse su importi elevati, Kraken Pro o Bitstamp; se vuoi un fornitore vigilato a Malta, Crypto.com, OKX, Gemini o Calamatta Cuschieri. Qualunque scelta, investi solo ciò che puoi permetterti di perdere. Questa è informazione, non consulenza finanziaria.
 

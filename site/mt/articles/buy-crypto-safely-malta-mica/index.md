@@ -59,9 +59,10 @@ Minn Lulju 2026 ditti b'liċenzja MiCA biss jistgħu jbigħu crypto lin-nies f'M
 9. **Calamatta Cuschieri** (L-aħjar isem lokali), Malta · MFSA licence: L-akbar ditta indipendenti tal-investiment f'Malta, il-grupp wara Moneybase, ħadet liċenzja MiCA tal-MFSA f'Marzu 2026 li tkopri kustodja, pjattaforma tan-negozjar u bdil ta' crypto f'ewro. Jekk tippreferi ditta Maltija b'fergħat u konsulenti li tista' tiltaqa' magħhom, staqsihom dwar l-offerta tal-crypto qabel tiffirma barra.
 
    [Żur Calamatta Cuschieri](https://cc.com.mt)
-## Kif tiċċekkja kull app tal-crypto inti stess
+10. **Fuze Business** (Alternattiva B2B għan-negozji), Dubai · Switzerland: Mhux għax-xiri personali, iżda ta' min tkun taf bih jekk tmexxi kumpanija. Fuze Business huwa kont B2B biex tħallas fornituri, tiġbor mingħand klijenti u tikkonverti bejn muniti u stablecoins f'aktar minn 60 ġurisdizzjoni, magħmul għal kurituri tal-kummerċ fil-Golf, l-Afrika u l-Asja li l-banek ħafna drabi jsibuhom diffiċli. Fuze għandu liċenzja mill-VARA ta' Dubai u mill-bank ċentrali tal-UAE u huwa intermedjarju finanzjarju Żvizzeru affiljat ma' SO-FIT. Mhux fir-reġistru MiCA tal-UE, għalhekk staqsi lil Fuze liema entità tieħu l-kumpanija tiegħek.
 
-## Għan-negozji
+   [Żur Fuze Business](https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=crypto)
+## Kif tiċċekkja kull app tal-crypto inti stess
 
 Il-fehma tagħna: għall-ewwel xirja, Bitpanda, Coinbase jew Revolut huma l-aktar faċli; għal tariffi baxxi fuq ammonti akbar, Kraken Pro jew Bitstamp; jekk trid il-fornitur tiegħek sorveljat f'Malta, Crypto.com, OKX, Gemini jew Calamatta Cuschieri. Tkun xi tkun l-għażla, investi biss dak li tiflaħ titlef. Din hija informazzjoni, mhux parir ta' investiment.
 
