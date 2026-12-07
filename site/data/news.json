@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-07T16:38:34+00:00",
+ "updated": "2026-12-07T18:20:43+00:00",
  "items": [
+  {
+   "id": "3929034ac125",
+   "title": "More than 1,200 traffic fines issued every day in Malta",
+   "url": "https://timesofmalta.com/article/1200-traffic-fines-issued-every-day-malta.1138271",
+   "source": "Times of Malta",
+   "published": "2026-12-07T17:34:00+00:00",
+   "summary": "Fixed speed cameras accounted for 25,557 contraventions between January and October this year, compared to 33,552 throughout 2025.",
+   "image": "news-img/3929034ac125.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c32a258d379ae02a131fc69974014680057f2d52-1796665267-e135f875-1920x1280.jpg"
+  },
+  {
+   "id": "90c7ccc53ca3",
+   "title": "'Meet the rescuers' event by the CPD in Valletta",
+   "url": "https://timesofmalta.com/article/meet-rescuers-event-cpd-valletta.1138266",
+   "source": "Times of Malta",
+   "published": "2026-12-07T16:39:00+00:00",
+   "summary": "The CPD is raising funds for the Community Chest Fund's L-Istrina.",
+   "image": "news-img/90c7ccc53ca3.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/aecfea3b69083e5a0696bdb4365b605a275fcc40-1796662365-36ed1077-1920x1280.jpeg"
+  },
   {
    "id": "f60f1748f38e",
    "title": "Malta’s aviation sector losing local talent, PN maintains",
@@ -431,28 +453,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/2fb7a94084c1b272c158d5ed16eaa892c9a45eca-1796646002-f7d763c9-1920x1280.jpeg"
   },
   {
-   "id": "91db8438dc41",
-   "title": "EU committee to vote on tougher firearms trafficking laws",
-   "url": "https://timesofmalta.com/article/eu-committee-vote-tougher-firearms-trafficking-laws.1138244",
-   "source": "Times of Malta",
-   "published": "2026-12-07T11:16:00+00:00",
-   "summary": "The proposed directive aims to strengthen the fight against illicit firearms trafficking. File photo: Shutterstock",
-   "image": "news-img/91db8438dc41.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/b50dd7a4de296ff24c7115254f402b61355464e0-1796642252-486f59a1-1920x1280.jpg"
-  },
-  {
-   "id": "63facf234f9b",
-   "title": "Househunting in the age of AI",
-   "url": "https://timesofmalta.com/article/househunting-age-ai.1138182",
-   "source": "Times of Malta",
-   "published": "2026-12-07T10:58:00+00:00",
-   "summary": "Tarxien church, as imagined in a poster advertising property in the locality, versus a photograph of the actual church taken this week by Times of Malta photographer Matthew Mirabelli.",
-   "image": "news-img/63facf234f9b.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn-attachments.timesofmalta.com/c0c76c39431f7ad9792e815f1b0fd36ba7d803a3-1796470932-6958b189-1920x1280.jpg"
-  },
-  {
    "id": "515a0861191f",
    "title": "Police shelved probe into Justyne Caruana as case gets time-barred",
    "url": "https://newsbook.com.mt/en/police-shelved-probe-into-justyne-caruana-as-case-gets-time-barred/",
@@ -671,17 +671,6 @@
    "image": "news-img/1e1e73ea87d3.jpg",
    "topic": "Business",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/24112321/APS-Bank-3-314x420.jpg"
-  },
-  {
-   "id": "c839215f99fd",
-   "title": "BOV makes financial literacy more interactive through virtual reality",
-   "url": "https://newsbook.com.mt/en/bov-makes-financial-literacy-more-interactive-through-virtual-reality/",
-   "source": "Newsbook Business",
-   "published": "2026-11-23T15:46:57+00:00",
-   "summary": "Bank of Valletta launched ‘Crash Landed on Mars’, a virtual reality (VR) game that helps children and young people learn about money and finances, at this year’s Gaming Malta Playcon. \nThe post BOV makes financial litera",
-   "image": "news-img/c839215f99fd.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/23164005/BOV-x-Playcon-3-678x420.jpg"
   }
  ]
 }
