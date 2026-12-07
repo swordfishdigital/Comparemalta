@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-07T13:00:55+00:00",
+ "updated": "2026-12-07T13:02:08+00:00",
  "items": [
+  {
+   "slug": "malta-supermarket-staples-price-check",
+   "date": "2026-12-07T13:00:00+00:00",
+   "topic": {
+    "en": "Groceries",
+    "mt": "Xirjiet",
+    "it": "Spesa"
+   },
+   "title": {
+    "en": "Rice, mince, beef, chicken, eggs: Malta's 7 big supermarkets compared on price and quality",
+    "mt": "Ross, kapuljat, ċanga, tiġieġ, bajd: is-7 supermarkets il-kbar ta' Malta mqabbla fuq prezz u kwalità",
+    "it": "Riso, macinato, manzo, pollo, uova: i 7 grandi supermercati di Malta a confronto su prezzo e qualità"
+   },
+   "summary": {
+    "en": "We priced five everyday staples at Malta's biggest supermarkets and scored each one on price, quality and choice. The cheapest basket was not where you would expect.",
+    "mt": "Ipprezzajna ħames prodotti ta' kuljum fl-akbar supermarkets ta' Malta u tajna punti lil kull wieħed fuq il-prezz, il-kwalità u l-għażla. L-orħos basket ma kienx fejn tistenna.",
+    "it": "Abbiamo confrontato i prezzi di cinque prodotti base nei più grandi supermercati di Malta e dato un voto a ciascuno su prezzo, qualità e scelta. Il carrello più economico non era dove ci si aspetta."
+   },
+   "hero_image": "article-img/malta-supermarket-staples-price-check/hero.jpg",
+   "hero_credit": {
+    "author": "Hajotthu",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Turku_Markthalle_04.JPG",
+    "file": "File:Turku Markthalle 04.JPG"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-12",
+   "sponsor": null,
+   "author": "Patricia Van Der Boer"
+  },
   {
    "slug": "malta-digital-insurance-compared",
    "date": "2026-12-06T12:00:00+00:00",
