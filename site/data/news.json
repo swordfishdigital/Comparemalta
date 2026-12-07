@@ -1,16 +1,104 @@
 {
- "updated": "2026-12-07T14:03:36+00:00",
+ "updated": "2026-12-07T15:10:20+00:00",
  "items": [
+  {
+   "id": "46f966244da3",
+   "title": "NGOs Slam BCA And OHSA Over Construction Safety Failures Following Latest Building Collapse",
+   "url": "https://lovinmalta.com/news/local/ngos-slam-bca-and-ohsa-over-construction-safety-failures-following-latest-building-collapse/",
+   "source": "Lovin Malta",
+   "published": "2026-12-07T15:06:10+00:00",
+   "summary": "Two NGOs and 13 residents’ groups have raised serious concerns over Malta’s construction industry following yet another building collapse, calling for the immediate publication of national building codes and an overhaul ",
+   "image": "news-img/46f966244da3.jpg",
+   "topic": "Property",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-60-1024x536.jpg"
+  },
+  {
+   "id": "1f11371b6d38",
+   "title": "Business Now 2027 launched: Malta’s business leaders, economic challenges and global ambitions",
+   "url": "https://businessnow.mt/business-now-2027-launched-maltas-business-leaders-economic-challenges-and-global-ambitions/",
+   "source": "Business Now",
+   "published": "2026-12-07T14:42:33+00:00",
+   "summary": "The 2027 edition of Business Now, Malta’s leading annual business publication, brings together prominent business leaders, entrepreneurs and innovators\nThe post Business Now 2027 launched: Malta’s business leaders, econo",
+   "image": "news-img/1f11371b6d38.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/bn-header.jpg"
+  },
+  {
+   "id": "eee01af5bcc1",
+   "title": "Malaysia deports 1,450 Myanmar migrants, including children, despite concerns",
+   "url": "https://timesofmalta.com/article/malaysia-deports-1450-myanmar-migrants-including-children.1138260",
+   "source": "Times of Malta",
+   "published": "2026-12-07T14:37:00+00:00",
+   "summary": "Myanmar nationals board the Myanmar Navy ship UMS Moattama for their repatriation at a naval base in Lumut, north of Kuala Lumpur, on Monday. Photo: AFP",
+   "image": "news-img/eee01af5bcc1.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/3bef66991fc751a4aafd3d821da9289cafd2577e-1796654388-21a45354-1920x1280.jpg"
+  },
+  {
+   "id": "b558e761aaa0",
+   "title": "Online payments are getting safer and more private",
+   "url": "https://timesofmalta.com/article/online-payments-getting-safer-private-a2.1138259",
+   "source": "Times of Malta",
+   "published": "2026-12-07T14:22:00+00:00",
+   "summary": "Mobile payment platforms are now replacing 16-digit card numbers with device-specific tokens. Photo: Shutterstock",
+   "image": "news-img/b558e761aaa0.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/43a60c27b39665b55aa449e73bd62b1e316177d8-1796653412-7a27aebc-1920x1280.png"
+  },
+  {
+   "id": "3c81c3c22e4f",
+   "title": "Probation for thief who pleaded guilty after jeweller recognised stolen ring",
+   "url": "https://timesofmalta.com/article/probation-thief-pleaded-guilty-jeweller-recognised-stolen-ring.1138258",
+   "source": "Times of Malta",
+   "published": "2026-12-07T14:11:00+00:00",
+   "summary": "A thief who admitted his crime has been spared jail.",
+   "image": "news-img/3c81c3c22e4f.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1796653159-57de567b-1920x1280.jpg"
+  },
+  {
+   "id": "2e52455a4802",
+   "title": "Malta FA defends Israel friendly but leaves questions over closed doors unanswered",
+   "url": "https://newsbook.com.mt/en/malta-fa-defends-israel-friendly-but-leaves-questions-over-closed-doors-unanswered/",
+   "source": "Newsbook",
+   "published": "2026-12-07T14:07:13+00:00",
+   "summary": "The Malta Football Association has declined to answer specific questions about Malta's women's national team match against Israel, instead issuing a statement defending the fixture under UEFA and FIFA regulations. \nThe p",
+   "image": "news-img/2e52455a4802.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04121336/Protest-Valletta-waterfront-Israeli-cruise-liner-Crown-Iris-5-218x150.jpg"
+  },
+  {
+   "id": "de4b3e0c1f68",
+   "title": "Prisoner in Belgium escapes by swapping clothes with teenage daughter",
+   "url": "https://timesofmalta.com/article/prisoner-belgium-escapes-swapping-clothes-teenage-daughter.1138257",
+   "source": "Times of Malta",
+   "published": "2026-12-07T14:02:00+00:00",
+   "summary": "A hunt is under way for Jessica Lancini, who faces up to three years in prison for the offence of escape. AFP file photo.",
+   "image": "news-img/de4b3e0c1f68.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/911f57b8d3e5a5edcc33ab57e4e5a381eaaf51f8-1796652311-63ddb35b-1920x1280.png"
+  },
+  {
+   "id": "072dd520ed5f",
+   "title": "Pharmacies open on Sunday 8th December",
+   "url": "https://newsbook.com.mt/en/pharmacies-open-on-sunday-8th-december-3/",
+   "source": "Newsbook",
+   "published": "2026-12-07T14:00:00+00:00",
+   "summary": "Pharmacies are open between 9am and 12pm and from 4pm to 7pm\nThe post Pharmacies open on Sunday 8th December appeared first on Newsbook.",
+   "image": "news-img/072dd520ed5f.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2023/12/22140819/Spizeriji-Pharmacy-1024x683.jpg"
+  },
   {
    "id": "74ec64ae6675",
    "title": "'The Odyssey' leads Golden Globes nominations with nine",
    "url": "https://timesofmalta.com/article/the-odyssey-leads-golden-globes-nominations-nine.1138256",
    "source": "Times of Malta",
    "published": "2026-12-07T13:47:00+00:00",
-   "summary": "US actor Mike Colter, Golden Globes President Helen Hoehne and English actress Cara Delevingne pose after the nominations announcement for the 84th Annual Golden Globe Awards at The Beverly Hilton in Beverly Hills, Calif",
+   "summary": "Golden Globes President Helen Hoehne speaks during the nominations announcement for the 84th Annual Golden Globe Awards. Photo: AFP",
    "image": "news-img/74ec64ae6675.jpg",
    "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/610005ca0fe71b44282dbcfcc58331f88501a844-1796651393-75065821-1920x1280.jpg"
+   "image_src": "https://cdn-attachments.timesofmalta.com/c0524c886963d0b0f815075c40c99f969751441d-1796653809-ede7f7a1-1920x1280.jpg"
   },
   {
    "id": "8bda93e3fea5",
@@ -277,17 +365,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/e0669546aed4b96ffa9e0c6b6fdabc850a012a59-1796637623-9b35a369-1920x1280.png"
   },
   {
-   "id": "cd3b25751c7b",
-   "title": "‘Ban Petards Outright’: Mark Debono Slams Malta’s Fireworks Industry After Siġġiewi Blast",
-   "url": "https://lovinmalta.com/news/local/ban-petards-outright-mark-debono-slams-maltas-fireworks-industry-after-siggiewi-blast/",
-   "source": "Lovin Malta",
-   "published": "2026-12-07T10:50:16+00:00",
-   "summary": "Mark Debono, a Malta-based digital marketing professional, has called for loud petards to be banned outright following last week’s fireworks factory explosion in Siġġiewi. In an article published, Debono questioned why t",
-   "image": "news-img/cd3b25751c7b.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-07T112738.935-1024x536.jpg"
-  },
-  {
    "id": "1ead4e8ce7f4",
    "title": "Court declares e-money firm insolvent after its owner ‘vanishes’",
    "url": "https://timesofmalta.com/article/court-declares-emoney-firm-mtacc-insolvent-owner-vanishes.1137873",
@@ -332,39 +409,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/26ec5a1bbe62fbb0585497a0c507245e5b1cec20-1795162901-3e9e091b-1920x1280.jpg"
   },
   {
-   "id": "33d9ebf52583",
-   "title": "Zagreb airport closed after Turkish flight bomb threat",
-   "url": "https://timesofmalta.com/article/zagreb-airport-closed-turkish-flight-bomb-threat.1138240",
-   "source": "Times of Malta",
-   "published": "2026-12-07T10:27:00+00:00",
-   "summary": "Zagreb International Airport was closed for traffic on Monday. File photo: Shutterstock",
-   "image": "news-img/33d9ebf52583.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/55f3d530d8adaa94641fad61dbef5ef188290790-1796639336-ec8e6de9-1920x1280.jpg"
-  },
-  {
-   "id": "62fc0cad7234",
-   "title": "From one store to three: What drives multi-location expansion among Maltese SMEs",
-   "url": "https://timesofmalta.com/article/one-store-three-drives-multilocation-expansion-among-maltese-smes-a2.1138239",
-   "source": "Times of Malta",
-   "published": "2026-12-07T10:23:00+00:00",
-   "summary": "Many expanding SMEs began with a web shop and only later added physical premises.",
-   "image": "news-img/62fc0cad7234.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/be2e640c259ad0c5640ad01d50b54fea0b4bf4d7-1796639090-d62263ca-1920x1280.png"
-  },
-  {
-   "id": "47db0de7759b",
-   "title": "Zelensky honours founder of Malta-based MOAS with Ukraine’s Order of Merit",
-   "url": "https://timesofmalta.com/article/zelensky-honours-founder-maltabased-moas-ukraine-order-merit.1138238",
-   "source": "Times of Malta",
-   "published": "2026-12-07T10:17:00+00:00",
-   "summary": "Chris Catrambone (centre) with some of the members of the MOAS team. Photo: MOAS",
-   "image": "news-img/47db0de7759b.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/16dd58f38e1f33931d2abc718727e2c43931f999-1796638715-084b49ba-1920x1280.jpeg"
-  },
-  {
    "id": "540d20be17a2",
    "title": "MEIA warns mandatory film crew rates could threaten local productions",
    "url": "https://businessnow.mt/meia-warns-mandatory-film-crew-rates-could-threaten-local-productions/",
@@ -396,17 +440,6 @@
    "image": "news-img/e250481b6388.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/07105543/MOAS-Ukraine2-1024x684.jpeg"
-  },
-  {
-   "id": "05d109101093",
-   "title": "Six sweepstakes casinos to compare for different gaming experiences",
-   "url": "https://timesofmalta.com/article/six-sweepstakes-casinos-compare-different-gaming-experiences-a2.1138237",
-   "source": "Times of Malta",
-   "published": "2026-12-07T09:53:00+00:00",
-   "summary": "Different platforms organise their game libraries, coin systems, and promotional features in different ways. Photo: Shutterstock",
-   "image": "news-img/05d109101093.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/04941dd4bb89131410be37451ff8a293324a4461-1796637278-fc16d856-1920x1280.jpg"
   },
   {
    "id": "58ae6cedad6b",
@@ -451,28 +484,6 @@
    "image": "news-img/6e35eaf098bb.jpg",
    "topic": "Business",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/10/28161813/BUDGET-2025-Money-Flus-Taxxa-Tax-COLA-pexels-pixabay-218x150.jpg"
-  },
-  {
-   "id": "a7e44b97647d",
-   "title": "‘Democracy should not be taken for granted’: Borg pledges to defend it as PN prepares reforms",
-   "url": "https://newsbook.com.mt/en/democracy-should-not-be-taken-for-granted-borg-pledges-to-defend-it-as-pn-prepares-reforms/",
-   "source": "Newsbook",
-   "published": "2026-12-06T11:30:24+00:00",
-   "summary": "Alex Borg on Sunday described the 1986 murder of Raymond Caruana and the frame-up of Pietru Pawl Busuttil as “traumatic” events that however shaped Malta’s democracy. \nThe post ‘Democracy should not be taken for granted’",
-   "image": "news-img/a7e44b97647d.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26214656/Bagit-2027-Budget-Alex-Borg-Reazzjoni-4.jpg"
-  },
-  {
-   "id": "969078d3f845",
-   "title": "Momentum backs Chantelle Chetcuti’s family calls for criminal justice reform after plea deal exclusion",
-   "url": "https://newsbook.com.mt/en/momentum-backs-chantelle-chetcutis-family-calls-for-criminal-justice-reform-after-plea-deal-exclusion/",
-   "source": "Newsbook",
-   "published": "2026-12-06T08:22:57+00:00",
-   "summary": "Momentum has expressed solidarity with the family of Chantelle Chetcuti following the sentencing of Justin Borg to 40 years in prison for her murder, and has backed the family’s calls for reform of Malta’s criminal justi",
-   "image": "news-img/969078d3f845.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/08/13200633/WhatsApp-Image-2024-08-13-at-19.38.21-2.jpg"
   },
   {
    "id": "45febfb470f5",
@@ -583,17 +594,6 @@
    "image": "news-img/e748be8b3828.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/anton-refalo.jpeg"
-  },
-  {
-   "id": "e2a41f680450",
-   "title": "EU bodies strike deal to cut red tape for small packaging producers",
-   "url": "https://businessnow.mt/eu-bodies-strike-provisional-deal-to-cut-red-tape-for-small-packaging-producers/",
-   "source": "Business Now",
-   "published": "2026-12-02T12:20:11+00:00",
-   "summary": "European Parliament President Roberta Metsola welcomed the agreement\nThe post EU bodies strike deal to cut red tape for small packaging producers appeared first on BusinessNow.mt.",
-   "image": "news-img/e2a41f680450.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/claudio-schwarz-q8kR_ie6WnI-unsplash.jpg"
   },
   {
    "id": "6f20567905d8",

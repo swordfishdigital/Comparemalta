@@ -1,91 +1,91 @@
 {
- "updated": "2026-12-07T14:03:31+00:00",
+ "updated": "2026-12-07T15:10:14+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7297.07,
-   "change_pct": -0.01
+   "price": 7242.08,
+   "change_pct": -1.4
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50760.79,
-   "change_pct": -0.03
+   "price": 50656.59,
+   "change_pct": -0.33
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 26895.387,
-   "change_pct": 0.63
+   "price": 26541.605,
+   "change_pct": -1.94
   },
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25813.36,
-   "change_pct": 1.73
+   "price": 25882.25,
+   "change_pct": 2.0
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10965.7,
-   "change_pct": 2.53
+   "price": 11019.44,
+   "change_pct": 3.03
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8360.74,
-   "change_pct": 1.74
+   "price": 8382.22,
+   "change_pct": 2.0
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6187.91,
-   "change_pct": 0.82
+   "price": 6208.32,
+   "change_pct": 1.16
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 10725.56,
-   "change_pct": -3.73
+   "price": 10698.62,
+   "change_pct": -3.97
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3784.7,
-   "change_pct": 2.86
+   "price": 3809.0,
+   "change_pct": 3.52
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 92.4,
-   "change_pct": -3.07
+   "price": 91.9,
+   "change_pct": -3.6
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0868,
-   "change_pct": -0.14
+   "price": 1.0862,
+   "change_pct": -0.19
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 42912,
-   "change_pct": 1.1
+   "price": 43202,
+   "change_pct": 1.77
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1340.7,
-   "change_pct": 2.38
+   "price": 1344.92,
+   "change_pct": 2.22
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 56.13,
-   "change_pct": 0.05
+   "price": 56.45,
+   "change_pct": -0.02
   }
  ],
  "mse": [
@@ -296,7 +296,7 @@
  ],
  "mse_index": {
   "name": "MSE Equity Total Return Index",
-  "value": 10793.544,
+  "value": 10807.081,
   "change_pct": null
  }
 }
