@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T19:53:05+00:00",
- "date": "2026-12-07",
+ "updated": "2026-12-08T04:32:15+00:00",
+ "date": "2026-12-08",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,26 +15,26 @@
    "featured": true
   },
   {
-   "provider": "Diar il-Bniet",
-   "area": "Dingli",
-   "cuisine": "Farm-to-table",
-   "price_level": 2,
-   "rating": 4.6,
-   "reviews": 2500,
-   "highlight": "Produce from its own farm",
-   "url": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta"
+   "provider": "Crust",
+   "area": "St. Julian's",
+   "cuisine": "Pizza",
+   "price_level": 1,
+   "rating": 4.5,
+   "reviews": 1200,
+   "highlight": "Sourdough pizza",
+   "url": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta"
   },
   {
-   "provider": "Under Grain",
-   "area": "Valletta",
-   "cuisine": "Modern European",
-   "price_level": 4,
-   "rating": 4.7,
-   "reviews": 900,
-   "highlight": "Michelin star",
-   "url": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Valletta+Malta"
+   "provider": "Tartarun",
+   "area": "Marsaxlokk",
+   "cuisine": "Seafood",
+   "price_level": 3,
+   "rating": 4.6,
+   "reviews": 1400,
+   "highlight": "Catch of the day",
+   "url": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta"
   }
  ]
 }
