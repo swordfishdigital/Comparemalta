@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-08T15:28:12+00:00",
+ "updated": "2026-12-08T22:12:13+00:00",
  "items": [
+  {
+   "id": "7596967d1cfe",
+   "title": "Netanyahu calls for protests as Eisenkot nears vote on new government",
+   "url": "https://timesofmalta.com/article/netanyahu-calls-protests-eisenkot-nears-vote-new-government.1138311",
+   "source": "Times of Malta",
+   "published": "2026-12-08T20:49:00+00:00",
+   "summary": "Israeli Prime Minister Benjamin Netanyahu gestures as he addresses supporters at his Likud Party headquarters in the Israeli coastal city of Tel Aviv.",
+   "image": "news-img/7596967d1cfe.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/edf8b5269fd2116e360bb565e69b5c42516ab1b0-1796763241-db4fcc78-1920x1280.jpg"
+  },
+  {
+   "id": "1a6abde595c1",
+   "title": "US indicts three on smuggling Nvidia chips to China",
+   "url": "https://timesofmalta.com/article/us-indicts-three-smuggling-nvidia-chips-china.1138310",
+   "source": "Times of Malta",
+   "published": "2026-12-08T18:38:00+00:00",
+   "summary": "Nvidia President and CEO Jensen Huang leaves after testifying before the Senate Banking Committee on Capitol Hill in Washington.",
+   "image": "news-img/1a6abde595c1.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/3359be33f051851887732a48e8971747ca12ddf1-1796755284-a8d8cfa9-1920x1280.jpg"
+  },
+  {
+   "id": "ca9251e35ea3",
+   "title": "Two charged in Germany for assisting separatists in Ukraine",
+   "url": "https://timesofmalta.com/article/two-charged-germany-assisting-separatists-ukraine.1138309",
+   "source": "Times of Malta",
+   "published": "2026-12-08T18:34:00+00:00",
+   "summary": "The commander-in-chief of the Armed Forces of Ukraine Mykhailo Drapatyi (C) greeting Ukrainian military members during an event marking Ukraine's Armed Forces Day in Kyiv.",
+   "image": "news-img/ca9251e35ea3.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/674f7943233a0b1c166e95a0d6138c56a8b806b3-1796755054-c9cbca55-1920x1280.jpg"
+  },
+  {
+   "id": "2a745201f69f",
+   "title": "Restructuring to impact six Malta jobs – SiGMA Group",
+   "url": "https://newsbook.com.mt/en/restructuring-to-impact-six-malta-jobs-sigma-group/",
+   "source": "Newsbook",
+   "published": "2026-12-08T16:31:44+00:00",
+   "summary": "SiGMA Group announced on Tuesday that six of its Malta jobs are being affected – presumably cut – as a result of its present restructuring exercise, whilst pledging that it “continues to plan for growth.”\nThe post Restru",
+   "image": "news-img/2a745201f69f.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/08164006/Sigma-Group-Malta.jpg"
+  },
+  {
+   "id": "aa88bff72323",
+   "title": "SiGMA global restructuring affects six jobs in Malta",
+   "url": "https://timesofmalta.com/article/sigma-restructuring-affects-108-roles-including-six-malta.1138305",
+   "source": "Times of Malta",
+   "published": "2026-12-08T15:57:00+00:00",
+   "summary": "Gaming events and media company says its events calendar remains unaffected Photo: Jonathan Borg",
+   "image": "news-img/aa88bff72323.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/47193193c15c5fcfa1ecc3c883792079b7c281d6-1796743803-5a8a2b92-1920x1280.jpeg"
+  },
+  {
+   "id": "3fd3b5c29b4f",
+   "title": "Paola regional health centre to close one night for maintenance",
+   "url": "https://newsbook.com.mt/en/paola-regional-health-centre-to-close-one-night-for-maintenance/",
+   "source": "Newsbook",
+   "published": "2026-12-08T15:55:21+00:00",
+   "summary": "The Ċensu Moran Regional Health Hub – the Paola regional health centre – will close from 8pm on Friday 11 December until 7am on Saturday 12 December for what the government has described as essential maintenance.\nThe pos",
+   "image": "news-img/3fd3b5c29b4f.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/16174056/pr251577b.jpg"
+  },
+  {
+   "id": "684c5b6e60ae",
+   "title": "Kenneth Zammit Tabona Celebrates Malta’s Timeless Beauty In New Mdina Exhibition",
+   "url": "https://lovinmalta.com/news/kenneth-zammit-tabona-celebrates-maltas-timeless-beauty-in-new-mdina-exhibition/",
+   "source": "Lovin Malta",
+   "published": "2026-12-08T15:51:00+00:00",
+   "summary": "Renowned Maltese artist Kenneth Zammit Tabona is celebrating Malta’s cultural heritage, architecture and distinctive aesthetic through his latest watercolour exhibition, Melitensian Dreams, at The Xara Palace in Mdina. C",
+   "image": "news-img/684c5b6e60ae.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-11-1024x536.jpg"
+  },
   {
    "id": "5aba77f789e9",
    "title": "Man accused of assaulting partner, causing facial fractures",
@@ -299,39 +376,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/5b99764f5808a509928a95bf2d595736b7c69553-1796725475-3afe8fed-1920x1280.jpeg"
   },
   {
-   "id": "86c878055328",
-   "title": "Eight-storey hotel proposed on narrow St Paul’s Bay street",
-   "url": "https://timesofmalta.com/article/eightstorey-hotel-proposed-narrow-st-paul-bay-street.1137917",
-   "source": "Times of Malta",
-   "published": "2026-12-08T08:40:00+00:00",
-   "summary": "Triq il-Parroċċa, where the council says hotel traffic and servicing would put further pressure on the narrow street. Photo: Matthew Mirabelli",
-   "image": "news-img/86c878055328.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/6b2eab9d37c322c72abc423390585d7c460cc4c0-1796061239-81854c19-1920x1280.jpeg"
-  },
-  {
-   "id": "7be6b31ffe8d",
-   "title": "2026 lessons, 2027 expectations",
-   "url": "https://timesofmalta.com/article/2026-lessons-2027-expectations.1138033",
-   "source": "Times of Malta",
-   "published": "2026-12-08T08:37:00+00:00",
-   "summary": "Budget 2027 conveyed an unmistakable signal of protection first, productivity second. Photo: Chris Sant Fournier",
-   "image": "news-img/7be6b31ffe8d.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/8f4c89df5c4f32f708a1cec64de308578bd8f940-1796285689-391ae721-1920x1280.jpg"
-  },
-  {
-   "id": "881d56bcb99f",
-   "title": "Construction project managers to be formally regulated",
-   "url": "https://timesofmalta.com/article/construction-project-managers-formally-regulated.1138281",
-   "source": "Times of Malta",
-   "published": "2026-12-08T08:34:00+00:00",
-   "summary": "Construction project managers will be formally regulated and recognised. File photo: Shutterstock",
-   "image": "news-img/881d56bcb99f.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn-attachments.timesofmalta.com/1b1fd7c6be36fb87c70b3130ff658b752edf69cf-1796718929-dfe52cf0-1920x1280.jpg"
-  },
-  {
    "id": "a2391cbbac29",
    "title": "In Photos: Firefighters Rescue Trapped Driver Following Early Morning Crash In Kappara",
    "url": "https://lovinmalta.com/news/in-photos-firefighters-rescue-trapped-driver-following-early-morning-crash-in-kappara/",
@@ -341,17 +385,6 @@
    "image": "news-img/a2391cbbac29.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-13-1024x536.jpg"
-  },
-  {
-   "id": "0a776b469890",
-   "title": "Man grievously injured in Gżira traffic accident",
-   "url": "https://timesofmalta.com/article/man-grievously-injured-gzira-traffic-accident.1138280",
-   "source": "Times of Malta",
-   "published": "2026-12-08T08:07:00+00:00",
-   "summary": "Members of the Civil Protection Department helped one of the drivers who was trapped inside his vehicle. Photo: CPD",
-   "image": "news-img/0a776b469890.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/9016efddefa1f6dbf1370aee3d386a27e57f7f88-1796717957-b22ed3fb-1920x1280.jpeg"
   },
   {
    "id": "cc4ca6495ae5",
@@ -420,17 +453,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/03/23152632/lufthansa-hangar-sr-technics-easy-jet-malta-airport-scaled.jpeg"
   },
   {
-   "id": "2ad5a2f968e2",
-   "title": "NGOs accuse building authorities of ‘perilous dereliction of duty’ after Paceville collapse",
-   "url": "https://newsbook.com.mt/en/ngos-accuse-building-authorities-of-perilous-dereliction-of-duty-after-paceville-collapse/",
-   "source": "Newsbook",
-   "published": "2026-12-07T16:23:37+00:00",
-   "summary": "Two NGOs and thirteen residents' groups have accused Malta's Building and Construction Authority and Occupational Health and Safety Authority of a \"perilous dereliction of duty\" following the collapse of a partly demolis",
-   "image": "news-img/2ad5a2f968e2.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/05102044/San-Giljan-Binja-Scaffolding-OHSA-8-218x150.jpg"
-  },
-  {
    "id": "d59bfb83cc02",
    "title": "Mater Dei Receives €5 Million Investment In New Medical Equipment To Improve Patient Care",
    "url": "https://lovinmalta.com/news/mater-dei-receives-e5-million-investment-in-new-medical-equipment-to-improve-patient-care/",
@@ -456,7 +478,7 @@
    "id": "d6a7a929c736",
    "title": "SiGMA Group lays off around 200 employees worldwide, including in Malta",
    "url": "https://newsbook.com.mt/en/sigma-group-lays-off-around-200-employees-worldwide-including-in-malta/",
-   "source": "Newsbook",
+   "source": "Newsbook Business",
    "published": "2026-12-07T16:06:06+00:00",
    "summary": "SiGMA Group has laid off around 200 employees worldwide, including a number of staff in Malta, in a global restructuring announced just weeks before Christmas, Newsbook Malta is informed. \nThe post SiGMA Group lays off a",
    "image": "news-img/d6a7a929c736.jpg",
@@ -484,17 +506,6 @@
    "image": "news-img/b5b543918e89.jpg",
    "topic": "Malta",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/09/1bnpic.jpg"
-  },
-  {
-   "id": "46f966244da3",
-   "title": "NGOs Slam BCA And OHSA Over Construction Safety Failures Following Latest Building Collapse",
-   "url": "https://lovinmalta.com/news/local/ngos-slam-bca-and-ohsa-over-construction-safety-failures-following-latest-building-collapse/",
-   "source": "Lovin Malta",
-   "published": "2026-12-07T15:06:10+00:00",
-   "summary": "Two NGOs and 13 residents’ groups have raised serious concerns over Malta’s construction industry following yet another building collapse, calling for the immediate publication of national building codes and an overhaul ",
-   "image": "news-img/46f966244da3.jpg",
-   "topic": "Property",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-60-1024x536.jpg"
   },
   {
    "id": "1f11371b6d38",
