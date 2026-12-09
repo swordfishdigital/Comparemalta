@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-08T22:12:13+00:00",
+ "updated": "2026-12-09T01:23:23+00:00",
  "items": [
+  {
+   "slug": "10-business-books-that-change-how-you-think",
+   "date": "2026-12-09T06:00:00+00:00",
+   "topic": {
+    "en": "Books",
+    "mt": "Kotba",
+    "it": "Libri"
+   },
+   "title": {
+    "en": "10 business books that will change how you think",
+    "mt": "10 kotba tan-negozju li jibdlu l-mod kif taħseb",
+    "it": "10 libri di business che cambiano il modo di pensare"
+   },
+   "summary": {
+    "en": "From the future of money to Buffett's letters, the hero's journey and the designer behind the iPhone: ten books worth your Christmas break, with links to every book and author.",
+    "mt": "Mill-futur tal-flus għall-ittri ta' Buffett, il-vjaġġ tal-eroj u d-disinjatur wara l-iPhone: għaxar kotba li jistħoqqilhom il-btala tal-Milied, b'links għal kull ktieb u awtur.",
+    "it": "Dal futuro del denaro alle lettere di Buffett, il viaggio dell'eroe e il designer dietro l'iPhone: dieci libri da leggere durante le vacanze di Natale, con i link a ogni libro e autore."
+   },
+   "hero_image": "article-img/10-business-books-that-change-how-you-think/hero.jpg?v=006937da",
+   "hero_credit": {
+    "author": "Diliff",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg",
+    "file": "File:Long Room Interior, Trinity College Dublin, Ireland - Diliff.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-12",
+   "sponsor": {
+    "name": "Fuze Business",
+    "url": "https://www.fuzebusiness.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=books",
+    "label": {
+     "en": "Powered by",
+     "mt": "Powered by",
+     "it": "Powered by"
+    },
+    "cta": {
+     "en": "Discover Fuze Business",
+     "mt": "Skopri Fuze Business",
+     "it": "Scopri Fuze Business"
+    },
+    "text": {
+     "en": "This reading list is brought to you by Fuze Business, the B2B account from Fuze for cross-border payments. Pay suppliers, collect from clients and convert between currencies and stablecoins from one account, across 60+ jurisdictions.",
+     "mt": "Din il-lista tal-qari tasal għandek minn Fuze Business, il-kont B2B ta' Fuze għal pagamenti bejn il-pajjiżi. Ħallas il-fornituri, iġbor mingħand il-klijenti u kkonverti bejn muniti u stablecoins minn kont wieħed, f'aktar minn 60 ġurisdizzjoni.",
+     "it": "Questa lista di lettura vi è offerta da Fuze Business, il conto B2B di Fuze per i pagamenti internazionali. Paga i fornitori, incassa dai clienti e converti tra valute e stablecoin da un unico conto, in oltre 60 giurisdizioni."
+    },
+    "logo_url": "https://cdn.prod.website-files.com/69ca20913502c6960fe56e83/69ca2926768b02afefd14127_Fuze%20New%20logp.svg",
+    "logo": "article-img/10-business-books-that-change-how-you-think/sponsor-logo.svg"
+   },
+   "author": "Olivia Baron"
+  },
   {
    "slug": "malta-supermarket-staples-price-check",
    "date": "2026-12-07T13:00:00+00:00",

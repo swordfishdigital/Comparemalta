@@ -1,10 +1,10 @@
 # Assicurazioni a Malta: confronto e migliori offerte
 
-_Aggiornato il 8 dicembre 2026 · https://comparemalta.ai/it/insurance/_
+_Aggiornato il 9 dicembre 2026 · https://comparemalta.ai/it/insurance/_
 
 ## Risposta rapida
 
-Confrontiamo 26 offerte di assicurazioni di 9 fornitori a Malta, verificate il 8 dicembre 2026. La maggior parte delle compagnie a Malta non pubblica i prezzi: il premio dipende da te, dall'auto, dalla casa o dall'animale. Mostriamo un prezzo solo dove la compagnia lo pubblica, quindi chiedi due o tre preventivi. Coperture, franchigie ed esclusioni cambiano, quindi non diamo un punteggio complessivo.
+Confrontiamo 26 offerte di assicurazioni di 9 fornitori a Malta, verificate il 9 dicembre 2026. La maggior parte delle compagnie a Malta non pubblica i prezzi: il premio dipende da te, dall'auto, dalla casa o dall'animale. Mostriamo un prezzo solo dove la compagnia lo pubblica, quindi chiedi due o tre preventivi. Coperture, franchigie ed esclusioni cambiano, quindi non diamo un punteggio complessivo.
 
 ## Confronto completo
 
@@ -50,7 +50,7 @@ La maggior parte delle compagnie a Malta non pubblica i prezzi: il premio dipend
 
 **Ogni quanto vengono aggiornati questi dati?**
 
-Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 8 dicembre 2026.
+Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 9 dicembre 2026.
 
 ## Fonti
 

@@ -1,10 +1,10 @@
 # Best Insurance in Malta
 
-_Updated 8 December 2026 · https://comparemalta.ai/en/insurance/_
+_Updated 9 December 2026 · https://comparemalta.ai/en/insurance/_
 
 ## Quick answer
 
-We compare 26 insurance from 9 providers in Malta, checked 8 December 2026. Most insurers in Malta do not publish prices: your premium depends on you, your car, home or pet. We show a price only where the insurer publishes one, so get two or three quotes. Cover, excess and exclusions differ, so we do not give an overall score.
+We compare 26 insurance from 9 providers in Malta, checked 9 December 2026. Most insurers in Malta do not publish prices: your premium depends on you, your car, home or pet. We show a price only where the insurer publishes one, so get two or three quotes. Cover, excess and exclusions differ, so we do not give an overall score.
 
 ## Full comparison
 
@@ -50,7 +50,7 @@ Most insurers in Malta do not publish prices: your premium depends on you, your 
 
 **How often are these insurance updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 8 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 9 December 2026.
 
 ## Sources
 

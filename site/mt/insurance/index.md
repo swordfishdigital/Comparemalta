@@ -1,10 +1,10 @@
 # L-aħjar Assigurazzjoni f'Malta
 
-_Aġġornat 8 Diċembru 2026 · https://comparemalta.ai/mt/insurance/_
+_Aġġornat 9 Diċembru 2026 · https://comparemalta.ai/mt/insurance/_
 
 ## Tweġiba qasira
 
-Inqabblu 26 prodotti ta' Assigurazzjoni minn 9-il fornitur f'Malta, iċċekkjati 8 Diċembru 2026. Il-biċċa l-kbira tal-assiguraturi f'Malta ma jippubblikawx prezzijiet: il-premium jiddependi minnek, mill-karozza, id-dar jew l-annimal tiegħek. Nuru prezz biss fejn l-assiguratur jippubblika wieħed, għalhekk ieħu żewġ jew tliet kwotazzjonijiet. Il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk ma nagħtux score ġenerali.
+Inqabblu 26 prodotti ta' Assigurazzjoni minn 9-il fornitur f'Malta, iċċekkjati 9 Diċembru 2026. Il-biċċa l-kbira tal-assiguraturi f'Malta ma jippubblikawx prezzijiet: il-premium jiddependi minnek, mill-karozza, id-dar jew l-annimal tiegħek. Nuru prezz biss fejn l-assiguratur jippubblika wieħed, għalhekk ieħu żewġ jew tliet kwotazzjonijiet. Il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk ma nagħtux score ġenerali.
 
 ## Paragun sħiħ
 
@@ -50,7 +50,7 @@ Il-biċċa l-kbira tal-assiguraturi f'Malta ma jippubblikawx prezzijiet: il-prem
 
 **Kemm-il darba jiġu aġġornati dawn il-Assigurazzjoni?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-8 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-9 Diċembru 2026.
 
 ## Sorsi
 

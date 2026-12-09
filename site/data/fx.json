@@ -2,7 +2,7 @@
  "base": "EUR",
  "date": "2026-12-08",
  "source": "ECB euro foreign exchange reference rates",
- "updated": "2026-12-08T15:28:05+00:00",
+ "updated": "2026-12-09T01:23:14+00:00",
  "rates": [
   {
    "ccy": "USD",
