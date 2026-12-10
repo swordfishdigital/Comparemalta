@@ -6,7 +6,7 @@ Landing in Malta, or flying out of it? We compared five eSIM apps on Malta price
 
 | | Network in Malta | 3 GB | 5 GB | 10 GB | Unlimited, 7 days |
 |---|---|---|---|---|---|
-| Enjoy eSIM | Epic (Vodafone Malta) | $6 | $9 | $14 | not offered |
+| Enjoy eSIM | Epic (Vodafone Malta) | $6 | $9 | $14 | n/a |
 | Ubigi | Epic, GO, Melita | n/a | n/a | $12 | $24 |
 | Saily | Local Maltese networks | $8.99 | $12.99 | $19.99 | n/a |
 | Holafly | Epic, GO, Melita | n/a | n/a | n/a | $27.50 |
@@ -17,7 +17,7 @@ Landing in Malta, or flying out of it? We compared five eSIM apps on Malta price
 | | Price | Network | Extras | Overall |
 |---|---|---|---|---|
 | Enjoy eSIM | 5 | 4 | 4 | 4.3 |
-| Ubigi | 5 | 5 | 4 | 4.7 |
+| Ubigi | 4 | 5 | 4 | 4.3 |
 | Saily | 3 | 4 | 5 | 4.0 |
 | Holafly | 3 | 5 | 4 | 4.0 |
 | Airalo | 3 | 4 | 4 | 3.7 |
