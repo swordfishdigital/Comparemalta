@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:21:56+00:00",
+ "updated": "2026-12-10T08:35:27+00:00",
  "items": [
   {
    "slug": "buy-crypto-safely-malta-mica",
@@ -39,9 +39,43 @@
     "mt": "Blue Pick",
     "it": "Blue Pick"
    },
-   "home_pin_until": "2026-12-13",
+   "home_pin_until": "2026-12-10",
    "sponsor": null,
    "author": "Hiero Sanchez"
+  },
+  {
+   "slug": "best-esim-apps-malta",
+   "date": "2026-12-10T05:00:00+00:00",
+   "topic": {
+    "en": "Mobile",
+    "mt": "Mobile",
+    "it": "Mobile"
+   },
+   "title": {
+    "en": "The 5 best eSIM apps for Malta",
+    "mt": "L-aqwa 5 apps tal-eSIM għal Malta",
+    "it": "Le 5 migliori app eSIM per Malta"
+   },
+   "summary": {
+    "en": "Landing in Malta, or flying out of it? We compared five eSIM apps on Malta prices, local networks and extras, from Enjoy eSIM's $6 starter plan to unlimited data with Holafly.",
+    "mt": "Se tasal Malta, jew se titlaq minnha? Qabbilna ħames apps tal-eSIM fuq il-prezzijiet għal Malta, in-netwerks lokali u l-extras, mill-pjan ta' $6 ta' Enjoy eSIM sad-data bla limitu ma' Holafly.",
+    "it": "Atterri a Malta o parti da Malta? Abbiamo confrontato cinque app eSIM su prezzi per Malta, reti locali ed extra, dal piano da $6 di Enjoy eSIM ai dati illimitati con Holafly."
+   },
+   "hero_image": "article-img/best-esim-apps-malta/hero.jpg?v=325b70d8",
+   "hero_credit": {
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Saint_Patrick%27s_Street_Valletta_(70394).jpg",
+    "file": "File:Saint Patrick's Street Valletta (70394).jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-14",
+   "sponsor": null,
+   "author": "Olivia Baron"
   },
   {
    "slug": "10-business-books-that-change-how-you-think",

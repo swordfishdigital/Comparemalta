@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-10T08:22:04+00:00
+Last updated: 2026-12-10T08:35:36+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 ## Articles (Malta today)
 
 - [Where to buy crypto safely in Malta: 9 MiCA-licensed platforms](https://comparemalta.ai/en/articles/buy-crypto-safely-malta-mica/) (2026-12-10)
+- [The 5 best eSIM apps for Malta](https://comparemalta.ai/en/articles/best-esim-apps-malta/) (2026-12-10)
 - [10 business books that will change how you think](https://comparemalta.ai/en/articles/10-business-books-that-change-how-you-think/) (2026-12-09)
 - [Rice, mince, beef, chicken, eggs: Malta's 7 big supermarkets compared on price and quality](https://comparemalta.ai/en/articles/malta-supermarket-staples-price-check/) (2026-12-07)
 - [Malta's 8 best insurers to buy from online, compared](https://comparemalta.ai/en/articles/malta-digital-insurance-compared/) (2026-12-06)
