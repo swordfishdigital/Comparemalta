@@ -1,91 +1,91 @@
 {
- "updated": "2026-12-10T13:27:49+00:00",
+ "updated": "2026-12-10T19:37:13+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7258.07,
-   "change_pct": -1.93
+   "price": 7082.98,
+   "change_pct": -4.36
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50735.17,
-   "change_pct": -1.02
+   "price": 49403.99,
+   "change_pct": -3.43
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 26852.44,
-   "change_pct": -1.88
+   "price": 26141.982,
+   "change_pct": -5.32
   },
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25771.7,
-   "change_pct": -0.16
+   "price": 25605.05,
+   "change_pct": -0.8
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10958.54,
-   "change_pct": 0.29
+   "price": 10877.32,
+   "change_pct": -0.45
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8342.98,
-   "change_pct": -0.05
+   "price": 8260.81,
+   "change_pct": -1.04
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6170.43,
-   "change_pct": -0.5
+   "price": 6120.96,
+   "change_pct": -1.3
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 10839.51,
+   "price": 10839.46,
    "change_pct": -0.76
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3817.9,
-   "change_pct": 0.87
+   "price": 3733.7,
+   "change_pct": -1.35
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 90.72,
-   "change_pct": 0.92
+   "price": 90.11,
+   "change_pct": 0.24
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0864,
-   "change_pct": 0.47
+   "price": 1.0767,
+   "change_pct": -0.43
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 44628,
-   "change_pct": -2.2
+   "price": 44039,
+   "change_pct": -3.13
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1361.17,
-   "change_pct": 0.5
+   "price": 1364.39,
+   "change_pct": 0.69
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 55.49,
-   "change_pct": -3.0
+   "price": 54.99,
+   "change_pct": -1.85
   }
  ],
  "mse": [
@@ -110,8 +110,8 @@
   {
    "symbol": "BOV",
    "name": "Bank of Valletta plc",
-   "price": 2.35,
-   "change_pct": 0.0
+   "price": 2.36,
+   "change_pct": 0.43
   },
   {
    "symbol": "CPT",
@@ -128,8 +128,8 @@
   {
    "symbol": "FIM",
    "name": "FIMBank plc",
-   "price": 0.318,
-   "change_pct": 0.0
+   "price": 0.282,
+   "change_pct": -11.32
   },
   {
    "symbol": "GHM",
@@ -296,7 +296,7 @@
  ],
  "mse_index": {
   "name": "MSE Equity Total Return Index",
-  "value": 10700.002,
+  "value": 10661.176,
   "change_pct": null
  }
 }

@@ -1,9 +1,240 @@
 {
- "updated": "2026-12-10T13:27:53+00:00",
+ "updated": "2026-12-10T19:37:20+00:00",
  "items": [
   {
+   "id": "b0ae64cc8909",
+   "title": "Schoolchildren across Malta and Gozo to have height and weight measured",
+   "url": "https://timesofmalta.com/article/schoolchildren-across-malta-gozo-height-weight-measured.1138409",
+   "source": "Times of Malta",
+   "published": "2026-12-10T18:35:00+00:00",
+   "summary": "Ministers Byron Camilleri and Ian Borg during the school visit on Thursday. Photo: ODPM/MES",
+   "image": "news-img/b0ae64cc8909.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/508e9eba0c24722cedd5672ef13356b6078b0c67-1796927882-4c0d24c4-1920x1280.png"
+  },
+  {
+   "id": "75baec15bf9b",
+   "title": "Daphne Caruana Galizia murder mastermind ‘still on the loose’ – Alex Borg",
+   "url": "https://timesofmalta.com/article/daphne-caruana-galizia-murder-mastermind-still-loose-alex-borg.1138408",
+   "source": "Times of Malta",
+   "published": "2026-12-10T17:32:00+00:00",
+   "summary": "Alex Borg urged government MPs to support new laws bolstering the fight against organised crime.",
+   "image": "news-img/75baec15bf9b.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0c4aa925f78e71ceda9907ad461a244fc5b0d5a7-1796924865-045d3f35-1920x1280.jpg"
+  },
+  {
+   "id": "e400741eb935",
+   "title": "Borg calls for cross-party agreement to implement Daphne inquiry recommendations",
+   "url": "https://newsbook.com.mt/en/borg-calls-for-cross-party-agreement-to-implement-daphne-inquiry-recommendations/",
+   "source": "Newsbook",
+   "published": "2026-12-10T17:28:03+00:00",
+   "summary": "Alex Borg today called on the Labour administration to work with the Opposition to find common ground between the two competing justice reform bills rather than treat them as rival legislative packages, proposing that Pa",
+   "image": "news-img/e400741eb935.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/03100508/Alex-Borg-replica-speech-Parliament-budget-2027_28-scaled.jpg"
+  },
+  {
+   "id": "d428dd3e489f",
+   "title": "No ethics breach by Chris Bonett over Gudja taxi geofencing",
+   "url": "https://timesofmalta.com/article/no-ethics-breach-chris-bonett-gudja-taxi-geofencing.1138406",
+   "source": "Times of Malta",
+   "published": "2026-12-10T17:10:00+00:00",
+   "summary": "Minister Chris Bonett was told to keep in mind the duty of transparency. File photo.",
+   "image": "news-img/d428dd3e489f.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/27d212dba7ecd527a780ebff47f43f26a75a3e6f-1796922825-d46de983-1920x1280.jpg"
+  },
+  {
+   "id": "e5c478c64839",
+   "title": "From The Sahara To The Souks: Discover Morocco With ROCS Travel",
+   "url": "https://lovinmalta.com/sponsored/from-the-sahara-to-the-souks-discover-morocco-with-rocs-travel/",
+   "source": "Lovin Malta",
+   "published": "2026-12-10T16:55:08+00:00",
+   "summary": "Discover a land of golden desert dunes, enchanting blue streets and vibrant markets. From ancient cities and beautiful architecture to breathtaking mountain scenery, Morocco is a destination full of contrasts and unforge",
+   "image": "news-img/e5c478c64839.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/1-7-1024x577.jpg"
+  },
+  {
+   "id": "97282e1ffaf7",
+   "title": "Paola council wins appeal over development linked to mayor's frozen bank account",
+   "url": "https://timesofmalta.com/article/paola-council-wins-appeal-development-linked-mayor-frozen-account.1138402",
+   "source": "Times of Malta",
+   "published": "2026-12-10T16:35:00+00:00",
+   "summary": "The Paola townhouse that has been spared from development, for now. File photo.",
+   "image": "news-img/97282e1ffaf7.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/d1c72e704d4ed1eeb8202a3f1e4dfa0550759e06-1796920779-e872a81d-1920x1280.jpg"
+  },
+  {
+   "id": "94a9eec18317",
+   "title": "Abela claims most Daphne inquiry recommendations implemented",
+   "url": "https://newsbook.com.mt/en/abela-claims-most-daphne-inquiry-recommendations-implemented/",
+   "source": "Newsbook",
+   "published": "2026-12-10T16:26:19+00:00",
+   "summary": "Robert Abela used his allocated parliamentary time on Thursday to ridicule the Nationalist Party’s omnibus bill rather than propose amendments to it, describing the legislation as a “fiasco” and “absurd” while insisting ",
+   "image": "news-img/94a9eec18317.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/03190623/robert-abela-post-budget-parliament-2026-17.jpeg"
+  },
+  {
+   "id": "d287e3e1bd34",
+   "title": "Malta braces for chilly week as temperatures set to drop to 9°C",
+   "url": "https://timesofmalta.com/article/malta-braces-chilly-week-temperatures-set-drop-9-c.1138401",
+   "source": "Times of Malta",
+   "published": "2026-12-10T16:21:00+00:00",
+   "summary": "Malta is bracing for colder weather, with temperatures expected to drop to as low as 9°C this week. File photo.",
+   "image": "news-img/d287e3e1bd34.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/004483b40018853eaf4bbeabea64a589327ed11a-1796920147-809b4f24-1920x1280.jpg"
+  },
+  {
+   "id": "c26807eb4154",
+   "title": "Traffic Chaos Hits Central Malta As Heavy Congestion Builds Around Gżira And Msida",
+   "url": "https://lovinmalta.com/news/local/traffic-chaos-hits-central-malta-as-heavy-congestion-builds-around-gzira-and-msida/",
+   "source": "Lovin Malta",
+   "published": "2026-12-10T15:49:08+00:00",
+   "summary": "Motorists travelling through central Malta are facing heavy traffic this afternoon, with congestion affecting several busy roads around Gżira, Msida and St Julian’s. Traffic appears particularly bad around Gżira, where s",
+   "image": "news-img/c26807eb4154.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-10T164405.174-1024x536.jpg"
+  },
+  {
+   "id": "0fd1da9fdfb9",
+   "title": "Court rules Speaker and PAC breached Karl Cini’s right to silence",
+   "url": "https://newsbook.com.mt/en/court-rules-speaker-and-pac-breached-karl-cinis-right-to-silence/",
+   "source": "Newsbook",
+   "published": "2026-12-10T15:38:01+00:00",
+   "summary": "The First Hall of the Civil Court, in its Constitutional Jurisdiction, has ruled that former Speaker of the House Anġlu Farrugia and Parliament’s Public Accounts Committee (PAC) breached former Nexia BT partner Karl Cini",
+   "image": "news-img/0fd1da9fdfb9.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2019/12/17193125/Karl-Cini.jpg"
+  },
+  {
+   "id": "40d686b05afe",
+   "title": "Malta expects around 190 flights a day during festive travel rush",
+   "url": "https://timesofmalta.com/article/malta-expects-around-190-flights-day-festive-travel-rush.1138400",
+   "source": "Times of Malta",
+   "published": "2026-12-10T15:36:00+00:00",
+   "summary": "Minister Chris Bonett meeting with Malta Air Traffic Services. Photo: MSM",
+   "image": "news-img/40d686b05afe.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/6a3920665d33d66e0927e418282bb039fe70830f-1796917144-0b6cc8c2-1920x1280.jpg"
+  },
+  {
+   "id": "3340407f2f2f",
+   "title": "Around 190 Flights A Day Expected In Malta During Busy Christmas Travel Period",
+   "url": "https://lovinmalta.com/news/local/around-190-flights-a-day-expected-in-malta-during-busy-christmas-travel-period/",
+   "source": "Lovin Malta",
+   "published": "2026-12-10T15:16:03+00:00",
+   "summary": "Malta is preparing for a busy festive travel period, with around 190 flights a day expected between 26th December and the beginning of the new year. According to the Ministry for Sustainable Mobility, the United Kingdom,",
+   "image": "news-img/3340407f2f2f.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-10T160042.117-1024x536.jpg"
+  },
+  {
+   "id": "dae80ca2f4c4",
+   "title": "TCNs to be given up to six months to find a new job before having to leave",
+   "url": "https://businessnow.mt/tcns-to-be-given-up-to-six-months-to-find-a-new-job-before-having-to-leave/",
+   "source": "Business Now",
+   "published": "2026-12-10T15:11:59+00:00",
+   "summary": "The current two-month grace period is set to be extended\nThe post TCNs to be given up to six months to find a new job before having to leave appeared first on BusinessNow.mt.",
+   "image": "news-img/dae80ca2f4c4.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2021/07/pexels-andrea-piacquadio-3770106.jpg"
+  },
+  {
+   "id": "7cb7e2222279",
+   "title": "Sundance unveils its film line-up",
+   "url": "https://timesofmalta.com/article/sundance-unveils-film-lineup.1138399",
+   "source": "Times of Malta",
+   "published": "2026-12-10T15:00:00+00:00",
+   "summary": "The Sundance Film Festival logo. Photo: Shutterstock.com",
+   "image": "news-img/7cb7e2222279.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/49d28602de6d50936dbeebbb1a863ef62871d123-1796916805-aefd4139-1920x1280.jpg"
+  },
+  {
+   "id": "4d3546b2c20a",
+   "title": "FM Theatre Productions’ Much-loved Rock ’n’ Roll Panto Returns To Gozo This Christmas",
+   "url": "https://lovinmalta.com/news/fm-theatre-productions-much-loved-rock-n-roll-panto-returns-to-gozo-this-christmas/",
+   "source": "Lovin Malta",
+   "published": "2026-12-10T14:55:03+00:00",
+   "summary": "The guitars are coming out, the amps are being turned up and the Dame is getting her heels on. This Christmas, FM Theatre Productions returns to Teatru Astra in Gozo with its signature Rock ’n’ Roll Panto, Goldilocks and",
+   "image": "news-img/4d3546b2c20a.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-65-1024x577.jpg"
+  },
+  {
+   "id": "b91f9ffdf3c3",
+   "title": "Welbee’s makes Christmas easier with same-day delivery, corporate gifting and festive food solutions",
+   "url": "https://businessnow.mt/welbees-makes-christmas-easier-with-same-day-delivery-corporate-gifting-and-festive-food-solutions/",
+   "source": "Business Now",
+   "published": "2026-12-10T14:24:14+00:00",
+   "summary": "Welbee’s extensive range of festive products offers businesses convenient options for office celebrations, staff gatherings and end-of-year entertaining\nThe post Welbee’s makes Christmas easier with same-day delivery, co",
+   "image": "news-img/b91f9ffdf3c3.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/10/Facade006.jpg"
+  },
+  {
+   "id": "5c70c6e2329f",
+   "title": "Man accused of raping 15-year-old girl with autism",
+   "url": "https://timesofmalta.com/article/man-20-accused-raping-teenager-autism.1138395",
+   "source": "Times of Malta",
+   "published": "2026-12-10T14:17:00+00:00",
+   "summary": "The court rejected the man's bail request due to the gravity of the charges. File photo.",
+   "image": "news-img/5c70c6e2329f.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/eadfcc8001804c6ee00ac416cb161d297db3c89b-1796912738-f2d4cf8a-1920x1280.jpg"
+  },
+  {
+   "id": "a1350e40d719",
+   "title": "Dar tal-Providenza to hold annual New Year’s Day fundraising event",
+   "url": "https://newsbook.com.mt/en/dar-tal-providenza-to-hold-annual-new-years-day-fundraising-event/",
+   "source": "Newsbook",
+   "published": "2026-12-10T14:11:46+00:00",
+   "summary": "Dar tal-Providenza will hold its annual Festa ta' Ġenerożità on 1 January 2027 under a large tent in the car park of its Siġġiewi complex, the organisation announced on Thursday.\nThe post Dar tal-Providenza to hold annua",
+   "image": "news-img/a1350e40d719.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/10112938/maratona-festa-ta-generozita-dar-tal-providenza_5-631x420.jpg"
+  },
+  {
+   "id": "75cb72121622",
+   "title": "Daphne Caruana Galizia’s Son Tells CNN Malta’s Institutions Failed His Mother",
+   "url": "https://lovinmalta.com/news/local/daphne-caruana-galizias-son-tells-cnn-maltas-institutions-failed-his-mother/",
+   "source": "Lovin Malta",
+   "published": "2026-12-10T14:08:18+00:00",
+   "summary": "Paul Caruana Galizia has spoken out about Yorgen Fenech’s acquittal over his mother’s murder in an interview with CNN’s Christiane Amanpour. The Financial Times investigative journalist described the acquittal as “bizarr",
+   "image": "news-img/75cb72121622.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-10T150007.234-1024x536.jpg"
+  },
+  {
+   "id": "e8507e5bea89",
+   "title": "Netanyahu, Israel's polarising political survivor, checkmated by newcomer",
+   "url": "https://timesofmalta.com/article/netanyahu-israel-polarising-political-survivor-checkmated-newcomer.1138394",
+   "source": "Times of Malta",
+   "published": "2026-12-10T14:07:00+00:00",
+   "summary": "A dominant figure in Israeli politics for three decades, Benjamin Netanyahu is on the verge of being forced out from office as prime minister by Gadi Eisenkot, after profoundly dividing his country. Photo: AFP",
+   "image": "news-img/e8507e5bea89.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/f3e03949bfbb5278293b5f8dd69a481d4ba6944c-1796911830-09acda6b-1920x1280.jpg"
+  },
+  {
+   "id": "598795b7ee9e",
+   "title": "Foreign workers to have longer grace period in Malta after losing job",
+   "url": "https://timesofmalta.com/article/foreign-workers-longer-grace-period-malta-losing-job.1138393",
+   "source": "Times of Malta",
+   "published": "2026-12-10T13:22:00+00:00",
+   "summary": "Identita CEO Edric Zahra pointed out that the average waiting time for new applications used to be eight months. Photo: Matthew Mirabelli",
+   "image": "news-img/598795b7ee9e.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/ae85b513406d0c78689778342dced13b6c9561a7-1796909049-abc519d5-1920x1280.jpg"
+  },
+  {
    "id": "8a194e70745b",
-   "title": "Man gets suspended sentence after breaking man's jaw in bar fight",
+   "title": "Man gets suspended sentence after breaking man's jaw in Mellieħa bar fight",
    "url": "https://timesofmalta.com/article/man-gets-suspended-sentence-breaking-man-jaw-bar-fight.1138391",
    "source": "Times of Malta",
    "published": "2026-12-10T13:04:00+00:00",
@@ -200,17 +431,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/427b325a870a3240ebd5c47854eeedfaec4a85d9-1796898619-cfec241a-1920x1280.png"
   },
   {
-   "id": "6d0ece74dbd4",
-   "title": "PA lifts emergency conservation order on St Julian’s house and gardens",
-   "url": "https://timesofmalta.com/article/pa-lifts-emergency-conservation-order-st-julian-house-gardens.1138374",
-   "source": "Times of Malta",
-   "published": "2026-12-10T10:32:00+00:00",
-   "summary": "The property at 50 and 51 Triq Lapsi in St Julian's and its adjoining gardens were not found to have sufficient historical significance to warrant a conservation order. File photo: Planning Authority",
-   "image": "news-img/6d0ece74dbd4.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn-attachments.timesofmalta.com/300494ca59b92c016c45156a688ef9af937cbb9d-1796898799-c8ba64db-1920x1280.jpg"
-  },
-  {
    "id": "f7d128264f1f",
    "title": "Lidl Malta and the evolution of retail value",
    "url": "https://businessnow.mt/lidl-malta-and-the-evolution-of-retail-value/",
@@ -222,17 +442,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/owen-micallef-lidl-malta-photocity-Copy-of-023A6187.jpg"
   },
   {
-   "id": "47d0068a3cd2",
-   "title": "Alien-like creatures brought to life at the Natural History museum",
-   "url": "https://timesofmalta.com/article/alienlike-creatures-brought-life-natural-history-museum.1138373",
-   "source": "Times of Malta",
-   "published": "2026-12-10T10:26:00+00:00",
-   "summary": "The Pink Mutant, one of the characters inspired by unusual wildlife species, forming part of the exhibition ‘Alien Earth’ at the National Museum of Natural History in Mdina. Photos: Heritage Malta",
-   "image": "news-img/47d0068a3cd2.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/d1430f4c7493ef703e9ebb2873fde45063d7839b-1796898977-8e82dd90-1920x1280.jpg"
-  },
-  {
    "id": "21015fcb3f12",
    "title": "Lilu King Sentenced To Two Years In Prison Over Sliema Beach Club Assault",
    "url": "https://lovinmalta.com/news/lilu-king-sentenced-to-two-years-in-prison-over-sliema-beach-club-assault/",
@@ -242,28 +451,6 @@
    "image": "news-img/21015fcb3f12.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-10T111641.581-1024x536.jpg"
-  },
-  {
-   "id": "f9577efa85a9",
-   "title": "The extraordinary journey of two ‘saints’ from Rhodes to Malta",
-   "url": "https://timesofmalta.com/article/extraordinary-journey-two-saints-rhodes-malta.1138371",
-   "source": "Times of Malta",
-   "published": "2026-12-10T10:18:00+00:00",
-   "summary": "A photo taken in 2022, prior to the commencement of the recent conservation treatments, showing the panels depicting St Anthony the Abbot and St Anthony of Padua, respectively positioned at the far ends of the main altar",
-   "image": "news-img/f9577efa85a9.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/358a17abc79ea7946ade49d9248bee12b992592f-1796898342-7db1a652-1920x1280.jpg"
-  },
-  {
-   "id": "f0a0496050f9",
-   "title": "Momentum demands firm date for publication of building codes",
-   "url": "https://timesofmalta.com/article/momentum-demands-firm-date-publication-building-codes.1138367",
-   "source": "Times of Malta",
-   "published": "2026-12-10T10:13:00+00:00",
-   "summary": "The morning after a partly demolished building collapsed in Paceville last week. File photo: Matthew Mirabelli",
-   "image": "news-img/f0a0496050f9.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/24c927c2a02e4b8e7fec7f22ff9b14ca913184ad-1796897683-e0441041-1920x1280.jpeg"
   },
   {
    "id": "c8aa5fae3065",
@@ -288,17 +475,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2025/11/gozo-property-house-pexels-pho-tomass-883344227-31585906.jpg"
   },
   {
-   "id": "8d8d30d3a7de",
-   "title": "Lilu King jailed for two years over Sliema assault and bail breaches",
-   "url": "https://timesofmalta.com/article/lilu-king-jailed-two-years-sliema-assault-bail-breaches.1138365",
-   "source": "Times of Malta",
-   "published": "2026-12-10T09:58:00+00:00",
-   "summary": "Mohammed Ali Elmushraty, better known as Lilu King, has been sentenced to two years in jail. File photo: Times of Malta",
-   "image": "news-img/8d8d30d3a7de.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/33b64d3297fd32a415e5876fe922789b67e0f91f-1796896793-19602d35-1920x1280.jpg"
-  },
-  {
    "id": "1cf266162353",
    "title": "Strong Winds Set To Hit Malta This Weekend As Temperatures Drop To 9°C Next Week",
    "url": "https://lovinmalta.com/news/weather/strong-winds-set-to-hit-malta-this-weekend-as-temperatures-drop-to-9c-next-week/",
@@ -310,17 +486,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-10T102427.587-1024x536.jpg"
   },
   {
-   "id": "56085e456cce",
-   "title": "LJ Projects: Shaping the future of property development in Malta",
-   "url": "https://timesofmalta.com/article/lj-projects-shaping-future-property-development-malta-a2.1137718",
-   "source": "Times of Malta",
-   "published": "2026-12-10T09:51:00+00:00",
-   "summary": "LJ Projects is committed to quality, innovation, entrepreneurial leadership and exceptional residential experiences.",
-   "image": "news-img/56085e456cce.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn-attachments.timesofmalta.com/771ace58290c355171b93f9cf72c4fc9a0d3e402-1796207361-98d17643-1920x1280.png"
-  },
-  {
    "id": "2ac8b5ff9a66",
    "title": "Chief Justice rejects Fenech recusal request in Daphne Caruana Galizia murder appeal",
    "url": "https://newsbook.com.mt/en/chief-justice-rejects-fenech-recusal-request-in-daphne-caruana-galizia-murder-appeal/",
@@ -330,17 +495,6 @@
    "image": "news-img/2ac8b5ff9a66.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/07152813/yorgen-fenech-liberat-qorti-daphne-caruana-galizia-charles-mercieca-5-218x150.jpg"
-  },
-  {
-   "id": "a1c77cc81b3d",
-   "title": "'A sign of hope': Paola UCA development plans withdrawn after community campaign",
-   "url": "https://timesofmalta.com/article/controversial-23unit-project-paola-historic-core-withdrawn.1138363",
-   "source": "Times of Malta",
-   "published": "2026-12-10T09:35:00+00:00",
-   "summary": "An image submitted as part of the application shows the area that was to be developed. Photo: Planning Authority",
-   "image": "news-img/a1c77cc81b3d.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a0723be8b5588eaa56a40e445b59ecdaae57ed2e-1796897614-217d715a-1920x1280.png"
   },
   {
    "id": "1f506fc770d0",
@@ -365,50 +519,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-18-1024x536.jpg"
   },
   {
-   "id": "6457b1230d47",
-   "title": "Protecting children online must not come at expense of privacy – Agius Saliba",
-   "url": "https://timesofmalta.com/article/protecting-children-online-come-expense-privacy-agius-salib.1138361",
-   "source": "Times of Malta",
-   "published": "2026-12-10T09:12:00+00:00",
-   "summary": "Maltese MEP Alex Agius Saliba will lead negotiations on behalf of the S&D group on the proposed European KIDS Act. File photo: PL",
-   "image": "news-img/6457b1230d47.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/3cabd9b47d13be1fac37f3df51c0e7c6f8c14754-1796893999-791a957e-1920x1280.jpg"
-  },
-  {
-   "id": "a74e555efb3c",
-   "title": "Four Heritage Malta employees to face trial over alleged ticket scam",
-   "url": "https://timesofmalta.com/article/four-heritage-malta-employees-face-trial-alleged-ticket-scam.1138360",
-   "source": "Times of Malta",
-   "published": "2026-12-10T08:56:00+00:00",
-   "summary": "The four Heritage Malta employees stand accused of selling duplicate tickets to visitors at sites such as the National Museum of Archaeology. File photo: Shutterstock",
-   "image": "news-img/a74e555efb3c.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/78a42e5cdaf1281049b03497bb067856d4389438-1796893030-eabb5b7a-1920x1280.jpg"
-  },
-  {
-   "id": "05582d48541b",
-   "title": "Watch: You Can Now Try Out The Latest Apple Devices At Scan’s New Birkirkara Shop",
-   "url": "https://lovinmalta.com/sponsored/watch-you-can-now-try-out-the-latest-apple-devices-at-scans-new-birkirkara-shop/",
-   "source": "Lovin Malta",
-   "published": "2026-12-10T08:55:02+00:00",
-   "summary": "Whether you’re choosing a new iPhone, comparing Mac models or looking for the right Apple gift, Scan’s new dedicated space lets you get hands-on before making a decision. Buying a new Apple device is a lot easier when yo",
-   "image": "news-img/05582d48541b.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-64-1024x577.jpg"
-  },
-  {
-   "id": "8526998a52e2",
-   "title": "Healthy eating lessons clash with reality outside Malta's school gates",
-   "url": "https://timesofmalta.com/article/malta-teens-face-uphill-battle-eat-healthily-study-finds.1138179",
-   "source": "Times of Malta",
-   "published": "2026-12-10T08:55:00+00:00",
-   "summary": "The price of fruit and vegetables is one factor that influences what adolescents eat. Inset: Prof. Sarah Cuschieri. Photos: Chris Scicluna/Kristov Scicluna",
-   "image": "news-img/8526998a52e2.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/8d8c6a107779e2c26b65eac8729ffc2b421c3060-1796467936-88575840-1920x1280.jpg"
-  },
-  {
    "id": "c72362d838f8",
    "title": "Government lacks strategy to assess impact of random driver drug and alcohol tests",
    "url": "https://newsbook.com.mt/en/government-lacks-strategy-to-assess-impact-of-random-driver-drug-and-alcohol-tests/",
@@ -420,17 +530,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/24181854/PR_606_262-road-checks.jpg"
   },
   {
-   "id": "f4ab2a1231d4",
-   "title": "Minister gives no more answers on population growth report cost",
-   "url": "https://newsbook.com.mt/en/minister-gives-no-more-answers-on-population-growth-report-cost/",
-   "source": "Newsbook",
-   "published": "2026-12-10T08:46:16+00:00",
-   "summary": "Finance Minister Clyde Caruana has declined to provide further information about a 300-page report on population growth, including how much public money was spent preparing it, who received it and why it was never publis",
-   "image": "news-img/f4ab2a1231d4.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26190645/Bagit-2027-Budget-Clyde-Caruana-Parliament-2.jpg"
-  },
-  {
    "id": "dda08c174c61",
    "title": "Refinancing through the bond market",
    "url": "https://businessnow.mt/refinancing-through-the-bond-market/",
@@ -440,83 +539,6 @@
    "image": "news-img/dda08c174c61.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/mse-header-scaled.jpg"
-  },
-  {
-   "id": "12f532c64b55",
-   "title": "Watch: Go Vote For Malta’s Mya Azzopardi In MrBeast’s Beast Games Competition",
-   "url": "https://lovinmalta.com/news/local/watch-go-vote-for-maltas-mya-azzopardi-in-mrbeasts-beast-games-competition/",
-   "source": "Lovin Malta",
-   "published": "2026-12-10T08:36:51+00:00",
-   "summary": "Malta might be one of the smallest countries competing, but Maltese contestant Mya Azzopardi is determined to make some noise ahead of MrBeast’s Beast Games Season 3.   View this post on Instagram   A post shared by Lovi",
-   "image": "news-img/12f532c64b55.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-10T091730.558-1024x536.jpg"
-  },
-  {
-   "id": "b68b12985eb6",
-   "title": "Yorgen Fenech Fails In Bid To Remove Chief Justice From Daphne Caruana Galizia Murder Appeal",
-   "url": "https://lovinmalta.com/news/local/yorgen-fenech-fails-in-bid-to-remove-chief-justice-from-daphne-caruana-galizia-murder-appeal/",
-   "source": "Lovin Malta",
-   "published": "2026-12-10T08:29:11+00:00",
-   "summary": "Yorgen Fenech has failed in his attempt to have Chief Justice Mark Chetcuti removed from the court hearing the appeal against his acquittal over the murder of journalist Daphne Caruana Galizia. According to MaltaToday, t",
-   "image": "news-img/b68b12985eb6.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-10T092455.618-1024x536.jpg"
-  },
-  {
-   "id": "2afdfd1f92b5",
-   "title": "Colombian man jailed for 5 years after smuggling 78 cocaine capsules in his stomach",
-   "url": "https://newsbook.com.mt/en/colombian-man-jailed-for-5-years-after-smuggling-78-cocaine-capsules-in-his-stomach/",
-   "source": "Newsbook",
-   "published": "2026-12-10T07:34:47+00:00",
-   "summary": "A 36-year-old Colombian man has been sentenced to 5 years in prison and fined €8,000 after admitting to smuggling cocaine into Malta by concealing dozens of capsules inside his stomach.\nThe post Colombian man jailed for ",
-   "image": "news-img/2afdfd1f92b5.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/11/05091310/Ritratt-ta-Stqarrija-Stampa-PR-614-24-Nr.1-e1730794476249.jpeg"
-  },
-  {
-   "id": "716e8080a552",
-   "title": "Caritas provides shelter for 7 people left homeless following Swatar explosion",
-   "url": "https://newsbook.com.mt/en/caritas-provides-shelter-for-7-people-left-homeless-following-swatar-explosion/",
-   "source": "Newsbook",
-   "published": "2026-12-10T07:09:29+00:00",
-   "summary": "7 people who lost their homes in last week’s explosion in Swatar have been provided with temporary accommodation by Caritas Malta, as efforts continue to help residents affected by the incident find alternative places to",
-   "image": "news-img/716e8080a552.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02110602/MX-Hsara-Swatar-Spluzjoni-8.jpeg"
-  },
-  {
-   "id": "40cce9fc4f77",
-   "title": "Today’s Mass and Rosary",
-   "url": "https://newsbook.com.mt/en/join-daily-online-prayer-here-mass-rosary/",
-   "source": "Newsbook",
-   "published": "2026-12-10T07:00:00+00:00",
-   "summary": "On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am. \nThe post Today’s Mass and Rosary appeared first on Newsbook.",
-   "image": "news-img/40cce9fc4f77.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
-  },
-  {
-   "id": "944dc16f3184",
-   "title": "A Venetian Masquerade Ball Is Coming To Hard Rock Hotel Malta This New Year’s Eve",
-   "url": "https://lovinmalta.com/sponsored/a-venetian-masquerade-ball-is-coming-to-hard-rock-hotel-malta-this-new-years-eve/",
-   "source": "Lovin Malta",
-   "published": "2026-12-09T16:25:39+00:00",
-   "summary": "Get your masks ready for a night of live music, fine dining, fireworks and dancing into 2027. Still figuring out how to spend New Year’s Eve? How about swapping the usual countdown for a glamorous Venetian masquerade bal",
-   "image": "news-img/944dc16f3184.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/1-6-1024x577.jpg"
-  },
-  {
-   "id": "8ae0a07f4233",
-   "title": "Ricky Caruana Banned From Political Endorsements Under PBS Contract, Court Hears",
-   "url": "https://lovinmalta.com/court/ricky-caruana-banned-from-political-endorsements-under-pbs-contract-court-hears/",
-   "source": "Lovin Malta",
-   "published": "2026-12-09T16:10:07+00:00",
-   "summary": "PBS CEO Keith Chetcuti has told a court that he personally spoke to presenter Ricky Caruana about his social media comments, advising him to tone down his language. The revelation emerged during constitutional proceeding",
-   "image": "news-img/8ae0a07f4233.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-09T170549.997-1024x536.jpg"
   },
   {
    "id": "e322fb7ae6e3",
@@ -574,17 +596,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09110212/20260616-MAR-PR-69-APS-highlights-strength-of-relationship-banking-for-Maltese-businesses.jpg"
   },
   {
-   "id": "9f1413a155cc",
-   "title": "‘Strengthening transparency,’ ‘complimentary to existing practices’ – Banks weigh in on Credit Review Office",
-   "url": "https://businessnow.mt/strengthening-transparency-complimentary-to-existing-practices-banks-weigh-in-on-credit-review-office/",
-   "source": "Business Now",
-   "published": "2026-12-09T09:27:05+00:00",
-   "summary": "Applications for credit facilities of between €5,000 and €2 million that are refused may be reviewed under the new law\nThe post ‘Strengthening transparency,’ ‘complimentary to existing practices’ – Banks weigh in on Cred",
-   "image": "news-img/9f1413a155cc.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/andre-taissin-5OUMf1Mr5pU-unsplash-scaled.jpg"
-  },
-  {
    "id": "16ef2d029993",
    "title": "Fenech & Fenech and Fenlex launch the Innovation Lab to build the future of Maltese legal and professional services",
    "url": "https://newsbook.com.mt/en/fenech-fenech-and-fenlex-launch-the-innovation-lab-to-build-the-future-of-maltese-legal-and-professional-services/",
@@ -594,17 +605,6 @@
    "image": "news-img/16ef2d029993.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09095444/sasun-bughdaryan-zbQ5UaREHx4-unsplash-scaled.jpg"
-  },
-  {
-   "id": "afbb4b5b678b",
-   "title": "Just over 30% believe standard of living will worsen in coming years, survey finds",
-   "url": "https://businessnow.mt/just-over-30-believe-standard-of-living-will-worsen-in-coming-years-survey-finds/",
-   "source": "Business Now",
-   "published": "2026-12-09T08:53:49+00:00",
-   "summary": "65% are optimistic about the country's future\nThe post Just over 30% believe standard of living will worsen in coming years, survey finds appeared first on BusinessNow.mt.",
-   "image": "news-img/afbb4b5b678b.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/10/danny-rienecker-cxoVAHfnPUQ-unsplash-scaled.jpg"
   },
   {
    "id": "d6a7a929c736",
