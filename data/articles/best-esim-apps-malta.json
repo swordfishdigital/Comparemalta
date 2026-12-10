@@ -98,7 +98,7 @@
         "p": "$14"
        },
        {
-        "p": "not offered"
+        "p": "n/a"
        }
       ]
      },
@@ -262,7 +262,7 @@
       "name": "Ubigi",
       "url": "https://cellulardata.ubigi.com/rates-and-coverage/malta-data-plans/malta-10gb-30-days/?utm_source=comparemalta&utm_medium=article&utm_campaign=esim",
       "scores": {
-       "price": 5,
+       "price": 4,
        "net": 5,
        "feat": 4
       }
