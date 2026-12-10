@@ -52,6 +52,16 @@ From APS Bank's neighbours to Maypole's nanna, McDonald's Home Alone socks and w
    [Watch the full campaign](https://youtu.be/pP87c8cMWao)
 ## Blue's Christmas tips
 
+| | What to check |
+|---|---|
+| 1. The end date | Mdina Glass ends on 24 December, Welbee's on 27 December, and wamo's plans must start by 31 December. |
+| 2. The full contract | Six free months from GO are worth about €186, but work out the cost over the whole contract, not just the start. |
+| 3. When the money comes back | Welbee's double cashback lands in January, so it helps next month's budget, not this one. |
+| 4. Your card fees, if you run a business | Card commission is one of December's biggest costs for shops, cafés and restaurants. Compare it before the rush, not after. |
+| 5. Messages that look too good | Ignore fake delivery texts and too good to be true deals. Your bank will never ask for your PIN or a one time code. |
+
 Our picks: the one to watch is APS Bank's film, the one to save the most is GO's six free months, the one for the big shop is Welbee's double cashback, and the one for anyone who runs a business is wamo's commission-free card payments. And if all this makes you want a festive trip, VisitMalta's Winter Competition is giving away a getaway to the islands. Il-Milied it-Tajjeb!
+
+*Gold Supporter [Marina Terrace](https://www.marinaterracemalta.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas)*: This Christmas guide is supported by Marina Terrace, a Turkish and Italian restaurant by the Portomaso marina in St Julian's, open from breakfast to dinner and cocktails.
 
 Sources: [APS Bank: This Christmas, make room for everyone (YouTube)](https://www.youtube.com/watch?v=4deI09XZlec), [wamo: A Little Back, For Everything You Put In (YouTube)](https://www.youtube.com/watch?v=hrUm-oTjUjM), [wamo: POS volume plans, Christmas offer](https://wamo.io/pos-volume-plans), [McDonald's Malta: The Home Alone Meal is here (YouTube)](https://www.youtube.com/watch?v=wPJ3YGMhU4w), [Welbee's: Double Cashback, Christmas 2026 (YouTube)](https://www.youtube.com/watch?v=UmCQcjaIrbY), [Maypole: l-maġija tal-Milied (YouTube)](https://www.youtube.com/watch?v=b7AJSv9vr8o), [Maypole: Christmas hampers](https://www.maypole.com.mt/product-category/hampers/), [Kinnie: Drink different this festive season (YouTube)](https://www.youtube.com/watch?v=7MQJQ5WTeuY), [GO: Freedom Plus, first 6 months free (YouTube)](https://www.youtube.com/watch?v=dGnrrnln-mI), [GO: Freedom Plus plan](https://www.go.com.mt/mobile-plans/freedom-plus/), [Mdina Glass: Make Everyday Beautiful, Christmas Sale 2026 (YouTube)](https://www.youtube.com/watch?v=Syg4koxE4U8), [VisitMalta: Winter Competition 2026](https://mta.com.mt/winter-competition-2026/)

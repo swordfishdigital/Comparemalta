@@ -52,6 +52,16 @@ Mill-ġirien ta' APS Bank sal-nanna ta' Maypole, il-kalzetti Home Alone ta' McDo
    [Ara l-kampanja kollha](https://youtu.be/pP87c8cMWao)
 ## Il-pariri tal-Milied ta' Blue
 
+| | X'tiċċekkja |
+|---|---|
+| 1. Id-data tat-tmiem | Mdina Glass jintemm fl-24 ta' Diċembru, Welbee's fis-27 ta' Diċembru, u l-pjanijiet ta' wamo għandhom jibdew sal-31 ta' Diċembru. |
+| 2. Il-kuntratt kollu | Sitt xhur b'xejn minn GO jiswew madwar €186, iżda ikkalkula l-ispiża fuq il-kuntratt kollu, mhux biss il-bidu. |
+| 3. Meta jiġu lura l-flus | Id-double cashback ta' Welbee's jasal f'Jannar, għalhekk jgħin il-baġit tax-xahar id-dieħel, mhux dan. |
+| 4. It-tariffi tal-karti, jekk għandek negozju | Il-kummissjoni fuq il-karti hija waħda mill-akbar spejjeż ta' Diċembru għall-ħwienet, il-cafés u r-ristoranti. Qabbilha qabel il-ġirja, mhux wara. |
+| 5. Messaġġi tajbin wisq | Injora messaġġi foloz ta' konsenja u offerti tajbin wisq biex ikunu veri. Il-bank tiegħek qatt mhu se jitolbok il-PIN jew kodiċi ta' darba. |
+
 L-għażliet tagħna: dak li trid tara huwa l-film ta' APS Bank, dak li jfaddlek l-aktar huwa s-sitt xhur b'xejn ta' GO, dak għax-xirja l-kbira huwa d-double cashback ta' Welbee's, u dak għal kull min imexxi negozju huwa l-ħlasijiet bil-karta mingħajr kummissjoni ta' wamo. U jekk dan kollu jġiegħlek tixtieq vjaġġ festiv, il-Winter Competition ta' VisitMalta qed tagħti vaganza fil-gżejjer. Il-Milied it-Tajjeb!
+
+*Gold Supporter [Marina Terrace](https://www.marinaterracemalta.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas)*: Din il-gwida tal-Milied hija appoġġjata minn Marina Terrace, ristorant Tork u Taljan ħdejn il-marina ta' Portomaso f'San Ġiljan, miftuħ mill-kolazzjon sal-ikla ta' filgħaxija u l-cocktails.
 
 Sorsi: [APS Bank: This Christmas, make room for everyone (YouTube)](https://www.youtube.com/watch?v=4deI09XZlec), [wamo: A Little Back, For Everything You Put In (YouTube)](https://www.youtube.com/watch?v=hrUm-oTjUjM), [wamo: POS volume plans, Christmas offer](https://wamo.io/pos-volume-plans), [McDonald's Malta: The Home Alone Meal is here (YouTube)](https://www.youtube.com/watch?v=wPJ3YGMhU4w), [Welbee's: Double Cashback, Christmas 2026 (YouTube)](https://www.youtube.com/watch?v=UmCQcjaIrbY), [Maypole: l-maġija tal-Milied (YouTube)](https://www.youtube.com/watch?v=b7AJSv9vr8o), [Maypole: Christmas hampers](https://www.maypole.com.mt/product-category/hampers/), [Kinnie: Drink different this festive season (YouTube)](https://www.youtube.com/watch?v=7MQJQ5WTeuY), [GO: Freedom Plus, first 6 months free (YouTube)](https://www.youtube.com/watch?v=dGnrrnln-mI), [GO: Freedom Plus plan](https://www.go.com.mt/mobile-plans/freedom-plus/), [Mdina Glass: Make Everyday Beautiful, Christmas Sale 2026 (YouTube)](https://www.youtube.com/watch?v=Syg4koxE4U8), [VisitMalta: Winter Competition 2026](https://mta.com.mt/winter-competition-2026/)
