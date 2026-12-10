@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-09T17:53:11+00:00",
+ "updated": "2026-12-10T01:16:28+00:00",
  "items": [
+  {
+   "slug": "buy-crypto-safely-malta-mica",
+   "date": "2026-12-10T06:00:00+00:00",
+   "topic": {
+    "en": "Crypto",
+    "mt": "Crypto",
+    "it": "Crypto"
+   },
+   "title": {
+    "en": "Where to buy crypto safely in Malta: 9 MiCA-licensed platforms",
+    "mt": "Fejn tixtri crypto b'mod sigur f'Malta: 9 pjattaformi b'liċenzja MiCA",
+    "it": "Dove comprare crypto in sicurezza a Malta: 9 piattaforme con licenza MiCA"
+   },
+   "summary": {
+    "en": "Since July 2026 only MiCA-licensed firms may sell crypto to people in Malta. We picked nine that hold the licence, from Maltese MFSA names to the big European exchanges, and show how to check any app yourself.",
+    "mt": "Minn Lulju 2026 ditti b'liċenzja MiCA biss jistgħu jbigħu crypto lin-nies f'Malta. Għażilna disgħa li għandhom il-liċenzja, minn ismijiet Maltin tal-MFSA sal-exchanges Ewropej il-kbar, u nuruk kif tiċċekkja kull app inti stess.",
+    "it": "Da luglio 2026 solo le società con licenza MiCA possono vendere crypto a chi vive a Malta. Ne abbiamo scelte nove che hanno la licenza, dai nomi maltesi dell'MFSA ai grandi exchange europei, e spieghiamo come verificare tu stesso qualsiasi app."
+   },
+   "hero_image": "article-img/buy-crypto-safely-malta-mica/hero-malta.jpg",
+   "hero_credit": {
+    "parts": [
+     {
+      "author": "Björn S.",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:View_on_the_Grand_Harbour_from_the_Upper_Barrakka_Gardens_-_panoramio_(2).jpg"
+     },
+     {
+      "author": "Moose Photos",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pexels-moose-photos-1037915.jpg"
+     }
+    ]
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-13",
+   "sponsor": null,
+   "author": "Hiero Sanchez"
+  },
   {
    "slug": "10-business-books-that-change-how-you-think",
    "date": "2026-12-09T06:00:00+00:00",
