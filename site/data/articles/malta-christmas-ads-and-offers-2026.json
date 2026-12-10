@@ -732,9 +732,9 @@
       "cells": [
        {
         "p": {
-         "en": "Mdina Glass ends on 24 December, Welbee's on 27 December, and wamo's plans must start by 31 December.",
-         "mt": "Mdina Glass jintemm fl-24 ta' Diċembru, Welbee's fis-27 ta' Diċembru, u l-pjanijiet ta' wamo għandhom jibdew sal-31 ta' Diċembru.",
-         "it": "Mdina Glass termina il 24 dicembre, Welbee's il 27 dicembre e i piani wamo vanno attivati entro il 31 dicembre."
+         "en": "Mdina Glass 24 Dec, Welbee's 27 Dec, wamo 31 Dec",
+         "mt": "Mdina Glass 24 Diċ, Welbee's 27 Diċ, wamo 31 Diċ",
+         "it": "Mdina Glass 24 dic, Welbee's 27 dic, wamo 31 dic"
         }
        }
       ]
@@ -748,9 +748,9 @@
       "cells": [
        {
         "p": {
-         "en": "Six free months from GO are worth about €186, but work out the cost over the whole contract, not just the start.",
-         "mt": "Sitt xhur b'xejn minn GO jiswew madwar €186, iżda ikkalkula l-ispiża fuq il-kuntratt kollu, mhux biss il-bidu.",
-         "it": "Sei mesi gratis di GO valgono circa 186 €, ma calcola il costo su tutto il contratto, non solo all'inizio."
+         "en": "GO's 6 free months: check the total cost",
+         "mt": "Is-6 xhur b'xejn ta' GO: iċċekkja l-ispiża totali",
+         "it": "I 6 mesi gratis di GO: controlla il costo totale"
         }
        }
       ]
@@ -764,41 +764,41 @@
       "cells": [
        {
         "p": {
-         "en": "Welbee's double cashback lands in January, so it helps next month's budget, not this one.",
-         "mt": "Id-double cashback ta' Welbee's jasal f'Jannar, għalhekk jgħin il-baġit tax-xahar id-dieħel, mhux dan.",
-         "it": "Il cashback doppio di Welbee's arriva a gennaio: aiuta il budget del mese prossimo, non questo."
+         "en": "Welbee's cashback is paid in January",
+         "mt": "Il-cashback ta' Welbee's jitħallas f'Jannar",
+         "it": "Il cashback di Welbee's arriva a gennaio"
         }
        }
       ]
      },
      {
       "name": {
-       "en": "4. Your card fees, if you run a business",
-       "mt": "4. It-tariffi tal-karti, jekk għandek negozju",
-       "it": "4. Le commissioni sulle carte, se hai un'attività"
+       "en": "4. Card fees, if you run a business",
+       "mt": "4. Tariffi tal-karti, jekk għandek negozju",
+       "it": "4. Commissioni carte, se hai un'attività"
       },
       "cells": [
        {
         "p": {
-         "en": "Card commission is one of December's biggest costs for shops, cafés and restaurants. Compare it before the rush, not after.",
-         "mt": "Il-kummissjoni fuq il-karti hija waħda mill-akbar spejjeż ta' Diċembru għall-ħwienet, il-cafés u r-ristoranti. Qabbilha qabel il-ġirja, mhux wara.",
-         "it": "La commissione sulle carte è uno dei costi più alti di dicembre per negozi, bar e ristoranti. Confrontala prima della corsa, non dopo."
+         "en": "Compare them before the December rush",
+         "mt": "Qabbilhom qabel il-ġirja ta' Diċembru",
+         "it": "Confrontale prima della corsa di dicembre"
         }
        }
       ]
      },
      {
       "name": {
-       "en": "5. Messages that look too good",
-       "mt": "5. Messaġġi tajbin wisq",
-       "it": "5. Messaggi troppo belli"
+       "en": "5. Offers that look too good",
+       "mt": "5. Offerti tajbin wisq",
+       "it": "5. Offerte troppo belle"
       },
       "cells": [
        {
         "p": {
-         "en": "Ignore fake delivery texts and too good to be true deals. Your bank will never ask for your PIN or a one time code.",
-         "mt": "Injora messaġġi foloz ta' konsenja u offerti tajbin wisq biex ikunu veri. Il-bank tiegħek qatt mhu se jitolbok il-PIN jew kodiċi ta' darba.",
-         "it": "Ignora i falsi SMS di consegna e le offerte troppo belle per essere vere. La tua banca non ti chiederà mai il PIN o un codice monouso."
+         "en": "Banks never ask for your PIN or a code",
+         "mt": "Il-banek qatt ma jitolbuk il-PIN jew kodiċi",
+         "it": "Le banche non chiedono mai PIN o codici"
         }
        }
       ]

@@ -54,11 +54,11 @@ Mill-ġirien ta' APS Bank sal-nanna ta' Maypole, il-kalzetti Home Alone ta' McDo
 
 | | X'tiċċekkja |
 |---|---|
-| 1. Id-data tat-tmiem | Mdina Glass jintemm fl-24 ta' Diċembru, Welbee's fis-27 ta' Diċembru, u l-pjanijiet ta' wamo għandhom jibdew sal-31 ta' Diċembru. |
-| 2. Il-kuntratt kollu | Sitt xhur b'xejn minn GO jiswew madwar €186, iżda ikkalkula l-ispiża fuq il-kuntratt kollu, mhux biss il-bidu. |
-| 3. Meta jiġu lura l-flus | Id-double cashback ta' Welbee's jasal f'Jannar, għalhekk jgħin il-baġit tax-xahar id-dieħel, mhux dan. |
-| 4. It-tariffi tal-karti, jekk għandek negozju | Il-kummissjoni fuq il-karti hija waħda mill-akbar spejjeż ta' Diċembru għall-ħwienet, il-cafés u r-ristoranti. Qabbilha qabel il-ġirja, mhux wara. |
-| 5. Messaġġi tajbin wisq | Injora messaġġi foloz ta' konsenja u offerti tajbin wisq biex ikunu veri. Il-bank tiegħek qatt mhu se jitolbok il-PIN jew kodiċi ta' darba. |
+| 1. Id-data tat-tmiem | Mdina Glass 24 Diċ, Welbee's 27 Diċ, wamo 31 Diċ |
+| 2. Il-kuntratt kollu | Is-6 xhur b'xejn ta' GO: iċċekkja l-ispiża totali |
+| 3. Meta jiġu lura l-flus | Il-cashback ta' Welbee's jitħallas f'Jannar |
+| 4. Tariffi tal-karti, jekk għandek negozju | Qabbilhom qabel il-ġirja ta' Diċembru |
+| 5. Offerti tajbin wisq | Il-banek qatt ma jitolbuk il-PIN jew kodiċi |
 
 L-għażliet tagħna: dak li trid tara huwa l-film ta' APS Bank, dak li jfaddlek l-aktar huwa s-sitt xhur b'xejn ta' GO, dak għax-xirja l-kbira huwa d-double cashback ta' Welbee's, u dak għal kull min imexxi negozju huwa l-ħlasijiet bil-karta mingħajr kummissjoni ta' wamo. U jekk dan kollu jġiegħlek tixtieq vjaġġ festiv, il-Winter Competition ta' VisitMalta qed tagħti vaganza fil-gżejjer. Il-Milied it-Tajjeb!
 

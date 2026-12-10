@@ -54,11 +54,11 @@ From APS Bank's neighbours to Maypole's nanna, McDonald's Home Alone socks and w
 
 | | What to check |
 |---|---|
-| 1. The end date | Mdina Glass ends on 24 December, Welbee's on 27 December, and wamo's plans must start by 31 December. |
-| 2. The full contract | Six free months from GO are worth about €186, but work out the cost over the whole contract, not just the start. |
-| 3. When the money comes back | Welbee's double cashback lands in January, so it helps next month's budget, not this one. |
-| 4. Your card fees, if you run a business | Card commission is one of December's biggest costs for shops, cafés and restaurants. Compare it before the rush, not after. |
-| 5. Messages that look too good | Ignore fake delivery texts and too good to be true deals. Your bank will never ask for your PIN or a one time code. |
+| 1. The end date | Mdina Glass 24 Dec, Welbee's 27 Dec, wamo 31 Dec |
+| 2. The full contract | GO's 6 free months: check the total cost |
+| 3. When the money comes back | Welbee's cashback is paid in January |
+| 4. Card fees, if you run a business | Compare them before the December rush |
+| 5. Offers that look too good | Banks never ask for your PIN or a code |
 
 Our picks: the one to watch is APS Bank's film, the one to save the most is GO's six free months, the one for the big shop is Welbee's double cashback, and the one for anyone who runs a business is wamo's commission-free card payments. And if all this makes you want a festive trip, VisitMalta's Winter Competition is giving away a getaway to the islands. Il-Milied it-Tajjeb!
 
