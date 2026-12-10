@@ -835,5 +835,51 @@
   },
   "v": 3,
   "crop": null
+ },
+ "best-esim-apps-malta/hero": {
+  "query": "File:Saint Patrick's Street Valletta (70394).jpg",
+  "credit": {
+   "author": "Rhododendrites",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Saint_Patrick%27s_Street_Valletta_(70394).jpg",
+   "file": "File:Saint Patrick's Street Valletta (70394).jpg"
+  },
+  "v": 2
+ },
+ "best-esim-apps-malta/01": {
+  "query": "https://enjoyesim.com/en/malta-esim",
+  "credit": {
+   "site": "enjoyesim.com",
+   "url": "https://enjoyesim.com/en/malta-esim?utm_source=comparemalta&utm_medium=article&utm_campaign=esim"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-esim-apps-malta/02": {
+  "query": "https://cellulardata.ubigi.com/rates-and-coverage/malta-data-plans/malta-10gb-30-days/",
+  "credit": {
+   "site": "cellulardata.ubigi.com",
+   "url": "https://cellulardata.ubigi.com/rates-and-coverage/malta-data-plans/malta-10gb-30-days/?utm_source=comparemalta&utm_medium=article&utm_campaign=esim"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-esim-apps-malta/04": {
+  "query": "https://esim.holafly.com/esim-malta/",
+  "credit": {
+   "site": "esim.holafly.com",
+   "url": "https://esim.holafly.com/esim-malta/?utm_source=comparemalta&utm_medium=article&utm_campaign=esim"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-esim-apps-malta/05": {
+  "query": "https://www.airalo.com/malta-esim",
+  "credit": {
+   "site": "airalo.com",
+   "url": "https://www.airalo.com/malta-esim?utm_source=comparemalta&utm_medium=article&utm_campaign=esim"
+  },
+  "v": 3,
+  "crop": null
  }
 }

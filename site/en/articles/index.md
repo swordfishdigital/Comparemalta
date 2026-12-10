@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [The 5 best eSIM apps for Malta](https://comparemalta.ai/en/articles/best-esim-apps-malta/) (2026-12-11): Landing in Malta, or flying out of it? We compared five eSIM apps on Malta prices, local networks and extras, from Enjoy eSIM's $6 starter plan to unlimited data with Holafly.
 - [Where to buy crypto safely in Malta: 9 MiCA-licensed platforms](https://comparemalta.ai/en/articles/buy-crypto-safely-malta-mica/) (2026-12-10): Since July 2026 only MiCA-licensed firms may sell crypto to people in Malta. We picked nine that hold the licence, from Maltese MFSA names to the big European exchanges, and show how to check any app yourself.
 - [10 business books that will change how you think](https://comparemalta.ai/en/articles/10-business-books-that-change-how-you-think/) (2026-12-09): From the future of money to Buffett's letters, the hero's journey and the designer behind the iPhone: ten books worth your Christmas break, with links to every book and author.
 - [Rice, mince, beef, chicken, eggs: Malta's 7 big supermarkets compared on price and quality](https://comparemalta.ai/en/articles/malta-supermarket-staples-price-check/) (2026-12-07): We priced five everyday staples at Malta's biggest supermarkets and scored each one on price, quality and choice. The cheapest basket was not where you would expect.
