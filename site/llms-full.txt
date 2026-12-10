@@ -1,6 +1,6 @@
 # CompareMalta.ai: all current comparisons
 
-Generated 2026-12-10T12:14:48+00:00. Source: https://comparemalta.ai
+Generated 2026-12-10T12:31:35+00:00. Source: https://comparemalta.ai
 
 # Best Business Accounts in Malta
 
@@ -477,68 +477,68 @@ _Updated 10 December 2026 · https://comparemalta.ai/en/fx/_
 
 ## Quick answer
 
-We compare 56 FX & currency exchange from 9 providers in Malta, checked 10 December 2026. Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Remitly EUR → INR (0.64%); EUR → NPR: Remitly EUR → NPR (0.73%); EUR → PHP: Remitly EUR → PHP (0.60%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%).
+We compare 56 FX & currency exchange from 9 providers in Malta, checked 10 December 2026. Top pick for each option: EUR → AUD: Wise EUR → AUD (0.50%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Wise EUR → INR (0.67%); EUR → NPR: Remitly EUR → NPR (0.68%); EUR → PHP: Remitly EUR → PHP (0.58%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%).
 
 ## Full comparison
 
 | Provider | Product | You get for €1,000 | Total cost | Fee | Exchange rate | FX markup | Speed | Blue score |
 |---|---|---|---|---|---|---|---|---|
-| Wise | EUR → USD | 1,080.05 | 0.62% | €6.21 | 1.0868 | 0.00% | Within 10 h | 9.9 |
-| Remitly | EUR → USD | 1,075.68 | 1.02% | €2.99 | 1.0789 | 0.67% | - | 9.3 |
-| WorldRemit | EUR → USD | 1,073.64 | 1.21% | €0.99 | 1.0747 | 1.06% | - | 9.0 |
-| Western Union | EUR → USD | 1,072.42 | 1.32% | €2.99 | 1.0756 | 0.97% | - | 8.9 |
-| MoneyGram | EUR → USD | 1,065.52 | 1.96% | €0 | 1.0655 | 1.90% | - | 8.0 |
-| OFX | EUR → USD | 1,057.03 | 2.74% | €10.00 | 1.0677 | 1.70% | - | 6.8 |
-| PayPal | EUR → USD | 1,035.52 | 4.72% | €1.99 | 1.0376 | 4.48% | - | 4.0 |
-| Xoom | EUR → USD | 1,035.95 | 4.68% | €1.99 | 1.0380 | 4.44% | - | 4.0 |
-| Skrill | EUR → USD | 1,034.57 | 4.81% | €0 | 1.0346 | 4.75% | - | 3.8 |
-| Wise | EUR → GBP | 829.84 | 0.58% | €5.76 | 0.8347 | 0.00% | Minutes | 9.9 |
-| Remitly | EUR → GBP | 826.70 | 0.95% | €1.99 | 0.8283 | 0.73% | - | 9.4 |
-| WorldRemit | EUR → GBP | 818.62 | 1.92% | €3.99 | 0.8219 | 1.50% | - | 8.0 |
-| MoneyGram | EUR → GBP | 818.24 | 1.97% | €0 | 0.8182 | 1.94% | - | 7.9 |
-| OFX | EUR → GBP | 811.98 | 2.72% | €10.00 | 0.8202 | 1.71% | - | 6.9 |
-| PayPal | EUR → GBP | 797.86 | 4.41% | €1.99 | 0.7994 | 4.19% | - | 4.4 |
-| Skrill | EUR → GBP | 794.70 | 4.79% | €0 | 0.7947 | 4.76% | - | 3.9 |
-| Xoom | EUR → GBP | 772.33 | 7.47% | €1.99 | 0.7739 | 7.26% | - | 0.0 |
-| Wise | EUR → CHF | 927.38 | 0.60% | €5.97 | 0.9329 | 0.00% | Minutes | 9.9 |
-| Xoom | EUR → CHF | 912.22 | 2.22% | €2.99 | 0.9150 | 1.91% | - | 7.6 |
-| OFX | EUR → CHF | 903.29 | 3.18% | €10.00 | 0.9124 | 2.18% | - | 6.2 |
-| PayPal | EUR → CHF | 888.88 | 4.72% | €1.99 | 0.8907 | 4.51% | - | 4.0 |
-| MoneyGram | EUR → CHF | 870.95 | 6.65% | €4.99 | 0.8753 | 6.16% | - | 1.2 |
-| Wise | EUR → TRY | 55,149.23 | 0.69% | €6.90 | 55.5324 | 0.00% | Within 1 h | 9.8 |
-| Remitly | EUR → TRY | 54,930.45 | 1.08% | €2.99 | 55.0952 | 0.75% | - | 9.2 |
-| Western Union | EUR → TRY | 54,405.42 | 2.03% | €2.99 | 54.5686 | 1.70% | - | 7.8 |
-| MoneyGram | EUR → TRY | 54,354.21 | 2.12% | €0 | 54.3542 | 2.08% | - | 7.7 |
-| OFX | EUR → TRY | 53,851.22 | 3.03% | €10.00 | 54.3952 | 2.01% | - | 6.4 |
-| Remitly | EUR → PHP | 69,249.57 | 0.60% | €0.99 | 69.3182 | 0.52% | - | 9.9 |
-| Wise | EUR → PHP | 69,156.14 | 0.73% | €7.32 | 69.6661 | 0.00% | Within 1 day | 9.7 |
-| WorldRemit | EUR → PHP | 69,104.31 | 0.81% | €1.99 | 69.2421 | 0.62% | - | 9.6 |
-| MoneyGram | EUR → PHP | 68,986.11 | 0.98% | €0.90 | 69.0483 | 0.90% | - | 9.4 |
-| Western Union | EUR → PHP | 68,416.40 | 1.79% | €0.99 | 68.4842 | 1.71% | - | 8.2 |
-| Xoom | EUR → PHP | 67,738.88 | 2.77% | €2.99 | 67.9420 | 2.49% | - | 6.8 |
-| OFX | EUR → PHP | 66,347.68 | 4.76% | €10.00 | 67.0179 | 3.82% | - | 3.9 |
-| PayPal | EUR → PHP | 66,170.43 | 5.02% | €3.99 | 66.4355 | 4.65% | - | 3.5 |
-| Remitly | EUR → INR | 100,141.75 | 0.64% | €2.99 | 100.4421 | 0.41% | - | 9.9 |
-| Wise | EUR → INR | 100,113.71 | 0.67% | €6.70 | 100.7890 | 0.00% | Minutes | 9.8 |
-| MoneyGram | EUR → INR | 100,137.14 | 0.65% | €0 | 100.1371 | 0.71% | - | 9.8 |
-| Skrill | EUR → INR | 100,064.90 | 0.72% | €0 | 100.0649 | 0.78% | - | 9.7 |
-| WorldRemit | EUR → INR | 99,729.72 | 1.05% | €1.99 | 99.9286 | 0.92% | - | 9.3 |
-| Xoom | EUR → INR | 99,688.19 | 1.09% | €0 | 99.6882 | 1.15% | - | 9.2 |
-| Western Union | EUR → INR | 96,700.71 | 4.06% | €2.99 | 96.9907 | 3.83% | - | 4.9 |
-| OFX | EUR → INR | 96,612.45 | 4.14% | €10.00 | 97.5883 | 3.24% | - | 4.8 |
-| Remitly | EUR → NPR | 160,131.11 | 0.73% | €2.99 | 160.6113 | 0.38% | - | 9.7 |
-| Wise | EUR → NPR | 159,110.00 | 1.37% | €13.66 | 161.3140 | 0.00% | Minutes | 8.8 |
-| Skrill | EUR → NPR | 157,933.81 | 2.10% | €0 | 157.9338 | 2.05% | - | 7.7 |
-| Xoom | EUR → NPR | 157,800.30 | 2.18% | €0 | 157.8003 | 2.13% | - | 7.6 |
-| Western Union | EUR → NPR | 157,237.41 | 2.53% | €2.99 | 157.7090 | 2.19% | - | 7.1 |
-| Wise | EUR → AUD | 1,640.70 | 0.54% | €5.36 | 1.6495 | 0.00% | Minutes | 10.0 |
-| Remitly | EUR → AUD | 1,621.14 | 1.72% | €2.99 | 1.6260 | 1.43% | - | 8.3 |
-| Xoom | EUR → AUD | 1,618.07 | 1.91% | €1.99 | 1.6213 | 1.72% | - | 8.0 |
-| Skrill | EUR → AUD | 1,617.23 | 1.96% | €0 | 1.6172 | 1.97% | - | 8.0 |
-| MoneyGram | EUR → AUD | 1,610.72 | 2.35% | €4.99 | 1.6188 | 1.87% | - | 7.4 |
-| OFX | EUR → AUD | 1,605.45 | 2.67% | €10.00 | 1.6217 | 1.70% | - | 6.9 |
-| PayPal | EUR → AUD | 1,572.66 | 4.66% | €3.99 | 1.5790 | 4.29% | - | 4.1 |
-| Western Union | EUR → AUD | 1,553.85 | 5.80% | €2.99 | 1.5585 | 5.53% | - | 2.4 |
+| Wise | EUR → USD | 1,080.30 | 0.62% | €6.21 | 1.0871 | 0.00% | Within 9 h | 9.8 |
+| Remitly | EUR → USD | 1,076.42 | 0.98% | €2.99 | 1.0797 | 0.67% | - | 9.3 |
+| WorldRemit | EUR → USD | 1,074.39 | 1.16% | €0.99 | 1.0755 | 1.06% | - | 9.0 |
+| Western Union | EUR → USD | 1,073.16 | 1.28% | €2.99 | 1.0764 | 0.97% | - | 8.9 |
+| MoneyGram | EUR → USD | 1,066.26 | 1.91% | €0 | 1.0663 | 1.90% | - | 8.0 |
+| OFX | EUR → USD | 1,057.82 | 2.69% | €10.00 | 1.0685 | 1.70% | - | 6.8 |
+| Xoom | EUR → USD | 1,036.67 | 4.63% | €1.99 | 1.0387 | 4.44% | - | 4.0 |
+| PayPal | EUR → USD | 1,036.23 | 4.68% | €1.99 | 1.0383 | 4.48% | - | 4.0 |
+| Skrill | EUR → USD | 1,035.29 | 4.76% | €0 | 1.0353 | 4.75% | - | 3.9 |
+| Wise | EUR → GBP | 829.74 | 0.58% | €5.76 | 0.8346 | 0.00% | Minutes | 9.9 |
+| Remitly | EUR → GBP | 826.90 | 0.92% | €1.99 | 0.8285 | 0.73% | - | 9.4 |
+| WorldRemit | EUR → GBP | 818.82 | 1.88% | €3.99 | 0.8221 | 1.50% | - | 8.0 |
+| MoneyGram | EUR → GBP | 818.44 | 1.93% | €0 | 0.8184 | 1.94% | - | 7.9 |
+| OFX | EUR → GBP | 812.00 | 2.70% | €10.00 | 0.8202 | 1.73% | - | 6.8 |
+| PayPal | EUR → GBP | 798.05 | 4.37% | €1.99 | 0.7996 | 4.19% | - | 4.4 |
+| Skrill | EUR → GBP | 794.89 | 4.75% | €0 | 0.7949 | 4.76% | - | 3.9 |
+| Xoom | EUR → GBP | 772.51 | 7.43% | €1.99 | 0.7741 | 7.26% | - | 0.0 |
+| Wise | EUR → CHF | 927.58 | 0.60% | €5.97 | 0.9332 | 0.00% | Minutes | 9.9 |
+| Xoom | EUR → CHF | 912.66 | 2.20% | €2.99 | 0.9154 | 1.91% | - | 7.5 |
+| OFX | EUR → CHF | 903.87 | 3.14% | €10.00 | 0.9130 | 2.17% | - | 6.2 |
+| PayPal | EUR → CHF | 889.31 | 4.70% | €1.99 | 0.8911 | 4.51% | - | 3.9 |
+| MoneyGram | EUR → CHF | 871.37 | 6.62% | €4.99 | 0.8757 | 6.16% | - | 1.2 |
+| Wise | EUR → TRY | 55,149.62 | 0.69% | €6.90 | 55.5328 | 0.00% | Within 1 h | 9.7 |
+| Remitly | EUR → TRY | 54,964.39 | 1.02% | €2.99 | 55.1292 | 0.75% | - | 9.2 |
+| Western Union | EUR → TRY | 54,439.04 | 1.97% | €2.99 | 54.6023 | 1.70% | - | 7.9 |
+| MoneyGram | EUR → TRY | 54,387.80 | 2.06% | €0 | 54.3878 | 2.08% | - | 7.7 |
+| OFX | EUR → TRY | 53,883.06 | 2.97% | €10.00 | 54.4273 | 2.01% | - | 6.4 |
+| Remitly | EUR → PHP | 69,250.37 | 0.58% | €0.99 | 69.3190 | 0.52% | - | 9.9 |
+| Wise | EUR → PHP | 69,147.21 | 0.73% | €7.32 | 69.6571 | 0.00% | Within 1 day | 9.7 |
+| WorldRemit | EUR → PHP | 69,105.10 | 0.79% | €1.99 | 69.2429 | 0.62% | - | 9.6 |
+| MoneyGram | EUR → PHP | 68,986.91 | 0.96% | €0.90 | 69.0491 | 0.90% | - | 9.3 |
+| Western Union | EUR → PHP | 68,417.18 | 1.78% | €0.99 | 68.4850 | 1.71% | - | 8.2 |
+| Xoom | EUR → PHP | 67,739.65 | 2.75% | €2.99 | 67.9428 | 2.49% | - | 6.8 |
+| OFX | EUR → PHP | 66,379.71 | 4.71% | €10.00 | 67.0502 | 3.77% | - | 3.9 |
+| PayPal | EUR → PHP | 66,171.19 | 5.00% | €3.99 | 66.4363 | 4.65% | - | 3.5 |
+| Wise | EUR → INR | 100,114.71 | 0.67% | €6.70 | 100.7900 | 0.00% | Minutes | 9.8 |
+| Remitly | EUR → INR | 100,091.11 | 0.69% | €2.99 | 100.3913 | 0.41% | - | 9.7 |
+| MoneyGram | EUR → INR | 100,086.50 | 0.70% | €0 | 100.0865 | 0.71% | - | 9.7 |
+| Skrill | EUR → INR | 100,044.92 | 0.74% | €0 | 100.0449 | 0.75% | - | 9.7 |
+| Xoom | EUR → INR | 99,637.78 | 1.14% | €0 | 99.6378 | 1.15% | - | 9.1 |
+| WorldRemit | EUR → INR | 99,679.28 | 1.10% | €1.99 | 99.8780 | 0.92% | - | 9.1 |
+| Western Union | EUR → INR | 96,651.80 | 4.11% | €2.99 | 96.9417 | 3.83% | - | 4.8 |
+| OFX | EUR → INR | 96,620.64 | 4.14% | €10.00 | 97.5966 | 3.18% | - | 4.7 |
+| Remitly | EUR → NPR | 160,249.30 | 0.68% | €2.99 | 160.7299 | 0.38% | - | 9.7 |
+| Wise | EUR → NPR | 159,147.00 | 1.37% | €13.66 | 161.3510 | 0.00% | Minutes | 8.7 |
+| Skrill | EUR → NPR | 158,050.37 | 2.05% | €0 | 158.0504 | 2.05% | - | 7.8 |
+| Xoom | EUR → NPR | 157,916.77 | 2.13% | €0 | 157.9168 | 2.13% | - | 7.6 |
+| Western Union | EUR → NPR | 157,353.46 | 2.48% | €2.99 | 157.8254 | 2.19% | - | 7.1 |
+| Wise | EUR → AUD | 1,640.96 | 0.50% | €5.36 | 1.6498 | 0.00% | Minutes | 10.0 |
+| Remitly | EUR → AUD | 1,620.75 | 1.72% | €2.99 | 1.6256 | 1.43% | - | 8.2 |
+| Xoom | EUR → AUD | 1,617.67 | 1.91% | €1.99 | 1.6209 | 1.72% | - | 8.0 |
+| Skrill | EUR → AUD | 1,616.94 | 1.95% | €0 | 1.6169 | 1.96% | - | 7.9 |
+| MoneyGram | EUR → AUD | 1,610.33 | 2.35% | €4.99 | 1.6184 | 1.87% | - | 7.3 |
+| OFX | EUR → AUD | 1,604.77 | 2.69% | €10.00 | 1.6210 | 1.72% | - | 6.8 |
+| PayPal | EUR → AUD | 1,572.28 | 4.66% | €3.99 | 1.5786 | 4.29% | - | 4.0 |
+| Western Union | EUR → AUD | 1,553.47 | 5.80% | €2.99 | 1.5581 | 5.53% | - | 2.4 |
 
 
 ## How we rank
@@ -549,7 +549,7 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best FX & currency exchange in Malta right now?**
 
-Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Remitly EUR → INR (0.64%); EUR → NPR: Remitly EUR → NPR (0.73%); EUR → PHP: Remitly EUR → PHP (0.60%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%). On 10 December 2026, Wise EUR → USD has the highest Blue score in our comparison (9.9/10), with total cost of 0.62%.
+Top pick for each option: EUR → AUD: Wise EUR → AUD (0.50%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Wise EUR → INR (0.67%); EUR → NPR: Remitly EUR → NPR (0.68%); EUR → PHP: Remitly EUR → PHP (0.58%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%). On 10 December 2026, Wise EUR → USD has the highest Blue score in our comparison (9.8/10), with total cost of 0.62%.
 
 **How does CompareMalta.ai rank FX & currency exchange?**
 
