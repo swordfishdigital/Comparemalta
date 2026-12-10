@@ -20,7 +20,6 @@ Mill-ġirien ta' APS Bank sal-nanna ta' Maypole, il-kalzetti Home Alone ta' McDo
 1. **APS Bank** (Dak li jsaħħnek il-qalb), : Il-film tal-Milied ta' APS Bank huwa l-aktar reklam ta' bank li ntwera f'Malta dan l-istaġun, b'aktar minn 130,000 view fl-ewwel ġimgħa. Żewġ ġirien differenti ħafna minn xulxin jispiċċaw jaqsmu l-Milied, u l-messaġġ huwa sempliċi: għandna aktar komuni milli naħsbu. M'hemm l-ebda prodott u l-ebda prezz, biss il-pożizzjoni etika u komunitarja tal-bank f'minuta.
 
    [Ara fuq YouTube](https://www.youtube.com/watch?v=4deI09XZlec)
-   [Is-sit ta' APS Bank](https://www.apsbank.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas)
 2. **wamo** (L-aħjar offerta għan-negozji żgħar), : Il-film qasir ta' wamo, A Little Back, For Everything You Put In, idawwar il-Milied ta' taħt fuq: kull rigal imgeżwer u kull mejda servuta huwa ħlas bil-karta li fuqu negozju żgħir iħallas kummissjoni. L-offerta hija flus veri għall-ħwienet, il-cafés u r-ristoranti: ibda pjan POS volume sal-31 ta' Diċembru u l-ħlasijiet b'karti tal-konsumatur tal-UE huma mingħajr kummissjoni sal-allowance tax-xahar, minn €30,000 sa €100,000 fix-xahar. Il-pjanijiet jiswew minn €119 sa €399 fix-xahar imħallsa kull sena, jinkludu kollox fil-pjan Scale ta' wamo, u huma miftuħa għal negozji reġistrati f'Malta, l-Italja u l-Finlandja, inklużi s-sole traders. Karti tan-negozju, korporattivi u Amex iħallsu r-rata standard.
 
    [Ara fuq YouTube](https://www.youtube.com/watch?v=hrUm-oTjUjM)
@@ -41,7 +40,6 @@ Mill-ġirien ta' APS Bank sal-nanna ta' Maypole, il-kalzetti Home Alone ta' McDo
 6. **Kinnie** (L-aktar wieħed stylish), : Is-soft drink Malti morr u ħelu tal-larinġ iġib id-dehra ġdida tiegħu, Drink different, għall-Milied: tletin sekonda ta' kulur li jbigħu lil Kinnie bħala l-alternattiva fuq il-mejda festiva, mill-oriġinali sa Kinnie Zero u l-aperitivo b'ftit alkoħol Kinnie Spritz. L-ebda promozzjoni fuq il-prezz, biss l-isbaħ reklam tal-istaġun.
 
    [Ara fuq YouTube](https://www.youtube.com/watch?v=7MQJQ5WTeuY)
-   [Is-sit ta' Kinnie](https://kinnie.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas)
 ## Rigali u telefowns
 
 7. **GO** (L-akbar tfaddil), : L-offerta tal-Milied ta' GO hija l-akbar f'ewro: l-ewwel sitt xhur ta' Freedom Plus huma b'xejn, imbagħad tiswa €30.99 fix-xahar, jew €29.99 b'direct debit. Dan jagħtik data lokali, telefonati u SMS bla limitu, 80 GB meta tkun f'roaming fl-UE, 2 GB fix-xahar barra l-UE u r-rewards ta' GO bi skontijiet f'mijiet ta' brands. Sitt xhur b'xejn jiswew madwar €186, iżda iċċekkja t-tul tal-kuntratt qabel taqleb.

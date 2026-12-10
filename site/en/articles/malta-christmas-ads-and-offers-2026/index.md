@@ -20,7 +20,6 @@ From APS Bank's neighbours to Maypole's nanna, McDonald's Home Alone socks and w
 1. **APS Bank** (The heartwarming one), : APS Bank's Christmas film is the most watched bank ad in Malta this season, with more than 130,000 views in its first week. Two neighbours who could not be more different end up sharing Christmas, and the line is simple: we have more in common than we think. There is no product and no price in it, just the bank's ethical, community positioning in a minute.
 
    [Watch on YouTube](https://www.youtube.com/watch?v=4deI09XZlec)
-   [APS Bank website](https://www.apsbank.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas)
 2. **wamo** (The best offer for small businesses), : wamo's short film, A Little Back, For Everything You Put In, flips Christmas round: every gift wrapped and every table served is a card payment a small business pays commission on. The offer is real money for shops, cafés and restaurants: start a POS volume plan by 31 December and card payments with EU consumer cards are commission free up to your monthly allowance, from €30,000 to €100,000 a month. Plans cost €119 to €399 a month billed yearly, include everything in wamo's Scale plan, and are open to businesses registered in Malta, Italy and Finland, sole traders included. Business, corporate and Amex cards are charged the standard rate.
 
    [Watch on YouTube](https://www.youtube.com/watch?v=hrUm-oTjUjM)
@@ -41,7 +40,6 @@ From APS Bank's neighbours to Maypole's nanna, McDonald's Home Alone socks and w
 6. **Kinnie** (The most stylish one), : Malta's own bittersweet orange soft drink brings its new Drink different look to Christmas: thirty seconds of colour that sells Kinnie as the alternative on the festive table, from the original to Kinnie Zero and the low alcohol Kinnie Spritz aperitivo. No price promotion here, just the best looking ad of the season.
 
    [Watch on YouTube](https://www.youtube.com/watch?v=7MQJQ5WTeuY)
-   [Kinnie website](https://kinnie.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas)
 ## Gifts and phones
 
 7. **GO** (The biggest saving), : GO's Christmas offer is the largest in pure euros: the first six months of Freedom Plus are free, then it costs €30.99 a month, or €29.99 with a direct debit. That buys unlimited local data, calls and SMS, 80 GB when roaming in the EU, 2 GB a month outside the EU and GO's rewards with discounts at hundreds of brands. Six free months are worth about €186, but check the contract length before you switch.

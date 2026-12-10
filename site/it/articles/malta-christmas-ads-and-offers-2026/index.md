@@ -20,7 +20,6 @@ Dai vicini di APS Bank alla nonna di Maypole, i calzini Home Alone di McDonald's
 1. **APS Bank** (Quello che scalda il cuore), : Il film di Natale di APS Bank è lo spot bancario più visto a Malta in questa stagione, con oltre 130.000 visualizzazioni nella prima settimana. Due vicini diversissimi finiscono per condividere il Natale, e il messaggio è semplice: abbiamo più in comune di quanto pensiamo. Nessun prodotto e nessun prezzo, solo il posizionamento etico e comunitario della banca in un minuto.
 
    [Guarda su YouTube](https://www.youtube.com/watch?v=4deI09XZlec)
-   [Sito di APS Bank](https://www.apsbank.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas)
 2. **wamo** (La migliore offerta per le piccole imprese), : Il cortometraggio di wamo, A Little Back, For Everything You Put In, ribalta il Natale: ogni regalo incartato e ogni tavolo servito è un pagamento con carta su cui una piccola impresa paga una commissione. L'offerta vale soldi veri per negozi, bar e ristoranti: attiva un piano POS volume entro il 31 dicembre e i pagamenti con carte consumer UE sono senza commissioni fino alla soglia mensile, da 30.000 € a 100.000 € al mese. I piani costano da 119 € a 399 € al mese con fatturazione annuale, includono tutto il piano Scale di wamo e sono aperti alle imprese registrate a Malta, in Italia e in Finlandia, ditte individuali comprese. Carte business, corporate e Amex pagano la tariffa standard.
 
    [Guarda su YouTube](https://www.youtube.com/watch?v=hrUm-oTjUjM)
@@ -41,7 +40,6 @@ Dai vicini di APS Bank alla nonna di Maypole, i calzini Home Alone di McDonald's
 6. **Kinnie** (Il più stiloso), : La bibita maltese all'arancia amara porta a Natale il nuovo look Drink different: trenta secondi di colore che propongono Kinnie come l'alternativa sulla tavola delle feste, dall'originale a Kinnie Zero fino all'aperitivo a bassa gradazione Kinnie Spritz. Nessuna promozione sul prezzo, solo lo spot più bello della stagione.
 
    [Guarda su YouTube](https://www.youtube.com/watch?v=7MQJQ5WTeuY)
-   [Sito di Kinnie](https://kinnie.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas)
 ## Regali e telefonia
 
 7. **GO** (Il risparmio più grande), : L'offerta di Natale di GO è la più grande in euro: i primi sei mesi di Freedom Plus sono gratis, poi costa 30,99 € al mese, o 29,99 € con addebito diretto. Include dati, chiamate e SMS illimitati in Malta, 80 GB in roaming UE, 2 GB al mese fuori UE e i rewards di GO con sconti in centinaia di marchi. Sei mesi gratis valgono circa 186 €, ma controlla la durata del contratto prima di cambiare.
