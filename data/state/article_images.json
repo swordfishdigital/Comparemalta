@@ -874,12 +874,23 @@
   "crop": null
  },
  "best-esim-apps-malta/05": {
-  "query": "https://www.airalo.com/malta-esim",
+  "query": "File:Luqa. Ajruport 2.jpg",
   "credit": {
-   "site": "airalo.com",
-   "url": "https://www.airalo.com/malta-esim?utm_source=comparemalta&utm_medium=article&utm_campaign=esim"
+   "author": "Qoan",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Luqa._Ajruport_2.jpg",
+   "file": "File:Luqa. Ajruport 2.jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
+ },
+ "best-esim-apps-malta/03": {
+  "query": "File:Malta International Airport.jpg",
+  "credit": {
+   "author": "William Shewring",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_International_Airport.jpg",
+   "file": "File:Malta International Airport.jpg"
+  },
+  "v": 2
  }
 }
