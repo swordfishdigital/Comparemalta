@@ -1,0 +1,716 @@
+{
+ "slug": "malta-christmas-ads-and-offers-2026",
+ "date": "2026-12-13T06:00:00+00:00",
+ "preview": true,
+ "author": "Patricia Van Der Boer",
+ "home_pin_until": "2026-12-16",
+ "topic": {
+  "en": "Christmas",
+  "mt": "Milied",
+  "it": "Natale"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Malta's Christmas ads 2026: 8 films and the offers behind them",
+  "mt": "Ir-reklami tal-Milied f'Malta 2026: 8 films u l-offerti ta' warajhom",
+  "it": "Gli spot di Natale a Malta 2026: 8 film e le offerte dietro"
+ },
+ "summary": {
+  "en": "From APS Bank's neighbours to Maypole's nanna, McDonald's Home Alone socks and wamo's commission-free Christmas for small businesses: Malta's best festive ads this year, with every offer and deadline in one place.",
+  "mt": "Mill-ġirien ta' APS Bank sal-nanna ta' Maypole, il-kalzetti Home Alone ta' McDonald's u l-Milied mingħajr kummissjoni ta' wamo għan-negozji żgħar: l-aqwa reklami festivi f'Malta din is-sena, b'kull offerta u skadenza f'post wieħed.",
+  "it": "Dai vicini di APS Bank alla nonna di Maypole, i calzini Home Alone di McDonald's e il Natale senza commissioni di wamo per le piccole imprese: i migliori spot natalizi di Malta quest'anno, con ogni offerta e scadenza in un unico posto."
+ },
+ "intro": {
+  "en": "Every December Malta's biggest brands compete for one minute of your attention. This year we watched them all on YouTube and picked eight: two from banking, four from food and drink, and two for gifts and phones. Some are pure feeling, some come with a real offer, and a few do both.\nPress play on any of them below. Nothing loads from YouTube until you do. Under each film you will find what the brand is actually offering, the deadline and the small print worth knowing.",
+  "mt": "Kull Diċembru l-akbar brands ta' Malta jikkompetu għal minuta mill-attenzjoni tiegħek. Din is-sena rajnihom kollha fuq YouTube u għażilna tmienja: tnejn mill-banek, erbgħa mill-ikel u x-xorb, u tnejn għar-rigali u t-telefowns. Xi wħud huma sentiment pur, xi wħud jiġu b'offerta vera, u ftit jagħmlu t-tnejn.\nAgħfas play fuq kwalunkwe wieħed hawn taħt. Xejn ma jitniżżel minn YouTube qabel ma tagħmel dan. Taħt kull film issib x'qed joffri verament il-brand, l-iskadenza u l-istampa żgħira li jaqbel tkun taf.",
+  "it": "Ogni dicembre i marchi più grandi di Malta si contendono un minuto della tua attenzione. Quest'anno li abbiamo guardati tutti su YouTube e ne abbiamo scelti otto: due dal mondo bancario, quattro da cibo e bevande e due per regali e telefonia. Alcuni sono pura emozione, altri hanno un'offerta vera, e qualcuno fa entrambe le cose.\nPremi play su uno qualsiasi qui sotto. Nulla viene caricato da YouTube finché non lo fai. Sotto ogni film trovi cosa offre davvero il marchio, la scadenza e le clausole da conoscere."
+ },
+ "hero_photo": "hero-xmas.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "The offers at a glance",
+    "mt": "L-offerti f'daqqa t'għajn",
+    "it": "Le offerte in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Category",
+       "mt": "Kategorija",
+       "it": "Categoria"
+      }
+     },
+     {
+      "label": {
+       "en": "Christmas offer",
+       "mt": "Offerta tal-Milied",
+       "it": "Offerta di Natale"
+      }
+     },
+     {
+      "label": {
+       "en": "Until",
+       "mt": "Sa",
+       "it": "Fino a"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "APS Bank",
+      "url": "https://www.apsbank.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+      "cells": [
+       {
+        "p": {
+         "en": "Banks and fintech",
+         "mt": "Banek u fintech",
+         "it": "Banche e fintech"
+        }
+       },
+       {
+        "p": {
+         "en": "Christmas film, no offer",
+         "mt": "Film tal-Milied, l-ebda offerta",
+         "it": "Film di Natale, nessuna offerta"
+        }
+       },
+       {
+        "p": {
+         "en": "n/a",
+         "mt": "n/a",
+         "it": "n/a"
+        }
+       }
+      ]
+     },
+     {
+      "name": "wamo",
+      "url": "https://wamo.io/pos-volume-plans?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+      "cells": [
+       {
+        "p": {
+         "en": "Banks and fintech",
+         "mt": "Banek u fintech",
+         "it": "Banche e fintech"
+        }
+       },
+       {
+        "p": {
+         "en": "Commission-free card payments up to €100,000 a month",
+         "mt": "Ħlasijiet bil-karta mingħajr kummissjoni sa €100,000 fix-xahar",
+         "it": "Pagamenti con carta senza commissioni fino a 100.000 € al mese"
+        }
+       },
+       {
+        "p": {
+         "en": "Start by 31 Dec",
+         "mt": "Ibda sal-31 ta' Diċ",
+         "it": "Attiva entro il 31 dic"
+        }
+       }
+      ]
+     },
+     {
+      "name": "McDonald's Malta",
+      "url": "https://mcdonalds.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+      "cells": [
+       {
+        "p": {
+         "en": "Food and drink",
+         "mt": "Ikel u xorb",
+         "it": "Cibo e bevande"
+        }
+       },
+       {
+        "p": {
+         "en": "Home Alone Meal with festive socks",
+         "mt": "Home Alone Meal b'kalzetti festivi",
+         "it": "Home Alone Meal con calzini natalizi"
+        }
+       },
+       {
+        "p": {
+         "en": "While stocks last",
+         "mt": "Sakemm idum l-istokk",
+         "it": "Fino a esaurimento"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Welbee's Supermarket",
+      "url": "https://welbees.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+      "cells": [
+       {
+        "p": {
+         "en": "Food and drink",
+         "mt": "Ikel u xorb",
+         "it": "Cibo e bevande"
+        }
+       },
+       {
+        "p": {
+         "en": "Double cashback with the loyalty card",
+         "mt": "Double cashback bil-karta tal-lealtà",
+         "it": "Cashback doppio con la carta fedeltà"
+        }
+       },
+       {
+        "p": {
+         "en": "4 to 27 Dec",
+         "mt": "4 sas-27 ta' Diċ",
+         "it": "Dal 4 al 27 dic"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Maypole",
+      "url": "https://www.maypole.com.mt/product-category/hampers/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+      "cells": [
+       {
+        "p": {
+         "en": "Food and drink",
+         "mt": "Ikel u xorb",
+         "it": "Cibo e bevande"
+        }
+       },
+       {
+        "p": {
+         "en": "Christmas hampers from €16.99",
+         "mt": "Hampers tal-Milied minn €16.99",
+         "it": "Cesti di Natale da 16,99 €"
+        }
+       },
+       {
+        "p": {
+         "en": "Until Christmas",
+         "mt": "Sal-Milied",
+         "it": "Fino a Natale"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Kinnie",
+      "url": "https://kinnie.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+      "cells": [
+       {
+        "p": {
+         "en": "Food and drink",
+         "mt": "Ikel u xorb",
+         "it": "Cibo e bevande"
+        }
+       },
+       {
+        "p": {
+         "en": "Festive film, no offer",
+         "mt": "Film festiv, l-ebda offerta",
+         "it": "Film natalizio, nessuna offerta"
+        }
+       },
+       {
+        "p": {
+         "en": "n/a",
+         "mt": "n/a",
+         "it": "n/a"
+        }
+       }
+      ]
+     },
+     {
+      "name": "GO",
+      "url": "https://www.go.com.mt/mobile-plans/freedom-plus/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+      "cells": [
+       {
+        "p": {
+         "en": "Gifts and phones",
+         "mt": "Rigali u telefowns",
+         "it": "Regali e telefonia"
+        }
+       },
+       {
+        "p": {
+         "en": "Freedom Plus free for 6 months",
+         "mt": "Freedom Plus b'xejn għal 6 xhur",
+         "it": "Freedom Plus gratis per 6 mesi"
+        }
+       },
+       {
+        "p": {
+         "en": "Christmas season",
+         "mt": "Staġun tal-Milied",
+         "it": "Periodo natalizio"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Mdina Glass",
+      "url": "https://mdinaglass.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+      "cells": [
+       {
+        "p": {
+         "en": "Gifts and phones",
+         "mt": "Rigali u telefowns",
+         "it": "Regali e telefonia"
+        }
+       },
+       {
+        "p": {
+         "en": "Christmas Sale",
+         "mt": "Christmas Sale",
+         "it": "Saldi di Natale"
+        }
+       },
+       {
+        "p": {
+         "en": "Until 24 Dec",
+         "mt": "Sal-24 ta' Diċ",
+         "it": "Fino al 24 dic"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Checked 10 December 2026 on each brand's own site and YouTube channel. Offers can end early or change, so confirm the terms before you buy.",
+     "mt": "Iċċekkjat fl-10 ta' Diċembru 2026 fuq is-sit u l-kanal YouTube ta' kull brand. L-offerti jistgħu jintemmu kmieni jew jinbidlu, għalhekk ikkonferma t-termini qabel tixtri.",
+     "it": "Verificato il 10 dicembre 2026 sul sito e sul canale YouTube di ciascun marchio. Le offerte possono finire prima o cambiare, quindi controlla le condizioni prima di acquistare."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Banks and fintech",
+    "mt": "Banek u fintech",
+    "it": "Banche e fintech"
+   },
+   "items": [
+    {
+     "name": "APS Bank",
+     "url": "https://www.apsbank.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+     "badge": {
+      "en": "The heartwarming one",
+      "mt": "Dak li jsaħħnek il-qalb",
+      "it": "Quello che scalda il cuore"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Bank · 1:08 film",
+      "mt": "Bank · film ta' 1:08",
+      "it": "Banca · film da 1:08"
+     },
+     "text": {
+      "en": "APS Bank's Christmas film is the most watched bank ad in Malta this season, with more than 130,000 views in its first week. Two neighbours who could not be more different end up sharing Christmas, and the line is simple: we have more in common than we think. There is no product and no price in it, just the bank's ethical, community positioning in a minute.",
+      "mt": "Il-film tal-Milied ta' APS Bank huwa l-aktar reklam ta' bank li ntwera f'Malta dan l-istaġun, b'aktar minn 130,000 view fl-ewwel ġimgħa. Żewġ ġirien differenti ħafna minn xulxin jispiċċaw jaqsmu l-Milied, u l-messaġġ huwa sempliċi: għandna aktar komuni milli naħsbu. M'hemm l-ebda prodott u l-ebda prezz, biss il-pożizzjoni etika u komunitarja tal-bank f'minuta.",
+      "it": "Il film di Natale di APS Bank è lo spot bancario più visto a Malta in questa stagione, con oltre 130.000 visualizzazioni nella prima settimana. Due vicini diversissimi finiscono per condividere il Natale, e il messaggio è semplice: abbiamo più in comune di quanto pensiamo. Nessun prodotto e nessun prezzo, solo il posizionamento etico e comunitario della banca in un minuto."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "4deI09XZlec",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=4deI09XZlec"
+      },
+      {
+       "label": {
+        "en": "APS Bank website",
+        "mt": "Is-sit ta' APS Bank",
+        "it": "Sito di APS Bank"
+       },
+       "url": "https://www.apsbank.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas"
+      }
+     ]
+    },
+    {
+     "name": "wamo",
+     "url": "https://wamo.io/pos-volume-plans?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+     "badge": {
+      "en": "The best offer for small businesses",
+      "mt": "L-aħjar offerta għan-negozji żgħar",
+      "it": "La migliore offerta per le piccole imprese"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Business account · 0:17 film",
+      "mt": "Kont tan-negozju · film ta' 0:17",
+      "it": "Conto business · film da 0:17"
+     },
+     "text": {
+      "en": "wamo's short film, A Little Back, For Everything You Put In, flips Christmas round: every gift wrapped and every table served is a card payment a small business pays commission on. The offer is real money for shops, cafés and restaurants: start a POS volume plan by 31 December and card payments with EU consumer cards are commission free up to your monthly allowance, from €30,000 to €100,000 a month. Plans cost €119 to €399 a month billed yearly, include everything in wamo's Scale plan, and are open to businesses registered in Malta, Italy and Finland, sole traders included. Business, corporate and Amex cards are charged the standard rate.",
+      "mt": "Il-film qasir ta' wamo, A Little Back, For Everything You Put In, idawwar il-Milied ta' taħt fuq: kull rigal imgeżwer u kull mejda servuta huwa ħlas bil-karta li fuqu negozju żgħir iħallas kummissjoni. L-offerta hija flus veri għall-ħwienet, il-cafés u r-ristoranti: ibda pjan POS volume sal-31 ta' Diċembru u l-ħlasijiet b'karti tal-konsumatur tal-UE huma mingħajr kummissjoni sal-allowance tax-xahar, minn €30,000 sa €100,000 fix-xahar. Il-pjanijiet jiswew minn €119 sa €399 fix-xahar imħallsa kull sena, jinkludu kollox fil-pjan Scale ta' wamo, u huma miftuħa għal negozji reġistrati f'Malta, l-Italja u l-Finlandja, inklużi s-sole traders. Karti tan-negozju, korporattivi u Amex iħallsu r-rata standard.",
+      "it": "Il cortometraggio di wamo, A Little Back, For Everything You Put In, ribalta il Natale: ogni regalo incartato e ogni tavolo servito è un pagamento con carta su cui una piccola impresa paga una commissione. L'offerta vale soldi veri per negozi, bar e ristoranti: attiva un piano POS volume entro il 31 dicembre e i pagamenti con carte consumer UE sono senza commissioni fino alla soglia mensile, da 30.000 € a 100.000 € al mese. I piani costano da 119 € a 399 € al mese con fatturazione annuale, includono tutto il piano Scale di wamo e sono aperti alle imprese registrate a Malta, in Italia e in Finlandia, ditte individuali comprese. Carte business, corporate e Amex pagano la tariffa standard."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "hrUm-oTjUjM",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=hrUm-oTjUjM"
+      },
+      {
+       "label": {
+        "en": "See the plans and terms",
+        "mt": "Ara l-pjanijiet u t-termini",
+        "it": "Vedi piani e condizioni"
+       },
+       "url": "https://wamo.io/pos-volume-plans?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Food and drink",
+    "mt": "Ikel u xorb",
+    "it": "Cibo e bevande"
+   },
+   "items": [
+    {
+     "name": "McDonald's Malta",
+     "url": "https://mcdonalds.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+     "badge": {
+      "en": "The one for the kids (and the kid in you)",
+      "mt": "Dak għat-tfal (u għat-tifel ta' ġewwa fik)",
+      "it": "Quello per i bambini (e per il bambino che è in te)"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Fast food · 1:00 film",
+      "mt": "Fast food · film ta' 1:00",
+      "it": "Fast food · film da 1:00"
+     },
+     "text": {
+      "en": "McDonald's has brought its global Home Alone tie-in to Malta. The Home Alone Meal comes with one of four collectable festive socks, designed around Kevin McCallister and McDonald's own characters, and turns any meal into a festive one. As everywhere else, it runs while stocks last, so if your children want the full set of socks, go early.",
+      "mt": "McDonald's ġab il-kollaborazzjoni globali ma' Home Alone f'Malta. Il-Home Alone Meal jiġi ma' par minn erba' pari kalzetti festivi li jinġabru, iddisinjati madwar Kevin McCallister u l-karattri ta' McDonald's, u jibdel kull ikla f'waħda festiva. Bħal kullimkien, idum sakemm idum l-istokk, għalhekk jekk uliedek iridu s-sett kollu, mur kmieni.",
+      "it": "McDonald's ha portato a Malta la collaborazione globale con Mamma ho perso l'aereo. L'Home Alone Meal include una delle quattro paia di calzini natalizi da collezione, ispirati a Kevin McCallister e ai personaggi McDonald's, e rende festivo qualsiasi menu. Come ovunque, dura fino a esaurimento scorte: se i bambini vogliono la collezione completa, andate presto."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "wPJ3YGMhU4w",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=wPJ3YGMhU4w"
+      }
+     ]
+    },
+    {
+     "name": "Welbee's Supermarket",
+     "url": "https://welbees.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+     "badge": {
+      "en": "The best saving on the big shop",
+      "mt": "L-aħjar tfaddil fuq ix-xirja l-kbira",
+      "it": "Il miglior risparmio sulla spesa grande"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Supermarket · 0:31 film",
+      "mt": "Supermarket · film ta' 0:31",
+      "it": "Supermercato · film da 0:31"
+     },
+     "text": {
+      "en": "It's baaack: from 4 to 27 December Welbee's doubles the cashback on your shop at all ten stores and online, when you scan its loyalty card or app. A €50 to €99.99 shop that normally earns €3 earns €6, and the money comes back in January, when most budgets need it. In our basket check Welbee's was 15.7% dearer than PAVI/PAMA, so the double cashback narrows the gap on a big Christmas shop rather than closing it.",
+      "mt": "Reġa' lura: mill-4 sas-27 ta' Diċembru Welbee's tirdoppja l-cashback fuq ix-xirja tiegħek fl-għaxar ħwienet kollha u online, meta tiskennja l-karta jew l-app tal-lealtà. Xirja ta' €50 sa €99.99 li normalment tagħtik €3 tagħtik €6, u l-flus jiġu lura f'Jannar, meta l-biċċa l-kbira tal-baġits ikollhom bżonnhom. Fil-kontroll tal-basket tagħna Welbee's kienet 15.7% aktar għolja minn PAVI/PAMA, għalhekk id-double cashback inaqqas id-differenza fuq xirja kbira tal-Milied iżda ma jneħħihiex.",
+      "it": "È tornato: dal 4 al 27 dicembre Welbee's raddoppia il cashback sulla spesa in tutti e dieci i negozi e online, se scansioni la carta o l'app fedeltà. Una spesa da 50 a 99,99 € che di solito vale 3 € ne vale 6, e i soldi tornano a gennaio, quando servono di più. Nel nostro confronto del paniere Welbee's è risultato più caro di PAVI/PAMA del 15,7%, quindi il doppio cashback riduce la differenza su una grande spesa di Natale ma non la annulla."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "UmCQcjaIrbY",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=UmCQcjaIrbY"
+      },
+      {
+       "label": {
+        "en": "Compare supermarkets",
+        "mt": "Qabbel is-supermarkets",
+        "it": "Confronta i supermercati"
+       },
+       "url": "https://comparemalta.ai/en/articles/malta-supermarket-staples-price-check/"
+      }
+     ]
+    },
+    {
+     "name": "Maypole",
+     "url": "https://www.maypole.com.mt/product-category/hampers/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+     "badge": {
+      "en": "The most Maltese one",
+      "mt": "L-aktar wieħed Malti",
+      "it": "Il più maltese"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Bakery and deli · 2:04 film",
+      "mt": "Forn u delicatessen · film ta' 2:04",
+      "it": "Panetteria e gastronomia · film da 2:04"
+     },
+     "text": {
+      "en": "Maypole's film, l-maġija tal-Milied, is a two minute love letter to the family table, in Maltese with English subtitles, and the one most likely to make you call your nanna. Behind it is a proper offer: Christmas hampers from €16.99, a Christmas delicacies range and an artisanal sourdough panettone, all to order online.",
+      "mt": "Il-film ta' Maypole, l-maġija tal-Milied, huwa ittra ta' mħabba ta' żewġ minuti lill-mejda tal-familja, bil-Malti, u dak li l-aktar x'aktarx iġiegħlek iċċempel lin-nanna. Warajh hemm offerta tassew: hampers tal-Milied minn €16.99, firxa ta' delicacies tal-Milied u panettone artiġjanali tas-sourdough, kollha biex tordnahom online.",
+      "it": "Il film di Maypole, l-maġija tal-Milied, è una lettera d'amore di due minuti alla tavola di famiglia, in maltese, e quello che più probabilmente vi farà chiamare la nonna. Dietro c'è un'offerta concreta: cesti di Natale da 16,99 €, una linea di specialità natalizie e un panettone artigianale a lievito madre, tutto ordinabile online."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "b7AJSv9vr8o",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=b7AJSv9vr8o"
+      },
+      {
+       "label": {
+        "en": "Christmas delicacies",
+        "mt": "Delicacies tal-Milied",
+        "it": "Specialità di Natale"
+       },
+       "url": "https://www.maypole.com.mt/product-category/christmas-delicacies/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas"
+      }
+     ]
+    },
+    {
+     "name": "Kinnie",
+     "url": "https://kinnie.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+     "badge": {
+      "en": "The most stylish one",
+      "mt": "L-aktar wieħed stylish",
+      "it": "Il più stiloso"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Soft drink · 0:30 film",
+      "mt": "Soft drink · film ta' 0:30",
+      "it": "Bibita · film da 0:30"
+     },
+     "text": {
+      "en": "Malta's own bittersweet orange soft drink brings its new Drink different look to Christmas: thirty seconds of colour that sells Kinnie as the alternative on the festive table, from the original to Kinnie Zero and the low alcohol Kinnie Spritz aperitivo. No price promotion here, just the best looking ad of the season.",
+      "mt": "Is-soft drink Malti morr u ħelu tal-larinġ iġib id-dehra ġdida tiegħu, Drink different, għall-Milied: tletin sekonda ta' kulur li jbigħu lil Kinnie bħala l-alternattiva fuq il-mejda festiva, mill-oriġinali sa Kinnie Zero u l-aperitivo b'ftit alkoħol Kinnie Spritz. L-ebda promozzjoni fuq il-prezz, biss l-isbaħ reklam tal-istaġun.",
+      "it": "La bibita maltese all'arancia amara porta a Natale il nuovo look Drink different: trenta secondi di colore che propongono Kinnie come l'alternativa sulla tavola delle feste, dall'originale a Kinnie Zero fino all'aperitivo a bassa gradazione Kinnie Spritz. Nessuna promozione sul prezzo, solo lo spot più bello della stagione."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "7MQJQ5WTeuY",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=7MQJQ5WTeuY"
+      },
+      {
+       "label": {
+        "en": "Kinnie website",
+        "mt": "Is-sit ta' Kinnie",
+        "it": "Sito di Kinnie"
+       },
+       "url": "https://kinnie.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Gifts and phones",
+    "mt": "Rigali u telefowns",
+    "it": "Regali e telefonia"
+   },
+   "items": [
+    {
+     "name": "GO",
+     "url": "https://www.go.com.mt/mobile-plans/freedom-plus/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+     "badge": {
+      "en": "The biggest saving",
+      "mt": "L-akbar tfaddil",
+      "it": "Il risparmio più grande"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Telecom · 0:29 film",
+      "mt": "Telekomunikazzjoni · film ta' 0:29",
+      "it": "Telecomunicazioni · film da 0:29"
+     },
+     "text": {
+      "en": "GO's Christmas offer is the largest in pure euros: the first six months of Freedom Plus are free, then it costs €30.99 a month, or €29.99 with a direct debit. That buys unlimited local data, calls and SMS, 80 GB when roaming in the EU, 2 GB a month outside the EU and GO's rewards with discounts at hundreds of brands. Six free months are worth about €186, but check the contract length before you switch.",
+      "mt": "L-offerta tal-Milied ta' GO hija l-akbar f'ewro: l-ewwel sitt xhur ta' Freedom Plus huma b'xejn, imbagħad tiswa €30.99 fix-xahar, jew €29.99 b'direct debit. Dan jagħtik data lokali, telefonati u SMS bla limitu, 80 GB meta tkun f'roaming fl-UE, 2 GB fix-xahar barra l-UE u r-rewards ta' GO bi skontijiet f'mijiet ta' brands. Sitt xhur b'xejn jiswew madwar €186, iżda iċċekkja t-tul tal-kuntratt qabel taqleb.",
+      "it": "L'offerta di Natale di GO è la più grande in euro: i primi sei mesi di Freedom Plus sono gratis, poi costa 30,99 € al mese, o 29,99 € con addebito diretto. Include dati, chiamate e SMS illimitati in Malta, 80 GB in roaming UE, 2 GB al mese fuori UE e i rewards di GO con sconti in centinaia di marchi. Sei mesi gratis valgono circa 186 €, ma controlla la durata del contratto prima di cambiare."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "dGnrrnln-mI",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=dGnrrnln-mI"
+      },
+      {
+       "label": {
+        "en": "Compare mobile plans",
+        "mt": "Qabbel il-pjanijiet tal-mobile",
+        "it": "Confronta i piani mobile"
+       },
+       "url": "https://comparemalta.ai/en/telco-mobile/"
+      }
+     ]
+    },
+    {
+     "name": "Mdina Glass",
+     "url": "https://mdinaglass.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+     "badge": {
+      "en": "The best storytelling",
+      "mt": "L-aħjar storja",
+      "it": "Il miglior racconto"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Gifts · 0:57 film",
+      "mt": "Rigali · film ta' 0:57",
+      "it": "Regali · film da 0:57"
+     },
+     "text": {
+      "en": "Malta's first glasshouse, blowing glass by hand in Ta' Qali since 1968, tells four small stories of ordinary days that turned into good ones: a visit home put off too long, a night shift, a third try, a first date. It is the most cinematic campaign on this list, and the Christmas Sale behind it runs online and in the showrooms until 24 December.",
+      "mt": "L-ewwel glasshouse ta' Malta, li tonfoħ il-ħġieġ bl-idejn f'Ta' Qali mill-1968, tirrakkonta erba' stejjer żgħar ta' ġranet ordinarji li saru ġranet tajba: żjara d-dar li ilha tiġi posposta, shift ta' bil-lejl, it-tielet tentattiv, l-ewwel date. Hija l-aktar kampanja ċinematika f'din il-lista, u l-Christmas Sale warajha għaddej online u fis-showrooms sal-24 ta' Diċembru.",
+      "it": "La prima vetreria di Malta, che soffia il vetro a mano a Ta' Qali dal 1968, racconta quattro piccole storie di giornate qualunque diventate belle: una visita a casa rimandata troppo, un turno di notte, il terzo tentativo, un primo appuntamento. È la campagna più cinematografica della lista, e i saldi di Natale che la accompagnano durano online e negli showroom fino al 24 dicembre."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "video": "Syg4koxE4U8",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/watch?v=Syg4koxE4U8"
+      },
+      {
+       "label": {
+        "en": "Watch the full campaign",
+        "mt": "Ara l-kampanja kollha",
+        "it": "Guarda la campagna completa"
+       },
+       "url": "https://youtu.be/pP87c8cMWao"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Blue's Christmas tips",
+    "mt": "Il-pariri tal-Milied ta' Blue",
+    "it": "I consigli di Natale di Blue"
+   },
+   "intro": {
+    "en": "1. Read the end date, not the headline: Welbee's stops on 27 December, Mdina Glass on 24 December and wamo's plans must start by 31 December. 2. Free months are not free forever: work out what GO costs over the whole contract, not just the first six months. 3. Cashback is paid later: Welbee's double cashback lands in January, so it helps next month's budget, not this one. 4. Run a shop, café or restaurant? Card commission is one of your biggest December costs, so compare it before the rush, not after. 5. Pay by card or phone, but keep an eye out for fake Christmas delivery texts and too good to be true deals; your bank will never ask for your PIN or one time code.",
+    "mt": "1. Aqra d-data tat-tmiem, mhux it-titlu: Welbee's tieqaf fis-27 ta' Diċembru, Mdina Glass fl-24 ta' Diċembru u l-pjanijiet ta' wamo għandhom jibdew sal-31 ta' Diċembru. 2. Ix-xhur b'xejn mhumiex b'xejn għal dejjem: ikkalkula kemm jiswa GO fuq il-kuntratt kollu, mhux biss l-ewwel sitt xhur. 3. Il-cashback jitħallas wara: id-double cashback ta' Welbee's jasal f'Jannar, għalhekk jgħin il-baġit tax-xahar id-dieħel, mhux dan. 4. Għandek ħanut, café jew ristorant? Il-kummissjoni fuq il-karti hija waħda mill-akbar spejjeż tiegħek f'Diċembru, għalhekk qabbilha qabel il-ġirja, mhux wara. 5. Ħallas bil-karta jew bit-telefon, iżda oqgħod attent minn messaġġi foloz ta' konsenja tal-Milied u offerti li huma tajbin wisq biex ikunu veri; il-bank tiegħek qatt mhu se jitolbok il-PIN jew il-kodiċi ta' darba.",
+    "it": "1. Leggi la data di fine, non il titolo: Welbee's termina il 27 dicembre, Mdina Glass il 24 dicembre e i piani wamo vanno attivati entro il 31 dicembre. 2. I mesi gratis non sono gratis per sempre: calcola quanto costa GO su tutto il contratto, non solo nei primi sei mesi. 3. Il cashback arriva dopo: il cashback doppio di Welbee's arriva a gennaio, quindi aiuta il budget del mese prossimo, non questo. 4. Hai un negozio, un bar o un ristorante? La commissione sulle carte è uno dei costi più alti di dicembre, quindi confrontala prima della corsa, non dopo. 5. Paga con carta o telefono, ma attenzione ai falsi SMS di consegne natalizie e alle offerte troppo belle per essere vere; la tua banca non ti chiederà mai il PIN o il codice monouso."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Our picks: the one to watch is APS Bank's film, the one to save the most is GO's six free months, the one for the big shop is Welbee's double cashback, and the one for anyone who runs a business is wamo's commission-free card payments. And if all this makes you want a festive trip, VisitMalta's Winter Competition is giving away a getaway to the islands. Il-Milied it-Tajjeb!",
+  "mt": "L-għażliet tagħna: dak li trid tara huwa l-film ta' APS Bank, dak li jfaddlek l-aktar huwa s-sitt xhur b'xejn ta' GO, dak għax-xirja l-kbira huwa d-double cashback ta' Welbee's, u dak għal kull min imexxi negozju huwa l-ħlasijiet bil-karta mingħajr kummissjoni ta' wamo. U jekk dan kollu jġiegħlek tixtieq vjaġġ festiv, il-Winter Competition ta' VisitMalta qed tagħti vaganza fil-gżejjer. Il-Milied it-Tajjeb!",
+  "it": "Le nostre scelte: da guardare il film di APS Bank, per risparmiare di più i sei mesi gratis di GO, per la grande spesa il cashback doppio di Welbee's, e per chi gestisce un'attività i pagamenti con carta senza commissioni di wamo. E se tutto questo ti fa venire voglia di un viaggio di Natale, la Winter Competition di VisitMalta mette in palio una vacanza sulle isole. Il-Milied it-Tajjeb!"
+ },
+ "sources": [
+  {
+   "name": "APS Bank: This Christmas, make room for everyone (YouTube)",
+   "url": "https://www.youtube.com/watch?v=4deI09XZlec"
+  },
+  {
+   "name": "wamo: A Little Back, For Everything You Put In (YouTube)",
+   "url": "https://www.youtube.com/watch?v=hrUm-oTjUjM"
+  },
+  {
+   "name": "wamo: POS volume plans, Christmas offer",
+   "url": "https://wamo.io/pos-volume-plans"
+  },
+  {
+   "name": "McDonald's Malta: The Home Alone Meal is here (YouTube)",
+   "url": "https://www.youtube.com/watch?v=wPJ3YGMhU4w"
+  },
+  {
+   "name": "Welbee's: Double Cashback, Christmas 2026 (YouTube)",
+   "url": "https://www.youtube.com/watch?v=UmCQcjaIrbY"
+  },
+  {
+   "name": "Maypole: l-maġija tal-Milied (YouTube)",
+   "url": "https://www.youtube.com/watch?v=b7AJSv9vr8o"
+  },
+  {
+   "name": "Maypole: Christmas hampers",
+   "url": "https://www.maypole.com.mt/product-category/hampers/"
+  },
+  {
+   "name": "Kinnie: Drink different this festive season (YouTube)",
+   "url": "https://www.youtube.com/watch?v=7MQJQ5WTeuY"
+  },
+  {
+   "name": "GO: Freedom Plus, first 6 months free (YouTube)",
+   "url": "https://www.youtube.com/watch?v=dGnrrnln-mI"
+  },
+  {
+   "name": "GO: Freedom Plus plan",
+   "url": "https://www.go.com.mt/mobile-plans/freedom-plus/"
+  },
+  {
+   "name": "Mdina Glass: Make Everyday Beautiful, Christmas Sale 2026 (YouTube)",
+   "url": "https://www.youtube.com/watch?v=Syg4koxE4U8"
+  },
+  {
+   "name": "VisitMalta: Winter Competition 2026",
+   "url": "https://mta.com.mt/winter-competition-2026/"
+  }
+ ]
+}
