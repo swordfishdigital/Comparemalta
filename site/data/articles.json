@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-10T20:34:12+00:00",
+ "updated": "2026-12-11T07:44:00+00:00",
  "items": [
+  {
+   "slug": "malta-christmas-ads-and-offers-2026",
+   "date": "2026-12-11T06:00:00+00:00",
+   "topic": {
+    "en": "Christmas",
+    "mt": "Milied",
+    "it": "Natale"
+   },
+   "title": {
+    "en": "Malta's Christmas ads 2026: 8 films and the offers behind them",
+    "mt": "Ir-reklami tal-Milied f'Malta 2026: 8 films u l-offerti ta' warajhom",
+    "it": "Gli spot di Natale a Malta 2026: 8 film e le offerte dietro"
+   },
+   "summary": {
+    "en": "From APS Bank's neighbours to Maypole's nanna, McDonald's Home Alone socks and wamo's commission-free Christmas for small businesses: Malta's best festive ads this year, with every offer and deadline in one place.",
+    "mt": "Mill-ġirien ta' APS Bank sal-nanna ta' Maypole, il-kalzetti Home Alone ta' McDonald's u l-Milied mingħajr kummissjoni ta' wamo għan-negozji żgħar: l-aqwa reklami festivi f'Malta din is-sena, b'kull offerta u skadenza f'post wieħed.",
+    "it": "Dai vicini di APS Bank alla nonna di Maypole, i calzini Home Alone di McDonald's e il Natale senza commissioni di wamo per le piccole imprese: i migliori spot natalizi di Malta quest'anno, con ogni offerta e scadenza in un unico posto."
+   },
+   "hero_image": "article-img/malta-christmas-ads-and-offers-2026/hero-christmas.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-16",
+   "sponsor": {
+    "name": "Marina Terrace",
+    "url": "https://www.marinaterracemalta.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Book a table",
+     "mt": "Ibbukkja mejda",
+     "it": "Prenota un tavolo"
+    },
+    "text": {
+     "en": "This Christmas guide is supported by Marina Terrace, a Turkish and Italian restaurant by the Portomaso marina in St Julian's, open from breakfast to dinner and cocktails.",
+     "mt": "Din il-gwida tal-Milied hija appoġġjata minn Marina Terrace, ristorant Tork u Taljan ħdejn il-marina ta' Portomaso f'San Ġiljan, miftuħ mill-kolazzjon sal-ikla ta' filgħaxija u l-cocktails.",
+     "it": "Questa guida di Natale è sostenuta da Marina Terrace, ristorante turco e italiano sulla marina di Portomaso a St Julian's, aperto dalla colazione alla cena e ai cocktail."
+    }
+   },
+   "author": "Patricia Van Der Boer"
+  },
   {
    "slug": "buy-crypto-safely-malta-mica",
    "date": "2026-12-10T06:00:00+00:00",

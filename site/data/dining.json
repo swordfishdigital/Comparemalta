@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T19:37:20+00:00",
- "date": "2026-12-10",
+ "updated": "2026-12-11T07:44:00+00:00",
+ "date": "2026-12-11",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,26 +15,26 @@
    "featured": true
   },
   {
-   "provider": "Crust",
-   "area": "St. Julian's",
-   "cuisine": "Pizza",
-   "price_level": 1,
+   "provider": "Ta' Rikardu",
+   "area": "Gozo (Victoria)",
+   "cuisine": "Gozitan",
+   "price_level": 2,
    "rating": 4.5,
-   "reviews": 1200,
-   "highlight": "Sourdough pizza",
-   "url": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta"
+   "reviews": 1800,
+   "highlight": "Ġbejniet cheese",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta"
   },
   {
-   "provider": "Tartarun",
-   "area": "Marsaxlokk",
-   "cuisine": "Seafood",
-   "price_level": 3,
-   "rating": 4.6,
-   "reviews": 1400,
-   "highlight": "Catch of the day",
-   "url": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta"
+   "provider": "Noni",
+   "area": "Valletta",
+   "cuisine": "Modern Maltese",
+   "price_level": 4,
+   "rating": 4.7,
+   "reviews": 800,
+   "highlight": "Michelin star",
+   "url": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta"
   }
  ]
 }
