@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T20:48:40+00:00",
- "date": "2026-12-11",
+ "updated": "2026-12-12T07:47:00+00:00",
+ "date": "2026-12-12",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,26 +15,26 @@
    "featured": true
   },
   {
-   "provider": "Ta' Rikardu",
-   "area": "Gozo (Victoria)",
-   "cuisine": "Gozitan",
-   "price_level": 2,
-   "rating": 4.5,
-   "reviews": 1800,
-   "highlight": "Ġbejniet cheese",
-   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta"
-  },
-  {
-   "provider": "Noni",
+   "provider": "Under Grain",
    "area": "Valletta",
-   "cuisine": "Modern Maltese",
+   "cuisine": "Modern European",
    "price_level": 4,
    "rating": 4.7,
-   "reviews": 800,
+   "reviews": 900,
    "highlight": "Michelin star",
-   "url": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta"
+   "url": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Valletta+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Valletta+Malta"
+  },
+  {
+   "provider": "Ta' Kris",
+   "area": "Sliema",
+   "cuisine": "Traditional Maltese",
+   "price_level": 2,
+   "rating": 4.5,
+   "reviews": 3500,
+   "highlight": "Rabbit stew (stuffat tal-fenek)",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Kris+Sliema+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Kris+Sliema+Malta"
   }
  ]
 }
