@@ -1,6 +1,270 @@
 {
- "updated": "2026-12-12T08:34:50+00:00",
+ "updated": "2026-12-12T19:35:31+00:00",
  "items": [
+  {
+   "id": "fbb64fd2c94c",
+   "title": "UK nuclear agency says 'cyber security incident' is contained",
+   "url": "https://timesofmalta.com/article/uk-nuclear-agency-says-cyber-security-incident-contained.1138508",
+   "source": "Times of Malta",
+   "published": "2026-12-12T18:38:00+00:00",
+   "summary": "The UK's Atomic Energy Authority said it had \"contained\" the incident. Photo: Shutterstock.",
+   "image": "news-img/fbb64fd2c94c.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/3ae7019226320b244570fa7ca6f3c94bdf821773-1797100709-efcefc5f-1920x1280.jpg"
+  },
+  {
+   "id": "bd27f3b8ed74",
+   "title": "US plays down expectations for Trump and Xi's G20 dinner",
+   "url": "https://timesofmalta.com/article/us-plays-expectations-trump-xi-g20-dinner.1138506",
+   "source": "Times of Malta",
+   "published": "2026-12-12T17:33:00+00:00",
+   "summary": "View of Trump National Doral golf club ahead of yesterday's G20 Summit in Doral, Florida. Photo: CHANDAN KHANNA / AFP.",
+   "image": "news-img/bd27f3b8ed74.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/8f4c10a36f3baecdb5a1a00227cc567ccf5c6277-1797096827-f7630733-1920x1280.jpg"
+  },
+  {
+   "id": "b0ef10bbf627",
+   "title": "What can statistics tell us about the air we breathe?",
+   "url": "https://timesofmalta.com/article/wait-statistics-tell-us-air-breathe.1138134",
+   "source": "Times of Malta",
+   "published": "2026-12-12T17:29:00+00:00",
+   "summary": "Measuring pollutants tells us what is present in the air, while statistical analysis helps explain how concentrations and exposure vary. Photo: Shutterstock.com",
+   "image": "news-img/b0ef10bbf627.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/779b493d4dba9cc5ce1367866dae8d28a0764266-1796392400-8f3f55c8-1920x1280.jpg"
+  },
+  {
+   "id": "4ba94efc3cba",
+   "title": "Belgian government resigns after budget talks fail",
+   "url": "https://timesofmalta.com/article/belgian-government-resigns-budget-talks-fail.1138500",
+   "source": "Times of Malta",
+   "published": "2026-12-12T16:41:00+00:00",
+   "summary": "Belgian Prime Minister Bart De Wever tendered his resignation after budget negotiations broke down. Photo: JONAS ROOSENS / BELGA / AFP.",
+   "image": "news-img/4ba94efc3cba.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/e10ef1f97791c59f49e99dd60167ab393f88409a-1797093654-6e80ae91-1920x1280.jpg"
+  },
+  {
+   "id": "1702b42c3159",
+   "title": "Marsa athletics stadium upgrades to cost €6.7 million",
+   "url": "https://timesofmalta.com/article/marsa-athletics-stadium-upgrades-cost-67-million.1138498",
+   "source": "Times of Malta",
+   "published": "2026-12-12T16:34:00+00:00",
+   "summary": "A render of the completed upgrades. Graphic: DOI/Sports Ministry.",
+   "image": "news-img/1702b42c3159.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/7521d2f1994c8dda0b3ecf03ac5cc302dd78b342-1797093164-ad4203b2-1920x1280.jpeg"
+  },
+  {
+   "id": "ddbfe041ea74",
+   "title": "Repubblika insists on public participation in Malta’s constitutional reform",
+   "url": "https://newsbook.com.mt/en/repubblika-insists-on-public-participation-in-maltas-constitutional-reform/",
+   "source": "Newsbook",
+   "published": "2026-12-12T15:51:00+00:00",
+   "summary": "Repubblika urged the government and opposition to commit themselves to an open constitutional reform as the NGO held its Civic Constitutional Convention on Saturday, on the eve of Republic Day.\nThe post Repubblika insist",
+   "image": "news-img/ddbfe041ea74.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/01/08161847/Castille-4-scaled.jpg"
+  },
+  {
+   "id": "d822acc4afc0",
+   "title": "No agreement on EU emissions levy revision",
+   "url": "https://timesofmalta.com/article/no-agreement-eu-emissions-levy-revision.1138495",
+   "source": "Times of Malta",
+   "published": "2026-12-12T15:49:00+00:00",
+   "summary": "Local opponents of the ETS say it puts the Malta Freeport at a commercial disadvantage. File photo: Matthew Mirabelli.",
+   "image": "news-img/d822acc4afc0.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/2612ccd29690b54565b933a7d1ba0fa15e68dab4-1797090452-de818390-1920x1280.jpg"
+  },
+  {
+   "id": "a3dfca0f7620",
+   "title": "World’s largest floating book fair returns to Malta for Christmas",
+   "url": "https://timesofmalta.com/article/world-largest-floating-book-fair-returns-malta-christmas.1138492",
+   "source": "Times of Malta",
+   "published": "2026-12-12T14:25:00+00:00",
+   "summary": "The floating book shop is docked at the Valletta Cruise Port. Photo: Matthew Mirabelli",
+   "image": "news-img/a3dfca0f7620.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/abe94e158053cbe05a32ad59e467862c3f24d1bc-1797084160-211c8d39-1920x1280.png"
+  },
+  {
+   "id": "ee68a0bd47b4",
+   "title": "Thousands rally in Turkish capital against poverty, for democracy",
+   "url": "https://timesofmalta.com/article/thousands-rally-turkish-capital-poverty-democracy.1138491",
+   "source": "Times of Malta",
+   "published": "2026-12-12T14:01:00+00:00",
+   "summary": "A protester holds a portrait flag of Mustafa Kemal Ataturk, founder of the Republic of Turkey, during Saturday's protest. Photo: ADEM ALTAN / AFP.",
+   "image": "news-img/ee68a0bd47b4.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/fa94cf536a50e0079d24905f89d74a689bedcbdf-1797084093-8e54a5a8-1920x1280.jpg"
+  },
+  {
+   "id": "08a4470db4b8",
+   "title": "Maltese Artist Brenda Lee Grech Celebrates Two Major Milestones On The International Stage",
+   "url": "https://lovinmalta.com/news/local/maltese-artist-brenda-lee-grech-celebrates-two-major-milestones-on-the-international-stage/",
+   "source": "Lovin Malta",
+   "published": "2026-12-12T14:00:10+00:00",
+   "summary": "Maltese performing artist Brenda Lee Grech is celebrating two particularly special milestones this year as internationally renowned British companies Rambert and Punchdrunk mark their 100th and 25th anniversaries respect",
+   "image": "news-img/08a4470db4b8.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-12-1-1024x536.jpg"
+  },
+  {
+   "id": "18b7f79fab44",
+   "title": "Give citizens a say in constitutional reform, Repubblika urges",
+   "url": "https://timesofmalta.com/article/give-citizens-say-constitutional-reform-repubblika-urges.1138468",
+   "source": "Times of Malta",
+   "published": "2026-12-12T13:23:00+00:00",
+   "summary": "Repubblika president Vicki-Ann Cremona addressing the convention. Photo: Matthew Mirabelli",
+   "image": "news-img/18b7f79fab44.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c1891e8f0fee72f4033b8749d36b9767dd1def3a-1797064682-a2256c94-1920x1280.jpeg"
+  },
+  {
+   "id": "cf8dc980d0a4",
+   "title": "Ministers deny authorising Gafà to secure Maltese man’s release from Libya",
+   "url": "https://newsbook.com.mt/en/ministers-deny-authorising-gafa-to-secure-maltese-mans-release-from-libya/",
+   "source": "Newsbook",
+   "published": "2026-12-12T13:16:01+00:00",
+   "summary": "The government is denying granting controversial Labour firebrand Neville Gafà authorisation to represent it in negotiations to free a Maltese man who was being held without charge in a Libyan prison, contradicting claim",
+   "image": "news-img/cf8dc980d0a4.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/09132116/Neville-Gafa-Joseph-Muscat-Verdett-Verdict-Yorgen-Fenech-Press-conference-22.jpeg"
+  },
+  {
+   "id": "2813a26719cc",
+   "title": "Pharmacies open on Sunday 13th December",
+   "url": "https://newsbook.com.mt/en/pharmacies-open-on-sunday-13th-december/",
+   "source": "Newsbook",
+   "published": "2026-12-12T13:00:00+00:00",
+   "summary": "Pharmacies are open between 9am and 12pm and from 4pm to 7pm\nThe post Pharmacies open on Sunday 13th December appeared first on Newsbook.",
+   "image": "news-img/2813a26719cc.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/04/07152140/Pharmacy-1024x576.jpg"
+  },
+  {
+   "id": "a4cadf0bbdf1",
+   "title": "OASI Foundation holds fifth edition of ‘Jump for Life’ at Xlendi Bay",
+   "url": "https://timesofmalta.com/article/oasi-foundation-holds-fifth-edition-jump-life-xlendi-bay.1138191",
+   "source": "Times of Malta",
+   "published": "2026-12-12T11:30:00+00:00",
+   "summary": "The poster for the event.",
+   "image": "news-img/a4cadf0bbdf1.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/9ccaa553a62affa7e37af640d8b918c77de64e07-1796484159-0f974e0f-1920x1280.jpg"
+  },
+  {
+   "id": "285fd736fc88",
+   "title": "Catalan independence leader arrives in Spain after nine-year exile",
+   "url": "https://timesofmalta.com/article/catalan-independence-leader-arrives-spain-nineyear-exile.1138485",
+   "source": "Times of Malta",
+   "published": "2026-12-12T11:23:00+00:00",
+   "summary": "Carles Puigdemont is welcomed to the Parliament of Catalonia in Barcelona by parliament president Josep Rull. Photo: AFP",
+   "image": "news-img/285fd736fc88.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/f733d407b98e5060fe8a394820dc40e3f33485b9-1797074751-b72368de-1920x1280.jpg"
+  },
+  {
+   "id": "8114bf605fb0",
+   "title": "Malta meets or exceeds 62 of its Vision 2050 targets for 2026 - government",
+   "url": "https://timesofmalta.com/article/malta-meets-exceeds-62-vision-2050-targets-2026-government.1138483",
+   "source": "Times of Malta",
+   "published": "2026-12-12T11:17:00+00:00",
+   "summary": "OPM chief of staff Mark Mallia addressing the MCESD session. Photo: DOI",
+   "image": "news-img/8114bf605fb0.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0083961f157802690774e2a3d2251354ecb44c09-1797074627-03699932-1920x1280.jpeg"
+  },
+  {
+   "id": "0abc3631486a",
+   "title": "11 dead, 1,770 injured after huge blast at Serbian explosives factory",
+   "url": "https://newsbook.com.mt/en/hundreds-injured-as-huge-blast-rips-through-serbian-explosives-factory/",
+   "source": "Newsbook",
+   "published": "2026-12-12T11:14:04+00:00",
+   "summary": "Hundreds of people have been injured and an unconfirmed number have been killed after an explosives factory in Serbia suffered a huge blast overnight.\nThe post 11 dead, 1,770 injured after huge blast at Serbian explosive",
+   "image": "news-img/0abc3631486a.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/12115819/Serbia-explosion.jpg"
+  },
+  {
+   "id": "44bf3324bed9",
+   "title": "Sliema pavement sacrificed for 'temporary' substation",
+   "url": "https://timesofmalta.com/article/sliema-pavement-substation-townsquare-enemalta-stivala.1138480",
+   "source": "Times of Malta",
+   "published": "2026-12-12T11:02:00+00:00",
+   "summary": "Sliema residents have recently found part of the public pavement on Tigné Street walled off. Photo: Matthew Mirabelli",
+   "image": "news-img/44bf3324bed9.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/8defabc071d0184b322c80af3d90c927d5369f2a-1797071802-507b5478-1920x1280.jpeg"
+  },
+  {
+   "id": "156c9e3fb6ad",
+   "title": "MEP calls for KM Malta Airlines to require pilots to speak Maltese",
+   "url": "https://newsbook.com.mt/en/mep-calls-for-km-malta-airlines-to-require-pilots-to-speak-maltese/",
+   "source": "Newsbook",
+   "published": "2026-12-12T10:07:56+00:00",
+   "summary": "Nationalist Party MEP David Casa is calling on the government to require KM Malta Airlines pilots to be able to speak Maltese, claiming that Maltese pilots were struggling to secure employment in Europe as a result.\nThe ",
+   "image": "news-img/156c9e3fb6ad.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/03/31173842/KM-Malta-Airlines1.jpg"
+  },
+  {
+   "id": "b2bf63636cb5",
+   "title": "‘All Gone By Tomorrow’: Malta To Repatriate 104 More People Arrested For Living Here Illegally",
+   "url": "https://lovinmalta.com/news/local/all-gone-by-tomorrow-malta-to-repatriate-104-more-people-arrested-for-living-here-illegally/",
+   "source": "Lovin Malta",
+   "published": "2026-12-12T09:45:02+00:00",
+   "summary": "Over 100 people who were arrested after being found to be living in Malta illegally will all be sent back to their country of origin “by tomorrow”, Home Affairs Minister Glenn Bedingfield has just confirmed.   “Remember ",
+   "image": "news-img/b2bf63636cb5.jpg",
+   "topic": "Politics",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/LOVIN-MALTA-GLENN-BEDINGFIELD-104-PEOPLE-MARSA-HAMRUN-ARRESTS-ILLEGALS-REPATRIATION-1024x536.jpg"
+  },
+  {
+   "id": "a292de1e2da5",
+   "title": "Casa wants Maltese rule for KM Malta pilots",
+   "url": "https://timesofmalta.com/article/casa-wants-km-malta-introduce-maltese-rule-pilots.1138479",
+   "source": "Times of Malta",
+   "published": "2026-12-12T09:45:00+00:00",
+   "summary": "MEP David Casa says KM Malta Airlines is treating Maltese as a lesser language. Photos: Shutterstock/EP",
+   "image": "news-img/a292de1e2da5.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/f64ec73b4027c0d9f4507210f6829c98d6e424db-1797068998-9594568d-1920x1280.png"
+  },
+  {
+   "id": "f32002832880",
+   "title": "No injuries in Sliema apartment fire",
+   "url": "https://newsbook.com.mt/en/no-injuries-in-sliema-apartment-fire/",
+   "source": "Newsbook",
+   "published": "2026-12-12T09:13:07+00:00",
+   "summary": "Three people were evacuated but none were injured after a fire broke out in a ground-floor apartment in Sliema on Friday night.\nThe post No injuries in Sliema apartment fire appeared first on Newsbook.",
+   "image": "news-img/f32002832880.jpg",
+   "topic": "Property",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/12085457/STRUCTURE-FIRE-%E2%80%93-SLIEMA-1-747x420.jpeg"
+  },
+  {
+   "id": "ffcdd733866f",
+   "title": "Hundreds injured and 11 dead in blasts at Serbian explosives factory",
+   "url": "https://timesofmalta.com/article/hundreds-injured-blasts-explosives-factory-near-belgrade.1138477",
+   "source": "Times of Malta",
+   "published": "2026-12-12T08:48:00+00:00",
+   "summary": "The aftermath of the explosion. Photo: AFP",
+   "image": "news-img/ffcdd733866f.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/fec182feeeb5f8be871c53810449dd9084c10a08-1797065868-8317109f-1920x1280.jpg"
+  },
+  {
+   "id": "d10246065e26",
+   "title": "'I lent my brother €15,000. Instead of repaying me, he bought a new car'",
+   "url": "https://timesofmalta.com/article/i-lent-brother-15000-instead-repaying-me-bought-new-car.1138326",
+   "source": "Times of Malta",
+   "published": "2026-12-12T08:45:00+00:00",
+   "summary": "Send your personal finance questions to moneycoach@timesofmalta.com",
+   "image": "news-img/d10246065e26.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/183a339b62310e8eb61c380bb3a9a52c47be2353-1796814427-b9aac306-1920x1280.png"
+  },
   {
    "id": "18c1a75f756d",
    "title": "In Photos: Sliema Apartment Fire Triggers Evacuations And Late-Night Emergency Operation",
@@ -57,116 +321,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/3a18e2fa9e6b5c42bc64860767431b9a4b24d563-1795601145-45df283f-1920x1280.jpg"
   },
   {
-   "id": "c994f4d5a319",
-   "title": "Sliema Band to hold Christmas concert on December 18",
-   "url": "https://timesofmalta.com/article/sliema-band-hold-christmas-concert-december-18.1138454",
-   "source": "Times of Malta",
-   "published": "2026-12-12T07:00:00+00:00",
-   "summary": "The Sliema Band  and the Fathers’ Angels children’s choir during a concert.",
-   "image": "news-img/c994f4d5a319.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn-attachments.timesofmalta.com/9ec7245efaa55ddedf065800062126e76ff22fbf-1796998967-79aa5bb2-1920x1280.jpg"
-  },
-  {
-   "id": "b7048a2e4b26",
-   "title": "Gunman with swastika kills one at US mosque before being shot",
-   "url": "https://timesofmalta.com/article/gunman-swastika-kills-one-us-mosque-shot.1138473",
-   "source": "Times of Malta",
-   "published": "2026-12-12T06:23:00+00:00",
-   "summary": "Police tape near the scene of the shooting in Milwaukee. Photo: AFP",
-   "image": "news-img/b7048a2e4b26.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/c9634123df9736303bcebef8718ee3d9f313bc79-1797056747-1a053eea-1920x1280.jpg"
-  },
-  {
-   "id": "813f0cf3116a",
-   "title": "World's oldest person Ethel Caterham dies at 117",
-   "url": "https://timesofmalta.com/article/world-oldest-person-ethel-caterham-dies-117.1138472",
-   "source": "Times of Malta",
-   "published": "2026-12-12T06:02:00+00:00",
-   "summary": "Ethel Caterham turned 117 in August. She died this week. Screengrab from BBC News video.",
-   "image": "news-img/813f0cf3116a.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/2c7e4ce45a7f6a03daa3068f947f12a06be89247-1797055422-bb6f24dc-1920x1280.png"
-  },
-  {
-   "id": "cfb71f645390",
-   "title": "When the people of Lija and Attard turned to the grand masters for help",
-   "url": "https://timesofmalta.com/article/petitions-three-villages-lija-attard-balzan1607-1721.1138001",
-   "source": "Times of Malta",
-   "published": "2026-12-12T05:55:00+00:00",
-   "summary": "Petition by Gio Maria Agius from Attard, 1719.",
-   "image": "news-img/cfb71f645390.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a6122737e775e97943047bb268cc7f0bb3d12ac8-1796220761-9cb4559e-1920x1280.jpg"
-  },
-  {
-   "id": "99538d31d8a6",
-   "title": "Clyde and the cartel cowboys",
-   "url": "https://timesofmalta.com/article/clyde-cartel-cowboys.1138379",
-   "source": "Times of Malta",
-   "published": "2026-12-12T05:45:00+00:00",
-   "summary": "A group of residents protesting against a proposed development at an event organised by Il-Kollettiv in Mellieħa. Inset: Finance Minister Clyde Caruana. Photos: Times of Malta",
-   "image": "news-img/99538d31d8a6.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/e5fce00a7151074505936690efef36a3f6acdcc9-1796901378-197d23ed-1920x1280.jpg"
-  },
-  {
-   "id": "212aa0ff15c5",
-   "title": "Our optimism, tomorrow’s uncertainty",
-   "url": "https://timesofmalta.com/article/optimism-tomorrow-uncertainty.1138452",
-   "source": "Times of Malta",
-   "published": "2026-12-12T05:38:00+00:00",
-   "summary": "Economic prosperity is an achievement worth safeguarding.",
-   "image": "news-img/212aa0ff15c5.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ccd6748d1b61f7c5dad20e237af707a634740cfe-1796997525-1b086c1b-1920x1280.jpg"
-  },
-  {
-   "id": "4a3dde4bc932",
-   "title": "EU ban on cage farming could threaten local egg producers",
-   "url": "https://timesofmalta.com/article/eu-ban-cage-farming-threaten-local-egg-producers.1138466",
-   "source": "Times of Malta",
-   "published": "2026-12-12T05:35:00+00:00",
-   "summary": "Farmers warn that switching to cage-free farming would mean keeping fewer hens in existing facilities, driving up production costs and, ultimately, the price of eggs. Photo: Shutterstock.com",
-   "image": "news-img/4a3dde4bc932.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/2e2cceac16ff2a4717e2ea5deff9c93dc8556cef-1797011055-e2823ddf-1920x1280.jpg"
-  },
-  {
-   "id": "c13de59a87e3",
-   "title": "The AI (elephant) in the room: tool, short-circuit, or cover-up?",
-   "url": "https://timesofmalta.com/article/ai-elephant-room-tool-shortcircuit-coverup.1138380",
-   "source": "Times of Malta",
-   "published": "2026-12-12T05:35:00+00:00",
-   "summary": "AI in education: a fine line between assistance and substitution. File photo: Shutterstock.com",
-   "image": "news-img/c13de59a87e3.jpg",
-   "topic": "Tech",
-   "image_src": "https://cdn-attachments.timesofmalta.com/0982f6a2775472f458e18a115322fb252868bfba-1796902213-894c19dd-1920x1280.jpg"
-  },
-  {
-   "id": "97eb56f5f0f3",
-   "title": "Letters to the editor – December 12, 2026",
-   "url": "https://timesofmalta.com/article/letters-editor-december-12-2026.1138449",
-   "source": "Times of Malta",
-   "published": "2026-12-12T05:30:00+00:00",
-   "summary": "Image: Times of Malta",
-   "image": "news-img/97eb56f5f0f3.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a94e1cdb86fd4ca37af7ce6b639119832d465a67-1796996791-75241fea-1920x1280.jpeg"
-  },
-  {
-   "id": "2b9d5e4415ce",
-   "title": "Announcements – December 12, 2026",
-   "url": "https://timesofmalta.com/article/announcements-december-12-2026.1138440",
-   "source": "Times of Malta",
-   "published": "2026-12-12T05:30:00+00:00",
-   "summary": "File photo: Times of Malta",
-   "image": "news-img/2b9d5e4415ce.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/331345390632a4fc56bbf89aa89c44a7c9b5ac5c-1796991182-6e3ebf0f-1920x1280.jpg"
-  },
-  {
    "id": "1d3b8b48112f",
    "title": "Gozo minister’s cousin’s planned ODZ Nadur home slated for refusal",
    "url": "https://newsbook.com.mt/en/gozo-ministers-cousins-planned-odz-nadur-home-slated-for-refusal/",
@@ -176,28 +330,6 @@
    "image": "news-img/1d3b8b48112f.jpg",
    "topic": "Politics",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/31153439/pa-5649-26-23-218x150.jpg"
-  },
-  {
-   "id": "bca268123583",
-   "title": "Charity Tree at Franciscan friars’ Għajnsielem church",
-   "url": "https://timesofmalta.com/article/charity-tree-franciscan-friars-ghajnsielem-church.1138441",
-   "source": "Times of Malta",
-   "published": "2026-12-12T05:12:00+00:00",
-   "summary": "The Charity Tree at St Anthony of Padua church in Għajnsielem. Photo: Charles Spiteri",
-   "image": "news-img/bca268123583.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/2fc0a47cd5cb22e3302312412ce8db9f717acd39-1796991856-d79739ce-1920x1280.jpeg"
-  },
-  {
-   "id": "49e92d5f6e3f",
-   "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
-   "url": "https://timesofmalta.com/article/trump-says-putin-agreed-ukraine-holiday-ceasefires-prisoner-swap.1138470",
-   "source": "Times of Malta",
-   "published": "2026-12-11T19:43:00+00:00",
-   "summary": "US President Donald Trump announced that Russia had agreed to brief ceasefires in Ukraine over the New Year and Orthodox Christmas holidays. File photos: AFP",
-   "image": "news-img/49e92d5f6e3f.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/2ae0c8f4d738e856335f232850981c5484459c50-1797018256-45c255b2-1920x1280.jpg"
   },
   {
    "id": "056fd0eaa653",
@@ -222,17 +354,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/27153433/Ryanair.jpg"
   },
   {
-   "id": "b2fdb8d735fe",
-   "title": "Data breaches reported at both Ryanair and Wizz Air",
-   "url": "https://timesofmalta.com/article/data-breach-affects-500000-ryanair-passengers.1138467",
-   "source": "Times of Malta",
-   "published": "2026-12-11T18:06:00+00:00",
-   "summary": "Ryanair said around 500,000 of its customers were affected by the breach. Photo: Shutterstock",
-   "image": "news-img/b2fdb8d735fe.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/663d830003b646921214fbba26ec0dddcf879301-1797012379-166963c4-1920x1280.jpg"
-  },
-  {
    "id": "1050879bc053",
    "title": "Siġġiewi local council to host the Villaġġ ta’ Nikola Christmas village this Saturday",
    "url": "https://newsbook.com.mt/en/siggiewi-local-council-to-host-the-villagg-ta-nikola-christmas-village-this-saturday/",
@@ -242,39 +363,6 @@
    "image": "news-img/1050879bc053.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/11183320/IMG-20261211-WA0021.jpg"
-  },
-  {
-   "id": "f6d61651469e",
-   "title": "Russian strikes on Zaporizhzhia buses kill 25",
-   "url": "https://newsbook.com.mt/en/russian-strikes-on-zaporizhzhia-buses-kill-25/",
-   "source": "Newsbook",
-   "published": "2026-12-11T17:33:09+00:00",
-   "summary": "25 people have been killed in the Ukrainian city of Zaporizhzhia as two separate Russian strikes targeted public transport in active use.\nThe post Russian strikes on Zaporizhzhia buses kill 25 appeared first on Newsbook.",
-   "image": "news-img/f6d61651469e.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/11165954/zaporizhzhia-bus-attack-ukraine.jpg"
-  },
-  {
-   "id": "decf811b8ce4",
-   "title": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
-   "url": "https://timesofmalta.com/article/byebye-bibi-israel-netanyahu-comeback-looks-harder-ever.1138464",
-   "source": "Times of Malta",
-   "published": "2026-12-11T17:00:00+00:00",
-   "summary": "Veteran Israeli leader Benjamin Netanyahu (C) is greeted by lawmakers after his speech at the Israeli parliament (Knesset) on Thursday. Photo: AFP",
-   "image": "news-img/decf811b8ce4.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/16026be799f09625b71bd78fdae9cc0d85e75297-1797008530-4a879321-1920x1280.jpg"
-  },
-  {
-   "id": "5c32bc98f7f2",
-   "title": "UEFA turns down Malta FA’s request to reschedule Good Friday qualifier",
-   "url": "https://newsbook.com.mt/en/uefa-turns-down-malta-fas-request-to-reschedule-good-friday-qualifier/",
-   "source": "Newsbook",
-   "published": "2026-12-11T16:58:31+00:00",
-   "summary": "UEFA has turned down a request by the Malta Football Association to reschedule the Malta men’s national football team’s first EURO 2028 qualifier, which will be played on Good Friday next year.\nThe post UEFA turns down M",
-   "image": "news-img/5c32bc98f7f2.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/11163551/Tim-nazzjonali-Malta.jpeg"
   },
   {
    "id": "66ad7dc90bc1",
@@ -288,17 +376,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/1-8-1024x577.jpg"
   },
   {
-   "id": "4365703e671f",
-   "title": "BirdLife loses court challenge to 2022 spring hunting season",
-   "url": "https://timesofmalta.com/article/birdlife-loses-court-challenge-2022-spring-hunting-season.1138463",
-   "source": "Times of Malta",
-   "published": "2026-12-11T16:40:00+00:00",
-   "summary": "The court rejected Birdlife's requests to declare the opening of the season for turtle dove hunting illegal. File photo: Shutterstock",
-   "image": "news-img/4365703e671f.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/20ec8cd541f61187a3984cf354ba01121ae15209-1797007280-7aefe276-1920x1280.jpg"
-  },
-  {
    "id": "4e5d66cf7e6d",
    "title": "Malta Marks 52 Years As A Republic With Celebrations In Valletta This Sunday",
    "url": "https://lovinmalta.com/news/local/malta-marks-52-years-as-a-republic-with-celebrations-in-valletta-this-sunday/",
@@ -310,28 +387,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-16-1-1024x536.jpg"
   },
   {
-   "id": "a19a96359c36",
-   "title": "EU agrees to new tobacco rules after Malta drops objections",
-   "url": "https://newsbook.com.mt/en/eu-agrees-to-new-tobacco-rules-after-malta-drops-objections/",
-   "source": "Newsbook",
-   "published": "2026-12-11T16:28:11+00:00",
-   "summary": "Malta has dropped its objections to the EU’s tobacco tax reform after reportedly securing concessions related to its energy subsidies, paving the way for new minimum taxes on tobacco products across the bloc.\nThe post EU",
-   "image": "news-img/a19a96359c36.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2023/12/08213049/cigarettes.jpg"
-  },
-  {
-   "id": "09dd5f9689a0",
-   "title": "Parking squeeze as airport gears up for Christmas rush",
-   "url": "https://timesofmalta.com/article/avoid-driving-airport-festive-season-says-mia.1138462",
-   "source": "Times of Malta",
-   "published": "2026-12-11T16:24:00+00:00",
-   "summary": "The airport has festive initiatives planned for younger and elderly passengers. Photo: MIA.",
-   "image": "news-img/09dd5f9689a0.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/cfab24b791c2612ee0175e120f928ef5d79b1687-1797005312-7f1e12f9-1920x1280.jpg"
-  },
-  {
    "id": "5e4ca7f84b11",
    "title": "27th December Set To Be Malta Airport’s Busiest Day Of The Festive Season With Over 35,300 Passengers Expected",
    "url": "https://lovinmalta.com/lifestyle/travel/27th-december-set-to-be-malta-airports-busiest-day-of-the-festive-season-with-over-35300-passengers-expected/",
@@ -341,17 +396,6 @@
    "image": "news-img/5e4ca7f84b11.jpg",
    "topic": "Lifestyle",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-RIANA-2-2-1024x536.jpg"
-  },
-  {
-   "id": "69b7a8772d89",
-   "title": "Woman jailed for stealing €750 in coins, making false accusation against victim",
-   "url": "https://newsbook.com.mt/en/woman-jailed-for-stealing-e750-in-coins-making-false-report-against-victim/",
-   "source": "Newsbook",
-   "published": "2026-12-11T15:33:29+00:00",
-   "summary": "A 31-year-old woman was jailed for 18 months after she admitted to stealing around €750 in coins that a man had saved upon quitting smoking, and will have to serve one more year as a suspended sentence was made active.\nT",
-   "image": "news-img/69b7a8772d89.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/30121128/Court-Qorti-Malta-3.jpg"
   },
   {
    "id": "98f9b205a54b",
@@ -374,17 +418,6 @@
    "image": "news-img/960ed28d4f7b.jpg",
    "topic": "Malta",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/images.jpg"
-  },
-  {
-   "id": "16a13f65481b",
-   "title": "BirdLife Malta loses challenge to 2022 spring hunting derogation",
-   "url": "https://newsbook.com.mt/en/birdlife-malta-loses-challenge-to-2022-spring-hunting-derogation/",
-   "source": "Newsbook",
-   "published": "2026-12-11T14:48:06+00:00",
-   "summary": "BirdLife Malta has lost its legal challenge to the government's decision to reopen spring hunting for the European turtle dove in 2022, after court dismissed its arguments that the derogation breached the EU Birds Direct",
-   "image": "news-img/16a13f65481b.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/04/24153136/birdlife-watch-illegal-hunting-kacca-12-scaled.jpg"
   },
   {
    "id": "5438006ebbd1",
@@ -431,17 +464,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/MEA-MDIA-scaled.jpg"
   },
   {
-   "id": "97fcc26232a8",
-   "title": "Man jailed for nine years after smuggling 10kg of cannabis in fuel tank",
-   "url": "https://newsbook.com.mt/en/man-jailed-for-nine-years-after-smuggling-10kg-of-cannabis-in-fuel-tank/",
-   "source": "Newsbook",
-   "published": "2026-12-11T13:24:37+00:00",
-   "summary": "A 42-year-old man who hid approximately 10kg of cannabis inside his Mercedes' fuel tank has been sentenced to nine years in prison and fined €15,000 following a plea deal with prosecutors.\nThe post Man jailed for nine ye",
-   "image": "news-img/97fcc26232a8.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/06/15130723/Kannabis-Cannabis.jpg"
-  },
-  {
    "id": "729f6fd3e58e",
    "title": "Malta Records Largest Increase In Employment Rate Across EU In Third Quarter Of 2026",
    "url": "https://lovinmalta.com/news/local/malta-records-largest-increase-in-employment-rate-across-eu-in-third-quarter-of-2026/",
@@ -464,17 +486,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-13-1-1024x536.jpg"
   },
   {
-   "id": "11e5114d4f38",
-   "title": "On The Lookout For A New Job? Start With These Seven Roles | Lovin Malta",
-   "url": "https://lovinmalta.com/sponsored/on-the-lookout-for-a-new-job-start-with-these-seven-roles/",
-   "source": "Lovin Malta",
-   "published": "2026-12-11T13:10:13+00:00",
-   "summary": "Looking for a fresh challenge or hoping to take the next step in your career? From administration and corporate services to sales and operations, there are plenty of opportunities worth exploring. Partnered with Keepmepo",
-   "image": "news-img/11e5114d4f38.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-69-1024x577.jpg"
-  },
-  {
    "id": "b56bf1a2e889",
    "title": "From local roots to global reach: MAPFRE Malta enters a new chapter",
    "url": "https://businessnow.mt/from-local-roots-to-global-reach-mapfre-malta-enters-a-new-chapter/",
@@ -484,17 +495,6 @@
    "image": "news-img/b56bf1a2e889.jpg",
    "topic": "Malta",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/Mr-Etienne-Sciberras-1-header.jpg"
-  },
-  {
-   "id": "acab0914610d",
-   "title": "Malta’s U17 And U19 National Teams Discover European Championship Opponents | Lovin Malta",
-   "url": "https://lovinmalta.com/news/local/maltas-u17-and-u19-national-teams-discover-european-championship-opponents/",
-   "source": "Lovin Malta",
-   "published": "2026-12-11T11:50:35+00:00",
-   "summary": "Malta’s U17 and U19 national football teams have discovered who they will be facing in their upcoming UEFA European Championship qualifiers following Thursday’s draws in Nyon, Switzerland. The draws were conducted by Mal",
-   "image": "news-img/acab0914610d.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-10-1-1024x536.jpg"
   },
   {
    "id": "c5cdf7c92e75",
