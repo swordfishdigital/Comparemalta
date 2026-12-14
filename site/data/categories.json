@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:39:33+00:00",
+ "updated": "2026-12-14T08:50:52+00:00",
  "config": {
   "business-accounts": {
    "title": "İşletme Hesapları",
@@ -565,6 +565,12 @@
       "en": "Smallest deposit needed",
       "mt": "L-iżgħar depożitu meħtieġ",
       "it": "Anticipo più basso richiesto"
+     },
+     "show": "inv100",
+     "sub": {
+      "en": "deposit (up to {v} loan)",
+      "mt": "depożitu (self sa {v})",
+      "it": "anticipo (mutuo fino al {v})"
      }
     }
    ]
