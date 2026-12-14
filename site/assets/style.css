@@ -593,3 +593,13 @@ tr.best td{background:rgba(43,76,196,.04)}
 @media (prefers-reduced-motion:reduce){.art-promo.art-rb{animation:none}}
 
 .art-sec h2 .sec-ico{width:40px;height:40px;vertical-align:-8px;margin-right:12px}
+
+/* Ask Blue: conversation on top, question box pinned at the bottom (like a chat app) */
+.ask-box{display:flex;flex-direction:column;height:min(84vh,760px);overflow:hidden}
+.ask-res{flex:1 1 auto;min-height:0;overflow-y:auto;margin-top:0;padding:2px 2px 8px}
+.ask-res:empty{flex:1 1 auto}
+#askChips{flex:0 0 auto;margin-top:10px}
+.ask-box.chatting #askChips{display:none}
+.ask-form{flex:0 0 auto;margin-top:10px}
+@media (max-width:560px){.ask{padding:0}.ask-box{height:100%;max-height:none;border-radius:0;width:100%}}
+.calc-warn{background:#fdecea;color:#8a1f14;border:1px solid #f3c0b8;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600}

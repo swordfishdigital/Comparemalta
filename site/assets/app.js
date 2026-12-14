@@ -764,7 +764,7 @@ function bindTable(cfg, items, slug, view) {
     const hidden = inSeg.length - eligible.length;
     $("#hiddenN").textContent = hidden > 0 ? "· " + t("hidden").replace("{n}", hidden) : "";
     // best for this user: lowest own cost for POS, otherwise the Blue score within what fits; insurance has none
-    const bestRow = noScore ? null : pos ? pickBy(eligible, "your_cost", "low") : eligible.slice().sort((a, b) => (b.score || 0) - (a.score || 0))[0];
+    const bestRow = noScore ? null : pos ? pickBy(eligible, "your_cost", "low") : eligible.filter(r => !r.demo).sort((a, b) => (b.score || 0) - (a.score || 0))[0];
     // reasoned highlights instead of one overall winner
     const colOf = k => view.find(c => c.key === k) || cfg.columns.find(c => c.key === k) || {};
     let cards = [];
@@ -773,10 +773,12 @@ function bindTable(cfg, items, slug, view) {
       const noHw = pickBy(eligible.filter(r => r.reader_price === 0), "your_cost", "low");
       cards = [[t("posCheapest"), pickBy(eligible, "your_cost", "low"), "your_cost", "eur"], [t("posYear"), pickBy(eligible, "first_year", "low"), "first_year", "eur0"],
                [t("posFast"), fast, "your_cost", "eur"], [t("posNoHw"), noHw, "your_cost", "eur"]];
-    } else cards = (cfg.highlights || []).map(h => [lbl(h.label), pickBy(eligible, h.key, h.dir), h.key, colOf(h.key).fmt]);
-    $("#hl").innerHTML = cards.filter(c => c[1]).map(([label, r, k, f]) => `<div class="hl">
+    } else cards = (cfg.highlights || []).map(h => [lbl(h.label), pickBy(eligible.filter(r => !r.demo), h.key, h.dir), h.key, colOf(h.key).fmt, h]);  // winner cards only from checked data
+    // a highlight can show a derived value, e.g. the deposit (100 - max LTV) instead of the LTV itself
+    const hv = (r, k, f, h) => h && h.show === "inv100" && r[k] != null ? fmt(100 - r[k], f) + (h.sub ? ` <small class="muted">${esc(lbl(h.sub).replace("{v}", fmt(r[k], f)))}</small>` : "") : fmt(r[k], f);
+    $("#hl").innerHTML = cards.filter(c => c[1]).map(([label, r, k, f, h]) => `<div class="hl">
       <small>${esc(label)}</small><div class="hl-p">${brand(r, 28)}<b>${esc(r.provider)}</b><span class="muted">${esc(r.product || r.type || "")}</span></div>
-      <span class="hl-v">${fmt(r[k], f)}</span>${r.offer_ends ? `<em class="hl-o">${t("posOffer").replace("{d}", ago(r.offer_ends + "T12:00:00Z").split(",")[0])}</em>` : ""}</div>`).join("");
+      <span class="hl-v">${hv(r, k, f, h)}</span>${r.offer_ends ? `<em class="hl-o">${t("posOffer").replace("{d}", ago(r.offer_ends + "T12:00:00Z").split(",")[0])}</em>` : ""}</div>`).join("");
     $("#tb").innerHTML = rows.length ? rows.map(r => `<tr class="${r === bestRow ? "best" : ""}">
       ${view.map((c, j) => j === 0 ? `<td>${provCell(r, freshTxt(r), slug)}</td>` : `<td class="${c.key === keyCol ? "key" : ""}">${fmt(r[c.key], c.fmt)}</td>`).join("")}
       ${noScore ? "" : `<td>${r === bestRow ? `<span class="pick" title="${esc(t("bestFor"))}">${t("bestPick")}</span>` : `<span class="score">${nf(r.score || 0, 1)}<small> /10</small></span>`}</td>`}
@@ -1240,12 +1242,29 @@ function pmt(P, ratePct, years) { const r = ratePct / 100 / 12, n = years * 12; 
 function aprc(P, fee, m, n) { let lo = 0, hi = .05; for (let k = 0; k < 60; k++) { const mid = (lo + hi) / 2; let pv = 0; for (let j = 1; j <= n; j++) pv += m / Math.pow(1 + mid, j); pv > P - fee ? lo = mid : hi = mid; } return (Math.pow(1 + lo, 12) - 1) * 100; }
 const v = id => parseFloat(document.getElementById(id)?.value) || 0;
 const kv = (k, val, big) => big ? `<div class="muted" style="font-size:12.5px">${k}</div><div class="big">${val}</div>` : `<div class="kv"><span>${k}</span><b>${val}</b></div>`;
+// input checks: a calculator shows a clear message instead of a misleading result (e.g. €0 a month)
+const CW = {
+  en: {pos: "Enter an amount above zero.", dep: "The deposit can't be larger than the property price.", depAll: "Your deposit covers the whole price, so there is no loan to repay.", rate: "Enter an interest rate between 0% and 25%.", yrs: "Enter a term between 1 and 40 years.", fee: "The fee can't be negative.", ccy: "Choose two different currencies."},
+  mt: {pos: "Daħħal ammont ogħla minn żero.", dep: "Id-depożitu ma jistax ikun ikbar mill-prezz tal-propjetà.", depAll: "Id-depożitu tiegħek ikopri l-prezz kollu, allura m'hemm l-ebda self x'tħallas.", rate: "Daħħal rata tal-imgħax bejn 0% u 25%.", yrs: "Daħħal terminu bejn sena u 40 sena.", fee: "Il-miżata ma tistax tkun negattiva.", ccy: "Agħżel żewġ muniti differenti."},
+  it: {pos: "Inserisci un importo superiore a zero.", dep: "L'anticipo non può superare il prezzo dell'immobile.", depAll: "Il tuo anticipo copre l'intero prezzo, quindi non c'è un mutuo da rimborsare.", rate: "Inserisci un tasso tra 0% e 25%.", yrs: "Inserisci una durata tra 1 e 40 anni.", fee: "La commissione non può essere negativa.", ccy: "Scegli due valute diverse."}};
+const cw = k => (CW[lang] || CW.en)[k];
+const warnBox = msg => `<div class="calc-warn" role="alert">⚠ ${esc(msg)}</div>`;
+const raw = id => document.getElementById(id)?.value;
+function calcErr(checks) { for (const [bad, key] of checks) if (bad) return warnBox(cw(key)); return ""; }
 function bindCalcs() {
-  const L = () => { if (!$("#l_out")) return; const P = v("l_amt"), n = v("l_yrs") * 12, m = pmt(P, v("l_rate"), v("l_yrs"));
+  const L = () => { if (!$("#l_out")) return;
+    const e = calcErr([[!(v("l_amt") > 0), "pos"], [v("l_rate") < 0 || v("l_rate") > 25 || raw("l_rate") === "", "rate"], [!(v("l_yrs") >= 1 && v("l_yrs") <= 40), "yrs"], [v("l_fee") < 0, "fee"]]);
+    if (e) { $("#l_out").innerHTML = e; return; }
+    const P = v("l_amt"), n = v("l_yrs") * 12, m = pmt(P, v("l_rate"), v("l_yrs"));
     $("#l_out").innerHTML = kv(t("monthly"), "€" + nf(m), 1) + kv(t("totalPay"), "€" + nf(m * n + v("l_fee"))) + kv(t("totalInt"), "€" + nf(m * n - P)) + kv(t("aprc"), nf(aprc(P, v("l_fee"), m, n)) + "%"); };
-  const M = () => { if (!$("#m_out")) return; const P = Math.max(0, v("m_price") - v("m_dep")), m = pmt(P, v("m_rate"), v("m_yrs"));
+  const M = () => { if (!$("#m_out")) return;
+    const e = calcErr([[!(v("m_price") > 0), "pos"], [v("m_dep") < 0, "pos"], [v("m_dep") > v("m_price"), "dep"], [v("m_dep") === v("m_price"), "depAll"],
+      [v("m_rate") < 0 || v("m_rate") > 25 || raw("m_rate") === "", "rate"], [!(v("m_yrs") >= 1 && v("m_yrs") <= 40), "yrs"]]);
+    if (e) { $("#m_out").innerHTML = e; return; }
+    const P = v("m_price") - v("m_dep"), m = pmt(P, v("m_rate"), v("m_yrs"));
     $("#m_out").innerHTML = kv(t("monthly"), "€" + nf(m), 1) + kv("LTV", nf(P / (v("m_price") || 1) * 100, 0) + "%") + kv(t("totalInt"), "€" + nf(m * v("m_yrs") * 12 - P, 0)); };
   const F = () => { if (!$("#f_out")) return; const all = Object.assign({EUR: 1}, D.fx?.all || {}); const a = v("f_amt"), f = $("#f_from").value, to = $("#f_to").value;
+    const e = calcErr([[!(a > 0), "pos"]]); if (e) { $("#f_out").innerHTML = e; return; }
     $("#f_out").innerHTML = kv(`${nf(a)} ${f} =`, `${nf(a / all[f] * all[to])} ${to}`, 1) + kv(`1 ${f}`, `${nf(all[to] / all[f], 4)} ${to}`); };
   document.querySelectorAll("[data-calc] input,[data-calc] select").forEach(el => el.oninput = el.onchange = () => { L(); M(); F(); });
   L(); M(); F();
@@ -1299,6 +1318,8 @@ async function runAsk() {
   const res = $("#askRes");
   res.insertAdjacentHTML("beforeend", `<div class="bubble-q">${esc(q)}</div><div class="reply thinking" id="thinking">${V.mascot(40, "", "fly")}<span>${t("thinking")}</span></div>`);
   $("#askQ").value = ""; $("#askQ").placeholder = t("followPh");
+  document.querySelector(".ask-box")?.classList.add("chatting");
+  const qEl = [...res.querySelectorAll(".bubble-q")].pop();
   res.scrollTop = res.scrollHeight;
   let out = null;
   const url = (window.CM_AGENT_URL || "").replace(/\/$/, "");
@@ -1325,10 +1346,12 @@ async function runAsk() {
     res.insertAdjacentHTML("beforeend", await runRules(q));
   }
   bindAskLinks();
-  res.lastElementChild?.scrollIntoView({block: "nearest"});
+  // show the new answer from its question down, inside the conversation pane; the input stays pinned below
+  if (qEl) res.scrollTop = Math.max(0, qEl.offsetTop - res.offsetTop - 8);
+  $("#askQ").focus({preventScroll: true});
 }
 function bindAskLinks() { document.querySelectorAll("#askRes a[href^='#']").forEach(a => a.addEventListener("click", closeAsk)); }
-function openAsk(q = "") { $("#ask").classList.add("open"); $("#askQ").value = q; if (q) { $("#askRes").innerHTML = ""; chat = []; } $("#askQ").placeholder = chat.length ? t("followPh") : t("ph"); setTimeout(() => $("#askQ").focus(), 30); if (q) runAsk(); }
+function openAsk(q = "") { $("#ask").classList.add("open"); $("#askQ").value = q; if (q) { $("#askRes").innerHTML = ""; chat = []; document.querySelector(".ask-box")?.classList.remove("chatting"); } $("#askQ").placeholder = chat.length ? t("followPh") : t("ph"); setTimeout(() => $("#askQ").focus(), 30); if (q) runAsk(); }
 function closeAsk() { $("#ask").classList.remove("open"); }
 
 /* ---------- router ---------- */
@@ -1383,7 +1406,12 @@ async function route() {
   bindNewsletter();
   window.scrollTo(0, 0);
 }
-document.querySelectorAll("#langSeg button").forEach(b => b.onclick = () => { lang = b.dataset.l; try { localStorage.setItem("cm_lang", lang); } catch (e) {} renderChrome(); route(); });
+document.querySelectorAll("#langSeg button").forEach(b => b.onclick = () => {
+  const r = routeFromUrl();  // read the page we are on before switching: the URL still carries the old language
+  lang = b.dataset.l; try { localStorage.setItem("cm_lang", lang); } catch (e) {}
+  // keep the address in the new language, otherwise /en/<page>/ switches the language straight back
+  const pth = pathFor(r); if (pth && location.pathname !== pth) history.replaceState(null, "", pth + location.search.replace(/([?&])lang=[a-z]+&?/, "$1").replace(/[?&]$/, ""));
+  renderChrome(); route(); });
 $("#menuBtn").onclick = () => $("#nav").classList.toggle("open");
 $("#askBtn").onclick = () => openAsk();
 if (location.hash === "#ask" || QS.get("q")) { history.replaceState(null, "", "/"); setTimeout(() => openAsk(QS.get("q") || ""), 300); }
