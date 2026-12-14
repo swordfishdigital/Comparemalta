@@ -58,9 +58,9 @@ Football, water polo and basketball clubs with their founding years and titles, 
 13. **Starlites Naxxar** (Founded 1997), : Started as a women's social club and now the biggest youth set up on the island. The men's team, playing since 2011, won the 2025 to 2026 league and knock out and reached the FIBA Europe Cup.
 
    [Club website](https://starlitesbasketball.net/history/)
-14. **Hibernians Basketball** (Finalists 2025 to 2026), : The basketball side of the Paola club won 12 of 15 regular season games in 2025 to 2026 and took Starlites all the way to a deciding fifth game in the finals, losing the series 3 to 2.
+14. **Hibernians Basketball** (Founded 1984 · finalists 2025 to 2026), : The basketball side of the Paola club won 12 of 15 regular season games in 2025 to 2026 and took Starlites all the way to a deciding fifth game in the finals, losing the series 3 to 2.
 
-15. **Gżira Athleta** (Founded 2009), : Founded in 2009 and backed by a big youth programme, Athleta are a fixture of the top division and play their home games at Ta' Qali.
+15. **Gżira Athleta** (Founded 1962), : Set up in 1962 as Athleta Juvenis, the club was one of the pioneers of the game and helped found the Malta Basketball Association in 1964. Around 200 children play in its nursery and youth teams.
 
 ## Yoga studios
 

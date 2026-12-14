@@ -58,9 +58,9 @@ Club di calcio, pallanuoto e basket con anno di fondazione e titoli, dal Florian
 13. **Starlites Naxxar** (Fondato nel 1997), : Nato come club sociale femminile, oggi ha il settore giovanile più grande dell'isola. La squadra maschile, in campo dal 2011, ha vinto campionato e coppa 2025-2026 e ha giocato la FIBA Europe Cup.
 
    [Sito del club](https://starlitesbasketball.net/history/)
-14. **Hibernians Basketball** (Finalisti 2025-2026), : La sezione basket del club di Paola ha vinto 12 partite su 15 nella stagione regolare 2025-2026 e ha portato lo Starlites fino a gara 5 della finale, perdendo la serie 3 a 2.
+14. **Hibernians Basketball** (Fondato nel 1984 · finalista 2025-2026), : La sezione basket del club di Paola ha vinto 12 partite su 15 nella stagione regolare 2025-2026 e ha portato lo Starlites fino a gara 5 della finale, perdendo la serie 3 a 2.
 
-15. **Gżira Athleta** (Fondato nel 2009), : Fondato nel 2009 e con un ampio settore giovanile, l'Athleta è una presenza fissa della prima divisione e gioca in casa a Ta' Qali.
+15. **Gżira Athleta** (Fondato nel 1962), : Nato nel 1962 come Athleta Juvenis, il club è stato tra i pionieri del basket maltese e nel 1964 ha contribuito a fondare la Malta Basketball Association. Circa 200 ragazzi giocano nel suo vivaio.
 
 ## Studi di yoga
 

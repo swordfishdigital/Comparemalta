@@ -1002,5 +1002,68 @@
    "file": "File:Malta - St. Julian's - Sliema - Tower Road 17 Panorama on Exiles Bay.jpg"
   },
   "v": 2
+ },
+ "malta-sports-and-historic-clubs/12": {
+  "query": "https://luxol-basketball-club.odoo.com/",
+  "credit": {
+   "site": "luxol-basketball-club.odoo.com",
+   "url": "https://luxol-basketball-club.odoo.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "malta-sports-and-historic-clubs/13": {
+  "query": "https://starlitesbasketball.net/",
+  "credit": {
+   "site": "starlitesbasketball.net",
+   "url": "https://starlitesbasketball.net/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "malta-sports-and-historic-clubs/17": {
+  "query": "https://www.hotyogamalta.com/",
+  "credit": {
+   "site": "hotyogamalta.com",
+   "url": "https://www.hotyogamalta.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "malta-sports-and-historic-clubs/18": {
+  "query": "https://www.yogamalta.com/",
+  "credit": {
+   "site": "yogamalta.com",
+   "url": "https://www.yogamalta.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "malta-sports-and-historic-clubs/20": {
+  "query": "https://www.bestgymsmalta.com/",
+  "credit": {
+   "site": "bestgymsmalta.com",
+   "url": "https://www.bestgymsmalta.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "malta-sports-and-historic-clubs/21": {
+  "query": "https://www.fortfitness.com.mt/",
+  "credit": {
+   "site": "fortfitness.com.mt",
+   "url": "https://www.fortfitness.com.mt/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "malta-sports-and-historic-clubs/22": {
+  "query": "https://www.cynergi.com.mt/",
+  "credit": {
+   "site": "cynergi.com.mt",
+   "url": "https://www.cynergi.com.mt/"
+  },
+  "v": 3,
+  "crop": null
  }
 }

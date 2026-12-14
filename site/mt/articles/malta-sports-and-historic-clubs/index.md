@@ -58,9 +58,9 @@ Klabbs tal-futbol, tal-water polo u tal-basketball bis-sena meta twaqqfu u t-tit
 13. **Starlites Naxxar** (Imwaqqaf 1997), : Beda bħala klabb soċjali tan-nisa u llum għandu l-akbar settur taż-żgħażagħ fil-gżira. It-tim tal-irġiel, li ilu jilgħab mill-2011, rebaħ il-kampjonat u l-knock out tal-2025 sal-2026 u laħaq il-FIBA Europe Cup.
 
    [Is-sit tal-klabb](https://starlitesbasketball.net/history/)
-14. **Hibernians Basketball** (Finalisti 2025 sal-2026), : Il-basketball tal-klabb ta' Raħal Ġdid rebaħ 12 minn 15-il logħba fl-istaġun regolari tal-2025 sal-2026 u ħa lil Starlites sal-ħames logħba deċiżiva tal-finali, u tilef is-serje 3 għal 2.
+14. **Hibernians Basketball** (Imwaqqaf 1984 · finalisti 2025 sal-2026), : Il-basketball tal-klabb ta' Raħal Ġdid rebaħ 12 minn 15-il logħba fl-istaġun regolari tal-2025 sal-2026 u ħa lil Starlites sal-ħames logħba deċiżiva tal-finali, u tilef is-serje 3 għal 2.
 
-15. **Gżira Athleta** (Imwaqqaf 2009), : Imwaqqfa fl-2009 u b'programm kbir taż-żgħażagħ, Athleta huma parti fissa mill-ewwel diviżjoni u jilagħbu d-dar f'Ta' Qali.
+15. **Gżira Athleta** (Imwaqqaf 1962), : Imwaqqaf fl-1962 bħala Athleta Juvenis, il-klabb kien fost il-pijunieri tal-logħba u għen biex titwaqqaf il-Malta Basketball Association fl-1964. Madwar 200 tifel u tifla jilagħbu fin-nursery u t-timijiet taż-żgħażagħ tiegħu.
 
 ## Studios tal-yoga
 
