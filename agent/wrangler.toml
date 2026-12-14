@@ -6,9 +6,15 @@ compatibility_date = "2026-11-01"
 SITE_URL = "https://comparemalta.ai"
 ALLOWED_ORIGINS = "https://comparemalta.ai,https://www.comparemalta.ai,https://swordfishdigital.github.io"
 MODEL = "claude-sonnet-5-5"
+# Newsletter: Brevo double opt-in. List "CompareMalta Weekly" and template "Newsletter double opt-in confirmation".
+NEWSLETTER_PROVIDER = "brevo"
+BREVO_LIST_ID = "3"
+BREVO_DOI_TEMPLATE_ID = "1"
+BREVO_REDIRECT_URL = "https://comparemalta.ai/?subscribed=1#newsletter"
 
 # Secret (set once, never committed):
 #   npx wrangler secret put ANTHROPIC_API_KEY
+#   npx wrangler secret put BREVO_API_KEY     (Brevo > SMTP & API > API keys)
 #   npx wrangler secret put CONTACT_WEBHOOK   (where partnership enquiries go, e.g. a Slack or Zapier webhook)
 
 [observability]
