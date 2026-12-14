@@ -628,7 +628,7 @@
      ],
      "image": "article-img/malta-sports-and-historic-clubs/card-basketball.svg",
      "image_alt": "Luxol Basketball Club",
-     "image_site": "https://luxol-basketball-club.odoo.com/"
+     "image_query": "File:Hamersley indoor basketball court 1.jpg"
     },
     {
      "name": "Starlites Naxxar",
@@ -662,7 +662,7 @@
      ],
      "image": "article-img/malta-sports-and-historic-clubs/card-basketball.svg",
      "image_alt": "Starlites Naxxar",
-     "image_site": "https://starlitesbasketball.net/"
+     "image_query": "File:Open net (7190004572).jpg"
     },
     {
      "name": "Hibernians Basketball",
@@ -686,7 +686,8 @@
      "schema_type": "SportsTeam",
      "actions": [],
      "image": "article-img/malta-sports-and-historic-clubs/card-basketball.svg",
-     "image_alt": "Hibernians Basketball"
+     "image_alt": "Hibernians Basketball",
+     "image_query": "File:Basketball net.jpg"
     },
     {
      "name": "Gżira Athleta",
@@ -711,7 +712,7 @@
      "actions": [],
      "image": "article-img/malta-sports-and-historic-clubs/card-basketball.svg",
      "image_alt": "Gżira Athleta",
-     "image_site": "https://www.athletabasketball.com/"
+     "image_query": "File:Hamersley indoor basketball court 2.jpg"
     }
    ]
   },
@@ -755,7 +756,7 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Island+Yoga+Malta+Sliema"
       }
      ],
-     "image_site": "https://www.islandyogamalta.com/"
+     "image_query": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Sliema Beach.jpg"
     },
     {
      "name": "Hot Yoga & Pilates Malta (HYP)",
@@ -789,7 +790,7 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Hot+Yoga+and+Pilates+Malta+Sliema"
       }
      ],
-     "image_site": "https://www.hotyogamalta.com/"
+     "image_query": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Fond Ghadir Beach 04.jpg"
     },
     {
      "name": "Yoga Malta",
@@ -823,7 +824,7 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Yoga+Malta+Manoel+Island"
       }
      ],
-     "image_site": "https://www.yogamalta.com/"
+     "image_query": "File:Malta - Manoel Island - Triq Il-Forti Manoel - Gżira Harbour 01.jpg"
     },
     {
      "name": "Yellow Rock Yoga Gozo",
@@ -857,7 +858,7 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Yellow+Rock+Yoga+Gozo"
       }
      ],
-     "image_site": "https://www.yellowrockyogagozo.com/"
+     "image_query": "File:Xwejni Bay salt pans.jpg"
     }
    ]
   },
@@ -906,7 +907,7 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Best+Gyms+Malta"
       }
      ],
-     "image_site": "https://www.bestgymsmalta.com/"
+     "image_query": "File:Health club in Gothenburg Sweden in March 2025.jpg"
     },
     {
      "name": "Fort Fitness",
@@ -1008,7 +1009,7 @@
        "url": "https://www.google.com/maps/search/?api=1&query=National+Pool+Complex+Tal-Qroqq+Msida"
       }
      ],
-     "image_site": "https://www.sportmalta.org.mt/"
+     "image_query": "File:University of Malta Institute for Physical Education and Sport, and swimming pool.jpg"
     }
    ]
   }
