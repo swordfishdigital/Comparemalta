@@ -4,8 +4,8 @@ Klabbs tal-futbol, tal-water polo u tal-basketball bis-sena meta twaqqfu u t-tit
 
 ## L-isports ta' Malta f'daqqa t'għajn
 
-| | Sport | Staġun | Fejn tara |
-|---|---|---|---|
+| | Staġun | Fejn tara |
+|---|---|---|
 | Futbol | Premier League, Awwissu sa Mejju | Stadju Nazzjonali ta' Ta' Qali u grounds tal-klabbs |
 | Water polo | Kampjonat tas-sajf, Ġunju sa Awwissu | Pixxini fil-baħar fil-Belt, Tas-Sliema u San Ġiljan |
 | Basketball | BOV League, ħarifa sa Mejju | Pavaljun tal-Basketball ta' Ta' Qali |

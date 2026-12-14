@@ -4,8 +4,8 @@ Club di calcio, pallanuoto e basket con anno di fondazione e titoli, dal Florian
 
 ## Gli sport di Malta in breve
 
-| | Sport | Stagione | Dove vederlo |
-|---|---|---|---|
+| | Stagione | Dove vederlo |
+|---|---|---|
 | Calcio | Premier League, agosto-maggio | Stadio Nazionale di Ta' Qali e campi dei club |
 | Pallanuoto | Campionato estivo, giugno-agosto | Piscine di mare a La Valletta, Sliema e St Julian's |
 | Basket | BOV League, autunno-maggio | Palazzetto di Ta' Qali |

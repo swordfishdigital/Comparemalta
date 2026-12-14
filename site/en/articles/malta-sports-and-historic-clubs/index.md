@@ -4,8 +4,8 @@ Football, water polo and basketball clubs with their founding years and titles, 
 
 ## Malta's sports at a glance
 
-| | Sport | Season | Where to watch |
-|---|---|---|---|
+| | Season | Where to watch |
+|---|---|---|
 | Football | Premier League, August to May | Ta' Qali National Stadium and club grounds |
 | Water polo | Summer league, June to August | Sea pools in Valletta, Sliema and St Julian's |
 | Basketball | BOV League, autumn to May | Ta' Qali Basketball Pavilion |
