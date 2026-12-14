@@ -130,7 +130,7 @@ def run(status):
         save_json(STATE / "fxcompare.json", {"items": rows, "updated": now_iso()})
     score(rows, cfg["score"])
     # best first within each currency, currencies in a fixed order
-    rows.sort(key=lambda r: (CORRIDORS.index(r["corridor"]) if r["corridor"] in CORRIDORS else 99, -r.get("score", 0)))
+    rows.sort(key=lambda r: (CORRIDORS.index(r["corridor"]) if r["corridor"] in CORRIDORS else 99, -r.get("score", 0), r.get("total_cost_pct", 99)))
     for r in rows:
         r["logo"] = logos.logo_for(r.get("url"))
         r["logo_light"] = bool(r["logo"]) and logos.logo_light(r.get("url"))
