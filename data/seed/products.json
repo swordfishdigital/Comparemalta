@@ -310,57 +310,80 @@
  "savings": [
   {
    "provider": "MeDirect",
-   "product": "Fixed Term 12M",
-   "rate": 2.6,
+   "product": "Fixed Term Deposit 1 Year",
+   "rate": 2.35,
    "term_months": 12,
-   "min_deposit": 1000,
-   "url": "https://www.medirect.com.mt",
-   "access": "Fixed term"
+   "min_deposit": 100,
+   "access": "Fixed term",
+   "url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
+   "source_url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
+   "checked": "2026-12-14"
   },
   {
-   "provider": "Bank of Valletta",
-   "product": "Term Deposit 12M",
-   "rate": 1.5,
-   "term_months": 12,
-   "min_deposit": 1000,
-   "url": "https://www.bov.com",
-   "access": "Fixed term"
-  },
-  {
-   "provider": "APS Bank",
-   "product": "Fixed Term 12M",
-   "rate": 2.0,
-   "term_months": 12,
-   "min_deposit": 1000,
-   "url": "https://www.apsbank.com.mt",
-   "access": "Fixed term"
+   "provider": "MeDirect",
+   "product": "Fixed Term Deposit 2 Years",
+   "rate": 2.4,
+   "term_months": 24,
+   "min_deposit": 100,
+   "access": "Fixed term",
+   "url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
+   "source_url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
+   "checked": "2026-12-14"
   },
   {
    "provider": "BNF Bank",
-   "product": "Term Deposit 12M",
-   "rate": 2.1,
+   "product": "Fixed Term Account 1 Year",
+   "rate": 2.2,
    "term_months": 12,
    "min_deposit": 500,
-   "url": "https://www.bnf.bank",
-   "access": "Fixed term"
+   "access": "Fixed term",
+   "url": "https://www.bnf.bank/personal/fixed-term-account",
+   "source_url": "https://www.bnf.bank/support/articles/interest-rates",
+   "checked": "2026-12-14"
+  },
+  {
+   "provider": "BNF Bank",
+   "product": "Fixed Term Account 2 Years",
+   "rate": 2.25,
+   "term_months": 24,
+   "min_deposit": 500,
+   "access": "Fixed term",
+   "url": "https://www.bnf.bank/personal/fixed-term-account",
+   "source_url": "https://www.bnf.bank/support/articles/interest-rates",
+   "checked": "2026-12-14"
+  },
+  {
+   "provider": "APS Bank",
+   "product": "Fixed Term Deposit 1 Year",
+   "rate": 2.0,
+   "term_months": 12,
+   "min_deposit": 1000,
+   "access": "Fixed term",
+   "url": "https://www.apsbank.com.mt/term-deposit-accounts",
+   "source_url": "https://www.apsbank.com.mt/interest-rates/",
+   "checked": "2026-12-14"
   },
   {
    "provider": "Lombard Bank",
-   "product": "Term Deposit 24M",
-   "rate": 2.4,
-   "term_months": 24,
-   "min_deposit": 2500,
-   "url": "https://www.lombardmalta.com",
-   "access": "Fixed term"
+   "product": "Term Deposit 1 Year",
+   "rate": 1.0,
+   "term_months": 12,
+   "min_deposit": 2000,
+   "access": "Fixed term",
+   "url": "https://www.lombardmalta.com/en/on-euro-deposits",
+   "source_url": "https://www.lombardmalta.com/en/on-euro-deposits",
+   "checked": "2026-12-14"
   },
   {
    "provider": "HSBC Malta",
-   "product": "Fixed Deposit 12M",
-   "rate": 1.6,
+   "product": "Term Deposit 12 Months",
+   "rate": 1.0,
    "term_months": 12,
-   "min_deposit": 5000,
-   "url": "https://www.hsbc.com.mt",
-   "access": "Fixed term"
+   "min_deposit": 1000,
+   "access": "Fixed term",
+   "url": "https://www.hsbc.com.mt/savings-accounts/products/term-deposit/",
+   "source_url": "https://www.hsbc.com.mt/savings-accounts/products/term-deposit/",
+   "checked": "2026-12-14"
   }
  ],
  "personal-loans": [

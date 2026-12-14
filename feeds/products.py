@@ -6,6 +6,7 @@ Flow per category:
 Every row carries `checked` (last successful scrape) and `stale` so the UI can show freshness.
 """
 import re
+from datetime import datetime, timedelta, timezone
 
 from .common import CONFIG, SEED, STATE, OUT, html_to_text, http_get, load_json, now_iso, save_json, to_number
 
@@ -23,6 +24,9 @@ def _scrape(src):
             found[field] = to_number(m.group(1))
     if not found:
         raise ValueError("no fields matched")
+    for field, (lo, hi) in (src.get("bounds") or {}).items():  # a match outside a sane range is a wrong match, not a new price
+        if field in found and not lo <= found[field] <= hi:
+            raise ValueError(f"{field}={found[field]} outside {lo}..{hi}")
     return found
 
 
@@ -117,9 +121,19 @@ def run(status):
                 r["checked"] = st["checked"]
                 r["stale"] = st.get("stale", False)
                 r["source_url"] = st["source_url"]
+            elif r.get("checked") and r.get("source_url"):
+                r["demo"] = False  # checked by hand on the provider's own page; the date is shown next to the product
             else:
                 r.setdefault("checked", None)
                 r.setdefault("demo", True)
+            # anything not re-checked for 30 days is flagged in the table instead of passing as current
+            if r.get("checked") and not r.get("demo"):
+                try:
+                    age = datetime.now(timezone.utc) - datetime.fromisoformat(str(r["checked"]).replace("Z", "+00:00") if "T" in str(r["checked"]) else str(r["checked"]) + "T12:00:00+00:00")
+                    if age > timedelta(days=30):
+                        r["stale"] = True
+                except ValueError:
+                    pass
         if slug == "pos":
             derive_pos_costs(rows)
         score(rows, cfg["score"])

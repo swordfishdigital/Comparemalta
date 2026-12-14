@@ -2,46 +2,6 @@
  "_doc": "Ürün feed kaynakları. Her kayıt: kategori + sağlayıcı + ürün eşleşmesi, sayfa URL'si ve alan başına regex. Regex sayfanın düz metninde aranır; ilk yakalanan grup sayıya çevrilir. Sayfa düzeni değişirse kayıt 'stale' olarak işaretlenir ve son bilinen değer gösterilir. verified=false olanlar ilk çalıştırmada kontrol edilmeli.",
  "products": [
   {
-   "category": "savings",
-   "provider": "MeDirect",
-   "product": "Fixed Term 12M",
-   "url": "https://www.medirect.com.mt/savings/fixed-term-deposits",
-   "fields": {
-    "rate": "12[ -]?months?[^%]{0,80}?(\\d+[.,]\\d+)\\s*%"
-   },
-   "verified": false
-  },
-  {
-   "category": "savings",
-   "provider": "Bank of Valletta",
-   "product": "Term Deposit 12M",
-   "url": "https://www.bov.com/rates",
-   "fields": {
-    "rate": "1 Year[^%]{0,60}?(\\d+[.,]\\d+)\\s*%"
-   },
-   "verified": false
-  },
-  {
-   "category": "savings",
-   "provider": "APS Bank",
-   "product": "Fixed Term 12M",
-   "url": "https://www.apsbank.com.mt/interest-rates",
-   "fields": {
-    "rate": "12 months?[^%]{0,60}?(\\d+[.,]\\d+)\\s*%"
-   },
-   "verified": false
-  },
-  {
-   "category": "savings",
-   "provider": "BNF Bank",
-   "product": "Term Deposit 12M",
-   "url": "https://www.bnf.bank/interest-rates",
-   "fields": {
-    "rate": "12 months?[^%]{0,60}?(\\d+[.,]\\d+)\\s*%"
-   },
-   "verified": false
-  },
-  {
    "category": "mortgages",
    "provider": "Bank of Valletta",
    "product": "Home Loan",
@@ -111,6 +71,118 @@
     "price": "500\\s*Mbps[^€]{0,80}€\\s*(\\d+[.,]?\\d*)"
    },
    "verified": false
+  },
+  {
+   "category": "savings",
+   "provider": "MeDirect",
+   "product": "Fixed Term Deposit 1 Year",
+   "url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
+   "fields": {
+    "rate": "1 year (\\d+[.,]\\d+)\\s*%"
+   },
+   "bounds": {
+    "rate": [
+     0.01,
+     10
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "savings",
+   "provider": "MeDirect",
+   "product": "Fixed Term Deposit 2 Years",
+   "url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
+   "fields": {
+    "rate": "2 years (\\d+[.,]\\d+)\\s*%"
+   },
+   "bounds": {
+    "rate": [
+     0.01,
+     10
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "savings",
+   "provider": "BNF Bank",
+   "product": "Fixed Term Account 1 Year",
+   "url": "https://www.bnf.bank/support/articles/interest-rates",
+   "fields": {
+    "rate": "Standard Term Deposits.*?1 year (\\d+[.,]\\d+)\\s*%"
+   },
+   "bounds": {
+    "rate": [
+     0.01,
+     10
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "savings",
+   "provider": "BNF Bank",
+   "product": "Fixed Term Account 2 Years",
+   "url": "https://www.bnf.bank/support/articles/interest-rates",
+   "fields": {
+    "rate": "Standard Term Deposits.*?2 years (\\d+[.,]\\d+)\\s*%"
+   },
+   "bounds": {
+    "rate": [
+     0.01,
+     10
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "savings",
+   "provider": "APS Bank",
+   "product": "Fixed Term Deposit 1 Year",
+   "url": "https://www.apsbank.com.mt/interest-rates/",
+   "fields": {
+    "rate": "Fixed Term Deposit Accounts\\*.*?1 year (\\d+[.,]\\d+)\\s*%"
+   },
+   "bounds": {
+    "rate": [
+     0.01,
+     10
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "savings",
+   "provider": "Lombard Bank",
+   "product": "Term Deposit 1 Year",
+   "url": "https://www.lombardmalta.com/en/on-euro-deposits",
+   "fields": {
+    "rate": "Personal Retail Term Deposits.*?1 year (\\d+[.,]\\d+)\\s*%"
+   },
+   "bounds": {
+    "rate": [
+     0.01,
+     10
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "savings",
+   "provider": "HSBC Malta",
+   "product": "Term Deposit 12 Months",
+   "url": "https://www.hsbc.com.mt/savings-accounts/products/term-deposit/",
+   "fields": {
+    "rate": "12 months Interest p\\.a\\. (\\d+[.,]\\d+)\\s*%"
+   },
+   "bounds": {
+    "rate": [
+     0.01,
+     10
+    ]
+   },
+   "verified": true
   }
  ],
  "news": [
