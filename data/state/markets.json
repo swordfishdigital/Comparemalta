@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-14T15:30:57+00:00",
+ "updated": "2026-12-14T20:45:53+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7111.31,
-   "change_pct": -1.54
+   "price": 7012.49,
+   "change_pct": -2.91
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49093.73,
-   "change_pct": -2.63
+   "price": 48633.79,
+   "change_pct": -3.54
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 26619.113,
-   "change_pct": 0.62
+   "price": 26107.783,
+   "change_pct": -1.31
   },
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25447.21,
-   "change_pct": -1.36
+   "price": 25358.32,
+   "change_pct": -1.71
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10796.7,
-   "change_pct": -1.64
+   "price": 10757.71,
+   "change_pct": -2.0
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8243.33,
-   "change_pct": -0.81
+   "price": 8216.08,
+   "change_pct": -1.14
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6101.05,
-   "change_pct": -1.18
+   "price": 6075.15,
+   "change_pct": -1.6
   },
   {
    "name": "BIST 100",
@@ -52,40 +52,40 @@
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3696.2,
-   "change_pct": -2.78
+   "price": 3688.1,
+   "change_pct": -2.99
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 85.45,
-   "change_pct": -4.74
+   "price": 84.89,
+   "change_pct": -5.36
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0749,
-   "change_pct": -1.12
+   "price": 1.0747,
+   "change_pct": -1.14
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 43853,
-   "change_pct": -1.27
+   "price": 43346,
+   "change_pct": -2.49
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1364.86,
-   "change_pct": -0.65
+   "price": 1335.58,
+   "change_pct": -2.48
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 53.74,
-   "change_pct": 0.8
+   "price": 52.56,
+   "change_pct": -2.14
   }
  ],
  "mse": [
