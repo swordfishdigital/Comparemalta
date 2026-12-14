@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-14T08:50:43+00:00",
+ "updated": "2026-12-14T09:27:35+00:00",
  "items": [
+  {
+   "id": "c5aa1c5dead6",
+   "title": "Nationalist Party Raises €483,880 During Sunday Fundraising Marathon",
+   "url": "https://lovinmalta.com/news/news-politics/nationalist-party-raises-e483880-during-sunday-fundraising-marathon/",
+   "source": "Lovin Malta",
+   "published": "2026-12-14T09:10:51+00:00",
+   "summary": "The Nationalist Party raised a total of €483,880 during its fundraising marathon yesterday, bringing the amount collected through its fundraising marathons in 2026 to €2,970,683. During the marathon, PN leader Alex Borg ",
+   "image": "news-img/c5aa1c5dead6.jpg",
+   "topic": "Politics",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-4-2-1024x536.jpg"
+  },
+  {
+   "id": "0413ec340761",
+   "title": "UK accuses Russia of cyberattack on energy sector",
+   "url": "https://timesofmalta.com/article/uk-accuses-russia-cyberattack-energy-sector.1138550",
+   "source": "Times of Malta",
+   "published": "2026-12-14T09:06:00+00:00",
+   "summary": "British Prime Minister Andy Burnham and his wife Marie-France van Heel arrive at Miami International Airport for the G20 summit.",
+   "image": "news-img/0413ec340761.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/cbe5f4d277a3921aba9a5e92d1e79a077e0e9bc1-1797239328-cc203761-1920x1280.jpg"
+  },
+  {
+   "id": "848c1dc987e3",
+   "title": "‘This is a question of humanity’: priest appeals for help for Swatar blast victims",
+   "url": "https://newsbook.com.mt/en/this-is-a-question-of-humanity-priest-appeals-for-help-for-swatar-blast-victims/",
+   "source": "Newsbook",
+   "published": "2026-12-14T09:03:41+00:00",
+   "summary": "The parish priest of Swatar has appealed for help in finding stable accommodation for the people left homeless by the explosion that tore through a food store in the locality on 1 December, saying the community response ",
+   "image": "news-img/848c1dc987e3.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14002503/swatar-explosion-spluzjoni-aftermath-3-631x420.jpg"
+  },
+  {
+   "id": "bfc7ec840097",
+   "title": "The Phoenicia Malta Crowned World’s Leading Landmark Hotel In Historic First For Malta",
+   "url": "https://lovinmalta.com/news/local/the-phoenicia-malta-crowned-worlds-leading-landmark-hotel-in-historic-first-for-malta/",
+   "source": "Lovin Malta",
+   "published": "2026-12-14T08:51:27+00:00",
+   "summary": "The Phoenicia Malta has officially been named the World’s Leading Landmark Hotel 2026 at the World Travel Awards, becoming the first Maltese hotel to take home the prestigious title. The winners were unveiled on 12th Dec",
+   "image": "news-img/bfc7ec840097.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-3-2-1024x536.jpg"
+  },
   {
    "id": "e3bafd6544b5",
    "title": "A proposed apartment block in Bidnija aims to coexist with an ancient tomb",
@@ -36,7 +80,7 @@
   },
   {
    "id": "86d10c078959",
-   "title": "Malta’s Blue Lagoon Showcased At International RIBA Event Exploring The Future Of Architecture",
+   "title": "Malta’s Blue Lagoon Showcased At International RIBA Event Exploring The Future Of Architecture | Lovin Malta",
    "url": "https://lovinmalta.com/news/maltas-blue-lagoon-showcased-at-international-riba-event-exploring-the-future-of-architecture/",
    "source": "Lovin Malta",
    "published": "2026-12-14T08:24:20+00:00",
@@ -58,7 +102,7 @@
   },
   {
    "id": "88b6761dc6a8",
-   "title": "Instagram, WhatsApp And Facebook Hit By Major Global Outage",
+   "title": "Instagram, WhatsApp And Facebook Hit By Major Global Outage | Lovin Malta",
    "url": "https://lovinmalta.com/lifestyle/technology/instagram-whatsapp-and-facebook-hit-by-major-global-outage/",
    "source": "Lovin Malta",
    "published": "2026-12-14T08:16:49+00:00",
@@ -288,17 +332,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/a2bf5237312bdd5f7f4154568b25642b6b6d5eab-1796988907-f7da48a5-1920x1280.jpg"
   },
   {
-   "id": "4c02057cfa19",
-   "title": "Marsa families left stranded after pre-election promise",
-   "url": "https://timesofmalta.com/article/marsa-families-left-stranded-preelection-promise.1138533",
-   "source": "Times of Malta",
-   "published": "2026-12-14T05:28:00+00:00",
-   "summary": "The Marsa families were assured days before the election. Photo: Chris Sant Fournier, Kristina Vella",
-   "image": "news-img/4c02057cfa19.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/51439a3627445e275a9651d0ec252666c5be90f1-1797172223-e562b08f-1920x1280.jpeg"
-  },
-  {
    "id": "6db71331a2a2",
    "title": "Fuzzhoneys Are Celebrating 10 Years Of ‘CD Tal-Ġenn’ With A Special Gig In Valletta",
    "url": "https://lovinmalta.com/news/fuzzhoneys-are-celebrating-10-years-of-cd-tal-genn-with-a-special-gig-in-valletta/",
@@ -420,28 +453,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/04093310/Myriam-Spiteri-Debono-Stat-tan-Nazzjon-2026.jpg"
   },
   {
-   "id": "efcd063c00b9",
-   "title": "Momentum Calls For Malta To Put Its People First In Republic Day Message",
-   "url": "https://lovinmalta.com/news/local/momentum-calls-for-malta-to-put-its-people-first-in-republic-day-message/",
-   "source": "Lovin Malta",
-   "published": "2026-12-13T11:52:29+00:00",
-   "summary": "Momentum has marked Republic Day with a call for Malta to rethink its approach to population growth, infrastructure, transport and constitutional reform, arguing that the country should be planned around the people who l",
-   "image": "news-img/efcd063c00b9.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-26-1-1024x536.jpg"
-  },
-  {
-   "id": "eb04cf97fedc",
-   "title": "Guest Post: The Densification Of Fgura Without A Plan",
-   "url": "https://lovinmalta.com/opinion/guest-post-the-densification-of-fgura-without-a-plan/",
-   "source": "Lovin Malta",
-   "published": "2026-12-13T11:50:00+00:00",
-   "summary": "Fgura is a textbook example of development without a serious, long-term plan for the community, forced to live with its consequences. New apartment blocks are rapidly reshaping the town, population density is climbing, a",
-   "image": "news-img/eb04cf97fedc.jpg",
-   "topic": "Property",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-3-2-1024x536.jpg"
-  },
-  {
    "id": "5caa89ca9be4",
    "title": "Momentum urges government to diversify energy storage beyond batteries",
    "url": "https://newsbook.com.mt/en/momentum-urges-government-to-diversify-energy-storage-beyond-batteries/",
@@ -451,17 +462,6 @@
    "image": "news-img/5caa89ca9be4.jpg",
    "topic": "Business",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/03/28121052/Interconnector-Malta-Sqallija-Ragusa-1.jpg"
-  },
-  {
-   "id": "e611819d4604",
-   "title": "At least 15 Palestinians killed in Gaza since Eisenkot took office",
-   "url": "https://newsbook.com.mt/en/at-least-15-palestinians-killed-in-gaza-since-eisenkot-took-office/",
-   "source": "Newsbook",
-   "published": "2026-12-13T09:20:35+00:00",
-   "summary": "Israeli strikes and gunfire across the Gaza Strip have killed at least 15 Palestinians since Friday morning, with the toll rising to 1,763 since the so-called October 2025 ceasefire.\nThe post At least 15 Palestinians kil",
-   "image": "news-img/e611819d4604.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/13085923/Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg"
   },
   {
    "id": "2563a3fed4c7",
