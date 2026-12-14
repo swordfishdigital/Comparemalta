@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:27:42+00:00",
+ "updated": "2026-12-14T09:28:52+00:00",
  "config": {
   "business-accounts": {
    "title": "İşletme Hesapları",
@@ -1410,10 +1410,10 @@
   },
   {
    "slug": "savings",
-   "count": 6,
+   "count": 7,
    "best": "MeDirect",
-   "providers": 6,
-   "live": 0
+   "providers": 5,
+   "live": 7
   },
   {
    "slug": "personal-loans",
@@ -1427,7 +1427,7 @@
    "count": 6,
    "best": "APS Bank",
    "providers": 6,
-   "live": 0
+   "live": 1
   },
   {
    "slug": "credit-cards",
@@ -1494,9 +1494,9 @@
   }
  ],
  "coverage": {
-  "products": 105,
+  "products": 106,
   "providers": 39,
   "categories": 15,
-  "live": 42
+  "live": 50
  }
 }

@@ -4,18 +4,19 @@ _Aġġornat 14 Diċembru 2026 · https://comparemalta.ai/mt/savings/_
 
 ## Tweġiba qasira
 
-Inqabblu 6 prodotti ta' Tfaddil u Depożiti Fissi minn 6-il fornitur f'Malta, iċċekkjati 14 Diċembru 2026. L-ewwel għażla għal kull għażla: 12 xhur: MeDirect Fixed Term 12M (2.60%); 24 xhur: Lombard Bank Term Deposit 24M (2.40%). Xi figuri huma data ta' kampjun sakemm jitqabbad il-feed live ta' dak il-fornitur; iċċekkja mal-fornitur qabel tiddeċiedi.
+Inqabblu 7 prodotti ta' Tfaddil u Depożiti Fissi minn 5-il fornitur f'Malta, iċċekkjati 14 Diċembru 2026. L-ewwel għażla għal kull għażla: 12 xhur: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 xhur: MeDirect Fixed Term Deposit 2 Years (2.40%).
 
 ## Paragun sħiħ
 
 | Fornitur | Prodott | Rata | Aċċess | Terminu (xhur) | Depożitu minimu | Blue score |
 |---|---|---|---|---|---|---|
-| MeDirect | Fixed Term 12M | 2.60% | Fixed term | 12 | €1,000 | 10.0 |
-| Lombard Bank | Term Deposit 24M | 2.40% | Fixed term | 24 | €2,500 | 8.2 |
-| BNF Bank | Term Deposit 12M | 2.10% | Fixed term | 12 | €500 | 5.5 |
-| APS Bank | Fixed Term 12M | 2.00% | Fixed term | 12 | €1,000 | 4.5 |
-| HSBC Malta | Fixed Deposit 12M | 1.60% | Fixed term | 12 | €5,000 | 0.9 |
-| Bank of Valletta | Term Deposit 12M | 1.50% | Fixed term | 12 | €1,000 | 0.0 |
+| MeDirect | Fixed Term Deposit 2 Years | 2.40% | Fixed term | 24 | €100 | 10.0 |
+| MeDirect | Fixed Term Deposit 1 Year | 2.35% | Fixed term | 12 | €100 | 9.6 |
+| BNF Bank | Fixed Term Account 2 Years | 2.25% | Fixed term | 24 | €500 | 8.9 |
+| BNF Bank | Fixed Term Account 1 Year | 2.20% | Fixed term | 12 | €500 | 8.6 |
+| APS Bank | Fixed Term Deposit 1 Year | 2.00% | Fixed term | 12 | €1,000 | 7.1 |
+| Lombard Bank | Term Deposit 1 Year | 1.00% | Fixed term | 12 | €2,000 | 0.0 |
+| HSBC Malta | Term Deposit 12 Months | 1.00% | Fixed term | 12 | €1,000 | 0.0 |
 
 
 ## Kif nikklassifikaw
@@ -26,7 +27,7 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Tfaddil u Depożiti Fissi f'Malta bħalissa?**
 
-L-ewwel għażla għal kull għażla: 12 xhur: MeDirect Fixed Term 12M (2.60%); 24 xhur: Lombard Bank Term Deposit 24M (2.40%). Fil-14 Diċembru 2026, MeDirect Fixed Term 12M għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'rata ta' 2.60%.
+L-ewwel għażla għal kull għażla: 12 xhur: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 xhur: MeDirect Fixed Term Deposit 2 Years (2.40%). Fil-14 Diċembru 2026, MeDirect Fixed Term Deposit 2 Years għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'rata ta' 2.40%.
 
 **Kif jikklassifika CompareMalta.ai Tfaddil u Depożiti Fissi?**
 
@@ -38,9 +39,8 @@ Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-pa�
 
 ## Sorsi
 
-- https://www.apsbank.com.mt
-- https://www.bnf.bank
-- https://www.bov.com
-- https://www.hsbc.com.mt
-- https://www.lombardmalta.com
-- https://www.medirect.com.mt
+- https://www.apsbank.com.mt/interest-rates/
+- https://www.bnf.bank/support/articles/interest-rates
+- https://www.hsbc.com.mt/savings-accounts/products/term-deposit/
+- https://www.lombardmalta.com/en/on-euro-deposits
+- https://www.medirect.com.mt/save/fixed-term-deposit/

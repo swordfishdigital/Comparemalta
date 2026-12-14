@@ -4,18 +4,19 @@ _Updated 14 December 2026 · https://comparemalta.ai/en/savings/_
 
 ## Quick answer
 
-We compare 6 savings & term deposits from 6 providers in Malta, checked 14 December 2026. Top pick for each option: 12 months: MeDirect Fixed Term 12M (2.60%); 24 months: Lombard Bank Term Deposit 24M (2.40%). Some figures are sample data while the live feed for that provider is being connected; check with the provider before you decide.
+We compare 7 savings & term deposits from 5 providers in Malta, checked 14 December 2026. Top pick for each option: 12 months: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 months: MeDirect Fixed Term Deposit 2 Years (2.40%).
 
 ## Full comparison
 
 | Provider | Product | Rate | Access | Term (months) | Min. deposit | Blue score |
 |---|---|---|---|---|---|---|
-| MeDirect | Fixed Term 12M | 2.60% | Fixed term | 12 | €1,000 | 10.0 |
-| Lombard Bank | Term Deposit 24M | 2.40% | Fixed term | 24 | €2,500 | 8.2 |
-| BNF Bank | Term Deposit 12M | 2.10% | Fixed term | 12 | €500 | 5.5 |
-| APS Bank | Fixed Term 12M | 2.00% | Fixed term | 12 | €1,000 | 4.5 |
-| HSBC Malta | Fixed Deposit 12M | 1.60% | Fixed term | 12 | €5,000 | 0.9 |
-| Bank of Valletta | Term Deposit 12M | 1.50% | Fixed term | 12 | €1,000 | 0.0 |
+| MeDirect | Fixed Term Deposit 2 Years | 2.40% | Fixed term | 24 | €100 | 10.0 |
+| MeDirect | Fixed Term Deposit 1 Year | 2.35% | Fixed term | 12 | €100 | 9.6 |
+| BNF Bank | Fixed Term Account 2 Years | 2.25% | Fixed term | 24 | €500 | 8.9 |
+| BNF Bank | Fixed Term Account 1 Year | 2.20% | Fixed term | 12 | €500 | 8.6 |
+| APS Bank | Fixed Term Deposit 1 Year | 2.00% | Fixed term | 12 | €1,000 | 7.1 |
+| Lombard Bank | Term Deposit 1 Year | 1.00% | Fixed term | 12 | €2,000 | 0.0 |
+| HSBC Malta | Term Deposit 12 Months | 1.00% | Fixed term | 12 | €1,000 | 0.0 |
 
 
 ## How we rank
@@ -26,7 +27,7 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best savings & term deposits in Malta right now?**
 
-Top pick for each option: 12 months: MeDirect Fixed Term 12M (2.60%); 24 months: Lombard Bank Term Deposit 24M (2.40%). On 14 December 2026, MeDirect Fixed Term 12M has the highest Blue score in our comparison (10.0/10), with rate of 2.60%.
+Top pick for each option: 12 months: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 months: MeDirect Fixed Term Deposit 2 Years (2.40%). On 14 December 2026, MeDirect Fixed Term Deposit 2 Years has the highest Blue score in our comparison (10.0/10), with rate of 2.40%.
 
 **How does CompareMalta.ai rank savings & term deposits?**
 
@@ -38,9 +39,8 @@ Every day. Our feeds read the providers' websites each morning; this page was la
 
 ## Sources
 
-- https://www.apsbank.com.mt
-- https://www.bnf.bank
-- https://www.bov.com
-- https://www.hsbc.com.mt
-- https://www.lombardmalta.com
-- https://www.medirect.com.mt
+- https://www.apsbank.com.mt/interest-rates/
+- https://www.bnf.bank/support/articles/interest-rates
+- https://www.hsbc.com.mt/savings-accounts/products/term-deposit/
+- https://www.lombardmalta.com/en/on-euro-deposits
+- https://www.medirect.com.mt/save/fixed-term-deposit/

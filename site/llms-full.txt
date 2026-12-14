@@ -1,6 +1,6 @@
 # CompareMalta.ai: all current comparisons
 
-Generated 2026-12-14T09:27:42+00:00. Source: https://comparemalta.ai
+Generated 2026-12-14T09:28:52+00:00. Source: https://comparemalta.ai
 
 # Best Business Accounts in Malta
 
@@ -182,18 +182,19 @@ _Updated 14 December 2026 · https://comparemalta.ai/en/savings/_
 
 ## Quick answer
 
-We compare 6 savings & term deposits from 6 providers in Malta, checked 14 December 2026. Top pick for each option: 12 months: MeDirect Fixed Term 12M (2.60%); 24 months: Lombard Bank Term Deposit 24M (2.40%). Some figures are sample data while the live feed for that provider is being connected; check with the provider before you decide.
+We compare 7 savings & term deposits from 5 providers in Malta, checked 14 December 2026. Top pick for each option: 12 months: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 months: MeDirect Fixed Term Deposit 2 Years (2.40%).
 
 ## Full comparison
 
 | Provider | Product | Rate | Access | Term (months) | Min. deposit | Blue score |
 |---|---|---|---|---|---|---|
-| MeDirect | Fixed Term 12M | 2.60% | Fixed term | 12 | €1,000 | 10.0 |
-| Lombard Bank | Term Deposit 24M | 2.40% | Fixed term | 24 | €2,500 | 8.2 |
-| BNF Bank | Term Deposit 12M | 2.10% | Fixed term | 12 | €500 | 5.5 |
-| APS Bank | Fixed Term 12M | 2.00% | Fixed term | 12 | €1,000 | 4.5 |
-| HSBC Malta | Fixed Deposit 12M | 1.60% | Fixed term | 12 | €5,000 | 0.9 |
-| Bank of Valletta | Term Deposit 12M | 1.50% | Fixed term | 12 | €1,000 | 0.0 |
+| MeDirect | Fixed Term Deposit 2 Years | 2.40% | Fixed term | 24 | €100 | 10.0 |
+| MeDirect | Fixed Term Deposit 1 Year | 2.35% | Fixed term | 12 | €100 | 9.6 |
+| BNF Bank | Fixed Term Account 2 Years | 2.25% | Fixed term | 24 | €500 | 8.9 |
+| BNF Bank | Fixed Term Account 1 Year | 2.20% | Fixed term | 12 | €500 | 8.6 |
+| APS Bank | Fixed Term Deposit 1 Year | 2.00% | Fixed term | 12 | €1,000 | 7.1 |
+| Lombard Bank | Term Deposit 1 Year | 1.00% | Fixed term | 12 | €2,000 | 0.0 |
+| HSBC Malta | Term Deposit 12 Months | 1.00% | Fixed term | 12 | €1,000 | 0.0 |
 
 
 ## How we rank
@@ -204,7 +205,7 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best savings & term deposits in Malta right now?**
 
-Top pick for each option: 12 months: MeDirect Fixed Term 12M (2.60%); 24 months: Lombard Bank Term Deposit 24M (2.40%). On 14 December 2026, MeDirect Fixed Term 12M has the highest Blue score in our comparison (10.0/10), with rate of 2.60%.
+Top pick for each option: 12 months: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 months: MeDirect Fixed Term Deposit 2 Years (2.40%). On 14 December 2026, MeDirect Fixed Term Deposit 2 Years has the highest Blue score in our comparison (10.0/10), with rate of 2.40%.
 
 **How does CompareMalta.ai rank savings & term deposits?**
 
@@ -216,12 +217,11 @@ Every day. Our feeds read the providers' websites each morning; this page was la
 
 ## Sources
 
-- https://www.apsbank.com.mt
-- https://www.bnf.bank
-- https://www.bov.com
-- https://www.hsbc.com.mt
-- https://www.lombardmalta.com
-- https://www.medirect.com.mt
+- https://www.apsbank.com.mt/interest-rates/
+- https://www.bnf.bank/support/articles/interest-rates
+- https://www.hsbc.com.mt/savings-accounts/products/term-deposit/
+- https://www.lombardmalta.com/en/on-euro-deposits
+- https://www.medirect.com.mt/save/fixed-term-deposit/
 
 
 # Best Personal Loans in Malta
@@ -478,54 +478,54 @@ _Updated 14 December 2026 · https://comparemalta.ai/en/fx/_
 
 ## Quick answer
 
-We compare 61 FX & currency exchange from 10 providers in Malta, checked 14 December 2026. Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: wamo EUR → CHF (business) (0.57%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: MoneyGram EUR → INR (0.00%); EUR → NPR: Remitly EUR → NPR (0.70%); EUR → PHP: MoneyGram EUR → PHP (0.33%); EUR → TRY: wamo EUR → TRY (business) (0.67%); EUR → USD: wamo EUR → USD (business) (0.59%).
+We compare 61 FX & currency exchange from 10 providers in Malta, checked 14 December 2026. Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: wamo EUR → CHF (business) (0.57%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: MoneyGram EUR → INR (0.00%); EUR → NPR: Remitly EUR → NPR (0.70%); EUR → PHP: MoneyGram EUR → PHP (0.33%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: wamo EUR → USD (business) (0.58%).
 
 ## Full comparison
 
 | Provider | Product | You get for €1,000 | Total cost | Fee | Exchange rate | FX markup | Speed | Blue score |
 |---|---|---|---|---|---|---|---|---|
-| wamo | EUR → USD (business) | 1,070.00 | 0.59% | €0 | 1.0700 | 0.59% | Instant (convert) | 9.2 |
-| Wise | EUR → USD | 1,069.62 | 0.62% | €6.21 | 1.0763 | 0.00% | Within 12 h | 9.2 |
-| Remitly | EUR → USD | 1,066.55 | 0.91% | €2.99 | 1.0698 | 0.62% | - | 8.8 |
-| WorldRemit | EUR → USD | 1,063.60 | 1.18% | €0.99 | 1.0647 | 1.10% | - | 8.4 |
-| Western Union | EUR → USD | 1,062.94 | 1.24% | €2.99 | 1.0661 | 0.96% | - | 8.4 |
-| MoneyGram | EUR → USD | 1,061.33 | 1.39% | €0 | 1.0613 | 1.40% | - | 8.2 |
-| OFX | EUR → USD | 1,047.82 | 2.65% | €10.00 | 1.0584 | 1.68% | - | 6.5 |
-| Xoom | EUR → USD | 1,026.26 | 4.65% | €1.99 | 1.0283 | 4.47% | - | 3.8 |
-| Skrill | EUR → USD | 1,025.32 | 4.74% | €0 | 1.0253 | 4.75% | - | 3.7 |
-| PayPal | EUR → USD | 1,024.36 | 4.83% | €1.99 | 1.0264 | 4.65% | - | 3.6 |
-| Wise | EUR → GBP | 830.84 | 0.58% | €5.76 | 0.8357 | 0.00% | Minutes | 9.2 |
-| wamo | EUR → GBP (business) | 830.80 | 0.58% | €0 | 0.8308 | 0.58% | Instant (convert) | 9.2 |
-| Remitly | EUR → GBP | 827.50 | 0.98% | €1.99 | 0.8291 | 0.71% | - | 8.7 |
-| MoneyGram | EUR → GBP | 819.89 | 1.89% | €0 | 0.8199 | 1.82% | - | 7.5 |
+| wamo | EUR → USD (business) | 1,070.00 | 0.58% | €0 | 1.0700 | 0.58% | Instant (convert) | 9.2 |
+| Wise | EUR → USD | 1,069.62 | 0.61% | €6.21 | 1.0763 | 0.00% | Within 12 h | 9.2 |
+| Remitly | EUR → USD | 1,066.55 | 0.90% | €2.99 | 1.0698 | 0.62% | - | 8.8 |
+| WorldRemit | EUR → USD | 1,063.60 | 1.17% | €0.99 | 1.0647 | 1.10% | - | 8.4 |
+| Western Union | EUR → USD | 1,062.94 | 1.23% | €2.99 | 1.0661 | 0.96% | - | 8.4 |
+| MoneyGram | EUR → USD | 1,061.33 | 1.38% | €0 | 1.0613 | 1.40% | - | 8.2 |
+| OFX | EUR → USD | 1,047.82 | 2.64% | €10.00 | 1.0584 | 1.68% | - | 6.5 |
+| Xoom | EUR → USD | 1,026.26 | 4.64% | €1.99 | 1.0283 | 4.47% | - | 3.8 |
+| Skrill | EUR → USD | 1,025.32 | 4.73% | €0 | 1.0253 | 4.75% | - | 3.7 |
+| PayPal | EUR → USD | 1,024.36 | 4.82% | €1.99 | 1.0264 | 4.65% | - | 3.6 |
+| Wise | EUR → GBP | 830.79 | 0.58% | €5.76 | 0.8356 | 0.00% | Minutes | 9.2 |
+| wamo | EUR → GBP (business) | 830.70 | 0.59% | €0 | 0.8307 | 0.59% | Instant (convert) | 9.2 |
+| Remitly | EUR → GBP | 827.50 | 0.97% | €1.99 | 0.8291 | 0.71% | - | 8.7 |
+| MoneyGram | EUR → GBP | 819.89 | 1.88% | €0 | 0.8199 | 1.82% | - | 7.5 |
 | WorldRemit | EUR → GBP | 819.32 | 1.95% | €3.99 | 0.8226 | 1.50% | - | 7.4 |
 | OFX | EUR → GBP | 812.49 | 2.77% | €10.00 | 0.8207 | 1.72% | - | 6.3 |
 | Skrill | EUR → GBP | 795.35 | 4.82% | €0 | 0.7953 | 4.76% | - | 3.6 |
 | PayPal | EUR → GBP | 792.24 | 5.19% | €1.99 | 0.7938 | 4.94% | - | 3.1 |
-| Xoom | EUR → GBP | 772.81 | 7.52% | €1.99 | 0.7743 | 7.28% | - | 0.0 |
+| Xoom | EUR → GBP | 772.81 | 7.51% | €1.99 | 0.7743 | 7.28% | - | 0.0 |
 | wamo | EUR → CHF (business) | 925.30 | 0.57% | €0 | 0.9253 | 0.57% | Instant (convert) | 9.2 |
 | Wise | EUR → CHF | 925.09 | 0.60% | €5.97 | 0.9306 | 0.00% | Minutes | 9.2 |
 | Xoom | EUR → CHF | 907.95 | 2.44% | €2.99 | 0.9107 | 2.12% | - | 6.8 |
 | OFX | EUR → CHF | 900.61 | 3.23% | €10.00 | 0.9097 | 2.22% | - | 5.7 |
 | PayPal | EUR → CHF | 883.70 | 5.04% | €1.99 | 0.8855 | 4.82% | - | 3.3 |
 | MoneyGram | EUR → CHF | 867.10 | 6.83% | €4.99 | 0.8715 | 6.33% | - | 0.9 |
-| wamo | EUR → TRY (business) | 54,773.90 | 0.67% | €0 | 54.7739 | 0.67% | Instant (convert) | 9.1 |
-| Wise | EUR → TRY | 54,759.62 | 0.69% | €6.92 | 55.1412 | 0.00% | Within 4 h | 9.1 |
+| Wise | EUR → TRY | 54,759.52 | 0.69% | €6.92 | 55.1411 | 0.00% | Within 4 h | 9.1 |
+| wamo | EUR → TRY (business) | 54,722.40 | 0.76% | €0 | 54.7224 | 0.76% | Instant (convert) | 9.0 |
 | Remitly | EUR → TRY | 54,536.31 | 1.10% | €2.99 | 54.6999 | 0.80% | - | 8.5 |
-| MoneyGram | EUR → TRY | 54,291.82 | 1.54% | €0 | 54.2918 | 1.54% | - | 8.0 |
+| MoneyGram | EUR → TRY | 54,291.82 | 1.54% | €0 | 54.2918 | 1.54% | - | 7.9 |
 | Western Union | EUR → TRY | 53,976.60 | 2.11% | €2.99 | 54.1385 | 1.82% | - | 7.2 |
 | OFX | EUR → TRY | 53,506.98 | 2.96% | €10.00 | 54.0475 | 1.98% | - | 6.1 |
 | MoneyGram | EUR → PHP | 68,864.50 | 0.33% | €0.90 | 68.9265 | 0.23% | - | 9.6 |
 | WorldRemit | EUR → PHP | 68,603.97 | 0.71% | €1.99 | 68.7408 | 0.50% | - | 9.1 |
-| Wise | EUR → PHP | 68,585.75 | 0.73% | €7.32 | 69.0915 | 0.00% | Within 1 day | 9.0 |
+| Wise | EUR → PHP | 68,586.74 | 0.73% | €7.32 | 69.0925 | 0.00% | Within 1 day | 9.0 |
 | Remitly | EUR → PHP | 68,171.13 | 1.33% | €1.99 | 68.3071 | 1.13% | - | 8.2 |
-| Western Union | EUR → PHP | 67,886.60 | 1.74% | €0.99 | 67.9539 | 1.64% | - | 7.7 |
+| Western Union | EUR → PHP | 67,886.60 | 1.75% | €0.99 | 67.9539 | 1.64% | - | 7.7 |
 | Xoom | EUR → PHP | 66,985.62 | 3.05% | €2.99 | 67.1865 | 2.75% | - | 5.9 |
-| OFX | EUR → PHP | 65,827.12 | 4.72% | €10.00 | 66.4920 | 3.76% | - | 3.7 |
+| OFX | EUR → PHP | 65,827.12 | 4.73% | €10.00 | 66.4920 | 3.76% | - | 3.7 |
 | PayPal | EUR → PHP | 65,422.28 | 5.31% | €3.99 | 65.6844 | 4.93% | - | 2.9 |
 | MoneyGram | EUR → INR | 99,219.46 | 0.00% | €0 | 99.2195 | 0.03% | - | 10.0 |
 | Remitly | EUR → INR | 98,584.09 | 0.64% | €2.99 | 98.8797 | 0.37% | - | 9.1 |
-| Wise | EUR → INR | 98,571.72 | 0.65% | €6.71 | 99.2376 | 0.00% | Minutes | 9.1 |
+| Wise | EUR → INR | 98,566.35 | 0.66% | €6.71 | 99.2322 | 0.00% | Minutes | 9.1 |
 | Skrill | EUR → INR | 98,470.87 | 0.75% | €0 | 98.4709 | 0.78% | - | 9.0 |
 | WorldRemit | EUR → INR | 98,011.56 | 1.22% | €1.99 | 98.2070 | 1.05% | - | 8.4 |
 | Xoom | EUR → INR | 97,968.47 | 1.26% | €0 | 97.9685 | 1.29% | - | 8.3 |
@@ -536,15 +536,15 @@ We compare 61 FX & currency exchange from 10 providers in Malta, checked 14 Dece
 | Skrill | EUR → NPR | 155,757.01 | 1.90% | €0 | 155.7570 | 1.92% | - | 7.5 |
 | Western Union | EUR → NPR | 155,546.11 | 2.03% | €2.99 | 156.0126 | 1.76% | - | 7.3 |
 | Xoom | EUR → NPR | 155,228.67 | 2.23% | €0 | 155.2287 | 2.25% | - | 7.0 |
-| Wise | EUR → AUD | 1,647.48 | 0.54% | €5.36 | 1.6564 | 0.00% | Minutes | 9.3 |
-| wamo | EUR → AUD (business) | 1,646.50 | 0.60% | €0 | 1.6465 | 0.60% | Instant (convert) | 9.2 |
-| MoneyGram | EUR → AUD | 1,627.59 | 1.74% | €0 | 1.6276 | 1.72% | - | 7.7 |
-| Remitly | EUR → AUD | 1,626.32 | 1.81% | €2.99 | 1.6312 | 1.51% | - | 7.6 |
-| Skrill | EUR → AUD | 1,623.94 | 1.96% | €0 | 1.6239 | 1.94% | - | 7.4 |
-| Xoom | EUR → AUD | 1,622.14 | 2.07% | €1.99 | 1.6254 | 1.86% | - | 7.2 |
-| OFX | EUR → AUD | 1,611.06 | 2.73% | €10.00 | 1.6273 | 1.74% | - | 6.4 |
-| PayPal | EUR → AUD | 1,567.79 | 5.35% | €3.99 | 1.5741 | 4.96% | - | 2.9 |
-| Western Union | EUR → AUD | 1,559.67 | 5.84% | €2.99 | 1.5643 | 5.54% | - | 2.2 |
+| Wise | EUR → AUD | 1,647.22 | 0.54% | €5.36 | 1.6561 | 0.00% | Minutes | 9.3 |
+| wamo | EUR → AUD (business) | 1,646.40 | 0.59% | €0 | 1.6464 | 0.59% | Instant (convert) | 9.2 |
+| MoneyGram | EUR → AUD | 1,627.59 | 1.72% | €0 | 1.6276 | 1.72% | - | 7.7 |
+| Remitly | EUR → AUD | 1,626.32 | 1.80% | €2.99 | 1.6312 | 1.51% | - | 7.6 |
+| Skrill | EUR → AUD | 1,623.94 | 1.94% | €0 | 1.6239 | 1.94% | - | 7.4 |
+| Xoom | EUR → AUD | 1,622.14 | 2.05% | €1.99 | 1.6254 | 1.86% | - | 7.3 |
+| OFX | EUR → AUD | 1,611.06 | 2.72% | €10.00 | 1.6273 | 1.74% | - | 6.4 |
+| PayPal | EUR → AUD | 1,567.79 | 5.33% | €3.99 | 1.5741 | 4.96% | - | 2.9 |
+| Western Union | EUR → AUD | 1,559.67 | 5.82% | €2.99 | 1.5643 | 5.54% | - | 2.3 |
 
 - wamo EUR → USD (business): Business accounts only (EEA or Swiss registered). wamo's margin is in the rate and there is no FX fee; converting between your wamo balances is instant, and sending abroad adds your plan's transfer fee.
 - wamo EUR → GBP (business): Business accounts only (EEA or Swiss registered). wamo's margin is in the rate and there is no FX fee; converting between your wamo balances is instant, and sending abroad adds your plan's transfer fee.
@@ -560,7 +560,7 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best FX & currency exchange in Malta right now?**
 
-Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: wamo EUR → CHF (business) (0.57%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: MoneyGram EUR → INR (0.00%); EUR → NPR: Remitly EUR → NPR (0.70%); EUR → PHP: MoneyGram EUR → PHP (0.33%); EUR → TRY: wamo EUR → TRY (business) (0.67%); EUR → USD: wamo EUR → USD (business) (0.59%). On 14 December 2026, wamo EUR → USD (business) has the highest Blue score in our comparison (9.2/10), with total cost of 0.59%.
+Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: wamo EUR → CHF (business) (0.57%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: MoneyGram EUR → INR (0.00%); EUR → NPR: Remitly EUR → NPR (0.70%); EUR → PHP: MoneyGram EUR → PHP (0.33%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: wamo EUR → USD (business) (0.58%). On 14 December 2026, wamo EUR → USD (business) has the highest Blue score in our comparison (9.2/10), with total cost of 0.58%.
 
 **How does CompareMalta.ai rank FX & currency exchange?**
 
