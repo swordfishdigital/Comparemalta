@@ -211,54 +211,6 @@
     ]
    },
    "verified": true
-  },
-  {
-   "category": "telco-mobile",
-   "provider": "Epic",
-   "product": "Basic",
-   "url": "https://www.epic.com.mt/paymonthlyplans/",
-   "fields": {
-    "price": "Basic €[\\d.]+ €[\\d.]+\\*?/ ?mo\\. €(\\d+[.,]\\d+) after 12 months"
-   },
-   "bounds": {
-    "price": [
-     5,
-     80
-    ]
-   },
-   "verified": true
-  },
-  {
-   "category": "telco-mobile",
-   "provider": "Epic",
-   "product": "Standard",
-   "url": "https://www.epic.com.mt/paymonthlyplans/",
-   "fields": {
-    "price": "Standard TRENDING PLAN €[\\d.]+ €[\\d.]+\\*?/ ?mo\\. €(\\d+[.,]\\d+) after 12 months"
-   },
-   "bounds": {
-    "price": [
-     5,
-     80
-    ]
-   },
-   "verified": true
-  },
-  {
-   "category": "telco-mobile",
-   "provider": "Epic",
-   "product": "Extra",
-   "url": "https://www.epic.com.mt/paymonthlyplans/",
-   "fields": {
-    "price": "Extra €[\\d.]+ €[\\d.]+\\*?/ ?mo\\. €(\\d+[.,]\\d+) after 12 months"
-   },
-   "bounds": {
-    "price": [
-     5,
-     80
-    ]
-   },
-   "verified": true
   }
  ],
  "news": [
