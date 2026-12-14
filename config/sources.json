@@ -43,26 +43,6 @@
    "verified": false
   },
   {
-   "category": "telco-mobile",
-   "provider": "GO",
-   "product": "Postpaid Unlimited",
-   "url": "https://www.go.com.mt/mobile",
-   "fields": {
-    "price": "Unlimited[^€]{0,80}€\\s*(\\d+[.,]?\\d*)"
-   },
-   "verified": false
-  },
-  {
-   "category": "telco-mobile",
-   "provider": "Epic",
-   "product": "Epic Unlimited",
-   "url": "https://www.epic.com.mt/mobile",
-   "fields": {
-    "price": "Unlimited[^€]{0,80}€\\s*(\\d+[.,]?\\d*)"
-   },
-   "verified": false
-  },
-  {
    "category": "telco-broadband",
    "provider": "Melita",
    "product": "Internet 500",
@@ -180,6 +160,102 @@
     "rate": [
      0.01,
      10
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "telco-mobile",
+   "provider": "GO",
+   "product": "Freedom Data (data only)",
+   "url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "fields": {
+    "price": "Freedom Data €[\\d.]+ per month .*?€(\\d+[.,]\\d+) per month thereafter"
+   },
+   "bounds": {
+    "price": [
+     5,
+     80
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "telco-mobile",
+   "provider": "GO",
+   "product": "Freedom Data & Talk",
+   "url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "fields": {
+    "price": "Freedom Data & Talk €[\\d.]+ per month .*?€(\\d+[.,]\\d+) per month thereafter"
+   },
+   "bounds": {
+    "price": [
+     5,
+     80
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "telco-mobile",
+   "provider": "GO",
+   "product": "Freedom Plus",
+   "url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "fields": {
+    "price": "Freedom Plus €[\\d.]+ per month .*?€(\\d+[.,]\\d+) per month thereafter"
+   },
+   "bounds": {
+    "price": [
+     5,
+     80
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "telco-mobile",
+   "provider": "Epic",
+   "product": "Basic",
+   "url": "https://www.epic.com.mt/paymonthlyplans/",
+   "fields": {
+    "price": "Basic €[\\d.]+ €[\\d.]+\\*?/ ?mo\\. €(\\d+[.,]\\d+) after 12 months"
+   },
+   "bounds": {
+    "price": [
+     5,
+     80
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "telco-mobile",
+   "provider": "Epic",
+   "product": "Standard",
+   "url": "https://www.epic.com.mt/paymonthlyplans/",
+   "fields": {
+    "price": "Standard TRENDING PLAN €[\\d.]+ €[\\d.]+\\*?/ ?mo\\. €(\\d+[.,]\\d+) after 12 months"
+   },
+   "bounds": {
+    "price": [
+     5,
+     80
+    ]
+   },
+   "verified": true
+  },
+  {
+   "category": "telco-mobile",
+   "provider": "Epic",
+   "product": "Extra",
+   "url": "https://www.epic.com.mt/paymonthlyplans/",
+   "fields": {
+    "price": "Extra €[\\d.]+ €[\\d.]+\\*?/ ?mo\\. €(\\d+[.,]\\d+) after 12 months"
+   },
+   "bounds": {
+    "price": [
+     5,
+     80
     ]
    },
    "verified": true

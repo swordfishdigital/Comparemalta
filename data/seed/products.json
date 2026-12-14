@@ -703,57 +703,111 @@
  "telco-mobile": [
   {
    "provider": "GO",
-   "product": "Postpaid Unlimited",
-   "price": 30,
+   "product": "Freedom Data (data only)",
+   "price": 15.99,
    "data_gb": 999,
-   "eu_roaming_gb": 25,
-   "contract": "12 months",
-   "url": "https://www.go.com.mt"
+   "eu_roaming_gb": 80,
+   "contract": "24 months",
+   "url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "checked": "2026-12-14",
+   "note": "€5.99 a month for the first 6 months, then €15.99. Unlimited local data. €1 off a month with direct debit."
   },
   {
    "provider": "GO",
-   "product": "Prepaid 15",
-   "price": 15,
-   "data_gb": 40,
-   "eu_roaming_gb": 8,
-   "contract": "None",
-   "url": "https://www.go.com.mt"
+   "product": "Freedom Data & Talk",
+   "price": 26.99,
+   "data_gb": 999,
+   "eu_roaming_gb": 80,
+   "contract": "24 months",
+   "url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "checked": "2026-12-14",
+   "note": "€5.99 a month for the first 6 months, then €26.99. Unlimited local data, minutes and SMS. €1 off a month with direct debit."
+  },
+  {
+   "provider": "GO",
+   "product": "Freedom Plus",
+   "price": 30.99,
+   "data_gb": 999,
+   "eu_roaming_gb": 80,
+   "contract": "24 months",
+   "url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/",
+   "checked": "2026-12-14",
+   "note": "First 6 months free, then €30.99. Unlimited local data, minutes and SMS, 2 GB non-EU travel data and GO Rewards Plus discounts."
   },
   {
    "provider": "Epic",
-   "product": "Epic Unlimited",
-   "price": 30,
+   "product": "Basic",
+   "price": 19.99,
    "data_gb": 999,
-   "eu_roaming_gb": 28,
-   "contract": "12 months",
-   "url": "https://www.epic.com.mt"
+   "eu_roaming_gb": 50,
+   "contract": null,
+   "url": "https://www.epic.com.mt/paymonthlyplans/",
+   "source_url": "https://www.epic.com.mt/paymonthlyplans/",
+   "checked": "2026-12-14",
+   "note": "€8.49 a month for the first 12 months, then €19.99. Unlimited local data, minutes and SMS at basic speed (no 5G). €5 less with Epic Home Internet."
   },
   {
    "provider": "Epic",
-   "product": "Epic 10",
-   "price": 10,
-   "data_gb": 20,
-   "eu_roaming_gb": 5,
-   "contract": "None",
-   "url": "https://www.epic.com.mt"
-  },
-  {
-   "provider": "Melita",
-   "product": "Mobile 50GB",
-   "price": 20,
-   "data_gb": 50,
-   "eu_roaming_gb": 15,
-   "contract": "12 months",
-   "url": "https://www.melita.com"
-  },
-  {
-   "provider": "Melita",
-   "product": "Mobile Unlimited",
-   "price": 28,
+   "product": "Standard",
+   "price": 29.99,
    "data_gb": 999,
-   "eu_roaming_gb": 22,
-   "contract": "12 months",
-   "url": "https://www.melita.com"
+   "eu_roaming_gb": 62,
+   "contract": null,
+   "url": "https://www.epic.com.mt/paymonthlyplans/",
+   "source_url": "https://www.epic.com.mt/paymonthlyplans/",
+   "checked": "2026-12-14",
+   "note": "€13.49 a month for the first 12 months, then €29.99. Unlimited local data, minutes and SMS on 5G, unlimited calls and SMS in the EU and UK. €5 less with Epic Home Internet."
+  },
+  {
+   "provider": "Epic",
+   "product": "Extra",
+   "price": 36.99,
+   "data_gb": 999,
+   "eu_roaming_gb": 81,
+   "contract": null,
+   "url": "https://www.epic.com.mt/paymonthlyplans/",
+   "source_url": "https://www.epic.com.mt/paymonthlyplans/",
+   "checked": "2026-12-14",
+   "note": "€16.99 a month for the first 12 months, then €36.99. As Standard plus 1 GB international data and 200 international minutes and SMS. €5 less with Epic Home Internet."
+  },
+  {
+   "provider": "Melita",
+   "product": "Endless Data (data only)",
+   "price": 14.95,
+   "data_gb": 999,
+   "eu_roaming_gb": 40,
+   "contract": "24 months",
+   "url": "https://www.melita.com/mobile/postpaid-plans/",
+   "source_url": "https://www.melita.com/mobile/postpaid-plans/",
+   "checked": "2026-12-14",
+   "note": "€4.95 a month for the first 6 months. €14.95 after that on its own, or €9.95 with Melita home internet. Unlimited local data on 5G."
+  },
+  {
+   "provider": "Melita",
+   "product": "Endless Data and Voice",
+   "price": 19.95,
+   "data_gb": 999,
+   "eu_roaming_gb": 50,
+   "contract": "24 months",
+   "url": "https://www.melita.com/mobile/postpaid-plans/",
+   "source_url": "https://www.melita.com/mobile/postpaid-plans/",
+   "checked": "2026-12-14",
+   "note": "€4.95 a month for the first 6 months. €19.95 after that on its own, or €14.95 with Melita home internet. Unlimited local data, calls and SMS."
+  },
+  {
+   "provider": "Melita",
+   "product": "Endless International",
+   "price": 24.95,
+   "data_gb": 999,
+   "eu_roaming_gb": 70,
+   "contract": "24 months",
+   "url": "https://www.melita.com/mobile/postpaid-plans/",
+   "source_url": "https://www.melita.com/mobile/postpaid-plans/",
+   "checked": "2026-12-14",
+   "note": "€4.95 a month for the first 6 months. €24.95 after that on its own, or €19.95 with Melita home internet. Adds unlimited international calls and SMS."
   }
  ],
  "telco-broadband": [
