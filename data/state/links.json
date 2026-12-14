@@ -274,5 +274,9 @@
  "https://www.revolut.com/en-MT/our-pricing-plans": {
   "ok": true,
   "checked": "2026-12-13T19:02:11+00:00"
+ },
+ "https://wamo.io/currency-exchange": {
+  "ok": true,
+  "checked": "2026-12-14T08:38:04+00:00"
  }
 }
