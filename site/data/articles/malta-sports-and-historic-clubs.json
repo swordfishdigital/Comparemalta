@@ -698,10 +698,12 @@
      ],
      "image": "article-img/malta-sports-and-historic-clubs/12.jpg",
      "image_alt": "Luxol Basketball Club",
-     "image_site": "https://luxol-basketball-club.odoo.com/",
+     "image_query": "File:Hamersley indoor basketball court 1.jpg",
      "credit": {
-      "site": "luxol-basketball-club.odoo.com",
-      "url": "https://luxol-basketball-club.odoo.com/"
+      "author": "Orderinchaos",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hamersley_indoor_basketball_court_1.jpg",
+      "file": "File:Hamersley indoor basketball court 1.jpg"
      }
     },
     {
@@ -736,10 +738,12 @@
      ],
      "image": "article-img/malta-sports-and-historic-clubs/13.jpg",
      "image_alt": "Starlites Naxxar",
-     "image_site": "https://starlitesbasketball.net/",
+     "image_query": "File:Open net (7190004572).jpg",
      "credit": {
-      "site": "starlitesbasketball.net",
-      "url": "https://starlitesbasketball.net/"
+      "author": "Håkan Dahlström",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Open_net_(7190004572).jpg",
+      "file": "File:Open net (7190004572).jpg"
      }
     },
     {
@@ -763,8 +767,15 @@
      "no_map": true,
      "schema_type": "SportsTeam",
      "actions": [],
-     "image": "article-img/malta-sports-and-historic-clubs/card-basketball.svg",
-     "image_alt": "Hibernians Basketball"
+     "image": "article-img/malta-sports-and-historic-clubs/14.jpg",
+     "image_alt": "Hibernians Basketball",
+     "image_query": "File:Basketball net.jpg",
+     "credit": {
+      "author": "J.smith",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Basketball_net.jpg",
+      "file": "File:Basketball net.jpg"
+     }
     },
     {
      "name": "Gżira Athleta",
@@ -787,9 +798,15 @@
      "no_map": true,
      "schema_type": "SportsTeam",
      "actions": [],
-     "image": "article-img/malta-sports-and-historic-clubs/card-basketball.svg",
+     "image": "article-img/malta-sports-and-historic-clubs/15.jpg",
      "image_alt": "Gżira Athleta",
-     "image_site": "https://www.athletabasketball.com/"
+     "image_query": "File:Hamersley indoor basketball court 2.jpg",
+     "credit": {
+      "author": "Orderinchaos",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hamersley_indoor_basketball_court_2.jpg",
+      "file": "File:Hamersley indoor basketball court 2.jpg"
+     }
     }
    ]
   },
@@ -820,7 +837,7 @@
       "it": "Il calendario più fitto dell'isola su più studi, dal vinyasa e hot yoga all'aerial, trapeze e sound bath. Le lezioni singole costano circa 15-20 €."
      },
      "no_map": true,
-     "image": "article-img/malta-sports-and-historic-clubs/card-yoga.svg",
+     "image": "article-img/malta-sports-and-historic-clubs/16.jpg",
      "image_alt": "Island Yoga Malta",
      "schema_type": "SportsActivityLocation",
      "actions": [
@@ -833,7 +850,13 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Island+Yoga+Malta+Sliema"
       }
      ],
-     "image_site": "https://www.islandyogamalta.com/"
+     "image_query": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Sliema Beach.jpg",
+     "credit": {
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Sliema_-_Sliema_Promenade_-_Sliema_Beach.jpg",
+      "file": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Sliema Beach.jpg"
+     }
     },
     {
      "name": "Hot Yoga & Pilates Malta (HYP)",
@@ -867,10 +890,12 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Hot+Yoga+and+Pilates+Malta+Sliema"
       }
      ],
-     "image_site": "https://www.hotyogamalta.com/",
+     "image_query": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Fond Ghadir Beach 04.jpg",
      "credit": {
-      "site": "hotyogamalta.com",
-      "url": "https://www.hotyogamalta.com/"
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Sliema_-_Sliema_Promenade_-_Fond_Ghadir_Beach_04.jpg",
+      "file": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Fond Ghadir Beach 04.jpg"
      }
     },
     {
@@ -905,10 +930,12 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Yoga+Malta+Manoel+Island"
       }
      ],
-     "image_site": "https://www.yogamalta.com/",
+     "image_query": "File:Malta - Manoel Island - Triq Il-Forti Manoel - Gżira Harbour 01.jpg",
      "credit": {
-      "site": "yogamalta.com",
-      "url": "https://www.yogamalta.com/"
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Manoel_Island_-_Triq_Il-Forti_Manoel_-_G%C5%BCira_Harbour_01.jpg",
+      "file": "File:Malta - Manoel Island - Triq Il-Forti Manoel - Gżira Harbour 01.jpg"
      }
     },
     {
@@ -930,7 +957,7 @@
       "it": "Lezioni quotidiane all'aperto in alcuni dei luoghi più belli di Gozo, come Xwejni e le saline, oltre a ritiri di yoga e trekking."
      },
      "no_map": true,
-     "image": "article-img/malta-sports-and-historic-clubs/card-yoga.svg",
+     "image": "article-img/malta-sports-and-historic-clubs/19.jpg",
      "image_alt": "Yellow Rock Yoga Gozo",
      "schema_type": "SportsActivityLocation",
      "actions": [
@@ -943,7 +970,13 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Yellow+Rock+Yoga+Gozo"
       }
      ],
-     "image_site": "https://www.yellowrockyogagozo.com/"
+     "image_query": "File:Xwejni Bay salt pans.jpg",
+     "credit": {
+      "author": "Marika Caruana",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Xwejni_Bay_salt_pans.jpg",
+      "file": "File:Xwejni Bay salt pans.jpg"
+     }
     }
    ]
   },
@@ -992,10 +1025,12 @@
        "url": "https://www.google.com/maps/search/?api=1&query=Best+Gyms+Malta"
       }
      ],
-     "image_site": "https://www.bestgymsmalta.com/",
+     "image_query": "File:Health club in Gothenburg Sweden in March 2025.jpg",
      "credit": {
-      "site": "bestgymsmalta.com",
-      "url": "https://www.bestgymsmalta.com/"
+      "author": "R",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Health_club_in_Gothenburg_Sweden_in_March_2025.jpg",
+      "file": "File:Health club in Gothenburg Sweden in March 2025.jpg"
      }
     },
     {
@@ -1093,7 +1128,7 @@
       "it": "La piscina nazionale di SportMalta è il modo più economico per allenarsi: abbonamento annuale adulti 200 €, o 12 € a ingresso. Qui si allenano in inverno molti club di pallanuoto e nuoto."
      },
      "no_map": true,
-     "image": "article-img/malta-sports-and-historic-clubs/card-swim.svg",
+     "image": "article-img/malta-sports-and-historic-clubs/23.jpg",
      "image_alt": "National Pool Complex, Tal-Qroqq",
      "schema_type": "SportsActivityLocation",
      "actions": [
@@ -1106,7 +1141,13 @@
        "url": "https://www.google.com/maps/search/?api=1&query=National+Pool+Complex+Tal-Qroqq+Msida"
       }
      ],
-     "image_site": "https://www.sportmalta.org.mt/"
+     "image_query": "File:University of Malta Institute for Physical Education and Sport, and swimming pool.jpg",
+     "credit": {
+      "author": "Christian Camenzuli",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:University_of_Malta_Institute_for_Physical_Education_and_Sport,_and_swimming_pool.jpg",
+      "file": "File:University of Malta Institute for Physical Education and Sport, and swimming pool.jpg"
+     }
     }
    ]
   }

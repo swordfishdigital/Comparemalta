@@ -1004,49 +1004,54 @@
   "v": 2
  },
  "malta-sports-and-historic-clubs/12": {
-  "query": "https://luxol-basketball-club.odoo.com/",
+  "query": "File:Hamersley indoor basketball court 1.jpg",
   "credit": {
-   "site": "luxol-basketball-club.odoo.com",
-   "url": "https://luxol-basketball-club.odoo.com/"
+   "author": "Orderinchaos",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hamersley_indoor_basketball_court_1.jpg",
+   "file": "File:Hamersley indoor basketball court 1.jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "malta-sports-and-historic-clubs/13": {
-  "query": "https://starlitesbasketball.net/",
+  "query": "File:Open net (7190004572).jpg",
   "credit": {
-   "site": "starlitesbasketball.net",
-   "url": "https://starlitesbasketball.net/"
+   "author": "Håkan Dahlström",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Open_net_(7190004572).jpg",
+   "file": "File:Open net (7190004572).jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "malta-sports-and-historic-clubs/17": {
-  "query": "https://www.hotyogamalta.com/",
+  "query": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Fond Ghadir Beach 04.jpg",
   "credit": {
-   "site": "hotyogamalta.com",
-   "url": "https://www.hotyogamalta.com/"
+   "author": "Txllxt TxllxT",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Sliema_-_Sliema_Promenade_-_Fond_Ghadir_Beach_04.jpg",
+   "file": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Fond Ghadir Beach 04.jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "malta-sports-and-historic-clubs/18": {
-  "query": "https://www.yogamalta.com/",
+  "query": "File:Malta - Manoel Island - Triq Il-Forti Manoel - Gżira Harbour 01.jpg",
   "credit": {
-   "site": "yogamalta.com",
-   "url": "https://www.yogamalta.com/"
+   "author": "Txllxt TxllxT",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Manoel_Island_-_Triq_Il-Forti_Manoel_-_G%C5%BCira_Harbour_01.jpg",
+   "file": "File:Malta - Manoel Island - Triq Il-Forti Manoel - Gżira Harbour 01.jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "malta-sports-and-historic-clubs/20": {
-  "query": "https://www.bestgymsmalta.com/",
+  "query": "File:Health club in Gothenburg Sweden in March 2025.jpg",
   "credit": {
-   "site": "bestgymsmalta.com",
-   "url": "https://www.bestgymsmalta.com/"
+   "author": "R",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Health_club_in_Gothenburg_Sweden_in_March_2025.jpg",
+   "file": "File:Health club in Gothenburg Sweden in March 2025.jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "malta-sports-and-historic-clubs/21": {
   "query": "https://www.fortfitness.com.mt/",
@@ -1065,5 +1070,55 @@
   },
   "v": 3,
   "crop": null
+ },
+ "malta-sports-and-historic-clubs/14": {
+  "query": "File:Basketball net.jpg",
+  "credit": {
+   "author": "J.smith",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Basketball_net.jpg",
+   "file": "File:Basketball net.jpg"
+  },
+  "v": 2
+ },
+ "malta-sports-and-historic-clubs/15": {
+  "query": "File:Hamersley indoor basketball court 2.jpg",
+  "credit": {
+   "author": "Orderinchaos",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hamersley_indoor_basketball_court_2.jpg",
+   "file": "File:Hamersley indoor basketball court 2.jpg"
+  },
+  "v": 2
+ },
+ "malta-sports-and-historic-clubs/16": {
+  "query": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Sliema Beach.jpg",
+  "credit": {
+   "author": "Txllxt TxllxT",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Sliema_-_Sliema_Promenade_-_Sliema_Beach.jpg",
+   "file": "File:Malta - St. Julian's - Sliema - Sliema Promenade - Sliema Beach.jpg"
+  },
+  "v": 2
+ },
+ "malta-sports-and-historic-clubs/19": {
+  "query": "File:Xwejni Bay salt pans.jpg",
+  "credit": {
+   "author": "Marika Caruana",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Xwejni_Bay_salt_pans.jpg",
+   "file": "File:Xwejni Bay salt pans.jpg"
+  },
+  "v": 2
+ },
+ "malta-sports-and-historic-clubs/23": {
+  "query": "File:University of Malta Institute for Physical Education and Sport, and swimming pool.jpg",
+  "credit": {
+   "author": "Christian Camenzuli",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:University_of_Malta_Institute_for_Physical_Education_and_Sport,_and_swimming_pool.jpg",
+   "file": "File:University of Malta Institute for Physical Education and Sport, and swimming pool.jpg"
+  },
+  "v": 2
  }
 }
