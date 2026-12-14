@@ -4,7 +4,7 @@ _Aggiornato il 14 dicembre 2026 · https://comparemalta.ai/it/fx/_
 
 ## Risposta rapida
 
-Confrontiamo 56 offerte di cambio valuta e trasferimenti di 9 fornitori a Malta, verificate il 14 dicembre 2026. Prima scelta per ogni opzione: EUR → AUD: Wise EUR → AUD (0,52%); EUR → CHF: Wise EUR → CHF (0,60%); EUR → GBP: Wise EUR → GBP (0,58%); EUR → INR: MoneyGram EUR → INR (0,00%); EUR → NPR: Remitly EUR → NPR (0,67%); EUR → PHP: MoneyGram EUR → PHP (0,31%); EUR → TRY: Wise EUR → TRY (0,69%); EUR → USD: Wise EUR → USD (0,62%).
+Confrontiamo 56 offerte di cambio valuta e trasferimenti di 9 fornitori a Malta, verificate il 14 dicembre 2026. Prima scelta per ogni opzione: EUR → AUD: Wise EUR → AUD (0,52%); EUR → CHF: Wise EUR → CHF (0,60%); EUR → GBP: Wise EUR → GBP (0,57%); EUR → INR: MoneyGram EUR → INR (0,00%); EUR → NPR: Remitly EUR → NPR (0,67%); EUR → PHP: MoneyGram EUR → PHP (0,37%); EUR → TRY: Wise EUR → TRY (0,69%); EUR → USD: Wise EUR → USD (0,62%).
 
 ## Confronto completo
 
@@ -19,7 +19,7 @@ Confrontiamo 56 offerte di cambio valuta e trasferimenti di 9 fornitori a Malta,
 | Xoom | EUR → USD | 1.028,36 | 4,63% | €1,99 | 1,0304 | 4,47% | - | 3,8 |
 | Skrill | EUR → USD | 1.027,42 | 4,71% | €0 | 1,0274 | 4,75% | - | 3,7 |
 | PayPal | EUR → USD | 1.025,21 | 4,92% | €1,99 | 1,0273 | 4,76% | - | 3,4 |
-| Wise | EUR → GBP | 830,19 | 0,58% | €5,76 | 0,8350 | 0,00% | Minutes | 9,2 |
+| Wise | EUR → GBP | 830,24 | 0,57% | €5,76 | 0,8350 | 0,00% | Minutes | 9,2 |
 | Remitly | EUR → GBP | 827,25 | 0,93% | €1,99 | 0,8289 | 0,71% | - | 8,8 |
 | MoneyGram | EUR → GBP | 819,65 | 1,84% | €0 | 0,8196 | 1,82% | - | 7,5 |
 | WorldRemit | EUR → GBP | 818,92 | 1,93% | €3,99 | 0,8222 | 1,52% | - | 7,4 |
@@ -37,24 +37,24 @@ Confrontiamo 56 offerte di cambio valuta e trasferimenti di 9 fornitori a Malta,
 | MoneyGram | EUR → TRY | 54.408,79 | 1,51% | €0 | 54,4088 | 1,54% | - | 8,0 |
 | Western Union | EUR → TRY | 54.084,92 | 2,10% | €2,99 | 54,2471 | 1,83% | - | 7,2 |
 | OFX | EUR → TRY | 53.625,84 | 2,93% | €10,00 | 54,1675 | 1,98% | - | 6,1 |
-| MoneyGram | EUR → PHP | 68.939,06 | 0,31% | €0,90 | 69,0012 | 0,23% | - | 9,6 |
-| Wise | EUR → PHP | 68.645,21 | 0,73% | €7,32 | 69,1514 | 0,00% | Within 3 h | 9,0 |
-| WorldRemit | EUR → PHP | 68.655,80 | 0,72% | €1,99 | 68,7927 | 0,53% | - | 9,0 |
-| Remitly | EUR → PHP | 68.205,15 | 1,37% | €1,99 | 68,3411 | 1,19% | - | 8,2 |
-| Western Union | EUR → PHP | 67.725,65 | 2,06% | €0,99 | 67,7928 | 1,98% | - | 7,2 |
-| Xoom | EUR → PHP | 67.058,15 | 3,03% | €2,99 | 67,2593 | 2,75% | - | 5,9 |
-| OFX | EUR → PHP | 65.884,28 | 4,72% | €10,00 | 66,5498 | 3,78% | - | 3,7 |
-| PayPal | EUR → PHP | 65.412,58 | 5,41% | €3,99 | 65,6746 | 5,04% | - | 2,8 |
+| MoneyGram | EUR → PHP | 68.939,06 | 0,37% | €0,90 | 69,0012 | 0,23% | - | 9,5 |
+| Wise | EUR → PHP | 68.687,50 | 0,73% | €7,32 | 69,1940 | 0,00% | Within 3 h | 9,0 |
+| WorldRemit | EUR → PHP | 68.655,80 | 0,78% | €1,99 | 68,7927 | 0,53% | - | 9,0 |
+| Remitly | EUR → PHP | 68.205,15 | 1,43% | €1,99 | 68,3411 | 1,19% | - | 8,1 |
+| Western Union | EUR → PHP | 67.725,65 | 2,12% | €0,99 | 67,7928 | 1,98% | - | 7,2 |
+| Xoom | EUR → PHP | 67.058,15 | 3,09% | €2,99 | 67,2593 | 2,75% | - | 5,9 |
+| OFX | EUR → PHP | 65.884,28 | 4,78% | €10,00 | 66,5498 | 3,78% | - | 3,6 |
+| PayPal | EUR → PHP | 65.412,58 | 5,46% | €3,99 | 65,6746 | 5,04% | - | 2,7 |
 | MoneyGram | EUR → INR | 99.314,04 | 0,00% | €0 | 99,3140 | 0,03% | - | 10,0 |
 | Remitly | EUR → INR | 98.692,76 | 0,63% | €2,99 | 98,9887 | 0,36% | - | 9,2 |
-| Wise | EUR → INR | 98.706,60 | 0,61% | €6,71 | 99,3734 | 0,00% | Minutes | 9,2 |
+| Wise | EUR → INR | 98.692,00 | 0,63% | €6,71 | 99,3587 | 0,00% | Minutes | 9,2 |
 | Skrill | EUR → INR | 98.606,22 | 0,71% | €0 | 98,6062 | 0,74% | - | 9,1 |
 | WorldRemit | EUR → INR | 98.346,43 | 0,97% | €1,99 | 98,5425 | 0,81% | - | 8,7 |
 | Xoom | EUR → INR | 98.061,85 | 1,26% | €0 | 98,0618 | 1,29% | - | 8,3 |
 | Western Union | EUR → INR | 95.784,66 | 3,55% | €2,99 | 96,0719 | 3,29% | - | 5,3 |
 | OFX | EUR → INR | 95.187,76 | 4,15% | €10,00 | 96,1492 | 3,21% | - | 4,5 |
 | Remitly | EUR → NPR | 157.930,15 | 0,67% | €2,99 | 158,4038 | 0,36% | - | 9,1 |
-| Wise | EUR → NPR | 156.823,00 | 1,37% | €13,66 | 158,9950 | 0,00% | Minutes | 8,2 |
+| Wise | EUR → NPR | 156.829,00 | 1,37% | €13,66 | 159,0010 | 0,00% | Minutes | 8,2 |
 | Skrill | EUR → NPR | 155.980,13 | 1,90% | €0 | 155,9801 | 1,88% | - | 7,5 |
 | Western Union | EUR → NPR | 155.851,52 | 1,98% | €2,99 | 156,3189 | 1,67% | - | 7,4 |
 | Xoom | EUR → NPR | 155.390,94 | 2,27% | €0 | 155,3909 | 2,25% | - | 7,0 |
@@ -76,7 +76,7 @@ Prima nascondiamo i prodotti non adatti alle tue esigenze (importo, durata, anti
 
 **Qual è la migliore offerta di cambio valuta e trasferimenti a Malta in questo momento?**
 
-Prima scelta per ogni opzione: EUR → AUD: Wise EUR → AUD (0,52%); EUR → CHF: Wise EUR → CHF (0,60%); EUR → GBP: Wise EUR → GBP (0,58%); EUR → INR: MoneyGram EUR → INR (0,00%); EUR → NPR: Remitly EUR → NPR (0,67%); EUR → PHP: MoneyGram EUR → PHP (0,31%); EUR → TRY: Wise EUR → TRY (0,69%); EUR → USD: Wise EUR → USD (0,62%). Il 14 dicembre 2026, Wise EUR → USD ha il Blue score più alto del nostro confronto (9,2/10), con costo totale pari a 0,62%.
+Prima scelta per ogni opzione: EUR → AUD: Wise EUR → AUD (0,52%); EUR → CHF: Wise EUR → CHF (0,60%); EUR → GBP: Wise EUR → GBP (0,57%); EUR → INR: MoneyGram EUR → INR (0,00%); EUR → NPR: Remitly EUR → NPR (0,67%); EUR → PHP: MoneyGram EUR → PHP (0,37%); EUR → TRY: Wise EUR → TRY (0,69%); EUR → USD: Wise EUR → USD (0,62%). Il 14 dicembre 2026, Wise EUR → USD ha il Blue score più alto del nostro confronto (9,2/10), con costo totale pari a 0,62%.
 
 **Come classifica CompareMalta.ai le offerte di cambio valuta e trasferimenti?**
 

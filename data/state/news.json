@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:18:00+00:00",
+ "updated": "2026-12-14T07:19:34+00:00",
  "items": [
   {
    "id": "3f2311ad917c",
@@ -22,6 +22,17 @@
    "image": "news-img/be52e1bcb857.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/0d738f92d70e83f229e6b0ad2e18fcfe064b13e5-1796394919-2a944728-1920x1280.jpg"
+  },
+  {
+   "id": "40cce9fc4f77",
+   "title": "Today’s Mass and Rosary",
+   "url": "https://newsbook.com.mt/en/join-daily-online-prayer-here-mass-rosary/",
+   "source": "Newsbook",
+   "published": "2026-12-14T07:00:00+00:00",
+   "summary": "On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am. \nThe post Today’s Mass and Rosary appeared first on Newsbook.",
+   "image": "news-img/40cce9fc4f77.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
   },
   {
    "id": "72c2a79a6350",
@@ -429,17 +440,6 @@
    "image": "news-img/88cd19d19da0.jpg",
    "topic": "Lifestyle",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-21-1-1024x536.jpg"
-  },
-  {
-   "id": "40cce9fc4f77",
-   "title": "Today’s Mass and Rosary",
-   "url": "https://newsbook.com.mt/en/join-daily-online-prayer-here-mass-rosary/",
-   "source": "Newsbook",
-   "published": "2026-12-13T07:00:00+00:00",
-   "summary": "On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am. \nThe post Today’s Mass and Rosary appeared first on Newsbook.",
-   "image": "news-img/40cce9fc4f77.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
   },
   {
    "id": "2563a3fed4c7",
