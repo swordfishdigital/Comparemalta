@@ -40,13 +40,6 @@
     "columns": [
      {
       "label": {
-       "en": "Sport",
-       "mt": "Sport",
-       "it": "Sport"
-      }
-     },
-     {
-      "label": {
        "en": "Season",
        "mt": "Staġun",
        "it": "Stagione"
@@ -249,8 +242,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/Floriana_F.C."
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/Floriana_F.C."
+     ]
     },
     {
      "name": "Ħamrun Spartans",
@@ -282,8 +274,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/Hamrun_Spartans_F.C."
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/Hamrun_Spartans_F.C."
+     ]
     },
     {
      "name": "Sliema Wanderers",
@@ -315,8 +306,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/Sliema_Wanderers_F.C."
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/Sliema_Wanderers_F.C."
+     ]
     },
     {
      "name": "Hibernians FC",
@@ -348,8 +338,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/Hibernians_F.C."
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/Hibernians_F.C."
+     ]
     },
     {
      "name": "Valletta FC",
@@ -381,8 +370,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/Valletta_F.C."
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/Valletta_F.C."
+     ]
     },
     {
      "name": "Birkirkara FC",
@@ -414,8 +402,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/Birkirkara_F.C."
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/Birkirkara_F.C."
+     ]
     }
    ]
   },
@@ -461,8 +448,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/Valletta_United_W.P.C."
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/Valletta_United_W.P.C."
+     ]
     },
     {
      "name": "Sliema ASC",
@@ -494,8 +480,7 @@
        },
        "url": "http://www.sliema-asc.org.mt/"
       }
-     ],
-     "url": "http://www.sliema-asc.org.mt/"
+     ]
     },
     {
      "name": "Neptunes WPSC",
@@ -527,8 +512,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/Neptunes_WPSC"
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/Neptunes_WPSC"
+     ]
     },
     {
      "name": "San Ġiljan ASC",
@@ -560,8 +544,7 @@
        },
        "url": "https://en.wikipedia.org/wiki/San_Giljan_A.S.C."
       }
-     ],
-     "url": "https://en.wikipedia.org/wiki/San_Giljan_A.S.C."
+     ]
     },
     {
      "name": "Exiles SC",
@@ -593,8 +576,7 @@
        },
        "url": "http://www.exiles.com.mt/"
       }
-     ],
-     "url": "http://www.exiles.com.mt/"
+     ]
     }
    ]
   },
@@ -640,8 +622,7 @@
        },
        "url": "https://luxol-basketball-club.odoo.com/"
       }
-     ],
-     "url": "https://luxol-basketball-club.odoo.com/"
+     ]
     },
     {
      "name": "Starlites Naxxar",
@@ -673,8 +654,7 @@
        },
        "url": "https://starlitesbasketball.net/history/"
       }
-     ],
-     "url": "https://starlitesbasketball.net/history/"
+     ]
     },
     {
      "name": "Hibernians Basketball",
