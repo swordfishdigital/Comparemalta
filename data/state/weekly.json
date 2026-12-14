@@ -91,7 +91,7 @@
    "credit-cards": "BNF Bank",
    "business-accounts": "wamo",
    "pos": "wamo",
-   "telco-mobile": "Melita",
+   "telco-mobile": "GO",
    "telco-broadband": "Epic",
    "money-transfer": "Revolut"
   },
@@ -99,9 +99,9 @@
    "MSE Equity Total Return Index": 10693.223,
    "EUR / USD": 1.082,
    "EUR / GBP": 0.83505,
-   "Euro Stoxx 50": 6102.42,
-   "Gold (USD/oz)": 3714.5,
-   "Brent": 83.81
+   "Euro Stoxx 50": 6102.92,
+   "Gold (USD/oz)": 3717.5,
+   "Brent": 83.76
   }
  }
 }

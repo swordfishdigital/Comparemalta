@@ -4,19 +4,31 @@ _Aġġornat 14 Diċembru 2026 · https://comparemalta.ai/mt/telco-mobile/_
 
 ## Tweġiba qasira
 
-Inqabblu 6 prodotti ta' Pjanijiet Mobbli minn 3-il fornitur f'Malta, iċċekkjati 14 Diċembru 2026. L-ewwel għażla: Melita Mobile Unlimited (5.1/10 Blue score). L-iktar baxx fix-xahar: Epic Epic 10 b'€10.00. Xi figuri huma data ta' kampjun sakemm jitqabbad il-feed live ta' dak il-fornitur; iċċekkja mal-fornitur qabel tiddeċiedi.
+Inqabblu 9 prodotti ta' Pjanijiet Mobbli minn 3-il fornitur f'Malta, iċċekkjati 14 Diċembru 2026. L-ewwel għażla: GO Freedom Data (data only) (8.0/10 Blue score). L-iktar baxx fix-xahar: Melita Endless Data (data only) b'€14.95.
 
 ## Paragun sħiħ
 
 | Fornitur | Prodott | Fix-xahar | Data (GB) | Roaming UE (GB) | Kuntratt | Blue score |
 |---|---|---|---|---|---|---|
-| Melita | Mobile Unlimited | €28.00 | ∞ | 22 | 12 months | 5.1 |
-| Epic | Epic Unlimited | €30.00 | ∞ | 28 | 12 months | 5.0 |
-| Epic | Epic 10 | €10.00 | 20 | 5 | None | 5.0 |
-| GO | Postpaid Unlimited | €30.00 | ∞ | 25 | 12 months | 4.8 |
-| GO | Prepaid 15 | €15.00 | 40 | 8 | None | 4.0 |
-| Melita | Mobile 50GB | €20.00 | 50 | 15 | 12 months | 3.3 |
+| GO | Freedom Data (data only) | €15.99 | ∞ | 80 | 24 months | 8.0 |
+| Melita | Endless Data (data only) | €14.95 | ∞ | 40 | 24 months | 6.8 |
+| Epic | Basic | €19.99 | ∞ | 50 | - | 6.0 |
+| Melita | Endless Data and Voice | €19.95 | ∞ | 50 | 24 months | 6.0 |
+| Melita | Endless International | €24.95 | ∞ | 70 | 24 months | 5.6 |
+| GO | Freedom Data & Talk | €26.99 | ∞ | 80 | 24 months | 5.5 |
+| GO | Freedom Plus | €30.99 | ∞ | 80 | 24 months | 4.6 |
+| Epic | Standard | €29.99 | ∞ | 62 | - | 4.1 |
+| Epic | Extra | €36.99 | ∞ | 81 | - | 3.2 |
 
+- GO Freedom Data (data only): €5.99 a month for the first 6 months, then €15.99. Unlimited local data. €1 off a month with direct debit.
+- Melita Endless Data (data only): €4.95 a month for the first 6 months. €14.95 after that on its own, or €9.95 with Melita home internet. Unlimited local data on 5G.
+- Epic Basic: €8.49 a month for the first 12 months, then €19.99. Unlimited local data, minutes and SMS at basic speed (no 5G). €5 less with Epic Home Internet.
+- Melita Endless Data and Voice: €4.95 a month for the first 6 months. €19.95 after that on its own, or €14.95 with Melita home internet. Unlimited local data, calls and SMS.
+- Melita Endless International: €4.95 a month for the first 6 months. €24.95 after that on its own, or €19.95 with Melita home internet. Adds unlimited international calls and SMS.
+- GO Freedom Data & Talk: €5.99 a month for the first 6 months, then €26.99. Unlimited local data, minutes and SMS. €1 off a month with direct debit.
+- GO Freedom Plus: First 6 months free, then €30.99. Unlimited local data, minutes and SMS, 2 GB non-EU travel data and GO Rewards Plus discounts.
+- Epic Standard: €13.49 a month for the first 12 months, then €29.99. Unlimited local data, minutes and SMS on 5G, unlimited calls and SMS in the EU and UK. €5 less with Epic Home Internet.
+- Epic Extra: €16.99 a month for the first 12 months, then €36.99. As Standard plus 1 GB international data and 200 international minutes and SMS. €5 less with Epic Home Internet.
 
 ## Kif nikklassifikaw
 
@@ -26,11 +38,11 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Pjanijiet Mobbli f'Malta bħalissa?**
 
-Fil-14 Diċembru 2026, Melita Mobile Unlimited għandu l-ogħla Blue score fil-paragun tagħna (5.1/10), b'fix-xahar ta' €28.00.
+Fil-14 Diċembru 2026, GO Freedom Data (data only) għandu l-ogħla Blue score fil-paragun tagħna (8.0/10), b'fix-xahar ta' €15.99.
 
 **Liema Pjanijiet Mobbli għandu l-iktar baxx fix-xahar?**
 
-Epic Epic 10 għandu l-iktar baxx fix-xahar, €10.00 (iċċekkjat 14 Diċembru 2026).
+Melita Endless Data (data only) għandu l-iktar baxx fix-xahar, €14.95 (iċċekkjat 14 Diċembru 2026).
 
 **Kif jikklassifika CompareMalta.ai Pjanijiet Mobbli?**
 
@@ -42,6 +54,6 @@ Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-pa�
 
 ## Sorsi
 
-- https://www.epic.com.mt
-- https://www.go.com.mt
-- https://www.melita.com
+- https://www.epic.com.mt/paymonthlyplans/
+- https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/
+- https://www.melita.com/mobile/postpaid-plans/
