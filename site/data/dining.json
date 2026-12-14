@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T19:00:48+00:00",
- "date": "2026-12-13",
+ "updated": "2026-12-14T06:07:42+00:00",
+ "date": "2026-12-14",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,26 +15,26 @@
    "featured": true
   },
   {
-   "provider": "Rubino",
-   "area": "Valletta",
-   "cuisine": "Traditional Maltese",
+   "provider": "Ta' Rikardu",
+   "area": "Gozo (Victoria)",
+   "cuisine": "Gozitan",
    "price_level": 2,
-   "rating": 4.6,
-   "reviews": 1500,
-   "highlight": "Cassata Siciliana",
-   "url": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta"
+   "rating": 4.5,
+   "reviews": 1800,
+   "highlight": "Ġbejniet cheese",
+   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta"
   },
   {
-   "provider": "Diar il-Bniet",
-   "area": "Dingli",
-   "cuisine": "Farm-to-table",
-   "price_level": 2,
-   "rating": 4.6,
-   "reviews": 2500,
-   "highlight": "Produce from its own farm",
-   "url": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta"
+   "provider": "Noni",
+   "area": "Valletta",
+   "cuisine": "Modern Maltese",
+   "price_level": 4,
+   "rating": 4.7,
+   "reviews": 800,
+   "highlight": "Michelin star",
+   "url": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta"
   }
  ]
 }

@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [Malta's favourite sports and its historic clubs, plus the best yoga studios and gyms](https://comparemalta.ai/en/articles/malta-sports-and-historic-clubs/) (2026-12-14): Football, water polo and basketball clubs with their founding years and titles, from Floriana (1894) and Valletta United (1903) to today's champions, plus where to do yoga or join a gym.
 - [Malta's Christmas ads 2026: 8 films and the offers behind them](https://comparemalta.ai/en/articles/malta-christmas-ads-and-offers-2026/) (2026-12-11): From APS Bank's neighbours to Maypole's nanna, McDonald's Home Alone socks and wamo's commission-free Christmas for small businesses: Malta's best festive ads this year, with every offer and deadline in one place.
 - [Where to buy crypto safely in Malta: 9 MiCA-licensed platforms](https://comparemalta.ai/en/articles/buy-crypto-safely-malta-mica/) (2026-12-10): Since July 2026 only MiCA-licensed firms may sell crypto to people in Malta. We picked nine that hold the licence, from Maltese MFSA names to the big European exchanges, and show how to check any app yourself.
 - [The 5 best eSIM apps for Malta](https://comparemalta.ai/en/articles/best-esim-apps-malta/) (2026-12-10): Landing in Malta, or flying out of it? We compared five eSIM apps on Malta prices, local networks and extras, from Enjoy eSIM's $6 starter plan to unlimited data with Holafly.

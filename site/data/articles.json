@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-13T19:42:42+00:00",
+ "updated": "2026-12-14T06:07:42+00:00",
  "items": [
+  {
+   "slug": "malta-sports-and-historic-clubs",
+   "date": "2026-12-14T06:00:00+00:00",
+   "topic": {
+    "en": "Sport",
+    "mt": "Sport",
+    "it": "Sport"
+   },
+   "title": {
+    "en": "Malta's favourite sports and its historic clubs, plus the best yoga studios and gyms",
+    "mt": "L-isports favoriti ta' Malta u l-klabbs storiċi tagħha, flimkien mal-aħjar studios tal-yoga u gyms",
+    "it": "Gli sport preferiti di Malta e i suoi club storici, più i migliori studi di yoga e palestre"
+   },
+   "summary": {
+    "en": "Football, water polo and basketball clubs with their founding years and titles, from Floriana (1894) and Valletta United (1903) to today's champions, plus where to do yoga or join a gym.",
+    "mt": "Klabbs tal-futbol, tal-water polo u tal-basketball bis-sena meta twaqqfu u t-titli tagħhom, mill-Furjana (1894) u Valletta United (1903) sal-champions tal-lum, flimkien ma' fejn tagħmel il-yoga jew tingħaqad ma' gym.",
+    "it": "Club di calcio, pallanuoto e basket con anno di fondazione e titoli, dal Floriana (1894) e Valletta United (1903) ai campioni di oggi, più dove fare yoga o iscriversi in palestra."
+   },
+   "hero_image": "article-img/malta-sports-and-historic-clubs/hero.jpg?v=c79e35ab",
+   "hero_credit": {
+    "author": "Frank Vincentz",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Triq_il-Lanca_-_Water_Polo_03_ies.jpg",
+    "file": "File:Malta - Valletta - Triq il-Lanca - Water Polo 03 ies.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-17",
+   "sponsor": null,
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "malta-christmas-ads-and-offers-2026",
    "date": "2026-12-11T06:00:00+00:00",

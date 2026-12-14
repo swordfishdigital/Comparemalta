@@ -82,5 +82,26 @@
    "Gold (USD/oz)": 3743.7,
    "Brent": 83.04
   }
+ },
+ "2026-W51": {
+  "picks": {
+   "savings": "MeDirect",
+   "mortgages": "APS Bank",
+   "personal-loans": "BNF Bank",
+   "credit-cards": "BNF Bank",
+   "business-accounts": "wamo",
+   "pos": "wamo",
+   "telco-mobile": "Melita",
+   "telco-broadband": "Epic",
+   "money-transfer": "wamo"
+  },
+  "markets": {
+   "MSE Equity Total Return Index": 10693.223,
+   "EUR / USD": 1.082,
+   "EUR / GBP": 0.83505,
+   "Euro Stoxx 50": 6075.43,
+   "Gold (USD/oz)": 3730.3,
+   "Brent": 83.82
+  }
  }
 }
