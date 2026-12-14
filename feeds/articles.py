@@ -297,7 +297,8 @@ def static_pages(seo):
             rank = 0
             for sec in a.get("sections", []):
                 h = _txt(sec.get("heading"), lang)
-                body.append(f'<section class="art-sec"><h2>{html.escape(h)}</h2>')
+                ico = f'<img class="sec-ico" src="../../../{html.escape(sec["icon"])}" alt="" width="40" height="40">' if sec.get("icon") else ""
+                body.append(f'<section class="art-sec"><h2>{ico}{html.escape(h)}</h2>')
                 if sec.get("intro"):
                     body.append(f'<p class="art-body">{html.escape(_txt(sec["intro"], lang))}</p>')
                 md += [f"## {h}", ""]
