@@ -1,0 +1,1074 @@
+{
+ "slug": "malta-sports-and-historic-clubs",
+ "date": "2026-12-14T06:00:00+00:00",
+ "author": "Kevin Falzon",
+ "home_pin_until": "2026-12-17",
+ "topic": {
+  "en": "Sport",
+  "mt": "Sport",
+  "it": "Sport"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Malta's favourite sports and its historic clubs, plus the best yoga studios and gyms",
+  "mt": "L-isports favoriti ta' Malta u l-klabbs storiċi tagħha, flimkien mal-aħjar studios tal-yoga u gyms",
+  "it": "Gli sport preferiti di Malta e i suoi club storici, più i migliori studi di yoga e palestre"
+ },
+ "summary": {
+  "en": "Football, water polo and basketball clubs with their founding years and titles, from Floriana (1894) and Valletta United (1903) to today's champions, plus where to do yoga or join a gym.",
+  "mt": "Klabbs tal-futbol, tal-water polo u tal-basketball bis-sena meta twaqqfu u t-titli tagħhom, mill-Furjana (1894) u Valletta United (1903) sal-champions tal-lum, flimkien ma' fejn tagħmel il-yoga jew tingħaqad ma' gym.",
+  "it": "Club di calcio, pallanuoto e basket con anno di fondazione e titoli, dal Floriana (1894) e Valletta United (1903) ai campioni di oggi, più dove fare yoga o iscriversi in palestra."
+ },
+ "intro": {
+  "en": "Football is the most popular sport in Malta, and almost every town has its own club. Water polo comes a close second every summer, played in sea pools under the bastions, and basketball has its own loyal crowd at Ta' Qali.\nBelow are the clubs that made Maltese sport, with the year each was founded and what it has won. At the end there is a separate list for everyone else: four yoga studios and four places to train, with prices.",
+  "mt": "Il-futbol huwa l-aktar sport popolari f'Malta, u kważi kull raħal għandu l-klabb tiegħu. Il-water polo jiġi eżatt warajh kull sajf, jintlagħab f'pixxini fil-baħar taħt is-swar, u l-basketball għandu l-partitarji leali tiegħu f'Ta' Qali.\nHawn taħt hawn il-klabbs li bnew l-isport Malti, bis-sena meta twaqqaf kull wieħed u x'rebaħ. Fl-aħħar hemm lista separata għal kulħadd: erba' studios tal-yoga u erba' postijiet fejn titħarreġ, bil-prezzijiet.",
+  "it": "Il calcio è lo sport più popolare a Malta e quasi ogni paese ha il suo club. La pallanuoto segue a ruota ogni estate, giocata in piscine di mare sotto i bastioni, e il basket ha il suo pubblico fedele a Ta' Qali.\nQui sotto i club che hanno fatto lo sport maltese, con l'anno di fondazione e i titoli vinti. Alla fine una lista a parte per tutti: quattro studi di yoga e quattro posti dove allenarsi, con i prezzi."
+ },
+ "hero_query": "File:Malta - Valletta - Triq il-Lanca - Water Polo 03 ies.jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "Malta's sports at a glance",
+    "mt": "L-isports ta' Malta f'daqqa t'għajn",
+    "it": "Gli sport di Malta in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Sport",
+       "mt": "Sport",
+       "it": "Sport"
+      }
+     },
+     {
+      "label": {
+       "en": "Season",
+       "mt": "Staġun",
+       "it": "Stagione"
+      }
+     },
+     {
+      "label": {
+       "en": "Where to watch",
+       "mt": "Fejn tara",
+       "it": "Dove vederlo"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": {
+       "en": "Football",
+       "mt": "Futbol",
+       "it": "Calcio"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "Premier League, August to May",
+         "mt": "Premier League, Awwissu sa Mejju",
+         "it": "Premier League, agosto-maggio"
+        }
+       },
+       {
+        "p": {
+         "en": "Ta' Qali National Stadium and club grounds",
+         "mt": "Stadju Nazzjonali ta' Ta' Qali u grounds tal-klabbs",
+         "it": "Stadio Nazionale di Ta' Qali e campi dei club"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Water polo",
+       "mt": "Water polo",
+       "it": "Pallanuoto"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "Summer league, June to August",
+         "mt": "Kampjonat tas-sajf, Ġunju sa Awwissu",
+         "it": "Campionato estivo, giugno-agosto"
+        }
+       },
+       {
+        "p": {
+         "en": "Sea pools in Valletta, Sliema and St Julian's",
+         "mt": "Pixxini fil-baħar fil-Belt, Tas-Sliema u San Ġiljan",
+         "it": "Piscine di mare a La Valletta, Sliema e St Julian's"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Basketball",
+       "mt": "Basketball",
+       "it": "Basket"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "BOV League, autumn to May",
+         "mt": "BOV League, ħarifa sa Mejju",
+         "it": "BOV League, autunno-maggio"
+        }
+       },
+       {
+        "p": {
+         "en": "Ta' Qali Basketball Pavilion",
+         "mt": "Pavaljun tal-Basketball ta' Ta' Qali",
+         "it": "Palazzetto di Ta' Qali"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Futsal",
+       "mt": "Futsal",
+       "it": "Futsal"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "National league, winter",
+         "mt": "Kampjonat nazzjonali, xitwa",
+         "it": "Campionato nazionale, inverno"
+        }
+       },
+       {
+        "p": {
+         "en": "Indoor halls",
+         "mt": "Swali magħluqa",
+         "it": "Palazzetti"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Horse racing",
+       "mt": "Tiġrija taż-żwiemel",
+       "it": "Ippica"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "Sundays, October to May",
+         "mt": "Il-Ħdud, Ottubru sa Mejju",
+         "it": "La domenica, ottobre-maggio"
+        }
+       },
+       {
+        "p": {
+         "en": "Marsa Racecourse",
+         "mt": "Il-korsa tal-Marsa",
+         "it": "Ippodromo di Marsa"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Boċċi",
+       "mt": "Boċċi",
+       "it": "Boċċi"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "All year",
+         "mt": "Is-sena kollha",
+         "it": "Tutto l'anno"
+        }
+       },
+       {
+        "p": {
+         "en": "A club in almost every village",
+         "mt": "Klabb kważi f'kull raħal",
+         "it": "Un club in quasi ogni paese"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Checked 14 December 2026.",
+     "mt": "Iċċekkjat fl-14 ta' Diċembru 2026.",
+     "it": "Verificato il 14 dicembre 2026."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Football: the historic clubs",
+    "mt": "Futbol: il-klabbs storiċi",
+    "it": "Calcio: i club storici"
+   },
+   "intro": {
+    "en": "Floriana have 27 league titles, Sliema Wanderers 26 and Valletta 25. Floriana are the reigning champions after winning the 2025 to 2026 league.",
+    "mt": "Il-Furjana għandha 27 kampjonat, Tas-Sliema Wanderers 26 u l-Belt 25. Il-Furjana huma l-champions wara li rebħu l-kampjonat tal-2025 sal-2026.",
+    "it": "Il Floriana ha 27 scudetti, lo Sliema Wanderers 26 e il Valletta 25. Il Floriana è campione in carica dopo il titolo 2025-2026."
+   },
+   "items": [
+    {
+     "name": "Floriana FC",
+     "badge": {
+      "en": "Founded 1894",
+      "mt": "Imwaqqaf 1894",
+      "it": "Fondato nel 1894"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Football · Floriana · 27 league titles",
+      "mt": "Futbol · Il-Furjana · 27 kampjonat",
+      "it": "Calcio · Floriana · 27 scudetti"
+     },
+     "text": {
+      "en": "The oldest of Malta's big clubs and the most decorated: 27 league titles, the latest in 2025 to 2026. The Greens play next to Valletta and their rivalry with Sliema Wanderers shaped Maltese football for most of the 20th century.",
+      "mt": "L-eqdem fost il-klabbs il-kbar ta' Malta u l-aktar wieħed rebbieħ: 27 kampjonat, l-aħħar wieħed fl-2025 sal-2026. Il-Ħodor jilagħbu ħdejn il-Belt u r-rivalità tagħhom ma' Tas-Sliema Wanderers iffurmat il-futbol Malti għal ħafna mis-seklu għoxrin.",
+      "it": "Il più antico tra i grandi club maltesi e il più titolato: 27 campionati, l'ultimo nel 2025-2026. I Verdi giocano accanto a La Valletta e la rivalità con lo Sliema Wanderers ha segnato il calcio maltese per gran parte del Novecento."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/Floriana_F.C."
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/Floriana_F.C."
+    },
+    {
+     "name": "Ħamrun Spartans",
+     "badge": {
+      "en": "Founded 1907",
+      "mt": "Imwaqqaf 1907",
+      "it": "Fondato nel 1907"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Football · Ħamrun · 11 league titles",
+      "mt": "Futbol · Il-Ħamrun · 11 kampjonat",
+      "it": "Calcio · Ħamrun · 11 scudetti"
+     },
+     "text": {
+      "en": "One of the island's oldest clubs and its form team of the 2020s, with back to back titles in 2023 to 2024 and 2024 to 2025 for a total of 11.",
+      "mt": "Wieħed mill-eqdem klabbs tal-gżira u t-tim fl-aqwa forma tas-snin 2020, b'żewġ kampjonati wara xulxin fl-2023 sal-2024 u fl-2024 sal-2025, b'kollox 11.",
+      "it": "Uno dei club più antichi dell'isola e la squadra più in forma degli anni 2020, con due titoli consecutivi nel 2023-2024 e nel 2024-2025, per un totale di 11."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/Hamrun_Spartans_F.C."
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/Hamrun_Spartans_F.C."
+    },
+    {
+     "name": "Sliema Wanderers",
+     "badge": {
+      "en": "Founded 1909",
+      "mt": "Imwaqqaf 1909",
+      "it": "Fondato nel 1909"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Football · Sliema · 26 league titles",
+      "mt": "Futbol · Tas-Sliema · 26 kampjonat",
+      "it": "Calcio · Sliema · 26 scudetti"
+     },
+     "text": {
+      "en": "Founded in the same year as the Maltese league itself, the Blues have 26 titles, one behind Floriana, and remain one of the best supported names in the country.",
+      "mt": "Imwaqqfa fl-istess sena tal-kampjonat Malti nnifsu, il-Blu għandhom 26 kampjonat, wieħed inqas mill-Furjana, u għadhom fost l-aktar ismijiet b'partitarji fil-pajjiż.",
+      "it": "Fondati nello stesso anno del campionato maltese, i Blu hanno 26 titoli, uno in meno del Floriana, e restano tra i nomi più seguiti del paese."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/Sliema_Wanderers_F.C."
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/Sliema_Wanderers_F.C."
+    },
+    {
+     "name": "Hibernians FC",
+     "badge": {
+      "en": "Founded 1922",
+      "mt": "Imwaqqaf 1922",
+      "it": "Fondato nel 1922"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Football · Paola · 13 league titles",
+      "mt": "Futbol · Raħal Ġdid · 13 kampjonat",
+      "it": "Calcio · Paola · 13 scudetti"
+     },
+     "text": {
+      "en": "Named after Edinburgh's Hibernian, Hibs have won 13 titles and are the only club in Malta never to have been relegated from the top flight. Home is the Tony Bezzina Stadium in Paola.",
+      "mt": "Imsemmija għal Hibernian ta' Edinburgh, Hibs rebħu 13-il kampjonat u huma l-uniku klabb f'Malta li qatt ma niżel mill-ogħla diviżjoni. Id-dar tagħhom hija t-Tony Bezzina Stadium f'Raħal Ġdid.",
+      "it": "Chiamati come l'Hibernian di Edimburgo, gli Hibs hanno vinto 13 titoli e sono l'unico club maltese mai retrocesso dalla massima serie. Giocano al Tony Bezzina Stadium di Paola."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/Hibernians_F.C."
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/Hibernians_F.C."
+    },
+    {
+     "name": "Valletta FC",
+     "badge": {
+      "en": "Founded 1943",
+      "mt": "Imwaqqaf 1943",
+      "it": "Fondato nel 1943"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Football · Valletta · 25 league titles",
+      "mt": "Futbol · Il-Belt Valletta · 25 kampjonat",
+      "it": "Calcio · La Valletta · 25 scudetti"
+     },
+     "text": {
+      "en": "The capital's club was formed in 1943 from a merger of Valletta sides, with roots going back to Valletta United in 1903. With 25 titles it has the biggest fan base of any Maltese club.",
+      "mt": "Il-klabb tal-belt kapitali twaqqaf fl-1943 minn għaqda ta' timijiet tal-Belt, b'għeruq li jmorru lura għal Valletta United fl-1903. B'25 kampjonat għandu l-akbar segwaċi ta' kwalunkwe klabb Malti.",
+      "it": "Il club della capitale nacque nel 1943 dalla fusione di squadre di La Valletta, con radici che risalgono al Valletta United del 1903. Con 25 titoli ha la tifoseria più grande di Malta."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/Valletta_F.C."
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/Valletta_F.C."
+    },
+    {
+     "name": "Birkirkara FC",
+     "badge": {
+      "en": "Founded 1950",
+      "mt": "Imwaqqaf 1950",
+      "it": "Fondato nel 1950"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Football · Birkirkara · 4 league titles",
+      "mt": "Futbol · Birkirkara · 4 kampjonati",
+      "it": "Calcio · Birkirkara · 4 scudetti"
+     },
+     "text": {
+      "en": "The club from Malta's largest town joined the top flight in the 1950s and won its first championship in 2000, breaking up the old order. Its women's team has been one of the strongest on the island.",
+      "mt": "Il-klabb mill-akbar belt ta' Malta daħal fl-ogħla diviżjoni fis-snin ħamsin u rebaħ l-ewwel kampjonat fl-2000, u kiser l-ordni l-qadim. It-tim tan-nisa tiegħu kien fost l-aktar b'saħħtu fil-gżira.",
+      "it": "Il club della città più grande di Malta è arrivato in massima serie negli anni Cinquanta e ha vinto il primo titolo nel 2000, rompendo il vecchio ordine. La sua squadra femminile è tra le più forti dell'isola."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/Birkirkara_F.C."
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/Birkirkara_F.C."
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Water polo: Malta's summer passion",
+    "mt": "Water polo: il-passjoni tas-sajf",
+    "it": "Pallanuoto: la passione estiva di Malta"
+   },
+   "intro": {
+    "en": "Malta's first Olympic win came in water polo, against Luxembourg in 1928. Five clubs carry most of the history.",
+    "mt": "L-ewwel rebħa Olimpika ta' Malta kienet fil-water polo, kontra l-Lussemburgu fl-1928. Ħames klabbs iġorru l-biċċa l-kbira tal-istorja.",
+    "it": "La prima vittoria olimpica di Malta è arrivata nella pallanuoto, contro il Lussemburgo nel 1928. Cinque club racchiudono gran parte della storia."
+   },
+   "items": [
+    {
+     "name": "Valletta United WPC",
+     "badge": {
+      "en": "Founded 1903",
+      "mt": "Imwaqqaf 1903",
+      "it": "Fondato nel 1903"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Water polo · Valletta · 11 league titles",
+      "mt": "Water polo · Il-Belt · 11 kampjonat",
+      "it": "Pallanuoto · La Valletta · 11 scudetti"
+     },
+     "text": {
+      "en": "Malta's oldest water polo club plays in a sea pool at Marsamxett, right under the bastions. It has won 11 Premier titles.",
+      "mt": "L-eqdem klabb tal-water polo f'Malta jilgħab f'pixxina fil-baħar f'Marsamxett, eżatt taħt is-swar. Rebaħ 11-il kampjonat Premier.",
+      "it": "Il più antico club di pallanuoto di Malta gioca in una piscina di mare a Marsamxett, sotto i bastioni. Ha vinto 11 campionati Premier."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/Valletta_United_W.P.C."
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/Valletta_United_W.P.C."
+    },
+    {
+     "name": "Sliema ASC",
+     "badge": {
+      "en": "Founded 1912",
+      "mt": "Imwaqqaf 1912",
+      "it": "Fondato nel 1912"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Water polo · Sliema · 32 league titles",
+      "mt": "Water polo · Tas-Sliema · 32 kampjonat",
+      "it": "Pallanuoto · Sliema · 32 scudetti"
+     },
+     "text": {
+      "en": "The most successful club in Maltese water polo: 32 championships and 27 knock out cups. It started life as Sliema United and took its current name in 1930.",
+      "mt": "L-aktar klabb rebbieħ fil-water polo Malti: 32 kampjonat u 27 knock out. Beda bħala Sliema United u ħa l-isem tal-lum fl-1930.",
+      "it": "Il club più vincente della pallanuoto maltese: 32 campionati e 27 coppe. Nato come Sliema United, ha preso il nome attuale nel 1930."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club website",
+        "mt": "Is-sit tal-klabb",
+        "it": "Sito del club"
+       },
+       "url": "http://www.sliema-asc.org.mt/"
+      }
+     ],
+     "url": "http://www.sliema-asc.org.mt/"
+    },
+    {
+     "name": "Neptunes WPSC",
+     "badge": {
+      "en": "Founded 1929",
+      "mt": "Imwaqqaf 1929",
+      "it": "Fondato nel 1929"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Water polo · St Julian's · Olympic roots",
+      "mt": "Water polo · San Ġiljan · għeruq Olimpiċi",
+      "it": "Pallanuoto · St Julian's · radici olimpiche"
+     },
+     "text": {
+      "en": "Six Neptunes players were in Malta's water polo squad at the 1936 Olympics. Their first title in 1933, won in a decider against Sliema, started one of the island's great rivalries.",
+      "mt": "Sitt plejers ta' Neptunes kienu fl-iskwadra tal-water polo ta' Malta fl-Olimpjadi tal-1936. L-ewwel kampjonat tagħhom fl-1933, mirbuħ f'logħba deċiżiva kontra Tas-Sliema, beda waħda mill-akbar rivalitajiet tal-gżira.",
+      "it": "Sei giocatori del Neptunes erano nella squadra maltese di pallanuoto alle Olimpiadi del 1936. Il primo titolo nel 1933, vinto in uno spareggio contro lo Sliema, ha dato vita a una delle grandi rivalità dell'isola."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/Neptunes_WPSC"
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/Neptunes_WPSC"
+    },
+    {
+     "name": "San Ġiljan ASC",
+     "badge": {
+      "en": "Founded 1949",
+      "mt": "Imwaqqaf 1949",
+      "it": "Fondato nel 1949"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Water polo · Balluta Bay · 14 league titles",
+      "mt": "Water polo · Il-Balluta · 14 kampjonat",
+      "it": "Pallanuoto · Balluta Bay · 14 scudetti"
+     },
+     "text": {
+      "en": "Founded as Balluta, after the bay where it still plays, San Ġiljan is the team of the modern era: 14 summer league titles, the latest in 2025, and every winter league from 2023 to 2026.",
+      "mt": "Imwaqqaf bħala Balluta, għall-bajja fejn għadu jilgħab, San Ġiljan huwa t-tim tal-era moderna: 14-il kampjonat tas-sajf, l-aħħar fl-2025, u kull kampjonat tax-xitwa mill-2023 sal-2026.",
+      "it": "Nato come Balluta, dal nome della baia dove gioca ancora, il San Ġiljan è la squadra dell'era moderna: 14 campionati estivi, l'ultimo nel 2025, e tutti i campionati invernali dal 2023 al 2026."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club history",
+        "mt": "L-istorja tal-klabb",
+        "it": "Storia del club"
+       },
+       "url": "https://en.wikipedia.org/wiki/San_Giljan_A.S.C."
+      }
+     ],
+     "url": "https://en.wikipedia.org/wiki/San_Giljan_A.S.C."
+    },
+    {
+     "name": "Exiles SC",
+     "badge": {
+      "en": "Founded 1967",
+      "mt": "Imwaqqaf 1967",
+      "it": "Fondato nel 1967"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Water polo · Sliema",
+      "mt": "Water polo · Tas-Sliema",
+      "it": "Pallanuoto · Sliema"
+     },
+     "text": {
+      "en": "The youngest of the big five plays on the Sliema seafront and has been part of the summer league for more than half a century.",
+      "mt": "L-iżgħar fost il-ħamsa l-kbar jilgħab fuq ix-xatt ta' Tas-Sliema u ilu parti mill-kampjonat tas-sajf għal aktar minn nofs seklu.",
+      "it": "Il più giovane dei cinque grandi gioca sul lungomare di Sliema e fa parte del campionato estivo da oltre mezzo secolo."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club website",
+        "mt": "Is-sit tal-klabb",
+        "it": "Sito del club"
+       },
+       "url": "http://www.exiles.com.mt/"
+      }
+     ],
+     "url": "http://www.exiles.com.mt/"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Basketball",
+    "mt": "Basketball",
+    "it": "Basket"
+   },
+   "intro": {
+    "en": "The national team won the FIBA European Championship for Small Countries in 2026, and the women's team won their own title too.",
+    "mt": "It-tim nazzjonali rebaħ il-FIBA European Championship for Small Countries fl-2026, u t-tim tan-nisa rebaħ it-titlu tiegħu wkoll.",
+    "it": "La nazionale ha vinto il Campionato Europeo FIBA dei Piccoli Stati nel 2026, e anche la nazionale femminile ha vinto il suo titolo."
+   },
+   "items": [
+    {
+     "name": "Luxol Basketball Club",
+     "badge": {
+      "en": "Founded 1968",
+      "mt": "Imwaqqaf 1968",
+      "it": "Fondato nel 1968"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Basketball · Pembroke · Malta's oldest club",
+      "mt": "Basketball · Pembroke · l-eqdem klabb",
+      "it": "Basket · Pembroke · il club più antico"
+     },
+     "text": {
+      "en": "Set up in 1968 by Joseph Falzon and John Tabone, Luxol calls itself the oldest and most successful basketball club in Malta and Gozo. Its women's team are the 2025 to 2026 league champions.",
+      "mt": "Imwaqqaf fl-1968 minn Joseph Falzon u John Tabone, Luxol isejjaħ lilu nnifsu l-eqdem u l-aktar klabb rebbieħ tal-basketball f'Malta u Għawdex. It-tim tan-nisa huwa champion tal-kampjonat 2025 sal-2026.",
+      "it": "Fondato nel 1968 da Joseph Falzon e John Tabone, il Luxol si definisce il club di basket più antico e vincente di Malta e Gozo. La squadra femminile è campione 2025-2026."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club website",
+        "mt": "Is-sit tal-klabb",
+        "it": "Sito del club"
+       },
+       "url": "https://luxol-basketball-club.odoo.com/"
+      }
+     ],
+     "url": "https://luxol-basketball-club.odoo.com/"
+    },
+    {
+     "name": "Starlites Naxxar",
+     "badge": {
+      "en": "Founded 1997",
+      "mt": "Imwaqqaf 1997",
+      "it": "Fondato nel 1997"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Basketball · Naxxar · champions 2025 to 2026",
+      "mt": "Basketball · In-Naxxar · champions 2025 sal-2026",
+      "it": "Basket · Naxxar · campioni 2025-2026"
+     },
+     "text": {
+      "en": "Started as a women's social club and now the biggest youth set up on the island. The men's team, playing since 2011, won the 2025 to 2026 league and knock out and reached the FIBA Europe Cup.",
+      "mt": "Beda bħala klabb soċjali tan-nisa u llum għandu l-akbar settur taż-żgħażagħ fil-gżira. It-tim tal-irġiel, li ilu jilgħab mill-2011, rebaħ il-kampjonat u l-knock out tal-2025 sal-2026 u laħaq il-FIBA Europe Cup.",
+      "it": "Nato come club sociale femminile, oggi ha il settore giovanile più grande dell'isola. La squadra maschile, in campo dal 2011, ha vinto campionato e coppa 2025-2026 e ha giocato la FIBA Europe Cup."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": [
+      {
+       "label": {
+        "en": "Club website",
+        "mt": "Is-sit tal-klabb",
+        "it": "Sito del club"
+       },
+       "url": "https://starlitesbasketball.net/history/"
+      }
+     ],
+     "url": "https://starlitesbasketball.net/history/"
+    },
+    {
+     "name": "Hibernians Basketball",
+     "badge": {
+      "en": "Finalists 2025 to 2026",
+      "mt": "Finalisti 2025 sal-2026",
+      "it": "Finalisti 2025-2026"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Basketball · Paola",
+      "mt": "Basketball · Raħal Ġdid",
+      "it": "Basket · Paola"
+     },
+     "text": {
+      "en": "The basketball side of the Paola club won 12 of 15 regular season games in 2025 to 2026 and took Starlites all the way to a deciding fifth game in the finals, losing the series 3 to 2.",
+      "mt": "Il-basketball tal-klabb ta' Raħal Ġdid rebaħ 12 minn 15-il logħba fl-istaġun regolari tal-2025 sal-2026 u ħa lil Starlites sal-ħames logħba deċiżiva tal-finali, u tilef is-serje 3 għal 2.",
+      "it": "La sezione basket del club di Paola ha vinto 12 partite su 15 nella stagione regolare 2025-2026 e ha portato lo Starlites fino a gara 5 della finale, perdendo la serie 3 a 2."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": []
+    },
+    {
+     "name": "Gżira Athleta",
+     "badge": {
+      "en": "Founded 2009",
+      "mt": "Imwaqqaf 2009",
+      "it": "Fondato nel 2009"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Basketball · Gżira",
+      "mt": "Basketball · Il-Gżira",
+      "it": "Basket · Gżira"
+     },
+     "text": {
+      "en": "Founded in 2009 and backed by a big youth programme, Athleta are a fixture of the top division and play their home games at Ta' Qali.",
+      "mt": "Imwaqqfa fl-2009 u b'programm kbir taż-żgħażagħ, Athleta huma parti fissa mill-ewwel diviżjoni u jilagħbu d-dar f'Ta' Qali.",
+      "it": "Fondato nel 2009 e con un ampio settore giovanile, l'Athleta è una presenza fissa della prima divisione e gioca in casa a Ta' Qali."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsTeam",
+     "actions": []
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Yoga studios",
+    "mt": "Studios tal-yoga",
+    "it": "Studi di yoga"
+   },
+   "items": [
+    {
+     "name": "Island Yoga Malta",
+     "badge": {
+      "en": "Best for variety",
+      "mt": "L-aħjar għall-varjetà",
+      "it": "Il migliore per varietà"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Yoga · Sliema · from about €15 a class",
+      "mt": "Yoga · Tas-Sliema · minn madwar €15 il-klassi",
+      "it": "Yoga · Sliema · da circa 15 € a lezione"
+     },
+     "text": {
+      "en": "The busiest timetable on the island across several studios, from vinyasa and hot yoga to aerial, trapeze and sound baths. Drop in classes run at around €15 to €20.",
+      "mt": "L-iskeda l-aktar mimlija fil-gżira f'diversi studios, minn vinyasa u hot yoga sa aerial, trapeze u sound baths. Il-klassijiet drop in jiswew madwar €15 sa €20.",
+      "it": "Il calendario più fitto dell'isola su più studi, dal vinyasa e hot yoga all'aerial, trapeze e sound bath. Le lezioni singole costano circa 15-20 €."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsActivityLocation",
+     "actions": [
+      {
+       "label": {
+        "en": "Find on the map",
+        "mt": "Sibu fuq il-mappa",
+        "it": "Trova sulla mappa"
+       },
+       "url": "https://www.google.com/maps/search/?api=1&query=Island+Yoga+Malta+Sliema"
+      }
+     ]
+    },
+    {
+     "name": "Hot Yoga & Pilates Malta (HYP)",
+     "badge": {
+      "en": "Best for hot yoga",
+      "mt": "L-aħjar għall-hot yoga",
+      "it": "Il migliore per l'hot yoga"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Hot yoga · Sliema",
+      "mt": "Hot yoga · Tas-Sliema",
+      "it": "Hot yoga · Sliema"
+     },
+     "text": {
+      "en": "The island's main heated studio, with vinyasa, ashtanga, hot yoga and Pilates in heated and non heated rooms. Drop in around €15 to €20.",
+      "mt": "L-istudio ewlieni msaħħan fil-gżira, b'vinyasa, ashtanga, hot yoga u Pilates fi kmamar imsaħħna u mhux. Drop in madwar €15 sa €20.",
+      "it": "Il principale studio riscaldato dell'isola, con vinyasa, ashtanga, hot yoga e Pilates in sale riscaldate e non. Lezione singola circa 15-20 €."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsActivityLocation",
+     "actions": [
+      {
+       "label": {
+        "en": "Find on the map",
+        "mt": "Sibu fuq il-mappa",
+        "it": "Trova sulla mappa"
+       },
+       "url": "https://www.google.com/maps/search/?api=1&query=Hot+Yoga+and+Pilates+Malta+Sliema"
+      }
+     ]
+    },
+    {
+     "name": "Yoga Malta",
+     "badge": {
+      "en": "Best outdoors",
+      "mt": "L-aħjar fil-beraħ",
+      "it": "Il migliore all'aperto"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Yoga · Manoel Island and Sliema",
+      "mt": "Yoga · Manoel Island u Tas-Sliema",
+      "it": "Yoga · Manoel Island e Sliema"
+     },
+     "text": {
+      "en": "One of the longest established names, known for outdoor classes on Manoel Island plus SUP and sailing yoga in the warmer months.",
+      "mt": "Wieħed mill-aktar ismijiet stabbiliti, magħruf għall-klassijiet fil-beraħ fuq Manoel Island u SUP u sailing yoga fix-xhur sħan.",
+      "it": "Uno dei nomi più affermati, noto per le lezioni all'aperto su Manoel Island e per SUP e sailing yoga nei mesi caldi."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsActivityLocation",
+     "actions": [
+      {
+       "label": {
+        "en": "Find on the map",
+        "mt": "Sibu fuq il-mappa",
+        "it": "Trova sulla mappa"
+       },
+       "url": "https://www.google.com/maps/search/?api=1&query=Yoga+Malta+Manoel+Island"
+      }
+     ]
+    },
+    {
+     "name": "Yellow Rock Yoga Gozo",
+     "badge": {
+      "en": "Best for a weekend away",
+      "mt": "L-aħjar għal weekend 'il bogħod",
+      "it": "Il migliore per un weekend fuori"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Yoga · Gozo · outdoor",
+      "mt": "Yoga · Għawdex · fil-beraħ",
+      "it": "Yoga · Gozo · all'aperto"
+     },
+     "text": {
+      "en": "Daily outdoor classes at some of Gozo's most beautiful spots, such as Xwejni Bay and the salt pans, plus yoga and hiking retreats.",
+      "mt": "Klassijiet ta' kuljum fil-beraħ f'uħud mill-isbaħ postijiet ta' Għawdex, bħal Xwejni u l-mielaħ, flimkien ma' retreats tal-yoga u l-mixi.",
+      "it": "Lezioni quotidiane all'aperto in alcuni dei luoghi più belli di Gozo, come Xwejni e le saline, oltre a ritiri di yoga e trekking."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsActivityLocation",
+     "actions": [
+      {
+       "label": {
+        "en": "Find on the map",
+        "mt": "Sibu fuq il-mappa",
+        "it": "Trova sulla mappa"
+       },
+       "url": "https://www.google.com/maps/search/?api=1&query=Yellow+Rock+Yoga+Gozo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Gyms and places to train",
+    "mt": "Gyms u postijiet fejn titħarreġ",
+    "it": "Palestre e posti dove allenarsi"
+   },
+   "intro": {
+    "en": "A gym in Malta costs from about €25 a month for a basic 24/7 gym to €90 or more for a club with a pool.",
+    "mt": "Gym f'Malta jiswa minn madwar €25 fix-xahar għal gym bażiku 24/7 sa €90 jew aktar għal klabb bil-pixxina.",
+    "it": "Una palestra a Malta costa da circa 25 € al mese per una base 24/7 a 90 € o più per un club con piscina."
+   },
+   "items": [
+    {
+     "name": "Best Gyms Malta (BGM)",
+     "badge": {
+      "en": "Best value",
+      "mt": "L-aħjar valur",
+      "it": "Miglior rapporto qualità prezzo"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Gym chain · 10 locations · about €50 to €65 a month",
+      "mt": "Katina ta' gyms · 10 postijiet · madwar €50 sa €65 fix-xahar",
+      "it": "Catena · 10 sedi · circa 50-65 € al mese"
+     },
+     "text": {
+      "en": "One All Access membership covers ten gyms from Sliema and Mosta to Marsa, Kirkop and Tal-Qroqq, with group classes and boxing studios. Weekdays from 5am to 11pm.",
+      "mt": "Sħubija All Access waħda tkopri għaxar gyms minn Tas-Sliema u l-Mosta sal-Marsa, Ħal Kirkop u Tal-Qroqq, bi klassijiet u studios tal-boxing. Matul il-ġimgħa mill-5am sal-11pm.",
+      "it": "Un unico abbonamento All Access copre dieci palestre da Sliema e Mosta a Marsa, Kirkop e Tal-Qroqq, con corsi e sale di boxe. Nei feriali dalle 5 alle 23."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsActivityLocation",
+     "actions": [
+      {
+       "label": {
+        "en": "Find on the map",
+        "mt": "Sibu fuq il-mappa",
+        "it": "Trova sulla mappa"
+       },
+       "url": "https://www.google.com/maps/search/?api=1&query=Best+Gyms+Malta"
+      }
+     ]
+    },
+    {
+     "name": "Fort Fitness",
+     "badge": {
+      "en": "Best equipped",
+      "mt": "L-aħjar mgħammar",
+      "it": "La più attrezzata"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Gym · Tigné Point, Sliema · about €55 to €65 a month",
+      "mt": "Gym · Tigné Point, Tas-Sliema · madwar €55 sa €65",
+      "it": "Palestra · Tigné Point, Sliema · circa 55-65 €"
+     },
+     "text": {
+      "en": "One of the best equipped gyms on the island: 2,000 m², a three lane running track, a 5am opening and an on site physio clinic.",
+      "mt": "Wieħed mill-aħjar gyms mgħammra fil-gżira: 2,000 m², running track bi tliet korsiji, jiftaħ fil-5am u klinika tal-fiżjoterapija fuq il-post.",
+      "it": "Una delle palestre meglio attrezzate dell'isola: 2.000 m², pista a tre corsie, apertura alle 5 e studio di fisioterapia interno."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsActivityLocation",
+     "actions": [
+      {
+       "label": {
+        "en": "Find on the map",
+        "mt": "Sibu fuq il-mappa",
+        "it": "Trova sulla mappa"
+       },
+       "url": "https://www.google.com/maps/search/?api=1&query=Fort+Fitness+Tigne+Point"
+      }
+     ]
+    },
+    {
+     "name": "Cynergi Health & Fitness",
+     "badge": {
+      "en": "Best with a pool",
+      "mt": "L-aħjar bil-pixxina",
+      "it": "La migliore con piscina"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Health club · St Julian's · from €77 a month",
+      "mt": "Health club · San Ġiljan · minn €77 fix-xahar",
+      "it": "Club · St Julian's · da 77 € al mese"
+     },
+     "text": {
+      "en": "A full health club with pool, classes and a squash court. A continuous membership is €99 a month by direct debit, off peak €77 and student or corporate €83.",
+      "mt": "Health club sħiħ b'pixxina, klassijiet u court tal-squash. Is-sħubija kontinwa hija €99 fix-xahar b'direct debit, off peak €77 u studenti jew korporattivi €83.",
+      "it": "Un club completo con piscina, corsi e campo da squash. L'abbonamento continuo è di 99 € al mese con addebito diretto, off peak 77 € e studenti o aziende 83 €."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsActivityLocation",
+     "actions": [
+      {
+       "label": {
+        "en": "Find on the map",
+        "mt": "Sibu fuq il-mappa",
+        "it": "Trova sulla mappa"
+       },
+       "url": "https://www.google.com/maps/search/?api=1&query=Cynergi+Health+and+Fitness+St+Julians"
+      }
+     ]
+    },
+    {
+     "name": "National Pool Complex, Tal-Qroqq",
+     "badge": {
+      "en": "Best budget",
+      "mt": "L-irħas",
+      "it": "Il più economico"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Swimming · Msida · €200 a year",
+      "mt": "Għawm · L-Imsida · €200 fis-sena",
+      "it": "Nuoto · Msida · 200 € l'anno"
+     },
+     "text": {
+      "en": "SportMalta's national pool is the budget way to train: an adult annual membership is €200, or €12 a session. It is also where many water polo and swimming clubs train in winter.",
+      "mt": "Il-pixxina nazzjonali ta' SportMalta hija l-mod l-irħas biex titħarreġ: sħubija annwali għall-adulti hija €200, jew €12 kull sessjoni. Hawn jitħarrġu ħafna klabbs tal-water polo u l-għawm fix-xitwa.",
+      "it": "La piscina nazionale di SportMalta è il modo più economico per allenarsi: abbonamento annuale adulti 200 €, o 12 € a ingresso. Qui si allenano in inverno molti club di pallanuoto e nuoto."
+     },
+     "no_photo": true,
+     "no_map": true,
+     "schema_type": "SportsActivityLocation",
+     "actions": [
+      {
+       "label": {
+        "en": "Find on the map",
+        "mt": "Sibu fuq il-mappa",
+        "it": "Trova sulla mappa"
+       },
+       "url": "https://www.google.com/maps/search/?api=1&query=National+Pool+Complex+Tal-Qroqq+Msida"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Want to watch? Premier League football is on most weekends from August to May, and summer is the time to catch water polo by the sea. Want to play? Every town has a club that will welcome you, from boċċi to futsal.",
+  "mt": "Trid tara? Il-futbol tal-Premier League jintlagħab ħafna tmiem il-ġimgħa minn Awwissu sa Mejju, u s-sajf huwa ż-żmien tal-water polo ħdejn il-baħar. Trid tilgħab? Kull raħal għandu klabb li jilqgħek, mill-boċċi sal-futsal.",
+  "it": "Vuoi guardare? Il calcio di Premier League si gioca quasi ogni weekend da agosto a maggio, e l'estate è il momento della pallanuoto in riva al mare. Vuoi giocare? Ogni paese ha un club pronto ad accoglierti, dalle boċċi al futsal."
+ },
+ "sources": [
+  {
+   "name": "Wikipedia: List of Maltese football champions",
+   "url": "https://en.wikipedia.org/wiki/List_of_Maltese_football_champions"
+  },
+  {
+   "name": "Wikipedia: Sliema A.S.C.",
+   "url": "https://en.wikipedia.org/wiki/Sliema_A.S.C."
+  },
+  {
+   "name": "Wikipedia: Neptunes WPSC",
+   "url": "https://en.wikipedia.org/wiki/Neptunes_WPSC"
+  },
+  {
+   "name": "Wikipedia: Valletta United W.P.C.",
+   "url": "https://en.wikipedia.org/wiki/Valletta_United_W.P.C."
+  },
+  {
+   "name": "Wikipedia: San Giljan A.S.C.",
+   "url": "https://en.wikipedia.org/wiki/San_Giljan_A.S.C."
+  },
+  {
+   "name": "Wikipedia: Exiles S.C.",
+   "url": "https://en.wikipedia.org/wiki/Exiles_S.C."
+  },
+  {
+   "name": "Luxol Basketball Club",
+   "url": "https://luxol-basketball-club.odoo.com/"
+  },
+  {
+   "name": "Starlites: history",
+   "url": "https://starlitesbasketball.net/history/"
+  },
+  {
+   "name": "BOV: Starlites crown historic season",
+   "url": "https://www.bov.com/starlites-crown-historic-season-bov-basketball-first-division-league-title"
+  },
+  {
+   "name": "Eurobasket: BOV League D1 2025 to 2026",
+   "url": "https://eurobasket.com/Malta/basketball-BOV-League-D1_2025-2026.aspx"
+  },
+  {
+   "name": "FIBA: Malta win Small Countries title",
+   "url": "https://about.fiba.basketball/en/news/malta-secure-second-fiba-european-championship-for-small-countries-title-2026"
+  },
+  {
+   "name": "Visit Malta: sport",
+   "url": "https://www.visitmalta.com/en/?p=22416"
+  },
+  {
+   "name": "Wellness Islands: best yoga studios in Malta",
+   "url": "https://wellnessislands.com/blog/best-yoga-studios-malta"
+  },
+  {
+   "name": "Wellness Islands: gym prices in Malta",
+   "url": "https://wellnessislands.com/blog/gym-membership-cost-malta"
+  },
+  {
+   "name": "Malta Expat Life: gyms in Malta",
+   "url": "https://maltaexpatlife.com/gyms-in-malta/"
+  }
+ ]
+}
