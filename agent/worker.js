@@ -349,7 +349,12 @@ async function subscribe(request, env, h) {
         body: JSON.stringify({ email, includeListIds: [Number(env.BREVO_LIST_ID)], templateId: Number(env.BREVO_DOI_TEMPLATE_ID),
           redirectionUrl: env.BREVO_REDIRECT_URL || "https://comparemalta.ai/#newsletter", attributes: { LANGUAGE: lang.toUpperCase() } }),
       });
-      if (!r.ok) throw new Error(`brevo ${r.status}`);
+      if (!r.ok) {
+        // Brevo answers with {code, message}; keep the code (no secrets in it) so a failed signup can be diagnosed
+        let code = ""; try { const e = await r.json(); code = String(e.code || "").slice(0, 40); console.error("brevo", r.status, e.code, e.message); } catch {}
+        if (code === "duplicate_parameter") return json({ ok: true, double_opt_in: true }, 200, h);  // already on the list
+        return json({ error: "subscribe_failed", provider: "brevo", status: r.status, code }, 502, h);
+      }
       return json({ ok: true, double_opt_in: true }, 200, h);
     }
     if (p === "webhook" && env.NEWSLETTER_WEBHOOK) {
