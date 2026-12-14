@@ -616,9 +616,11 @@
    "provider": "wamo",
    "corridor": "EUR→USD (business)",
    "fee": 0,
-   "fx_margin": 0.4,
-   "speed": "Same day",
-   "url": "https://wamo.io"
+   "fx_margin": 0.7,
+   "speed": "Instant (convert)",
+   "url": "https://wamo.io/currency-exchange",
+   "source_url": "https://wamo.io/currency-exchange",
+   "note": "Business accounts only. No FX fee, margin included in the rate (about 0.6% to 0.9% against mid-market on 14 Dec 2026). Sending abroad adds your plan's transfer fee."
   }
  ],
  "fx": [

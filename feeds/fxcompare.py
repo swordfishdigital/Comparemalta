@@ -14,6 +14,21 @@ AMOUNT = 1000
 CORRIDORS = ["USD", "GBP", "CHF", "TRY", "PHP", "INR", "NPR", "AUD"]
 API = "https://api.wise.com/v4/comparisons/?sourceCurrency=EUR&targetCurrency={c}&sendAmount={a}&sourceCountry=MT"
 SOURCE_PAGE = "https://wise.com/gb/compare/"
+# wamo publishes its customer rates (margin included, no separate FX fee) in the file behind wamo.io/currency-exchange
+WAMO_RATES = "https://wamo-static-assets.s3.eu-central-1.amazonaws.com/currency_rates/rates.json"
+WAMO_PAGE = "https://wamo.io/currency-exchange"
+WAMO_NOTE = ("Business accounts only (EEA or Swiss registered). wamo's margin is in the rate and there is no FX fee; "
+             "converting between your wamo balances is instant, and sending abroad adds your plan's transfer fee.")
+
+
+def _wamo_rates() -> dict:
+    """EUR to X customer rates from wamo's public rate file, e.g. {"USD": 1.071}."""
+    try:
+        data = http_get(WAMO_RATES, timeout=20).json()
+        return {r["target_currency"]: float(r["rate"]) for r in data if r.get("base_currency") == "EUR" and r.get("rate")}
+    except Exception as e:  # noqa: BLE001
+        log.warning("fxcompare: no wamo rates: %s", e)
+        return {}
 
 
 def _speed(q) -> str | None:
@@ -30,7 +45,7 @@ def _speed(q) -> str | None:
     return f"Within {hours} h" if hours < 24 else f"Within {round(hours / 24)} day" + ("s" if hours >= 48 else "")
 
 
-def _quotes(ccy, directory):
+def _quotes(ccy, directory, wamo=None):
     data = http_get(API.format(c=ccy, a=AMOUNT)).json()
     provs = data.get("providers", [])
     mid = next((q["rate"] for p in provs for q in p.get("quotes", []) if q.get("isConsideredMidMarketRate")), None)
@@ -54,6 +69,17 @@ def _quotes(ccy, directory):
             "total_cost_pct": round(max(0.0, (base - got) / base * 100), 2),
             "speed": _speed(q), "url": meta["url"], "source_url": SOURCE_PAGE,
             "checked": q.get("dateCollected") or now_iso(), "demo": False, "mid": mid,
+        })
+    # wamo: live customer rate from its own rate file, measured against the same mid-market rate
+    if mid and wamo and wamo.get(ccy):
+        r = wamo[ccy]
+        got = round(AMOUNT * r, 2)
+        rows.append({
+            "provider": "wamo", "product": f"EUR → {ccy} (business)", "corridor": ccy,
+            "you_get": got, "fee": 0.0, "fx_rate": round(r, 4), "markup": round(max(0.0, (1 - r / mid) * 100), 2),
+            "total_cost_pct": round(max(0.0, (mid * AMOUNT - got) / (mid * AMOUNT) * 100), 2), "speed": "Instant (convert)",
+            "url": "https://wamo.io/currency-exchange", "source_url": WAMO_PAGE, "note": WAMO_NOTE,
+            "checked": now_iso(), "demo": False, "mid": mid,
         })
     # providers outside the comparison feed that publish fixed pricing (e.g. a markup per plan): priced at today's mid rate
     if mid:
@@ -83,11 +109,12 @@ def run(status):
     directory.update({a.lower(): r for r in directory.copy().values() for a in r.get("aliases", [])})
     prev = load_json(STATE / "fxcompare.json", {})
     rows, ok = [], 0
+    wamo = {} if OFFLINE else _wamo_rates()
     for ccy in CORRIDORS:
         try:
             if OFFLINE:
                 raise RuntimeError("offline")
-            got = _quotes(ccy, directory)
+            got = _quotes(ccy, directory, wamo)
             if not got:
                 raise ValueError("no quotes")
             rows += got
