@@ -1,0 +1,785 @@
+{
+ "slug": "new-euro-banknotes-rivers-and-birds",
+ "date": "2026-12-15T06:00:00+00:00",
+ "home_pin_until": "2026-12-18",
+ "topic": {
+  "en": "Money",
+  "mt": "Flus",
+  "it": "Soldi"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Rivers and birds: the new euro banknotes, and the story of the first ones",
+  "mt": "Xmajjar u għasafar: il-karti tal-euro l-ġodda, u l-istorja tal-ewwel wieħed",
+  "it": "Fiumi e uccelli: le nuove banconote in euro e la storia delle prime"
+ },
+ "summary": {
+  "en": "The ECB picked the design for the next euro notes yesterday: six birds following a river from the mountains to the sea. Here are all six notes, the couple from Regensburg who drew them, and how Robert Kalina's bridges and windows became the first euro in 2002.",
+  "mt": "Il-BĊE għażel il-bieraħ id-disinn tal-karti tal-euro li jmiss: sitt għasafar isegwu xmara mill-muntanji sal-baħar. Hawn huma s-sitt karti, il-koppja minn Regensburg li fasslithom, u kif il-pontijiet u t-twieqi ta' Robert Kalina saru l-ewwel euro fl-2002.",
+  "it": "Ieri la BCE ha scelto il design delle prossime banconote: sei uccelli che seguono un fiume dalle montagne al mare. Ecco tutte e sei le banconote, la coppia di Ratisbona che le ha disegnate e come i ponti e le finestre di Robert Kalina divennero il primo euro nel 2002."
+ },
+ "intro": {
+  "en": "On 14 December 2026 the European Central Bank chose the look of the next euro banknotes. The winner, design H, follows a river from a mountain spring to the open sea, with a different European bird on each note and an EU institution on the back. It is the first full redesign since the euro arrived in 2002.\nThe new notes will not reach your wallet before the early 2030s, and every note you hold today stays valid. Below are all six designs, the people behind them, and the story of the first euro notes, which Malta adopted in 2008.",
+  "mt": "Fl-14 ta' Diċembru 2026 il-Bank Ċentrali Ewropew għażel id-dehra tal-karti tal-euro li jmiss. Ir-rebbieħ, id-disinn H, isegwi xmara minn għajn fil-muntanji sal-baħar miftuħ, b'għasfur Ewropew differenti fuq kull karta u istituzzjoni tal-UE fuq wara. Huwa l-ewwel disinn ġdid kollu mindu wasal l-euro fl-2002.\nIl-karti l-ġodda mhux se jaslu fil-kartiera tiegħek qabel il-bidu tas-snin 2030, u kull karta li għandek illum tibqa' valida. Hawn taħt hemm is-sitt disinji, in-nies warajhom, u l-istorja tal-ewwel karti tal-euro, li Malta adottat fl-2008.",
+  "it": "Il 14 dicembre 2026 la Banca centrale europea ha scelto l'aspetto delle prossime banconote in euro. Il vincitore, il design H, segue un fiume dalla sorgente in montagna al mare aperto, con un uccello europeo diverso su ogni banconota e un'istituzione UE sul retro. È il primo ridisegno completo da quando l'euro è arrivato nel 2002.\nLe nuove banconote non arriveranno nel portafoglio prima dei primi anni 2030, e tutte quelle che hai oggi restano valide. Qui sotto i sei design, le persone che li hanno creati e la storia delle prime banconote in euro, adottate da Malta nel 2008."
+ },
+ "hero_query": "File:Euro coins and banknotes (cropped).jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "The new notes at a glance",
+    "mt": "Il-karti l-ġodda f'daqqa t'għajn",
+    "it": "Le nuove banconote in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "River stage",
+       "mt": "Parti tax-xmara",
+       "it": "Tratto del fiume"
+      }
+     },
+     {
+      "label": {
+       "en": "Bird",
+       "mt": "Għasfur",
+       "it": "Uccello"
+      }
+     },
+     {
+      "label": {
+       "en": "On the back",
+       "mt": "Fuq wara",
+       "it": "Sul retro"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": {
+       "en": "€5",
+       "mt": "€5",
+       "it": "5 €"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "Mountain spring",
+         "mt": "Għajn fil-muntanji",
+         "it": "Sorgente di montagna"
+        }
+       },
+       {
+        "p": {
+         "en": "Wallcreeper",
+         "mt": "Wallcreeper",
+         "it": "Picchio muraiolo"
+        }
+       },
+       {
+        "p": {
+         "en": "European Parliament",
+         "mt": "Parlament Ewropew",
+         "it": "Parlamento europeo"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€10",
+       "mt": "€10",
+       "it": "10 €"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "Waterfall",
+         "mt": "Kaskata",
+         "it": "Cascata"
+        }
+       },
+       {
+        "p": {
+         "en": "Kingfisher",
+         "mt": "Kingfisher",
+         "it": "Martin pescatore"
+        }
+       },
+       {
+        "p": {
+         "en": "European Commission",
+         "mt": "Kummissjoni Ewropea",
+         "it": "Commissione europea"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€20",
+       "mt": "€20",
+       "it": "20 €"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "River valley",
+         "mt": "Wied",
+         "it": "Valle fluviale"
+        }
+       },
+       {
+        "p": {
+         "en": "Bee-eater",
+         "mt": "Qerd in-naħal",
+         "it": "Gruccione"
+        }
+       },
+       {
+        "p": {
+         "en": "European Central Bank",
+         "mt": "Bank Ċentrali Ewropew",
+         "it": "Banca centrale europea"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€50",
+       "mt": "€50",
+       "it": "50 €"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "Meandering river",
+         "mt": "Xmara b'liwjiet",
+         "it": "Fiume a meandri"
+        }
+       },
+       {
+        "p": {
+         "en": "White stork",
+         "mt": "Ċikonja bajda",
+         "it": "Cicogna bianca"
+        }
+       },
+       {
+        "p": {
+         "en": "Court of Justice of the EU",
+         "mt": "Qorti tal-Ġustizzja tal-UE",
+         "it": "Corte di giustizia dell'UE"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€100",
+       "mt": "€100",
+       "it": "100 €"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "River mouth",
+         "mt": "Ħalq ix-xmara",
+         "it": "Foce"
+        }
+       },
+       {
+        "p": {
+         "en": "Pied avocet",
+         "mt": "Avocet",
+         "it": "Avocetta"
+        }
+       },
+       {
+        "p": {
+         "en": "European Council and Council of the EU",
+         "mt": "Kunsill Ewropew u Kunsill tal-UE",
+         "it": "Consiglio europeo e Consiglio dell'UE"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€200",
+       "mt": "€200",
+       "it": "200 €"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "Open sea",
+         "mt": "Baħar miftuħ",
+         "it": "Mare aperto"
+        }
+       },
+       {
+        "p": {
+         "en": "Northern gannet",
+         "mt": "Gannet",
+         "it": "Sula"
+        }
+       },
+       {
+        "p": {
+         "en": "European Court of Auditors",
+         "mt": "Qorti Ewropea tal-Awdituri",
+         "it": "Corte dei conti europea"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Source: ECB, 14 December 2026. Final details may still change during development.",
+     "mt": "Sors: BĊE, 14 ta' Diċembru 2026. Id-dettalji finali jistgħu jinbidlu waqt l-iżvilupp.",
+     "it": "Fonte: BCE, 14 dicembre 2026. I dettagli finali possono cambiare durante lo sviluppo."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "All six new designs",
+    "mt": "Is-sitt disinji l-ġodda",
+    "it": "I sei nuovi design"
+   },
+   "intro": {
+    "en": "Images are design proposals published by the ECB, not banknotes in circulation.",
+    "mt": "L-istampi huma proposti ta' disinn ippubblikati mill-BĊE, mhux karti fiċ-ċirkolazzjoni.",
+    "it": "Le immagini sono proposte di design pubblicate dalla BCE, non banconote in circolazione."
+   },
+   "items": [
+    {
+     "name": "The new €5",
+     "badge": {
+      "en": "€5 · design proposal, image © ECB",
+      "mt": "€5 · proposta ta' disinn, stampa © BĊE",
+      "it": "5 € · proposta di design, immagine © BCE"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Mountain spring · wallcreeper · European Parliament",
+      "mt": "Għajn fil-muntanji · wallcreeper · Parlament Ewropew",
+      "it": "Sorgente di montagna · picchio muraiolo · Parlamento europeo"
+     },
+     "text": {
+      "en": "The river starts high in the mountains, where the wallcreeper climbs bare rock with flashes of crimson in its wings. The back shows the European Parliament.",
+      "mt": "Ix-xmara tibda fl-għoli tal-muntanji, fejn il-wallcreeper jitla' mal-blat b'tikek ħomor fil-ġwienaħ. Fuq wara hemm il-Parlament Ewropew.",
+      "it": "Il fiume nasce in alta montagna, dove il picchio muraiolo si arrampica sulla roccia con lampi cremisi sulle ali. Sul retro il Parlamento europeo."
+     },
+     "no_map": true,
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+     "image_site": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-5-front.jpg",
+     "image_alt": "Front of the new €5 banknote, design proposal H by Atelier Goppel-Toperngpong",
+     "actions": [
+      {
+       "label": {
+        "en": "See the design at the ECB",
+        "mt": "Ara d-disinn fuq is-sit tal-BĊE",
+        "it": "Vedi il design sul sito BCE"
+       },
+       "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"
+      }
+     ]
+    },
+    {
+     "name": "The new €10",
+     "badge": {
+      "en": "€10 · design proposal, image © ECB",
+      "mt": "€10 · proposta ta' disinn, stampa © BĊE",
+      "it": "10 € · proposta di design, immagine © BCE"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Waterfall · kingfisher · European Commission",
+      "mt": "Kaskata · kingfisher · Kummissjoni Ewropea",
+      "it": "Cascata · martin pescatore · Commissione europea"
+     },
+     "text": {
+      "en": "The water tumbles down a waterfall into a pool where a kingfisher hunts. On the back is the European Commission.",
+      "mt": "L-ilma jaqa' minn kaskata f'għadira fejn kingfisher jikkaċċja. Fuq wara hemm il-Kummissjoni Ewropea.",
+      "it": "L'acqua precipita da una cascata in una pozza dove caccia un martin pescatore. Sul retro la Commissione europea."
+     },
+     "no_map": true,
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+     "image_site": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-10-front.jpg",
+     "image_alt": "Front of the new €10 banknote, design proposal H by Atelier Goppel-Toperngpong",
+     "actions": [
+      {
+       "label": {
+        "en": "See the design at the ECB",
+        "mt": "Ara d-disinn fuq is-sit tal-BĊE",
+        "it": "Vedi il design sul sito BCE"
+       },
+       "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"
+      }
+     ]
+    },
+    {
+     "name": "The new €20",
+     "badge": {
+      "en": "€20 · design proposal, image © ECB",
+      "mt": "€20 · proposta ta' disinn, stampa © BĊE",
+      "it": "20 € · proposta di design, immagine © BCE"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Confined river valley · bee-eaters · European Central Bank",
+      "mt": "Wied dejjaq · bee-eaters · Bank Ċentrali Ewropew",
+      "it": "Valle fluviale stretta · gruccioni · Banca centrale europea"
+     },
+     "text": {
+      "en": "A colony of bee-eaters nests in a sandy bank above a deep river valley. Bee-eaters also pass over Malta every spring and autumn. The back shows the European Central Bank.",
+      "mt": "Kolonja ta' bee-eaters (qerd in-naħal) tbejjet f'ħajt tar-ramel fuq wied fond. Il-qerd in-naħal jgħaddi minn Malta kull rebbiegħa u ħarifa. Fuq wara hemm il-Bank Ċentrali Ewropew.",
+      "it": "Una colonia di gruccioni nidifica in una parete sabbiosa sopra una valle profonda. I gruccioni passano su Malta ogni primavera e autunno. Sul retro la Banca centrale europea."
+     },
+     "no_map": true,
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+     "image_site": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-20-front.jpg",
+     "image_alt": "Front of the new €20 banknote, design proposal H by Atelier Goppel-Toperngpong",
+     "actions": [
+      {
+       "label": {
+        "en": "See the design at the ECB",
+        "mt": "Ara d-disinn fuq is-sit tal-BĊE",
+        "it": "Vedi il design sul sito BCE"
+       },
+       "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"
+      }
+     ]
+    },
+    {
+     "name": "The new €50",
+     "badge": {
+      "en": "€50 · design proposal, image © ECB",
+      "mt": "€50 · proposta ta' disinn, stampa © BĊE",
+      "it": "50 € · proposta di design, immagine © BCE"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Meandering river · white stork · Court of Justice of the EU",
+      "mt": "Xmara b'ħafna liwjiet · ċikonja bajda · Qorti tal-Ġustizzja tal-UE",
+      "it": "Fiume a meandri · cicogna bianca · Corte di giustizia dell'UE"
+     },
+     "text": {
+      "en": "A white stork flies with its wings spread over a river winding across an open plain. The €50 is the note Europeans use most, and on its back is the Court of Justice of the European Union.",
+      "mt": "Ċikonja bajda ttir b'ġwienaħha miftuħa fuq xmara li tilwi f'pjanura miftuħa. Il-€50 hija l-karta li l-Ewropej jużaw l-aktar, u fuq wara għandha l-Qorti tal-Ġustizzja tal-Unjoni Ewropea.",
+      "it": "Una cicogna bianca vola ad ali spiegate sopra un fiume che serpeggia in una pianura aperta. Il 50 € è la banconota più usata dagli europei, e sul retro c'è la Corte di giustizia dell'Unione europea."
+     },
+     "no_map": true,
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+     "image_site": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-50-front.jpg",
+     "image_alt": "Front of the new €50 banknote, design proposal H by Atelier Goppel-Toperngpong",
+     "actions": [
+      {
+       "label": {
+        "en": "See the design at the ECB",
+        "mt": "Ara d-disinn fuq is-sit tal-BĊE",
+        "it": "Vedi il design sul sito BCE"
+       },
+       "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"
+      }
+     ]
+    },
+    {
+     "name": "The new €100",
+     "badge": {
+      "en": "€100 · design proposal, image © ECB",
+      "mt": "€100 · proposta ta' disinn, stampa © BĊE",
+      "it": "100 € · proposta di design, immagine © BCE"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "River mouth · pied avocet · European Council and Council of the EU",
+      "mt": "Ħalq ix-xmara · avocet · Kunsill Ewropew u Kunsill tal-UE",
+      "it": "Foce · avocetta · Consiglio europeo e Consiglio dell'UE"
+     },
+     "text": {
+      "en": "Where the river meets the sea, an avocet sweeps its upturned bill through the mudflats. The back shows the European Council and the Council of the European Union.",
+      "mt": "Fejn ix-xmara tiltaqa' mal-baħar, avocet ikaxkar il-munqar mgħawweġ tiegħu fit-tajn. Fuq wara hemm il-Kunsill Ewropew u l-Kunsill tal-Unjoni Ewropea.",
+      "it": "Dove il fiume incontra il mare, un'avocetta passa il becco ricurvo nel fango. Sul retro il Consiglio europeo e il Consiglio dell'Unione europea."
+     },
+     "no_map": true,
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+     "image_site": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-100-front.jpg",
+     "image_alt": "Front of the new €100 banknote, design proposal H by Atelier Goppel-Toperngpong",
+     "actions": [
+      {
+       "label": {
+        "en": "See the design at the ECB",
+        "mt": "Ara d-disinn fuq is-sit tal-BĊE",
+        "it": "Vedi il design sul sito BCE"
+       },
+       "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"
+      }
+     ]
+    },
+    {
+     "name": "The new €200",
+     "badge": {
+      "en": "€200 · design proposal, image © ECB",
+      "mt": "€200 · proposta ta' disinn, stampa © BĊE",
+      "it": "200 € · proposta di design, immagine © BCE"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Open sea · northern gannet · European Court of Auditors",
+      "mt": "Baħar miftuħ · gannet · Qorti Ewropea tal-Awdituri",
+      "it": "Mare aperto · sula · Corte dei conti europea"
+     },
+     "text": {
+      "en": "The journey ends at sea, with a northern gannet gliding over big waves. On the back is the European Court of Auditors.",
+      "mt": "Il-vjaġġ jispiċċa fil-baħar, b'gannet itir fuq mewġ kbir. Fuq wara hemm il-Qorti Ewropea tal-Awdituri.",
+      "it": "Il viaggio finisce in mare aperto, con una sula che plana sulle onde. Sul retro la Corte dei conti europea."
+     },
+     "no_map": true,
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+     "image_site": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-200-front.jpg",
+     "image_alt": "Front of the new €200 banknote, design proposal H by Atelier Goppel-Toperngpong",
+     "actions": [
+      {
+       "label": {
+        "en": "See the design at the ECB",
+        "mt": "Ara d-disinn fuq is-sit tal-BĊE",
+        "it": "Vedi il design sul sito BCE"
+       },
+       "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Who designed them",
+    "mt": "Min fasslilhom",
+    "it": "Chi le ha disegnate"
+   },
+   "items": [
+    {
+     "name": "Atelier Goppel-Toperngpong",
+     "badge": {
+      "en": "Regensburg, Germany",
+      "mt": "Regensburg, il-Ġermanja",
+      "it": "Ratisbona, Germania"
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "image_query": "File:Domkirche und Steinerne Brücke in Regensburg 2.jpg",
+     "image_alt": "Regensburg on the Danube, home of Atelier Goppel-Toperngpong",
+     "text": {
+      "en": "The winning design comes from a two person studio in Regensburg on the Danube: illustrator Gisela Goppel and designer Florian Toperngpong, a couple in life and in work, as ECB President Christine Lagarde put it. Their idea is water as a picture of Europe: one drop means little, but a river can shape mountains, just as millions of people working together can.",
+      "mt": "Id-disinn rebbieħ ġej minn studio ta' żewġ persuni f'Regensburg fuq id-Danubju: l-illustratriċi Gisela Goppel u d-disinjatur Florian Toperngpong, koppja fil-ħajja u fix-xogħol, kif qalet il-President tal-BĊE Christine Lagarde. L-idea tagħhom hija l-ilma bħala stampa tal-Ewropa: qatra waħda tfisser ftit, iżda xmara tista' tifforma l-muntanji, bħalma jistgħu miljuni ta' nies li jaħdmu flimkien.",
+      "it": "Il design vincitore viene da uno studio di due persone a Ratisbona, sul Danubio: l'illustratrice Gisela Goppel e il designer Florian Toperngpong, coppia nella vita e nel lavoro, come ha detto la presidente della BCE Christine Lagarde. L'idea è l'acqua come immagine dell'Europa: una goccia conta poco, ma un fiume può modellare le montagne, come milioni di persone che lavorano insieme."
+     }
+    },
+    {
+     "name": "How they won",
+     "badge": {
+      "en": "1,241 entries, 10 million votes",
+      "mt": "1,241 applikazzjoni, 10 miljun vot",
+      "it": "1.241 candidature, 10 milioni di voti"
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "image_query": "File:Seat of the European Central Bank and Frankfurt Skyline at dawn 20150422 1.jpg",
+     "image_alt": "European Central Bank, Frankfurt",
+     "text": {
+      "en": "The ECB opened the contest in July 2025 and received 1,241 applications from all EU countries. 25 designers were picked to draw full series, a jury of 21 experts shortlisted ten in July 2026, and nearly 10 million people answered the online survey, plus a separate poll of 21,000 citizens. Design H came first in both, in every country and age group, and the Governing Council approved it on 14 December 2026.",
+      "mt": "Il-BĊE fetaħ il-konkors f'Lulju 2025 u rċieva 1,241 applikazzjoni mill-pajjiżi kollha tal-UE. Intgħażlu 25 disinjatur biex ifasslu serje sħiħa, ġurija ta' 21 espert għażlet għaxra f'Lulju 2026, u kważi 10 miljun persuna wieġbu l-istħarriġ onlajn, flimkien ma' stħarriġ separat ta' 21,000 ċittadin. Id-disinn H ġie l-ewwel fit-tnejn, f'kull pajjiż u f'kull età, u l-Kunsill Governattiv approvah fl-14 ta' Diċembru 2026.",
+      "it": "La BCE ha aperto il concorso a luglio 2025 e ha ricevuto 1.241 candidature da tutti i paesi UE. Sono stati scelti 25 designer per disegnare serie complete, una giuria di 21 esperti ne ha selezionate dieci a luglio 2026, e quasi 10 milioni di persone hanno risposto al sondaggio online, più un campione di 21.000 cittadini. Il design H è arrivato primo in entrambi, in ogni paese e fascia d'età, e il Consiglio direttivo l'ha approvato il 14 dicembre 2026."
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "How the euro was born",
+    "mt": "Kif twieled l-euro",
+    "it": "Come è nato l'euro"
+   },
+   "items": [
+    {
+     "name": "1995 · Madrid",
+     "badge": {
+      "en": "The name",
+      "mt": "L-isem",
+      "it": "Il nome"
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "image_query": "File:Euro coins and banknotes.jpg",
+     "text": {
+      "en": "European leaders meeting in Madrid in December 1995 chose the name euro for the single currency. It replaced the working name ECU.",
+      "mt": "Il-mexxejja Ewropej, waqt laqgħa f'Madrid f'Diċembru 1995, għażlu l-isem euro għall-munita unika. Ħa post l-isem tax-xogħol ECU.",
+      "it": "Nel dicembre 1995, riuniti a Madrid, i leader europei scelsero il nome euro per la moneta unica, al posto del nome provvisorio ECU."
+     }
+    },
+    {
+     "name": "1996 · Robert Kalina",
+     "badge": {
+      "en": "The design contest",
+      "mt": "Il-konkors tad-disinn",
+      "it": "Il concorso"
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/5/56/EUR_5_reverse_%282002_issue%29.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:EUR_5_reverse_(2002_issue).jpg",
+     "text": {
+      "en": "29 designers sent 44 designs. On 3 December 1996 the European Monetary Institute picked the series by Robert Kalina, a banknote designer at Austria's central bank, on the theme Ages and styles of Europe: windows and gateways on the front, bridges on the back. The buildings are imaginary on purpose, so that no country is favoured. His first sketches turned out to look like real bridges from a book, so he redrew them.",
+      "mt": "29 disinjatur bagħtu 44 disinn. Fit-3 ta' Diċembru 1996 l-Istitut Monetarju Ewropew għażel is-serje ta' Robert Kalina, disinjatur tal-karti tal-flus fil-bank ċentrali Awstrijak, fuq it-tema Żminijiet u stili tal-Ewropa: twieqi u bibien fuq quddiem, pontijiet fuq wara. Il-binjiet huma immaġinarji apposta, biex l-ebda pajjiż ma jkun preferut. L-ewwel abbozzi tiegħu ħarġu jixbhu pontijiet veri minn ktieb, u għalhekk reġa' fasalhom.",
+      "it": "29 designer inviarono 44 progetti. Il 3 dicembre 1996 l'Istituto monetario europeo scelse la serie di Robert Kalina, disegnatore di banconote della banca centrale austriaca, sul tema Epoche e stili d'Europa: finestre e portali sul fronte, ponti sul retro. Gli edifici sono immaginari di proposito, per non favorire alcun paese. I primi bozzetti somigliavano a ponti reali presi da un libro, e li ridisegnò."
+     }
+    },
+    {
+     "name": "1999 and 2002",
+     "badge": {
+      "en": "From screens to pockets",
+      "mt": "Mill-iskrins għall-bwiet",
+      "it": "Dagli schermi alle tasche"
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "image_query": "File:10 euro banknotes and 10 euro cent coins 20180207.jpg",
+     "text": {
+      "en": "The euro was born on 1 January 1999 in 11 countries, first only for bank transfers and markets. Notes and coins arrived on 1 January 2002 in 12 countries, with around 15 billion banknotes printed for the changeover, the biggest cash switch in history.",
+      "mt": "L-euro twieled fl-1 ta' Jannar 1999 fi 11-il pajjiż, l-ewwel għat-trasferimenti bankarji u s-swieq biss. Il-karti tal-flus u l-muniti waslu fl-1 ta' Jannar 2002 fi 12-il pajjiż, b'madwar 15-il biljun karta stampata għall-bidla, l-akbar bidla tal-flus kontanti fl-istorja.",
+      "it": "L'euro nacque il 1° gennaio 1999 in 11 paesi, all'inizio solo per bonifici e mercati. Banconote e monete arrivarono il 1° gennaio 2002 in 12 paesi, con circa 15 miliardi di banconote stampate: il più grande cambio di contante della storia."
+     }
+    },
+    {
+     "name": "2008 · Malta",
+     "badge": {
+      "en": "Goodbye Maltese lira",
+      "mt": "Saħħa lira Maltija",
+      "it": "Addio lira maltese"
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "image_query": "File:Malta - Euros (Coins) ( -cc ) (2298582957).jpg",
+     "text": {
+      "en": "Malta switched on 1 January 2008 at €1 = Lm0.4293, with one month of dual circulation. The Maltese side of the coins, by Noel Galea Bason, shows the Maltese cross, the coat of arms and the altar of the Mnajdra temples. The coins are not part of the redesign.",
+      "mt": "Malta qalbet fl-1 ta' Jannar 2008 b'€1 = Lm0.4293, b'xahar fejn iċċirkolaw iż-żewġ muniti. In-naħa Maltija tal-muniti, ta' Noel Galea Bason, turi s-salib Malti, l-arma u l-artal tat-tempji tal-Imnajdra. Il-muniti mhumiex parti mid-disinn il-ġdid.",
+      "it": "Malta è passata all'euro il 1° gennaio 2008 a 1 € = 0,4293 lire, con un mese di doppia circolazione. Il lato maltese delle monete, di Noel Galea Bason, mostra la croce di Malta, lo stemma e l'altare dei templi di Mnajdra. Le monete non fanno parte del nuovo design."
+     }
+    },
+    {
+     "name": "2013 to 2019 · Europa series",
+     "badge": {
+      "en": "Second series",
+      "mt": "It-tieni serje",
+      "it": "Seconda serie"
+     },
+     "badge_kind": "other",
+     "no_map": true,
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/6/63/Euro_banknotes%2C_Europa_series.png",
+     "url": "https://commons.wikimedia.org/wiki/File:Euro_banknotes,_Europa_series.png",
+     "text": {
+      "en": "The notes in your wallet today are the Europa series, issued from 2013 to 2019. German designer Reinhold Gerstetter kept Kalina's ages and styles and colours but added new security features and a portrait of Europa, the figure from Greek mythology, in the hologram and watermark.",
+      "mt": "Il-karti fil-kartiera tiegħek illum huma s-serje Europa, maħruġa mill-2013 sal-2019. Id-disinjatur Ġermaniż Reinhold Gerstetter żamm iż-żminijiet, l-istili u l-kuluri ta' Kalina iżda żied karatteristiċi ġodda ta' sigurtà u ritratt ta' Europa, il-figura mill-mitoloġija Griega, fl-ologramma u fil-watermark.",
+      "it": "Le banconote nel tuo portafoglio sono la serie Europa, emessa dal 2013 al 2019. Il designer tedesco Reinhold Gerstetter ha mantenuto epoche, stili e colori di Kalina, aggiungendo nuove sicurezze e il ritratto di Europa, figura della mitologia greca, nell'ologramma e nella filigrana."
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "The first euro notes: windows and bridges",
+    "mt": "L-ewwel karti tal-euro: twieqi u pontijiet",
+    "it": "Le prime banconote: finestre e ponti"
+   },
+   "intro": {
+    "en": "Each of Robert Kalina's seven notes showed one age of European architecture, from the oldest on the €5 to the newest on the €500.",
+    "mt": "Kull waħda mis-seba' karti ta' Robert Kalina wriet żmien wieħed tal-arkitettura Ewropea, mill-eqdem fuq il-€5 sal-aktar ġdid fuq il-€500.",
+    "it": "Ognuna delle sette banconote di Robert Kalina mostrava un'epoca dell'architettura europea, dalla più antica sul 5 € alla più recente sul 500 €."
+   },
+   "items": [
+    {
+     "name": "€5 (2002)",
+     "badge": {
+      "en": "First series · Classical",
+      "mt": "L-ewwel serje · Klassiku",
+      "it": "Prima serie · Classico"
+     },
+     "badge_kind": "other",
+     "text": {
+      "en": "A classical arch and a Roman style aqueduct bridge.",
+      "mt": "Arkata klassika u pont fl-istil tal-akwedotti Rumani.",
+      "it": "Un arco classico e un ponte in stile acquedotto romano."
+     },
+     "no_map": true,
+     "url": "https://commons.wikimedia.org/wiki/File:EUR_5_obverse_(2002_issue).jpg",
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/0/0f/EUR_5_obverse_%282002_issue%29.jpg",
+     "image_alt": "€5 banknote of the first euro series, designed by Robert Kalina"
+    },
+    {
+     "name": "€10 (2002)",
+     "badge": {
+      "en": "First series · Romanesque",
+      "mt": "L-ewwel serje · Romanesk",
+      "it": "Prima serie · Romanico"
+     },
+     "badge_kind": "other",
+     "text": {
+      "en": "Round Romanesque arches, the style of Europe's 11th and 12th century churches.",
+      "mt": "Arkati tondi Romaneski, l-istil tal-knejjes Ewropej tas-sekli 11 u 12.",
+      "it": "Archi a tutto sesto romanici, lo stile delle chiese europee dei secoli XI e XII."
+     },
+     "no_map": true,
+     "url": "https://commons.wikimedia.org/wiki/File:EUR_10_obverse_(2002_issue).jpg",
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/5/5b/EUR_10_obverse_%282002_issue%29.jpg",
+     "image_alt": "€10 banknote of the first euro series, designed by Robert Kalina"
+    },
+    {
+     "name": "€20 (2002)",
+     "badge": {
+      "en": "First series · Gothic",
+      "mt": "L-ewwel serje · Gotiku",
+      "it": "Prima serie · Gotico"
+     },
+     "badge_kind": "other",
+     "text": {
+      "en": "Pointed Gothic windows and a Gothic bridge.",
+      "mt": "Twieqi Gotiċi bil-ponta u pont Gotiku.",
+      "it": "Finestre gotiche a sesto acuto e un ponte gotico."
+     },
+     "no_map": true,
+     "url": "https://commons.wikimedia.org/wiki/File:EUR_20_obverse_(2002_issue).jpg",
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/4/42/EUR_20_obverse_%282002_issue%29.jpg",
+     "image_alt": "€20 banknote of the first euro series, designed by Robert Kalina"
+    },
+    {
+     "name": "€50 (2002)",
+     "badge": {
+      "en": "First series · Renaissance",
+      "mt": "L-ewwel serje · Rinaxximent",
+      "it": "Prima serie · Rinascimento"
+     },
+     "badge_kind": "other",
+     "text": {
+      "en": "Renaissance windows and a bridge from the age of Europe's great architects.",
+      "mt": "Twieqi tar-Rinaxximent u pont miż-żmien tal-perit kbar tal-Ewropa.",
+      "it": "Finestre rinascimentali e un ponte dell'epoca dei grandi architetti europei."
+     },
+     "no_map": true,
+     "url": "https://commons.wikimedia.org/wiki/File:EUR_50_obverse_(2002_issue).jpg",
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/4/4f/EUR_50_obverse_%282002_issue%29.jpg",
+     "image_alt": "€50 banknote of the first euro series, designed by Robert Kalina"
+    },
+    {
+     "name": "€100 (2002)",
+     "badge": {
+      "en": "First series · Baroque and Rococo",
+      "mt": "L-ewwel serje · Barokk u Rococo",
+      "it": "Prima serie · Barocco e Rococò"
+     },
+     "badge_kind": "other",
+     "text": {
+      "en": "Baroque and Rococo gateways, the style of Valletta's grandest buildings.",
+      "mt": "Bibien Barokki u Rococo, l-istil tal-isbaħ binjiet tal-Belt Valletta.",
+      "it": "Portali barocchi e rococò, lo stile dei palazzi più belli di La Valletta."
+     },
+     "no_map": true,
+     "url": "https://commons.wikimedia.org/wiki/File:EUR_100_obverse_(2002_issue).jpg",
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/9/91/EUR_100_obverse_%282002_issue%29.jpg",
+     "image_alt": "€100 banknote of the first euro series, designed by Robert Kalina"
+    },
+    {
+     "name": "€200 (2002)",
+     "badge": {
+      "en": "First series · Iron and glass",
+      "mt": "L-ewwel serje · Ħadid u ħġieġ",
+      "it": "Prima serie · Ferro e vetro"
+     },
+     "badge_kind": "other",
+     "text": {
+      "en": "Iron and glass, the architecture of 19th century railway stations and markets.",
+      "mt": "Ħadid u ħġieġ, l-arkitettura tal-istazzjonijiet u s-swieq tas-seklu 19.",
+      "it": "Ferro e vetro, l-architettura delle stazioni e dei mercati dell'Ottocento."
+     },
+     "no_map": true,
+     "url": "https://commons.wikimedia.org/wiki/File:EUR_200_obverse_(2002_issue).jpg",
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/a/a2/EUR_200_obverse_%282002_issue%29.jpg",
+     "image_alt": "€200 banknote of the first euro series, designed by Robert Kalina"
+    },
+    {
+     "name": "€500 (2002)",
+     "badge": {
+      "en": "First series · Modern 20th century",
+      "mt": "L-ewwel serje · Modern tas-seklu 20",
+      "it": "Prima serie · Moderno del Novecento"
+     },
+     "badge_kind": "other",
+     "text": {
+      "en": "A 20th century glass facade. The €500 was last issued in 2019 but remains legal tender.",
+      "mt": "Faċċata tal-ħġieġ tas-seklu 20. Il-€500 inħarġet l-aħħar darba fl-2019 iżda għadha valida.",
+      "it": "Una facciata in vetro del Novecento. Il 500 € è stato emesso l'ultima volta nel 2019 ma ha ancora corso legale."
+     },
+     "no_map": true,
+     "url": "https://commons.wikimedia.org/wiki/File:EUR_500_obverse_(2002_issue).jpg",
+     "image_site": "https://upload.wikimedia.org/wikipedia/commons/a/ae/EUR_500_obverse_%282002_issue%29.jpg",
+     "image_alt": "€500 banknote of the first euro series, designed by Robert Kalina"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "What should you do now? Nothing. Your current notes keep their value and will circulate alongside the new ones for years. If you send or spend money across currencies, the design does not change the price, but the provider does: compare money transfer and FX costs on CompareMalta.ai before you pay.",
+  "mt": "X'għandek tagħmel issa? Xejn. Il-karti li għandek iżommu l-valur tagħhom u se jiċċirkolaw flimkien mal-ġodda għal snin. Jekk tibgħat jew tonfoq flus f'muniti differenti, id-disinn ma jbiddilx il-prezz, iżda l-fornitur ibiddlu: qabbel l-ispejjeż tat-trasferimenti u tal-FX fuq CompareMalta.ai qabel tħallas.",
+  "it": "Cosa devi fare ora? Niente. Le banconote attuali mantengono il loro valore e circoleranno con le nuove per anni. Se invii o spendi denaro in altre valute, il design non cambia il prezzo, il fornitore sì: confronta i costi di trasferimenti e cambio su CompareMalta.ai prima di pagare."
+ },
+ "sources": [
+  {
+   "name": "ECB: ECB selects design for new euro banknotes (14 December 2026)",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+  },
+  {
+   "name": "ECB: Selected design of future euro banknotes",
+   "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"
+  },
+  {
+   "name": "ECB: Motifs for future euro banknotes (31 January 2025)",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250131~611055a567.en.html"
+  },
+  {
+   "name": "ECB: Report of the Design Contest Jury (July 2026)",
+   "url": "https://www.ecb.europa.eu/press/pubbydate/2026/html/ecb.desreportbanknotes202607.en.html"
+  },
+  {
+   "name": "Ara: This is what the new euro banknotes will be like",
+   "url": "https://en.ara.cat/economy/this-is-what-the-new-euro-banknotes-will-be-like_1_5943279.html"
+  },
+  {
+   "name": "ECB: Opening of the Euro Banknote Design Exhibition (2004)",
+   "url": "https://www.ecb.europa.eu/press/key/date/2004/html/sp040811.en.html"
+  },
+  {
+   "name": "Wikipedia: Robert Kalina",
+   "url": "https://en.wikipedia.org/wiki/Robert_Kalina"
+  },
+  {
+   "name": "OeNB: Euro banknotes",
+   "url": "https://www.oenb.at/en/the-euro/cash-management/banknotes.html"
+  },
+  {
+   "name": "ECB: Euro changeover in Malta",
+   "url": "https://www.ecb.europa.eu/euro/changeover/malta/html/index.en.html"
+  },
+  {
+   "name": "Central Bank of Malta: euro coins",
+   "url": "https://www.centralbankmalta.org/euro-coins"
+  }
+ ]
+}
