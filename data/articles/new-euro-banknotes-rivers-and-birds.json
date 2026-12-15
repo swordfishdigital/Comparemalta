@@ -27,7 +27,11 @@
   "mt": "Fl-14 ta' Diċembru 2026 il-Bank Ċentrali Ewropew għażel id-dehra tal-karti tal-euro li jmiss. Ir-rebbieħ, id-disinn H, isegwi xmara minn għajn fil-muntanji sal-baħar miftuħ, b'għasfur Ewropew differenti fuq kull karta u istituzzjoni tal-UE fuq wara. Huwa l-ewwel disinn ġdid kollu mindu wasal l-euro fl-2002.\nIl-karti l-ġodda mhux se jaslu fil-kartiera tiegħek qabel il-bidu tas-snin 2030, u kull karta li għandek illum tibqa' valida. Hawn taħt hemm is-sitt disinji, in-nies warajhom, u l-istorja tal-ewwel karti tal-euro, li Malta adottat fl-2008.",
   "it": "Il 14 dicembre 2026 la Banca centrale europea ha scelto l'aspetto delle prossime banconote in euro. Il vincitore, il design H, segue un fiume dalla sorgente in montagna al mare aperto, con un uccello europeo diverso su ogni banconota e un'istituzione UE sul retro. È il primo ridisegno completo da quando l'euro è arrivato nel 2002.\nLe nuove banconote non arriveranno nel portafoglio prima dei primi anni 2030, e tutte quelle che hai oggi restano valide. Qui sotto i sei design, le persone che li hanno creati e la storia delle prime banconote in euro, adottate da Malta nel 2008."
  },
- "hero_query": "File:Euro coins and banknotes (cropped).jpg",
+ "hero_photo": "hero-notes.jpg",
+ "hero_credit": {
+  "site": "ecb.europa.eu (design proposal)",
+  "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"
+ },
  "sections": [
   {
    "heading": {
@@ -519,7 +523,7 @@
      },
      "badge_kind": "other",
      "no_map": true,
-     "image_query": "File:Euro coins and banknotes.jpg",
+     "image_query": "File:Euro coins and banknotes (cropped).jpg",
      "text": {
       "en": "European leaders meeting in Madrid in December 1995 chose the name euro for the single currency. It replaced the working name ECU.",
       "mt": "Il-mexxejja Ewropej, waqt laqgħa f'Madrid f'Diċembru 1995, għażlu l-isem euro għall-munita unika. Ħa post l-isem tax-xogħol ECU.",
@@ -584,8 +588,7 @@
      },
      "badge_kind": "other",
      "no_map": true,
-     "image_site": "https://upload.wikimedia.org/wikipedia/commons/6/63/Euro_banknotes%2C_Europa_series.png",
-     "url": "https://commons.wikimedia.org/wiki/File:Euro_banknotes,_Europa_series.png",
+     "image_query": "File:Euro Series Banknotes (2019).jpg",
      "text": {
       "en": "The notes in your wallet today are the Europa series, issued from 2013 to 2019. German designer Reinhold Gerstetter kept Kalina's ages and styles and colours but added new security features and a portrait of Europa, the figure from Greek mythology, in the hologram and watermark.",
       "mt": "Il-karti fil-kartiera tiegħek illum huma s-serje Europa, maħruġa mill-2013 sal-2019. Id-disinjatur Ġermaniż Reinhold Gerstetter żamm iż-żminijiet, l-istili u l-kuluri ta' Kalina iżda żied karatteristiċi ġodda ta' sigurtà u ritratt ta' Europa, il-figura mill-mitoloġija Griega, fl-ologramma u fil-watermark.",
