@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-15T08:16:15+00:00",
+ "updated": "2026-12-15T08:40:41+00:00",
  "items": [
+  {
+   "slug": "new-euro-banknotes-rivers-and-birds",
+   "date": "2026-12-15T06:00:00+00:00",
+   "topic": {
+    "en": "Money",
+    "mt": "Flus",
+    "it": "Soldi"
+   },
+   "title": {
+    "en": "Rivers and birds: the new euro banknotes, and the story of the first ones",
+    "mt": "Xmajjar u għasafar: il-karti tal-euro l-ġodda, u l-istorja tal-ewwel wieħed",
+    "it": "Fiumi e uccelli: le nuove banconote in euro e la storia delle prime"
+   },
+   "summary": {
+    "en": "The ECB picked the design for the next euro notes yesterday: six birds following a river from the mountains to the sea. Here are all six notes, the couple from Regensburg who drew them, and how Robert Kalina's bridges and windows became the first euro in 2002.",
+    "mt": "Il-BĊE għażel il-bieraħ id-disinn tal-karti tal-euro li jmiss: sitt għasafar isegwu xmara mill-muntanji sal-baħar. Hawn huma s-sitt karti, il-koppja minn Regensburg li fasslithom, u kif il-pontijiet u t-twieqi ta' Robert Kalina saru l-ewwel euro fl-2002.",
+    "it": "Ieri la BCE ha scelto il design delle prossime banconote: sei uccelli che seguono un fiume dalle montagne al mare. Ecco tutte e sei le banconote, la coppia di Ratisbona che le ha disegnate e come i ponti e le finestre di Robert Kalina divennero il primo euro nel 2002."
+   },
+   "hero_image": "article-img/new-euro-banknotes-rivers-and-birds/hero.jpg?v=54a31615",
+   "hero_credit": {
+    "author": "Avij",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg",
+    "file": "File:Euro coins and banknotes (cropped).jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-18",
+   "sponsor": null,
+   "author": "Hiero Sanchez"
+  },
   {
    "slug": "malta-sports-and-historic-clubs",
    "date": "2026-12-14T06:00:00+00:00",

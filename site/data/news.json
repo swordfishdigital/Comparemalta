@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T08:16:15+00:00",
+ "updated": "2026-12-15T08:40:35+00:00",
  "items": [
+  {
+   "id": "15dd3e2618b6",
+   "title": "Resident puts out fire in apartment block",
+   "url": "https://newsbook.com.mt/en/resident-puts-out-fire-in-apartment-block/",
+   "source": "Newsbook",
+   "published": "2026-12-15T08:29:31+00:00",
+   "summary": "A resident helped prevent a potentially more serious situation at an apartment block in Buġibba after a fire broke out.\nThe post Resident puts out fire in apartment block appeared first on Newsbook.",
+   "image": "news-img/15dd3e2618b6.jpg",
+   "topic": "Property",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/15081657/Bugibba-nar.jpg"
+  },
+  {
+   "id": "219b94f466ce",
+   "title": "Malta among five EU countries to register decline in labour productivity per worker",
+   "url": "https://businessnow.mt/malta-among-five-eu-countries-to-register-decline-in-labour-productivity-per-worker/",
+   "source": "Business Now",
+   "published": "2026-12-15T08:23:13+00:00",
+   "summary": "Productivity per employed person fell by 0.2% in Q3 2026, despite an increase in output per hour worked\nThe post Malta among five EU countries to register decline in labour productivity per worker appeared first on Busin",
+   "image": "news-img/219b94f466ce.jpg",
+   "topic": "Politics",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2023/12/pexels-mikhail-nilov-7988079-e1701787306487.jpg"
+  },
   {
    "id": "2f0b9463317a",
    "title": "“I feel lonely at night. Who can help me?” – Boy asks Pope Leo",
@@ -25,7 +47,7 @@
   },
   {
    "id": "76c7915b7d4b",
-   "title": "World leaders sound alarm on AI: 'It could be catastrophic'",
+   "title": "World leaders sound the alarm on AI: 'It could be catastrophic'",
    "url": "https://timesofmalta.com/article/world-leaders-sound-alarm-ai-it-coud-catastrophic.1138596",
    "source": "Times of Malta",
    "published": "2026-12-15T07:42:00+00:00",
@@ -101,13 +123,13 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-3-3-1024x536.jpg"
   },
   {
-   "id": "dcd7fa1a8721",
+   "id": "c5fc18492fc6",
    "title": "Ukrainian mother paints a band concert as a thank-you for being welcomed in Malta",
-   "url": "https://newsbook.com.mt/en/ukrainian-mother-paints-a-band-concert-as-a-thank-you-for-being-welcomed-in-malta/",
+   "url": "https://newsbook.com.mt/ukrainian-mother-paints-a-band-concert-as-a-thank-you-for-being-welcomed-in-malta/",
    "source": "Newsbook",
    "published": "2026-12-15T07:08:49+00:00",
    "summary": "A Ukrainian mother has painted a concert that was held last summer as a gesture of gratitude for the warm welcome her family received in the Dingli community.\nThe post Ukrainian mother paints a band concert as a thank-yo",
-   "image": "news-img/dcd7fa1a8721.jpg",
+   "image": "news-img/c5fc18492fc6.jpg",
    "topic": "Lifestyle",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14150702/Olha-Kovalchuk-Kuncertini-l-Ghabex-3-630x420.jpeg"
   },
@@ -365,17 +387,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/MSC-Christmas-Lovin-Malta-1024x577.jpg"
   },
   {
-   "id": "4325b0496a9d",
-   "title": "Jonathan Ferris cleared of perjury after 6-year court case",
-   "url": "https://newsbook.com.mt/en/jonathan-ferris-cleared-of-perjury-after-6-year-court-case/",
-   "source": "Newsbook",
-   "published": "2026-12-14T16:19:11+00:00",
-   "summary": "Former police inspector and FIAU official Jonathan Ferris has been acquitted of perjury on Monday, at the culmination of six years of criminal proceedings launched in the wake of the Egrant inquiry.\nThe post Jonathan Fer",
-   "image": "news-img/4325b0496a9d.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2018/08/jonathanferris.png"
-  },
-  {
    "id": "891177fdfa41",
    "title": "€20,000 Investment To Help People With Disabilities Develop Skills And Gain Independence",
    "url": "https://lovinmalta.com/news/local/e20000-investment-to-help-people-with-disabilities-develop-skills-and-gain-independence/",
@@ -561,17 +572,6 @@
    "image": "news-img/c5cdf7c92e75.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/pexels-som-thapa-magar-1885434-3496763-scaled-e1732707912500-1200x683-1.jpg"
-  },
-  {
-   "id": "9b3f96a467e5",
-   "title": "GTA asks MPs to postpone eco-tax increase, warns of ‘significant negative repercussions’ for tourism operators",
-   "url": "https://businessnow.mt/gta-asks-mps-to-postpone-eco-tax-increase-warns-of-significant-negative-repercussions-for-tourism-operators/",
-   "source": "Business Now",
-   "published": "2026-12-11T08:57:41+00:00",
-   "summary": "Association says proposed timing would create operational and financial challenges for tourism operators\nThe post GTA asks MPs to postpone eco-tax increase, warns of ‘significant negative repercussions’ for tourism opera",
-   "image": "news-img/9b3f96a467e5.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2025/07/pexels-efrem-efre-2786187-30524415-scaled.jpg"
   },
   {
    "id": "fc87b5158292",
