@@ -1206,12 +1206,12 @@
   "v": 2
  },
  "new-euro-banknotes-rivers-and-birds/09": {
-  "query": "File:Euro coins and banknotes.jpg",
+  "query": "File:Euro coins and banknotes (cropped).jpg",
   "credit": {
    "author": "Avij",
    "license": "Public domain",
-   "url": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg",
-   "file": "File:Euro coins and banknotes.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg",
+   "file": "File:Euro coins and banknotes (cropped).jpg"
   },
   "v": 2
  },
@@ -1245,13 +1245,14 @@
   "v": 2
  },
  "new-euro-banknotes-rivers-and-birds/13": {
-  "query": "https://upload.wikimedia.org/wikipedia/commons/6/63/Euro_banknotes%2C_Europa_series.png",
+  "query": "File:Euro Series Banknotes (2019).jpg",
   "credit": {
-   "site": "commons.wikimedia.org",
-   "url": "https://commons.wikimedia.org/wiki/File:Euro_banknotes,_Europa_series.png"
+   "author": "PawełMM",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Euro_Series_Banknotes_(2019).jpg",
+   "file": "File:Euro Series Banknotes (2019).jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "new-euro-banknotes-rivers-and-birds/14": {
   "query": "https://upload.wikimedia.org/wikipedia/commons/0/0f/EUR_5_obverse_%282002_issue%29.jpg",
