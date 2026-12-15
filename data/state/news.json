@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-15T08:44:35+00:00",
+ "updated": "2026-12-15T10:04:34+00:00",
  "items": [
+  {
+   "id": "0fb29ac5e597",
+   "title": "Fiscal council expresses concern over government’s fast-rising expenditure",
+   "url": "https://newsbook.com.mt/en/fiscal-council-sounds-alarm-over-governments-fast-rising-expenditure/",
+   "source": "Newsbook",
+   "published": "2026-12-15T09:57:07+00:00",
+   "summary": "Once more, the government’s budget has left the Malta Fiscal Advisory Council concerned about the significant increase in spending, with the council warning that this left Malta’s public finances more vulnerable to futur",
+   "image": "news-img/0fb29ac5e597.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/05/08104456/Robert-Abela-Elezzjoni-2026-Int-Malta-7-218x150.jpeg"
+  },
+  {
+   "id": "cdc7fbb55a8e",
+   "title": "Valletta FC Fans Urged To Join Special Soft Toy Toss At Ta’ Qali This Saturday",
+   "url": "https://lovinmalta.com/news/news-sport/valletta-fc-fans-urged-to-join-special-soft-toy-toss-at-ta-qali-this-saturday/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T09:43:38+00:00",
+   "summary": "Valletta FC supporters are being encouraged to bring soft toys to the National Stadium this Saturday, 19th December, as part of a Christmas charity initiative to help vulnerable children. Supporters’ group Ultras Beltin ",
+   "image": "news-img/cdc7fbb55a8e.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-15T103319.084-1024x536.jpg"
+  },
+  {
+   "id": "2f06238df637",
+   "title": "Watch: Fire Breaks Out At St Paul’s Bay Apartment Block As Emergency Services Rush To Scene",
+   "url": "https://lovinmalta.com/news/local/watch-fire-breaks-out-at-st-pauls-bay-apartment-block-as-emergency-services-rush-to-scene/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T09:12:38+00:00",
+   "summary": "Emergency services responded to an incident at an apartment block in St Paul’s Bay on Monday evening, following reports of a fire.   View this post on Instagram   A post shared by Lovin Malta (@lovinmalta) Footage sent t",
+   "image": "news-img/2f06238df637.jpg",
+   "topic": "Property",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-15T093844.949-1024x536.jpg"
+  },
+  {
+   "id": "d03b81b50093",
+   "title": "Make Christmas extra special with Welbee’s this festive season",
+   "url": "https://timesofmalta.com/article/make-christmas-extra-special-welbee-festive-season-a2.1138586",
+   "source": "Times of Malta",
+   "published": "2026-12-15T09:11:00+00:00",
+   "summary": "Welbee’s is helping families across Malta celebrate Christmas with more convenience, value and festive cheer.",
+   "image": "news-img/d03b81b50093.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/8aee56e3e627ff39f20c897aeddf4d0d5c000de4-1797270387-4fac7a0d-1920x1280.png"
+  },
+  {
+   "id": "6575831be92d",
+   "title": "Watch: Aurelio Belli’s Wife Heartbreaking Story Is A Reminder Of Why Every L-Istrina Donation Matters",
+   "url": "https://lovinmalta.com/news/local/watch-aurelio-bellis-wife-heartbreaking-story-is-a-reminder-of-why-every-l-istrina-donation-matters/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T09:01:28+00:00",
+   "summary": "Last year, Gloriana and her husband Aurelio sat side by side at L-Istrina, answering phone calls and receiving donations. This Christmas, however, Gloriana and her daughter will be facing their first festive season witho",
+   "image": "news-img/6575831be92d.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-28-2-1024x536.jpg"
+  },
+  {
+   "id": "bfd267cae045",
+   "title": "Government jobs ‘key pull factor’ in private sector resignations",
+   "url": "https://timesofmalta.com/article/government-jobs-key-pull-factor-private-sector-resignations.1138584",
+   "source": "Times of Malta",
+   "published": "2026-12-15T08:59:00+00:00",
+   "summary": "The private sector is increasingly losing workers to government jobs. File photo",
+   "image": "news-img/bfd267cae045.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/db707004fc76de56b19d1b8d1d8b7c3b6ea3abc7-1797269915-efc65ba7-1920x1280.jpg"
+  },
+  {
+   "id": "af5a6f15acbf",
+   "title": "UPE calls for school planning to 2035",
+   "url": "https://timesofmalta.com/article/upe-calls-school-planning-2035.1138601",
+   "source": "Times of Malta",
+   "published": "2026-12-15T08:55:00+00:00",
+   "summary": "The UPE policy document.",
+   "image": "news-img/af5a6f15acbf.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c76e79c8bdbd0696c5576462501228fc2095f87e-1797325437-bc124b3b-1920x1280.png"
+  },
+  {
+   "id": "cf8066fe2308",
+   "title": "Marsalforn Fast Ferry Terminal Could Generate €12.6 Million In Annual Economic Benefits",
+   "url": "https://lovinmalta.com/news/local/marsalforn-fast-ferry-terminal-could-generate-e12-6-million-in-annual-economic-benefits/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T08:45:33+00:00",
+   "summary": "Getting to Gozo could become a whole lot easier if a proposed fast ferry terminal in Marsalforn gets the green light. A new feasibility study by the Gozo Regional Development Authority (GRDA), reported by MaltaToday, has",
+   "image": "news-img/cf8066fe2308.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-27-2-1024x536.jpg"
+  },
+  {
+   "id": "7ddd41b754e0",
+   "title": "Don’t be alarmed if you notice a heavy presence of emergency vehicles at the airport.",
+   "url": "https://newsbook.com.mt/en/dont-be-alarmed-if-you-notice-a-heavy-presence-of-emergency-vehicles-at-the-airport/",
+   "source": "Newsbook",
+   "published": "2026-12-15T08:37:17+00:00",
+   "summary": "Malta International Airport is advising the public not to be alarmed if they notice a large presence of emergency vehicles at the airport.\nThe post Don’t be alarmed if you notice a heavy presence of emergency vehicles at",
+   "image": "news-img/7ddd41b754e0.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/15092346/Ajruport-Ezercizzju-MIA.jpg"
+  },
   {
    "id": "15dd3e2618b6",
    "title": "Resident puts out fire in apartment block",
@@ -121,17 +220,6 @@
    "image": "news-img/fdb184f6cea2.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-3-3-1024x536.jpg"
-  },
-  {
-   "id": "c5fc18492fc6",
-   "title": "Ukrainian mother paints a band concert as a thank-you for being welcomed in Malta",
-   "url": "https://newsbook.com.mt/ukrainian-mother-paints-a-band-concert-as-a-thank-you-for-being-welcomed-in-malta/",
-   "source": "Newsbook",
-   "published": "2026-12-15T07:08:49+00:00",
-   "summary": "A Ukrainian mother has painted a concert that was held last summer as a gesture of gratitude for the warm welcome her family received in the Dingli community.\nThe post Ukrainian mother paints a band concert as a thank-yo",
-   "image": "news-img/c5fc18492fc6.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14150702/Olha-Kovalchuk-Kuncertini-l-Ghabex-3-630x420.jpeg"
   },
   {
    "id": "40cce9fc4f77",
@@ -321,17 +409,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14182241/PR-Image-04-1-747x420.jpg"
   },
   {
-   "id": "1fa3876b72ea",
-   "title": "Birds and buildings: design of new euro banknotes unveiled",
-   "url": "https://newsbook.com.mt/en/birds-and-buildings-design-of-new-euro-banknotes-unveiled/",
-   "source": "Newsbook",
-   "published": "2026-12-14T17:16:50+00:00",
-   "summary": "The European Central Bank has chosen the winning design for future euro banknotes, which will feature birds native to euro on the front and EU buildings on the back.\nThe post Birds and buildings: design of new euro bankn",
-   "image": "news-img/1fa3876b72ea.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14181407/5e-front-812x420.jpg"
-  },
-  {
    "id": "f49e6f137b15",
    "title": "'Gozo overdevelopment leading to illegal dumping of waste': DLĦ Għawdex",
    "url": "https://timesofmalta.com/article/gozo-overdevelopment-leading-illegal-dumping-waste-dlh-ghawdex.1138582",
@@ -341,39 +418,6 @@
    "image": "news-img/f49e6f137b15.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/1230654aa294f9327f734c3a9ed8ad8a988e033b-1797271191-fe6e19ef-1920x1280.jpg"
-  },
-  {
-   "id": "83a4123b8fb3",
-   "title": "Greek mythology meets festive mischief in MADC’s ‘Hercules’",
-   "url": "https://timesofmalta.com/article/greek-mythology-meets-festive-mischief-madc-hercules.1138595",
-   "source": "Times of Malta",
-   "published": "2026-12-14T17:00:00+00:00",
-   "summary": "Alan Montanaro as Hades in 'Hercules – The Panto'. Photo: Justin Mamo",
-   "image": "news-img/83a4123b8fb3.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/5e11d1b49296e5b36665f21c78771006a7b2bb3e-1797320911-8711b044-1920x1280.jpg"
-  },
-  {
-   "id": "823332612429",
-   "title": "What’s on in Malta and Gozo this week: December 14 to 20, 2026",
-   "url": "https://timesofmalta.com/article/wait-malta-gozo-week-december-14-december-20-2026.1138551",
-   "source": "Times of Malta",
-   "published": "2026-12-14T17:00:00+00:00",
-   "summary": "Claudio Baglioni (left) and Sarah Brightman will perform alongside Joseph Calleja at his annual Christmas concert at the MFCC in Ta' Qali on December 18. Photos: Shutterstock/Facebook",
-   "image": "news-img/823332612429.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn-attachments.timesofmalta.com/e680785d066a0be160361e4cd60835bd3f1ae6c0-1797266408-7965a2a1-1920x1280.jpg"
-  },
-  {
-   "id": "074c59384f36",
-   "title": "Serbia blast site off-limits to rescuers as survivors receive aid",
-   "url": "https://timesofmalta.com/article/serbia-blast-site-offlimits-rescuers-survivors-receive-aid.1138581",
-   "source": "Times of Malta",
-   "published": "2026-12-14T16:57:00+00:00",
-   "summary": "Volunteers sort supplies donated by citizens and businesses for residents who lost their homes in Baric. Photo: AFP",
-   "image": "news-img/074c59384f36.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/da71e51a6580b9b5ae84f1a91e083be736f907f1-1797267164-b3b6a07a-1920x1280.jpg"
   },
   {
    "id": "6dba8dec08bd",
@@ -440,50 +484,6 @@
    "image": "news-img/6550dd79fb16.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-2-3-1024x536.jpg"
-  },
-  {
-   "id": "ffbde9854303",
-   "title": "Maypole And Lucy Team Up For A Pink Christmas Panettone Collaboration",
-   "url": "https://lovinmalta.com/sponsored/maypole-and-lucy-team-up-for-a-pink-christmas-panettone-collaboration/",
-   "source": "Lovin Malta",
-   "published": "2026-12-14T14:55:02+00:00",
-   "summary": "Christmas is getting a pink makeover thanks to two local brands joining forces for a festive collaboration. Maypole and Lucy Make Up Store have teamed up to create something a little different this festive season, combin",
-   "image": "news-img/ffbde9854303.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-72-1024x577.jpg"
-  },
-  {
-   "id": "21ca16bc1d75",
-   "title": "€311,000 Ta’ Qali Gravel Works Approved For Payment After Completion, Audit Finds",
-   "url": "https://lovinmalta.com/news/local/e311000-ta-qali-gravel-works-approved-for-payment-after-completion-audit-finds/",
-   "source": "Lovin Malta",
-   "published": "2026-12-14T14:24:55+00:00",
-   "summary": "The controversial project which saw grass replaced with gravel at Ta’ Qali’s picnic area has come under renewed scrutiny following a report by the National Audit Office (NAO). The report found that payment for the works,",
-   "image": "news-img/21ca16bc1d75.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-23-2-1024x536.jpg"
-  },
-  {
-   "id": "6ecca1beca13",
-   "title": "Seven New Legal Professionals Receive Their Warrants In Malta",
-   "url": "https://lovinmalta.com/news/local/seven-new-legal-professionals-receive-their-warrants-in-malta/",
-   "source": "Lovin Malta",
-   "published": "2026-12-14T14:15:12+00:00",
-   "summary": "Six newly qualified lawyers and a legal procurator officially embarked on their professional careers today after receiving their warrants from Justice, Research and Innovation Minister Clifton Grima. The ceremony marked ",
-   "image": "news-img/6ecca1beca13.jpg",
-   "topic": "Politics",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-20-2-1024x536.jpg"
-  },
-  {
-   "id": "88b82896ffc3",
-   "title": "Labour And PN Clash Over Budget And Justice Reforms Following Parliamentary Votes",
-   "url": "https://lovinmalta.com/news/local/labour-and-pn-clash-over-budget-and-justice-reforms-following-parliamentary-votes/",
-   "source": "Lovin Malta",
-   "published": "2026-12-14T13:53:31+00:00",
-   "summary": "The Labour Party and Nationalist Party have traded accusations following a series of parliamentary votes this morning, with both parties accusing one another of failing to prioritise the national interest. The Labour Gov",
-   "image": "news-img/88b82896ffc3.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-22-2-1024x536.jpg"
   },
   {
    "id": "38b9d722ae55",

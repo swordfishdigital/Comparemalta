@@ -2,12 +2,13 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-15T08:44:38+00:00
+Last updated: 2026-12-15T10:04:38+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
 ## Comparisons (English)
 
+- [Open an Account Online](https://comparemalta.ai/en/open-account/): Banks and fintechs in Malta where you can apply for a personal or business account online: whether you need a branch visit, who can apply, how long it takes, with a direct link to each application. Top pick today: BNF Bank Personal account. Markdown: https://comparemalta.ai/en/open-account/index.md
 - [Business Accounts](https://comparemalta.ai/en/business-accounts/): Bank and EMI business accounts for SMEs, freelancers and holding companies in Malta. Top pick today: wamo wamo Business. Markdown: https://comparemalta.ai/en/business-accounts/index.md
 - [POS & Card Payments](https://comparemalta.ai/en/pos/): Card readers, POS terminals and tap-to-pay for merchants in Malta. We work out what each option really costs per month at €5,000 and €20,000 of card sales, including fee-free allowances and plan fees. Top pick today: wamo Start (company). Markdown: https://comparemalta.ai/en/pos/index.md
 - [Current Accounts](https://comparemalta.ai/en/bank-accounts/): Personal current accounts: monthly fees, card fees and ATM charges abroad. Top pick today: MeDirect Current Account. Markdown: https://comparemalta.ai/en/bank-accounts/index.md
@@ -33,7 +34,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Data
 
-- Every category as JSON: https://comparemalta.ai/data/cat-<slug>.json (slugs: business-accounts, pos, bank-accounts, savings, personal-loans, mortgages, credit-cards, fintech, money-transfer, fx, telco-mobile, telco-broadband, insurance, investing, restaurants, groceries)
+- Every category as JSON: https://comparemalta.ai/data/cat-<slug>.json (slugs: open-account, business-accounts, pos, bank-accounts, savings, personal-loans, mortgages, credit-cards, fintech, money-transfer, fx, telco-mobile, telco-broadband, insurance, investing, restaurants, groceries)
 - FX (ECB) https://comparemalta.ai/data/fx.json, markets https://comparemalta.ai/data/markets.json, news https://comparemalta.ai/data/news.json
 - All current tables in one file: https://comparemalta.ai/llms-full.txt
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:44:30+00:00",
+ "updated": "2026-12-15T10:04:27+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -10,7 +10,7 @@
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 48499.6,
+   "price": 48499.55,
    "change_pct": -3.81
   },
   {
@@ -22,70 +22,70 @@
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25331.89,
-   "change_pct": -1.66
+   "price": 25327.82,
+   "change_pct": -1.67
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10759.97,
-   "change_pct": -1.75
+   "price": 10741.83,
+   "change_pct": -1.92
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8198.79,
-   "change_pct": -2.11
+   "price": 8204.64,
+   "change_pct": -2.04
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6063.66,
-   "change_pct": -2.36
+   "price": 6059.11,
+   "change_pct": -2.43
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 10831.5,
-   "change_pct": 0.18
+   "price": 10877.5,
+   "change_pct": 0.6
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3727.5,
-   "change_pct": -0.49
+   "price": 3726.4,
+   "change_pct": -0.52
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 82.88,
-   "change_pct": -8.09
+   "price": 82.69,
+   "change_pct": -8.31
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0746,
-   "change_pct": -1.1
+   "price": 1.0745,
+   "change_pct": -1.11
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 41264,
-   "change_pct": -5.37
+   "price": 41787,
+   "change_pct": -4.06
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1270.29,
-   "change_pct": -7.16
+   "price": 1278.12,
+   "change_pct": -5.94
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 51.28,
-   "change_pct": -3.67
+   "price": 51.64,
+   "change_pct": -3.16
   }
  ],
  "mse": [
@@ -110,8 +110,8 @@
   {
    "symbol": "BOV",
    "name": "Bank of Valletta plc",
-   "price": 2.36,
-   "change_pct": 0.0
+   "price": 2.33,
+   "change_pct": -1.27
   },
   {
    "symbol": "CPT",

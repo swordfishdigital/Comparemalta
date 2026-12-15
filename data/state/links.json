@@ -310,5 +310,57 @@
  "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/": {
   "ok": true,
   "checked": "2026-12-14T09:44:43+00:00"
+ },
+ "https://moneybase.com": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:37+00:00"
+ },
+ "https://join.bov.com": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:37+00:00"
+ },
+ "https://www.bnf.bank/open-an-account": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:37+00:00"
+ },
+ "https://onboarding.medirect.com.mt/start": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:37+00:00"
+ },
+ "https://www.revolut.com/en-MT/open-bank-account/": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:37+00:00"
+ },
+ "https://moneybase.com/personal": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:37+00:00"
+ },
+ "https://www.hsbc.com.mt/accounts/products/become-an-hsbc-customer/#applyonline": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:38+00:00"
+ },
+ "https://www.hsbc.com.mt/fusion/become-an-hsbc-fusion-customer/": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:38+00:00"
+ },
+ "https://www.hsbc.com.mt/fusion/": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:38+00:00"
+ },
+ "https://www.revolut.com/en-MT/": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:38+00:00"
+ },
+ "https://moneybase.com/business": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:38+00:00"
+ },
+ "https://www.apsbank.com.mt/personal/": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:38+00:00"
+ },
+ "https://www.revolut.com/en-MT/business": {
+  "ok": true,
+  "checked": "2026-12-15T10:04:38+00:00"
  }
 }
