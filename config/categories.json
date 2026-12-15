@@ -1,4 +1,91 @@
 {
+ "open-account": {
+  "title": "Online Hesap Aç",
+  "title_en": "Open an Account Online",
+  "title_mt": "Iftaħ Kont Online",
+  "title_it": "Apri un Conto Online",
+  "group": "Banka & Fintech",
+  "featured": true,
+  "intro": "Malta'da bireysel ve işletme hesabını online açabileceğin banka ve fintech'ler: şube ziyareti gerekiyor mu, kimler başvurabilir, ne kadar sürer, doğrudan başvuru linki.",
+  "intro_en": "Banks and fintechs in Malta where you can apply for a personal or business account online: whether you need a branch visit, who can apply, how long it takes, with a direct link to each application.",
+  "intro_mt": "Banek u fintechs f'Malta fejn tista' tapplika online għal kont personali jew tan-negozju: jekk għandekx bżonn tmur fil-fergħa, min jista' japplika, kemm jieħu żmien, b'link dirett għal kull applikazzjoni.",
+  "intro_it": "Banche e fintech a Malta dove puoi richiedere online un conto personale o aziendale: se serve andare in filiale, chi può fare domanda, quanto ci vuole, con il link diretto a ogni richiesta.",
+  "columns": [
+   {
+    "key": "provider",
+    "label": "Sağlayıcı"
+   },
+   {
+    "key": "product",
+    "label": "Hesap"
+   },
+   {
+    "key": "fully_online",
+    "label": "Şubesiz",
+    "fmt": "bool"
+   },
+   {
+    "key": "how_apply",
+    "label": "Nasıl başvurulur"
+   },
+   {
+    "key": "who_can",
+    "label": "Kimler başvurabilir"
+   },
+   {
+    "key": "open_time",
+    "label": "Süre"
+   },
+   {
+    "key": "monthly_fee",
+    "label": "Aylık ücret",
+    "fmt": "eur"
+   },
+   {
+    "key": "licence",
+    "label": "Lisans"
+   }
+  ],
+  "score": [],
+  "no_score": true,
+  "highlights": [],
+  "segment": {
+   "key": "for",
+   "all": false,
+   "order": [
+    "Personal",
+    "Business"
+   ],
+   "labels": {
+    "Personal": {
+     "en": "Personal",
+     "mt": "Personali",
+     "it": "Personale"
+    },
+    "Business": {
+     "en": "Business (SME)",
+     "mt": "Negozju (SME)",
+     "it": "Aziende (PMI)"
+    }
+   }
+  },
+  "filters": [
+   {
+    "key": "fully_online",
+    "op": "bool",
+    "label": {
+     "en": "No branch visit",
+     "mt": "Mingħajr żjara fil-fergħa",
+     "it": "Senza andare in filiale"
+    }
+   }
+  ],
+  "caveat": {
+   "en": "Every application is subject to the provider's own checks, and the final decision is theirs. We show how each provider says its online application works, checked on 15 December 2026. Have your ID, proof of address and tax number ready; businesses also need their company documents.",
+   "mt": "Kull applikazzjoni hija soġġetta għall-kontrolli tal-fornitur, u d-deċiżjoni finali hija tiegħu. Nuru kif kull fornitur jgħid li taħdem l-applikazzjoni online tiegħu, iċċekkjat fil-15 ta' Diċembru 2026. Żomm lesti l-ID, prova tal-indirizz u n-numru tat-taxxa; in-negozji għandhom bżonn ukoll id-dokumenti tal-kumpanija.",
+   "it": "Ogni richiesta è soggetta ai controlli del fornitore, e la decisione finale spetta a lui. Mostriamo come ogni fornitore descrive la sua richiesta online, verificato il 15 dicembre 2026. Tieni pronti documento, prova di residenza e codice fiscale; le aziende servono anche i documenti societari."
+  }
+ },
  "business-accounts": {
   "title": "İşletme Hesapları",
   "title_en": "Business Accounts",

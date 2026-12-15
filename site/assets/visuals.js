@@ -4,6 +4,7 @@ window.CMV = (() => {
 "use strict";
 
 const ICON_PATHS = {
+  "open-account": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h6M7 13h4M15 15l2 2 4-4"/>',
   "business-accounts": '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>',
   "bank-accounts": '<path d="M3 10l9-6 9 6M5 10v8M9.7 10v8M14.3 10v8M19 10v8M3 21h18"/>',
   "savings": '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>',
@@ -23,7 +24,7 @@ const ICON_PATHS = {
   "news": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/>',
   "markets": '<path d="M3 20h18M6 16V10M10 16V6M14 16v-4M18 16V8"/>'
 };
-const TINT = {"business-accounts":"#c8102e","bank-accounts":"#0b2545","savings":"#12805c","personal-loans":"#b8862b","mortgages":"#1d5fbf","credit-cards":"#7a3e9d",
+const TINT = {"open-account":"#1d5fbf","business-accounts":"#c8102e","bank-accounts":"#0b2545","savings":"#12805c","personal-loans":"#b8862b","mortgages":"#1d5fbf","credit-cards":"#7a3e9d",
   "fintech":"#0e7c86","money-transfer":"#d0561b","groceries":"#4f8a1f","fx":"#12805c","pos":"#7a3e9d","telco-mobile":"#1d5fbf","telco-broadband":"#0e7c86","insurance":"#12805c","investing":"#b8862b","restaurants":"#c8102e"};
 
 function icon(key, size = 22, color = "currentColor") {
@@ -120,6 +121,7 @@ function logo(size = 32) {
 /* Category illustrations: 48px grid, 1.75 stroke, duotone (currentColor line, --ic-soft fill, --ic-accent detail).
    Matches the design document: royal-blue line icons on stone/white, peach accents on navy. */
 const CI = {
+  openacc: `<rect x="9" y="6" width="24" height="34" rx="3" fill="var(--ic-soft)"/><path d="M14 14h14M14 20h14M14 26h8"/><circle cx="33" cy="33" r="8" fill="var(--ic-accent)"/><path d="M29.5 33l2.5 2.5 4.5-5"/>`,
   basket: `<path d="M8 19h32l-3.5 19a3 3 0 0 1-3 2.5h-19a3 3 0 0 1-3-2.5z" fill="var(--ic-soft)"/><path d="M8 19h32l-3.5 19a3 3 0 0 1-3 2.5h-19a3 3 0 0 1-3-2.5zM16 19l6-11M32 19l-6-11M6 19h36M18 26v8M24 26v8M30 26v8"/><circle cx="34" cy="12" r="3" fill="var(--ic-accent)" stroke="none"/>`,
   bank: `<path d="M8 18L24 8l16 10z" fill="var(--ic-soft)"/><path d="M8 18L24 8l16 10M10 18h28M13 22v12M21 22v12M27 22v12M35 22v12M9 38h30M7 42h34"/><circle cx="24" cy="14.2" r="2.2" fill="var(--ic-accent)" stroke="none"/>`,
   home: `<path d="M10 42V16l11-7 11 7v26z" fill="var(--ic-soft)"/><path d="M10 42V16l11-7 11 7v26M6 42h38M18 42v-7a3 3 0 0 1 6 0v7"/><rect x="14" y="18.5" width="14" height="8.5" rx="1" fill="var(--ic-bg)"/><path d="M21 18.5V27M14 22.7h14M12.5 27h17"/><circle cx="38" cy="29" r="3.6" fill="var(--ic-accent)"/><path d="M38 32.6V41M38 37.5h2.6"/>`,
@@ -138,7 +140,7 @@ const CI = {
   shield: `<path d="M24 6l15 5.5v11c0 9.5-6.5 15.5-15 18.5-8.5-3-15-9-15-18.5v-11z" fill="var(--ic-soft)"/><path d="M17.5 23.5l4.5 4.5 9-9" stroke="var(--ic-accent)" stroke-width="2.6"/>`,
   invest: `<rect x="9" y="27" width="7" height="13" rx="1.5" fill="var(--ic-soft)"/><rect x="20.5" y="20" width="7" height="20" rx="1.5" fill="var(--ic-soft)"/><rect x="32" y="13" width="7" height="27" rx="1.5" fill="var(--ic-accent)"/><path d="M6 42h36M9 18l9-7 6 4 9-8M28 7h5v5"/>`
 };
-const CI_FOR = {"bank-accounts":"bank",banking:"bank",mortgages:"home",loans:"home","credit-cards":"cards",cards:"cards","business-accounts":"business",business:"business",
+const CI_FOR = {"open-account":"openacc","bank-accounts":"bank",banking:"bank",mortgages:"home",loans:"home","credit-cards":"cards",cards:"cards","business-accounts":"business",business:"business",
   "telco-mobile":"phone",telco:"phone",restaurants:"eat",dining:"eat",eat:"eat",markets:"markets",news:"news",today:"news",savings:"savings","personal-loans":"loan",
   fintech:"fintech","money-transfer":"transfer",fx:"transfer",pos:"pos","telco-broadband":"wifi",insurance:"shield",investing:"invest",groceries:"basket"};
 function catIcon(key, size = 44) {
@@ -149,7 +151,7 @@ function catIcon(key, size = 44) {
 /* Category banners: same language as the restaurant covers (Maltese tile pattern, white plate, filled glyph).
    Glyphs are drawn in a 100x100 box; C = category colour, D = navy, A = accent. */
 const BG = {
-  bank:["#e3e8fb","#2b4cc4","#f2b58e"], home:["#fbe6d8","#c4683a","#f6c453"], cards:["#efe4f6","#7a3e9d","#f2b58e"],
+  bank:["#e3e8fb","#2b4cc4","#f2b58e"], openacc:["#e3e8fb","#2b4cc4","#f6c453"], home:["#fbe6d8","#c4683a","#f6c453"], cards:["#efe4f6","#7a3e9d","#f2b58e"],
   business:["#e2f2ec","#18805b","#f6c453"], phone:["#def0f2","#0e7c86","#f2b58e"], eat:["#fbe2dd","#c03a2b","#f6c453"],
   markets:["#f6ecd6","#b8862b","#2b4cc4"], news:["#0d2a4a","#f2b58e","#2b4cc4"], savings:["#e2f2ec","#18805b","#f6c453"],
   loan:["#fbe6d8","#c4683a","#18805b"], fintech:["#e3e8fb","#2b4cc4","#f2b58e"], transfer:["#def0f2","#0e7c86","#f2b58e"],
@@ -157,6 +159,7 @@ const BG = {
 };
 const D = "#0d2a4a";
 const GL = {
+  openacc: (C, A) => `<rect x="26" y="14" width="40" height="56" rx="5" fill="${C}"/><rect x="33" y="24" width="26" height="4" rx="2" fill="#fff"/><rect x="33" y="34" width="26" height="4" rx="2" fill="#fff"/><rect x="33" y="44" width="16" height="4" rx="2" fill="#fff"/><circle cx="66" cy="66" r="15" fill="${A}"/><path d="M59 66l5 5 9-10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`,
   bank: (C, A) => `<path d="M18 40L50 20l32 20z" fill="${C}"/><circle cx="50" cy="32" r="5" fill="${A}"/><rect x="24" y="44" width="8" height="26" rx="2" fill="${C}"/><rect x="38" y="44" width="8" height="26" rx="2" fill="${C}"/><rect x="54" y="44" width="8" height="26" rx="2" fill="${C}"/><rect x="68" y="44" width="8" height="26" rx="2" fill="${C}"/><rect x="16" y="72" width="68" height="8" rx="2" fill="${D}"/>`,
   home: (C, A) => `<path d="M24 82V42l26-20 26 20v40z" fill="${C}"/><rect x="33" y="44" width="34" height="14" rx="2" fill="${A}"/><path d="M50 44v14M33 51h34" stroke="${C}" stroke-width="2"/><rect x="30" y="58" width="40" height="3" fill="${D}"/><rect x="43" y="64" width="14" height="18" rx="7" fill="${D}"/><circle cx="82" cy="66" r="6" fill="${A}"/><path d="M82 72v12M82 79h4" stroke="${D}" stroke-width="3" stroke-linecap="round"/>`,
   cards: (C, A) => `<rect x="30" y="24" width="52" height="34" rx="6" fill="${A}"/><rect x="18" y="38" width="56" height="36" rx="6" fill="${C}"/><rect x="18" y="46" width="56" height="7" fill="${D}" opacity=".85"/><rect x="25" y="59" width="12" height="9" rx="2" fill="#f6c453"/><rect x="44" y="62" width="22" height="4" rx="2" fill="#fff" opacity=".7"/>`,
