@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-16T09:09:19+00:00",
+ "updated": "2026-12-16T15:11:01+00:00",
  "items": [
+  {
+   "slug": "malta-first-unicorn-monzo-biggest-deals",
+   "date": "2026-12-16T15:10:00+00:00",
+   "topic": {
+    "en": "Money",
+    "mt": "Flus",
+    "it": "Soldi"
+   },
+   "title": {
+    "en": "When will Malta get its first startup unicorn? Monzo's $9.4bn round and Malta's biggest deals so far",
+    "mt": "Meta se jkollha Malta l-ewwel unicorn startup tagħha? Ir-round ta' $9.4bn ta' Monzo u l-akbar deals ta' Malta s'issa",
+    "it": "Quando avrà Malta il suo primo unicorno startup? Il round da 9,4 mld $ di Monzo e i più grandi deal maltesi finora"
+   },
+   "summary": {
+    "en": "Monzo just raised about $500m at a $9.4bn valuation. Malta has one unicorn, VistaJet, but no home-grown startup at $1bn yet. Here are Malta's biggest rounds and valuations, and who could get there first.",
+    "mt": "Monzo għadu kif ġabar madwar $500m b'valutazzjoni ta' $9.4bn. Malta għandha unicorn wieħed, VistaJet, iżda l-ebda startup imrobbija hawn ma laħqet $1bn. Hawn l-akbar rounds u valutazzjonijiet ta' Malta, u min jista' jasal l-ewwel.",
+    "it": "Monzo ha appena raccolto circa 500 milioni a una valutazione di 9,4 miliardi. Malta ha un unicorno, VistaJet, ma nessuna startup nata qui da 1 miliardo. Ecco i più grandi round e valutazioni di Malta, e chi può arrivarci per primo."
+   },
+   "hero_image": "article-img/malta-first-unicorn-monzo-biggest-deals/hero.jpg?v=ee782ea7",
+   "hero_credit": {
+    "author": "Martin Furtschegger",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Valletta_vom_Grand_Harbour_aus_gesehen._-_panoramio.jpg",
+    "file": "File:Valletta vom Grand Harbour aus gesehen. - panoramio.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": "2026-12-20",
+   "sponsor": {
+    "name": "Fora by ForInvest",
+    "gold": true,
+    "card": false,
+    "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Discover Fora",
+     "mt": "Skopri Fora",
+     "it": "Scopri Fora"
+    },
+    "text": {
+     "en": "This article is supported by Fora, the social investment app from ForInvest: real time global market updates on a timeline built around your watchlist, with news, analysis tools, expert forecasts and alerts.",
+     "mt": "Dan l-artiklu huwa appoġġjat minn Fora, l-app tal-investiment soċjali ta' ForInvest: aġġornamenti tas-swieq globali f'ħin reali fuq timeline mibnija madwar il-watchlist tiegħek, b'aħbarijiet, għodod ta' analiżi, previżjonijiet ta' esperti u allerti.",
+     "it": "Questo articolo è sostenuto da Fora, l'app di social investing di ForInvest: aggiornamenti in tempo reale sui mercati globali in una timeline costruita sulla tua watchlist, con notizie, strumenti di analisi, previsioni degli esperti e alert."
+    }
+   },
+   "author": "Hiero Sanchez"
+  },
   {
    "slug": "open-personal-bank-account-malta-best-rates",
    "date": "2026-12-16T06:00:00+00:00",

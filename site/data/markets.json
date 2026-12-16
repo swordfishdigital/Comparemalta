@@ -1,99 +1,99 @@
 {
- "updated": "2026-12-16T09:09:14+00:00",
+ "updated": "2026-12-16T15:10:53+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 6893.46,
-   "change_pct": -5.01
+   "price": 6924.78,
+   "change_pct": -4.59
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 47713.51,
-   "change_pct": -5.96
+   "price": 47652.35,
+   "change_pct": -6.08
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 25728.479,
-   "change_pct": -3.61
+   "price": 26117.533,
+   "change_pct": -2.74
   },
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25012.31,
-   "change_pct": -3.71
+   "price": 24802.0,
+   "change_pct": -4.52
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10535.02,
-   "change_pct": -4.04
+   "price": 10479.1,
+   "change_pct": -4.55
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8066.42,
-   "change_pct": -2.35
+   "price": 8002.93,
+   "change_pct": -3.12
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 5981.91,
-   "change_pct": -2.27
+   "price": 5946.41,
+   "change_pct": -2.85
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 10846.13,
-   "change_pct": 0.06
+   "price": 10717.12,
+   "change_pct": -1.13
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3686.4,
-   "change_pct": -1.53
+   "price": 3661.9,
+   "change_pct": -2.19
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 82.29,
-   "change_pct": -2.93
+   "price": 83.83,
+   "change_pct": -1.11
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0716,
-   "change_pct": -1.62
+   "price": 1.0702,
+   "change_pct": -1.74
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 41116,
-   "change_pct": -1.08
+   "price": 40378,
+   "change_pct": -3.33
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1283.53,
-   "change_pct": 0.5
+   "price": 1243.34,
+   "change_pct": -3.27
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 51.67,
-   "change_pct": -0.33
+   "price": 50.69,
+   "change_pct": -1.36
   }
  ],
  "mse": [
   {
    "symbol": "APS",
    "name": "APS Bank plc",
-   "price": 0.655,
-   "change_pct": 0.0
+   "price": 0.64,
+   "change_pct": -2.29
   },
   {
    "symbol": "AXR",
@@ -104,14 +104,14 @@
   {
    "symbol": "BMIT",
    "name": "BMIT Technologies plc",
-   "price": 0.25,
-   "change_pct": 0.0
+   "price": 0.266,
+   "change_pct": 6.4
   },
   {
    "symbol": "BOV",
    "name": "Bank of Valletta plc",
-   "price": 2.33,
-   "change_pct": 0.0
+   "price": 2.35,
+   "change_pct": 0.86
   },
   {
    "symbol": "CPT",
@@ -152,8 +152,8 @@
   {
    "symbol": "HSB",
    "name": "HSBC Bank Malta plc",
-   "price": 1.54,
-   "change_pct": 0.0
+   "price": 1.53,
+   "change_pct": -0.65
   },
   {
    "symbol": "IHI",
@@ -296,7 +296,7 @@
  ],
  "mse_index": {
   "name": "MSE Equity Total Return Index",
-  "value": 10803.256,
-  "change_pct": null
+  "value": 10814.791,
+  "change_pct": 0.107
  }
 }
