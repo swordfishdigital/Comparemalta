@@ -376,10 +376,10 @@
      },
      "image_site": "https://www.forinvest.com/assets/forinvest/i/hero-fora.png",
      "image_crop": [
-      0.0,
+      0.24,
       0.04,
       1.0,
-      0.7
+      0.62
      ],
      "image_alt": {
       "en": "The Fora investment app on a phone",
