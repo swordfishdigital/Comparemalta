@@ -648,3 +648,4 @@ tr.best td{background:rgba(43,76,196,.04)}
 .tbl table.stack tr.note-row{padding-top:0;margin-top:-6px}
 .tbl table.stack td.key{font-size:18px}
 @media (max-width:560px){.tbl table.stack tr{grid-template-columns:1fr 1fr;padding:12px}}
+.tbl table.stack tr.best{background:rgba(43,76,196,.04)}.tbl table.stack tr.best td{background:transparent}
