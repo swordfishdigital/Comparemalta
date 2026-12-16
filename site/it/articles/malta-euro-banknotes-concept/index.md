@@ -6,7 +6,7 @@ Le nuove banconote in euro della BCE seguono un fiume e i suoi uccelli. Malta no
 
 ## Guarda l'edizione maltese
 
-[Video](https://comparemalta.ai/article-img/malta-euro-banknotes-concept/malta-euro.mp4)
+[Video](https://comparemalta.ai/article-img/malta-euro-banknotes-concept/malta-euro.mp4?v=2)
 
 ## Le sei banconote
 
@@ -25,5 +25,7 @@ Le nuove banconote in euro della BCE seguono un fiume e i suoi uccelli. Malta no
 ## Come le abbiamo disegnate
 
 Vuoi vedere il vero design scelto dalla BCE? Leggi il nostro articolo sulle nuove banconote con fiumi e uccelli e la storia del primo euro.
+
+[Leggi: Fiumi e uccelli, le vere nuove banconote in euro](https://comparemalta.ai/it/articles/new-euro-banknotes-rivers-and-birds/)
 
 Fonti: [ECB: ECB selects design for new euro banknotes (14 December 2026)](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html), [CompareMalta.ai: Rivers and birds, the new euro banknotes](https://comparemalta.ai/en/articles/new-euro-banknotes-rivers-and-birds/), [Central Bank of Malta: euro coins](https://www.centralbankmalta.org/euro-coins), [European Commission: Malta's national sides of euro coins](https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/national-sides-euro-coins/malta_mt), [ERA: Malta's national species](https://era.org.mt/topic/national-species/), [ERA: Malta's waters](https://era.org.mt/topic/maltas-waters/), [University of Malta: Valleys and watercourses](https://www.um.edu.mt/library/oar/bitstream/123456789/35890/1/Valleys_and_watercourses.pdf), [Birding in Malta: Hoopoe](https://birdinginmalta.com/species_hoopoe.html), [MaltaToday: Flamingo lands in Salina salt pans](https://www.maltatoday.com.mt/environment/environment/51389/flamingo_lands_in_salina_salt_pans), [BirdLife Malta: Salina Nature Reserve](https://birdlifemalta.org/reserves/is-salina/), [BirdLife Malta: Yelkouan Shearwater Project](https://birdlifemalta.org/conservation/past-projects/yelkouan-shearwater-project/), [BirdLife International: Ta' Ċenċ Cliffs IBA](https://datazone.birdlife.org/site/factsheet/tacenc-cliffs-iba-malta/details), [Guide Me Malta: Malta's seabirds](https://www.guidememalta.com/en/swooping-nesting-these-adorable-yelkouan-shearwater-chicks-are-on-their-way), [EU LIFE: Malta Seabird Project](https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE10-NAT-MT-000090/creating-an-inventory-of-marine-ibas-for-puffinus-yelkouan-calonectris-diomedea-andhydrobates-pelagicus-in-malta), [BirdLife Malta: Malta bird checklist (2026)](https://birdlifemalta.org/wp-content/uploads/2026/02/MALTA-BIRD-CHECKLIST-full-03.02.2026.pdf)
