@@ -1,0 +1,522 @@
+{
+ "slug": "malta-first-unicorn-monzo-biggest-deals",
+ "date": "2026-12-17T06:00:00+00:00",
+ "preview": true,
+ "home_pin_until": "2026-12-20",
+ "topic": {
+  "en": "Money",
+  "mt": "Flus",
+  "it": "Soldi"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "When will Malta get its first startup unicorn? Monzo's $9.4bn round and Malta's biggest deals so far",
+  "mt": "Meta se jkollha Malta l-ewwel unicorn startup tagħha? Ir-round ta' $9.4bn ta' Monzo u l-akbar deals ta' Malta s'issa",
+  "it": "Quando avrà Malta il suo primo unicorno startup? Il round da 9,4 mld $ di Monzo e i più grandi deal maltesi finora"
+ },
+ "summary": {
+  "en": "Monzo just raised about $500m at a $9.4bn valuation. Malta has one unicorn, VistaJet, but no home-grown startup at $1bn yet. Here are Malta's biggest rounds and valuations, and who could get there first.",
+  "mt": "Monzo għadu kif ġabar madwar $500m b'valutazzjoni ta' $9.4bn. Malta għandha unicorn wieħed, VistaJet, iżda l-ebda startup imrobbija hawn ma laħqet $1bn. Hawn l-akbar rounds u valutazzjonijiet ta' Malta, u min jista' jasal l-ewwel.",
+  "it": "Monzo ha appena raccolto circa 500 milioni a una valutazione di 9,4 miliardi. Malta ha un unicorno, VistaJet, ma nessuna startup nata qui da 1 miliardo. Ecco i più grandi round e valutazioni di Malta, e chi può arrivarci per primo."
+ },
+ "intro": {
+  "en": "This week UK digital bank Monzo raised close to $500m at a $9.4bn valuation, and is using an Irish banking licence to grow across Europe. It is a reminder of the scale European fintech can reach.\nSo when will Malta have a startup worth $1bn? The island already hosts one unicorn, private jet group VistaJet, and Maltese founders have built or co-founded companies that crossed the line abroad. Below are Malta's biggest rounds and valuations so far, ranked, and our view on who could get there first.",
+  "mt": "Din il-ġimgħa l-bank diġitali Ingliż Monzo ġabar kważi $500m b'valutazzjoni ta' $9.4bn, u qed juża liċenzja bankarja Irlandiża biex jikber madwar l-Ewropa. Huwa tifkira tad-daqs li tista' tilħaq il-fintech Ewropea.\nMela meta se jkollha Malta startup li tiswa $1bn? Il-gżira diġà tospita unicorn wieħed, il-grupp tal-jets privati VistaJet, u fundaturi Maltin bnew jew ko-fundaw kumpaniji li qabżu l-linja barra minn Malta. Hawn taħt hemm l-akbar rounds u valutazzjonijiet ta' Malta s'issa, f'ordni, u l-fehma tagħna dwar min jista' jasal l-ewwel.",
+  "it": "Questa settimana la banca digitale britannica Monzo ha raccolto quasi 500 milioni di dollari a una valutazione di 9,4 miliardi, e usa una licenza bancaria irlandese per crescere in Europa. Ricorda quanto può diventare grande il fintech europeo.\nQuando avrà Malta una startup da 1 miliardo? L'isola ospita già un unicorno, il gruppo di jet privati VistaJet, e fondatori maltesi hanno creato o cofondato aziende che hanno superato la soglia all'estero. Ecco i più grandi round e valutazioni di Malta finora, in classifica, e il nostro parere su chi può arrivarci per primo."
+ },
+ "hero_query": "File:Valletta vom Grand Harbour aus gesehen. - panoramio.jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "The numbers at a glance",
+    "mt": "In-numri f'daqqa t'għajn",
+    "it": "I numeri in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Valuation",
+       "mt": "Valutazzjoni",
+       "it": "Valutazione"
+      }
+     },
+     {
+      "label": {
+       "en": "When and how",
+       "mt": "Meta u kif",
+       "it": "Quando e come"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": {
+       "en": "Monzo",
+       "mt": "Monzo",
+       "it": "Monzo"
+      },
+      "cells": [
+       {
+        "p": "$9.4bn"
+       },
+       {
+        "p": {
+         "en": "December 2026, about $500m round",
+         "mt": "Diċembru 2026, round ta' madwar $500m",
+         "it": "Dicembre 2026, round da circa 500 mln $"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Revolut",
+       "mt": "Revolut",
+       "it": "Revolut"
+      },
+      "cells": [
+       {
+        "p": "$115bn"
+       },
+       {
+        "p": {
+         "en": "July 2026, employee share sale",
+         "mt": "Lulju 2026, bejgħ ta' ishma lill-impjegati",
+         "it": "Luglio 2026, vendita di azioni ai dipendenti"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Vista Global (Malta)",
+       "mt": "Vista Global (Malta)",
+       "it": "Vista Global (Malta)"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "over $2.5bn",
+         "mt": "aktar minn $2.5bn",
+         "it": "oltre 2,5 mld $"
+        }
+       },
+       {
+        "p": {
+         "en": "2017, $150m from Rhône Capital",
+         "mt": "2017, $150m minn Rhône Capital",
+         "it": "2017, 150 mln $ da Rhône Capital"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Paysend (Malta-linked)",
+       "mt": "Paysend (marbuta ma' Malta)",
+       "it": "Paysend (legata a Malta)"
+      },
+      "cells": [
+       {
+        "p": "$700m"
+       },
+       {
+        "p": {
+         "en": "2021, $125m Series B",
+         "mt": "2021, Series B ta' $125m",
+         "it": "2021, Serie B da 125 mln $"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Private valuations come from funding rounds or share sales and can change. Sources listed below.",
+     "mt": "Il-valutazzjonijiet privati ġejjin minn rounds ta' finanzjament jew bejgħ ta' ishma u jistgħu jinbidlu. Is-sorsi huma elenkati hawn taħt.",
+     "it": "Le valutazioni private derivano da round di finanziamento o vendite di azioni e possono cambiare. Fonti in fondo."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Monzo's round",
+    "mt": "Ir-round ta' Monzo",
+    "it": "Il round di Monzo"
+   },
+   "items": [
+    {
+     "name": "Monzo",
+     "badge": {
+      "en": "$9.4bn valuation · about $500m raised",
+      "mt": "Valutazzjoni $9.4bn · madwar $500m",
+      "it": "Valutazione 9,4 mld $ · circa 500 mln $"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "UK digital bank, now in Ireland and Spain",
+      "mt": "Bank diġitali Ingliż, issa fl-Irlanda u Spanja",
+      "it": "Banca digitale britannica, ora in Irlanda e Spagna"
+     },
+     "text": {
+      "en": "Led by D. E. Shaw Ventures with Amex Ventures, ICONIQ and GIC, the round values Monzo more than 60% above its October 2024 price. It mixes new money with share sales by existing holders, and no IPO date was given. Monzo now has more than 17 million customers, revenue up 39% to £1.7bn and an adjusted pre-tax profit of £172.6m. With an Irish banking licence it launched in Ireland in April 2026 and in Spain in October, and says the money will take it into more European markets.",
+      "mt": "Immexxi minn D. E. Shaw Ventures ma' Amex Ventures, ICONIQ u GIC, ir-round jivvaluta lil Monzo aktar minn 60% fuq il-prezz ta' Ottubru 2024. Iħallat flus ġodda ma' bejgħ ta' ishma minn azzjonisti eżistenti, u ma ngħatatx data għal IPO. Monzo issa għandu aktar minn 17-il miljun klijent, dħul 'il fuq b'39% għal £1.7bn u profitt aġġustat qabel it-taxxa ta' £172.6m. B'liċenzja bankarja Irlandiża nieda fl-Irlanda f'April 2026 u fi Spanja f'Ottubru, u jgħid li l-flus se jeħduh f'aktar swieq Ewropej.",
+      "it": "Guidato da D. E. Shaw Ventures con Amex Ventures, ICONIQ e GIC, il round valuta Monzo oltre il 60% sopra il prezzo di ottobre 2024. Unisce capitale fresco e vendite di azioni da parte dei soci, e non c'è una data per l'IPO. Monzo ha oltre 17 milioni di clienti, ricavi in crescita del 39% a 1,7 miliardi di sterline e un utile rettificato ante imposte di 172,6 milioni. Con una licenza bancaria irlandese è partita in Irlanda ad aprile 2026 e in Spagna a ottobre, e dice che i fondi la porteranno in altri mercati europei."
+     },
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Read more",
+        "mt": "Aqra aktar",
+        "it": "Leggi di più"
+       },
+       "url": "https://www.bbntimes.com/financial/monzo-valuation-hits-9-4bn-after-500m-raise-is-an-ipo-next"
+      }
+     ],
+     "no_photo": true
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Malta's biggest rounds and valuations so far",
+    "mt": "L-akbar rounds u valutazzjonijiet ta' Malta s'issa",
+    "it": "I più grandi round e valutazioni di Malta finora"
+   },
+   "items": [
+    {
+     "name": "1. Vista Global (VistaJet)",
+     "badge": {
+      "en": "Valued at more than $2.5bn",
+      "mt": "Valutat aktar minn $2.5bn",
+      "it": "Valutato oltre 2,5 mld $"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Private aviation · Luqa",
+      "mt": "Avjazzjoni privata · Ħal Luqa",
+      "it": "Aviazione privata · Luqa"
+     },
+     "text": {
+      "en": "Malta's first and still only unicorn based here. In August 2017 Rhône Capital invested $150m, valuing VistaJet at more than $2.5bn. In March 2025 a group led by RRJ Capital put in another $600m of equity, and reports say Vista is looking at a European listing in 2027 that could raise over $1bn.",
+      "mt": "L-ewwel u għadu l-uniku unicorn ibbażat hawn. F'Awwissu 2017 Rhône Capital investa $150m, u vvaluta lil VistaJet b'aktar minn $2.5bn. F'Marzu 2025 grupp immexxi minn RRJ Capital daħħal $600m oħra f'ekwità, u r-rapporti jgħidu li Vista qed tikkunsidra listing Ewropew fl-2027 li jista' jiġbor aktar minn $1bn.",
+      "it": "Il primo e ancora unico unicorno con sede qui. Nell'agosto 2017 Rhône Capital ha investito 150 milioni di dollari, valutando VistaJet oltre 2,5 miliardi. Nel marzo 2025 un gruppo guidato da RRJ Capital ha messo altri 600 milioni di equity, e secondo i media Vista valuta una quotazione europea nel 2027 che potrebbe raccogliere oltre 1 miliardo."
+     },
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Read more",
+        "mt": "Aqra aktar",
+        "it": "Leggi di più"
+       },
+       "url": "https://www.independent.com.mt/articles/2017-08-24/local-news/VistaJet-valued-at-2-65-billion-following-Rhone-Capital-150-million-investment-6736178183"
+      }
+     ],
+     "image_query": "File:VistaJet Malta Bombardier Global 6000 (9H-VJH) @ MAN, October 2019.jpg",
+     "image": "article-img/malta-first-unicorn-monzo-biggest-deals/02.jpg",
+     "credit": {
+      "author": "Riik@mctr",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:VistaJet_Malta_Bombardier_Global_6000_(9H-VJH)_@_MAN,_October_2019.jpg",
+      "file": "File:VistaJet Malta Bombardier Global 6000 (9H-VJH) @ MAN, October 2019.jpg"
+     }
+    },
+    {
+     "name": "2. Paysend",
+     "badge": {
+      "en": "$700m valuation · $125m round",
+      "mt": "Valutazzjoni $700m · round $125m",
+      "it": "Valutazione 700 mln $ · round 125 mln $"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Cross-border payments",
+      "mt": "Pagamenti internazzjonali",
+      "it": "Pagamenti internazionali"
+     },
+     "text": {
+      "en": "The closest Malta-linked fintech to the $1bn mark. Its $125m Series B in 2021, led by One Peak, valued it at $700m. Mastercard joined a $65m round in 2023 and Claret added $25m in March 2026. Tracxn lists Paysend as Valletta-based, while other databases place its head office in London.",
+      "mt": "L-eqreb fintech marbuta ma' Malta lejn il-$1bn. Is-Series B ta' $125m fl-2021, immexxi minn One Peak, ivvalutaha $700m. Mastercard daħlet f'round ta' $65m fl-2023 u Claret żiedet $25m f'Marzu 2026. Tracxn iniżżel lil Paysend bħala bbażata l-Belt, filwaqt li databases oħra jpoġġu l-uffiċċju ewlieni f'Londra.",
+      "it": "La fintech legata a Malta più vicina al miliardo. La Serie B da 125 milioni del 2021, guidata da One Peak, l'ha valutata 700 milioni. Mastercard è entrata in un round da 65 milioni nel 2023 e Claret ha aggiunto 25 milioni a marzo 2026. Tracxn la indica con sede a La Valletta, altri database a Londra."
+     },
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Read more",
+        "mt": "Aqra aktar",
+        "it": "Leggi di più"
+       },
+       "url": "https://finextra.com/newsarticle/38124/paysend-aims-for-global-growth-on-125-million-funding-round"
+      }
+     ],
+     "no_photo": true
+    },
+    {
+     "name": "3. Chiliz and Socios.com",
+     "badge": {
+      "en": "$65m round led by Binance",
+      "mt": "Round ta' $65m immexxi minn Binance",
+      "it": "Round da 65 mln $ guidato da Binance"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Sports blockchain · Gżira",
+      "mt": "Blockchain tal-isport · Il-Gżira",
+      "it": "Blockchain sportiva · Gżira"
+     },
+     "text": {
+      "en": "Malta's best-known crypto company raised $65m in June 2018 in a round led by Binance. It employs over 100 people in Malta, and in January 2025 its Socios.com fan app received full authorisation from the MFSA.",
+      "mt": "L-aktar kumpanija tal-kripto magħrufa ta' Malta ġabret $65m f'Ġunju 2018 f'round immexxi minn Binance. Timpjega aktar minn 100 persuna f'Malta, u f'Jannar 2025 l-app Socios.com irċeviet awtorizzazzjoni sħiħa mill-MFSA.",
+      "it": "La società crypto più nota di Malta ha raccolto 65 milioni nel giugno 2018 in un round guidato da Binance. Impiega oltre 100 persone a Malta e nel gennaio 2025 la sua app Socios.com ha ottenuto l'autorizzazione completa dalla MFSA."
+     },
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Read more",
+        "mt": "Aqra aktar",
+        "it": "Leggi di più"
+       },
+       "url": "https://www.chiliz.com/?p=10147"
+      }
+     ],
+     "no_photo": true
+    },
+    {
+     "name": "4. Hotjar",
+     "badge": {
+      "en": "Bought by Contentsquare",
+      "mt": "Mixtrija minn Contentsquare",
+      "it": "Acquisita da Contentsquare"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Software · St Julian's",
+      "mt": "Software · San Ġiljan",
+      "it": "Software · St Julian's"
+     },
+     "text": {
+      "en": "Founded in Malta by David Darmanin, Hotjar is the island's best-known tech exit. Contentsquare bought it in September 2021, a few months after raising $500m at a $2.8bn valuation. The price was not disclosed.",
+      "mt": "Imwaqqfa f'Malta minn David Darmanin, Hotjar huwa l-aktar exit teknoloġiku magħruf tal-gżira. Contentsquare xtratha f'Settembru 2021, ftit xhur wara li ġabret $500m b'valutazzjoni ta' $2.8bn. Il-prezz ma ġiex żvelat.",
+      "it": "Fondata a Malta da David Darmanin, Hotjar è l'exit tecnologica più nota dell'isola. Contentsquare l'ha acquisita nel settembre 2021, pochi mesi dopo aver raccolto 500 milioni a una valutazione di 2,8 miliardi. Il prezzo non è stato reso noto."
+     },
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Read more",
+        "mt": "Aqra aktar",
+        "it": "Leggi di più"
+       },
+       "url": "https://contentsquare.com/blog/contentsquare-acquires-hotjar/"
+      }
+     ],
+     "image_query": "File:Malta - St. Julian's - Portomaso Marina 07.jpg",
+     "image": "article-img/malta-first-unicorn-monzo-biggest-deals/05.jpg",
+     "credit": {
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Portomaso_Marina_07.jpg",
+      "file": "File:Malta - St. Julian's - Portomaso Marina 07.jpg"
+     }
+    },
+    {
+     "name": "5. SmartAsset",
+     "badge": {
+      "en": "Unicorn with a Maltese co-founder",
+      "mt": "Unicorn b'ko-fundatur Malti",
+      "it": "Unicorno con un cofondatore maltese"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Fintech · New York",
+      "mt": "Fintech · New York",
+      "it": "Fintech · New York"
+     },
+     "text": {
+      "en": "Not built in Malta, but co-founded by Maltese engineer Philip Camilleri, its CTO. The US financial advice platform passed a $1bn valuation in 2021, proof that Maltese talent can build at that scale.",
+      "mt": "Mhux mibnija f'Malta, iżda ko-fundata mill-inġinier Malti Philip Camilleri, is-CTO tagħha. Il-pjattaforma Amerikana tal-parir finanzjarju qabżet valutazzjoni ta' $1bn fl-2021, prova li t-talent Malti jista' jibni f'dan il-livell.",
+      "it": "Non è nata a Malta, ma è cofondata dall'ingegnere maltese Philip Camilleri, il suo CTO. La piattaforma americana di consulenza finanziaria ha superato 1 miliardo di valutazione nel 2021, prova che il talento maltese può arrivare a quella scala."
+     },
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Read more",
+        "mt": "Aqra aktar",
+        "it": "Leggi di più"
+       },
+       "url": "https://lovinmalta.com/news/a-maltese-unicorn-startup-co-founded-by-maltese-coder-receives-staggering-billion-dollar-valuation/"
+      }
+     ],
+     "no_photo": true
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "So when will Malta's startup unicorn come?",
+    "mt": "Mela meta se jasal l-unicorn startup ta' Malta?",
+    "it": "Quindi quando arriverà l'unicorno startup di Malta?"
+   },
+   "items": [
+    {
+     "name": "Where Malta stands",
+     "badge": {
+      "en": "1 unicorn · $1.28bn raised",
+      "mt": "Unicorn wieħed · $1.28bn miġbura",
+      "it": "1 unicorno · 1,28 mld $ raccolti"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "The numbers",
+      "mt": "In-numri",
+      "it": "I numeri"
+     },
+     "text": {
+      "en": "Tracxn counts 367 funded companies in Malta that have raised $1.28bn between them, and one unicorn. The government's Start-up Finance Scheme gives up to €1.5m per startup and investors get a 35% tax credit under the Seed Investment Scheme. StartupBlink data put Malta's startup ecosystem value at about €3.9bn in 2025.",
+      "mt": "Tracxn jgħodd 367 kumpanija ffinanzjata f'Malta li ġabru $1.28bn bejniethom, u unicorn wieħed. L-iskema Start-up Finance tal-gvern tagħti sa €1.5m lil kull startup u l-investituri jieħdu kreditu tat-taxxa ta' 35% taħt is-Seed Investment Scheme. Id-data ta' StartupBlink tpoġġi l-valur tal-ekosistema tal-istartups ta' Malta għal madwar €3.9bn fl-2025.",
+      "it": "Tracxn conta 367 aziende finanziate a Malta che hanno raccolto 1,28 miliardi di dollari in tutto, e un solo unicorno. Lo Start-up Finance Scheme del governo dà fino a 1,5 milioni per startup e gli investitori hanno un credito d'imposta del 35% con il Seed Investment Scheme. Secondo StartupBlink il valore dell'ecosistema maltese era di circa 3,9 miliardi di euro nel 2025."
+     },
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Read more",
+        "mt": "Aqra aktar",
+        "it": "Leggi di più"
+       },
+       "url": "https://tracxn.com/d/geographies/malta/__GffYn9_5jWESosWqix1UqsCHj9TkYKGZMvfWHmO2ca4"
+      }
+     ],
+     "image_query": "File:Smart City Malta 01.jpg",
+     "image": "article-img/malta-first-unicorn-monzo-biggest-deals/07.jpg",
+     "credit": {
+      "author": "Continentaleurope",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Smart_City_Malta_01.jpg",
+      "file": "File:Smart City Malta 01.jpg"
+     }
+    },
+    {
+     "name": "Our view: when?",
+     "badge": {
+      "en": "The candidates",
+      "mt": "Il-kandidati",
+      "it": "I candidati"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Who could get there first",
+      "mt": "Min jista' jasal l-ewwel",
+      "it": "Chi può arrivarci per primo"
+     },
+     "text": {
+      "en": "A home-grown, venture-backed unicorn has not happened yet. The quickest routes are Paysend, which would need to raise its next round well above its last $700m price, and Vista, already worth more than $1bn, if a 2027 listing goes ahead. For a startup founded in Malta, the gap is later-stage money: Monzo just raised about $500m in one round, more than a third of everything Malta's funded companies have raised in total. A new Startup Framework and bigger growth rounds would shorten the wait, but on today's numbers a true Maltese startup unicorn looks more like the end of this decade than next year.",
+      "mt": "Unicorn imrobbi hawn u appoġġjat minn venture capital għadu ma seħħx. L-aktar toroq qosra huma Paysend, li jkollha tiġbor ir-round li jmiss ferm 'il fuq mill-aħħar prezz ta' $700m, u Vista, li diġà tiswa aktar minn $1bn, jekk listing fl-2027 isir. Għal startup imwaqqfa f'Malta, in-nuqqas huwa l-flus fl-istadji avvanzati: Monzo għadu kif ġabar madwar $500m f'round wieħed, aktar minn terz ta' dak kollu li ġabru l-kumpaniji ffinanzjati ta' Malta. Startup Framework ġdid u rounds ta' tkabbir akbar iqassru l-istennija, iżda fuq in-numri tal-lum unicorn startup Malti veru jidher aktar lejn tmiem dan id-deċennju milli s-sena d-dieħla.",
+      "it": "Un unicorno nato qui e sostenuto da venture capital non c'è ancora. Le strade più rapide sono Paysend, che dovrebbe chiudere il prossimo round ben sopra gli ultimi 700 milioni, e Vista, che vale già più di 1 miliardo, se la quotazione del 2027 andrà in porto. Per una startup fondata a Malta manca il capitale nelle fasi avanzate: Monzo ha appena raccolto circa 500 milioni in un solo round, più di un terzo di tutto ciò che hanno raccolto le aziende finanziate maltesi. Un nuovo Startup Framework e round di crescita più grandi accorcerebbero l'attesa, ma con i numeri di oggi un vero unicorno startup maltese sembra più vicino alla fine del decennio che al prossimo anno."
+     },
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Compare business accounts",
+        "mt": "Qabbel kontijiet tan-negozju",
+        "it": "Confronta conti aziendali"
+       },
+       "url": "https://comparemalta.ai/en/business-accounts/"
+      }
+     ],
+     "no_photo": true
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Building something in Malta? A business account you can open in minutes and low card fees matter more on day one than any valuation. Compare business accounts, POS and FX on CompareMalta.ai.",
+  "mt": "Qed tibni xi ħaġa f'Malta? Kont tan-negozju li tiftaħ f'minuti u miżati baxxi tal-karti jgħoddu aktar fl-ewwel jum minn kwalunkwe valutazzjoni. Qabbel kontijiet tan-negozju, POS u FX fuq CompareMalta.ai.",
+  "it": "Stai costruendo qualcosa a Malta? Un conto aziendale da aprire in pochi minuti e commissioni basse sulle carte contano più di qualsiasi valutazione il primo giorno. Confronta conti aziendali, POS e cambio su CompareMalta.ai."
+ },
+ "sources": [
+  {
+   "name": "BBN Times: Monzo valuation hits $9.4bn after $500m raise",
+   "url": "https://www.bbntimes.com/financial/monzo-valuation-hits-9-4bn-after-500m-raise-is-an-ipo-next"
+  },
+  {
+   "name": "Dealroom: Revolut valuation jumps to $115bn",
+   "url": "https://dealroom.co/news/140466-revoluts-valuation-jumps-to-115b-in-secondary-sale-up-53-in-8-months/"
+  },
+  {
+   "name": "Malta Independent: VistaJet valued at $2.65bn",
+   "url": "https://www.independent.com.mt/articles/2017-08-24/local-news/VistaJet-valued-at-2-65-billion-following-Rhone-Capital-150-million-investment-6736178183"
+  },
+  {
+   "name": "Caproasia: Vista raises $600m led by RRJ Capital",
+   "url": "https://www.caproasia.com/?p=51498"
+  },
+  {
+   "name": "ch-aviation: Vista could raise over $1bn in 2027 IPO",
+   "url": "https://www.ch-aviation.com/news/171203-vista-could-raise-over-1bn-in-2027-european-ipo-report"
+  },
+  {
+   "name": "Finextra: Paysend $125m round at $700m valuation",
+   "url": "https://finextra.com/newsarticle/38124/paysend-aims-for-global-growth-on-125-million-funding-round"
+  },
+  {
+   "name": "Paysend: $65m round with Mastercard",
+   "url": "https://paysend.com/fr-ag/news/paysend-secures-65-million-in-latest-investment-round-with-strategic backing-from-mastercard"
+  },
+  {
+   "name": "Finovate: Paysend secures $25m",
+   "url": "https://finovate.com/?p=93053"
+  },
+  {
+   "name": "Wikipedia: Chiliz",
+   "url": "https://en.wikipedia.org/wiki/Chiliz"
+  },
+  {
+   "name": "Chiliz: Socios.com MFSA authorisation",
+   "url": "https://www.chiliz.com/?p=10147"
+  },
+  {
+   "name": "Contentsquare acquires Hotjar",
+   "url": "https://contentsquare.com/blog/contentsquare-acquires-hotjar/"
+  },
+  {
+   "name": "Lovin Malta: SmartAsset co-founded by Philip Camilleri",
+   "url": "https://lovinmalta.com/news/a-maltese-unicorn-startup-co-founded-by-maltese-coder-receives-staggering-billion-dollar-valuation/"
+  },
+  {
+   "name": "BusinessNow: Malta's unicorn, VistaJet",
+   "url": "https://businessnow.mt/malta-enters-europes-top-10-countries-for-venture-capital-raised/"
+  },
+  {
+   "name": "Tracxn: startups in Malta",
+   "url": "https://tracxn.com/d/geographies/malta/__GffYn9_5jWESosWqix1UqsCHj9TkYKGZMvfWHmO2ca4"
+  },
+  {
+   "name": "Government of Malta: startup support",
+   "url": "https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/2025/07/18/PR251310en.aspx"
+  },
+  {
+   "name": "MDIA: Malta's innovation economy",
+   "url": "https://digitalskills.mdia.gov.mt/?p=98332"
+  }
+ ],
+ "_preview": true,
+ "author": "Hiero Sanchez",
+ "hero_image": "article-img/malta-first-unicorn-monzo-biggest-deals/hero.jpg?v=ee782ea7",
+ "hero_credit": {
+  "author": "Martin Furtschegger",
+  "license": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Valletta_vom_Grand_Harbour_aus_gesehen._-_panoramio.jpg",
+  "file": "File:Valletta vom Grand Harbour aus gesehen. - panoramio.jpg"
+ }
+}
