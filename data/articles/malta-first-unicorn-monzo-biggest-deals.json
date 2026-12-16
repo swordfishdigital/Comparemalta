@@ -199,7 +199,14 @@
        "url": "https://www.bbntimes.com/financial/monzo-valuation-hits-9-4bn-after-500m-raise-is-an-ipo-next"
       }
      ],
-     "no_photo": true
+     "no_photo": false,
+     "url": "https://monzo.com/",
+     "image_site": "https://a.storyblok.com/f/292369123727031/1890x1410/5ac5a82eb0/subscriptions_blue-coral-card.avif/m/1600x1194/filters:quality(85):format(jpeg)",
+     "image_alt": {
+      "en": "Monzo bank cards",
+      "mt": "Kards tal-bank Monzo",
+      "it": "Carte bancarie Monzo"
+     }
     }
    ]
   },
