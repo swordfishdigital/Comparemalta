@@ -605,7 +605,10 @@
        "url": "https://www.apsbank.com.mt/credit-cards/"
       }
      ],
-     "no_photo": true
+     "no_photo": false,
+     "image_site": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-Credit-Cards.jpg",
+     "url": "https://www.apsbank.com.mt/credit-cards/",
+     "image_alt": "APS Classic, Gold and PAVI-PAMA credit cards"
     },
     {
      "name": "HSBC Visa or Mastercard Credit Card",
@@ -636,7 +639,16 @@
        "url": "https://www.hsbc.com.mt/credit-cards/products/visa/"
       }
      ],
-     "no_photo": true
+     "no_photo": false,
+     "image_site": "https://www.hsbc.com.mt/content/dam/hsbc/hbmt/images/credit-cards/16-9/13430-visa-international-credit-2000x1125.jpg/jcr:content/renditions/cq5dam.web.1680.1000.jpeg",
+     "url": "https://www.hsbc.com.mt/credit-cards/products/visa/",
+     "image_crop": [
+      0.55,
+      0.02,
+      0.98,
+      0.98
+     ],
+     "image_alt": "HSBC Visa Credit Card"
     }
    ]
   },
