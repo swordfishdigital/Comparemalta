@@ -391,6 +391,7 @@ const fitSoon = () => { clearTimeout(fitT); fitT = setTimeout(() => { fitTables(
 window.addEventListener("resize", fitSoon);
 new MutationObserver(() => { clearTimeout(fitT); fitT = setTimeout(fitTables, 30); }).observe(document.getElementById("app"), {childList: true, subtree: true});
 if (document.fonts?.ready) document.fonts.ready.then(fitSoon);
+try { const ro = new ResizeObserver(() => { clearTimeout(fitT); fitT = setTimeout(fitNav, 40); }); const tl = document.querySelector(".top .tools"); if (tl) ro.observe(tl); } catch (e) {}
 async function renderChrome() {
   const [fx, mk, st, news] = await Promise.all([get("fx"), get("markets"), get("status"), get("news")]);
   const r = c => (fx?.rates || []).find(x => x.ccy === c);
