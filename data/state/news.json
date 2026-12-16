@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T15:11:01+00:00",
+ "updated": "2026-12-16T15:21:21+00:00",
  "items": [
+  {
+   "id": "6d3bde170146",
+   "title": "Le Pen says ready to campaign with ankle tag to 'save' France",
+   "url": "https://timesofmalta.com/article/le-pen-says-ready-campaign-ankle-tag-save-france.1138665",
+   "source": "Times of Malta",
+   "published": "2026-12-16T15:15:00+00:00",
+   "summary": "The far-right leader is running despite an embezzlement conviction over a fake jobs scam in the European Parliament. File photo: FP",
+   "image": "news-img/6d3bde170146.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/3f5b1adfade511f75118e1157a59995a27476f70-1797434296-74671b71-1920x1280.jpg"
+  },
   {
    "id": "69cc9b58791a",
    "title": "Catherine Agius’ Killer Released On Parole Without Her Children Being Informed",
@@ -484,17 +495,6 @@
    "image": "news-img/1a85d5589322.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/5988de5f688c44873d5708b8bc562f0501c653fb-1797402409-96eb1804-1920x1280.jpg"
-  },
-  {
-   "id": "36163d0cc5be",
-   "title": "Trump hits out at Zelensky as Ukraine war divides G20 leaders",
-   "url": "https://timesofmalta.com/article/trump-hits-zelensky-ukraine-war-divides-g20-leaders.1138645",
-   "source": "Times of Malta",
-   "published": "2026-12-16T05:45:00+00:00",
-   "summary": "US President Donald Trump speaks during a news conference as the US Secretary of State Marco Rubio looks on, following the G20 Leaders' Summit.",
-   "image": "news-img/36163d0cc5be.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/7f21e19a9bba3584a55e0e4181902715cf7e89aa-1797400072-fe25e8d0-1920x1280.jpg"
   },
   {
    "id": "f565aea88dba",
