@@ -664,3 +664,5 @@ tr.best td{background:rgba(43,76,196,.04)}
 @media (prefers-reduced-motion:reduce){.art-spon.gold{animation:none}}
 .spon-chip.gold{border:2px solid transparent;color:#5c3d00;background:linear-gradient(#fffaf0,#fffaf0) padding-box,conic-gradient(from var(--ga),#b8860b,#d4a017 55%,#ffd700 70%,#fffbe0 78%,#ffd700 86%,#b8860b) border-box;animation:goldspin 2.6s linear infinite,goldglow 2.6s ease-in-out infinite}.spon-chip.gold small{color:#a16207;opacity:1;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
 @media (prefers-reduced-motion:reduce){.spon-chip.gold{animation:none}}
+
+.art-video{margin:14px 0 18px}.art-video video{width:100%;aspect-ratio:16/9;border-radius:16px;background:#0b1a33;display:block;box-shadow:0 10px 30px rgba(13,42,74,.18)}.art-video figcaption{margin-top:6px}
