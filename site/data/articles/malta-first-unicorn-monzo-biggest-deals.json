@@ -32,7 +32,6 @@
  "sponsor": {
   "name": "Fora by ForInvest",
   "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
-  "logo_url": "https://www.forinvest.com/assets/images/forinvest-logo.png",
   "label": {
    "en": "Gold Supporter",
    "mt": "Gold Supporter",
@@ -377,6 +376,50 @@
       }
      ],
      "no_photo": true
+    },
+    {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "Fora by ForInvest",
+     "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+     "badge": {
+      "en": "Gold Supporter",
+      "mt": "Gold Supporter",
+      "it": "Gold Supporter"
+     },
+     "image_site": "https://www.forinvest.com/assets/forinvest/i/hero-fora.png",
+     "image_crop": [
+      0.0,
+      0.04,
+      1.0,
+      0.7
+     ],
+     "image_alt": {
+      "en": "The Fora investment app on a phone",
+      "mt": "L-app tal-investiment Fora fuq mowbajl",
+      "it": "L'app di investimento Fora su uno smartphone"
+     },
+     "text": {
+      "en": "Following the next big round as it happens? Fora is the social investment app from ForInvest: real time global market updates on a timeline built around your watchlist, with news, analysis tools, expert forecasts and alerts.",
+      "mt": "Trid issegwi r-round il-kbir li jmiss hekk kif jiġri? Fora hija l-app tal-investiment soċjali ta' ForInvest: aġġornamenti tas-swieq globali f'ħin reali fuq timeline mibnija madwar il-watchlist tiegħek, b'aħbarijiet, għodod ta' analiżi, previżjonijiet ta' esperti u allerti.",
+      "it": "Vuoi seguire il prossimo grande round in tempo reale? Fora è l'app di social investing di ForInvest: aggiornamenti in tempo reale sui mercati globali in una timeline costruita sulla tua watchlist, con notizie, strumenti di analisi, previsioni degli esperti e alert."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Discover Fora",
+        "mt": "Skopri Fora",
+        "it": "Scopri Fora"
+       },
+       "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+      }
+     ],
+     "image": "article-img/malta-first-unicorn-monzo-biggest-deals/07.jpg",
+     "credit": {
+      "site": "forinvest.com",
+      "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+     }
     }
    ]
   },
@@ -417,7 +460,7 @@
       }
      ],
      "image_query": "File:Smart City Malta 01.jpg",
-     "image": "article-img/malta-first-unicorn-monzo-biggest-deals/07.jpg",
+     "image": "article-img/malta-first-unicorn-monzo-biggest-deals/08.jpg",
      "credit": {
       "author": "Continentaleurope",
       "license": "CC BY-SA 4.0",

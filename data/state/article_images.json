@@ -1451,6 +1451,20 @@
   "v": 2
  },
  "malta-first-unicorn-monzo-biggest-deals/07": {
+  "query": "https://www.forinvest.com/assets/forinvest/i/hero-fora.png",
+  "credit": {
+   "site": "forinvest.com",
+   "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+  },
+  "v": 3,
+  "crop": [
+   0.0,
+   0.04,
+   1.0,
+   0.7
+  ]
+ },
+ "malta-first-unicorn-monzo-biggest-deals/08": {
   "query": "File:Smart City Malta 01.jpg",
   "credit": {
    "author": "Continentaleurope",
