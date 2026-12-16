@@ -61,6 +61,17 @@
     "mt": "Għaliex edizzjoni Maltija?",
     "it": "Perché un'edizione maltese?"
    },
+   "links": [
+    {
+     "label": {
+      "en": "Read: Rivers and birds, the real new euro notes",
+      "mt": "Aqra: Xmajjar u għasafar, il-karti l-ġodda veri tal-euro",
+      "it": "Leggi: Fiumi e uccelli, le vere nuove banconote in euro"
+     },
+     "href": "#article/new-euro-banknotes-rivers-and-birds",
+     "url": "https://comparemalta.ai/en/articles/new-euro-banknotes-rivers-and-birds/"
+    }
+   ],
    "intro": {
     "en": "Euro banknotes look the same in every country. Malta has its own design only on the coins: the Maltese cross on €1 and €2, the coat of arms on 10, 20 and 50 cents, and the Mnajdra temple altar on the smallest coins. And there is one problem with rivers: Malta has none. It has widien, valleys that only run with water after the rain. So our notes follow the water a Maltese way, from the Dingli cliffs down Wied il-Luq at Buskett, through the Salina salt pans and along the seabird cliffs, out to Filfla and the open sea.",
     "mt": "Il-karti tal-euro huma l-istess f'kull pajjiż. Malta għandha disinn tagħha biss fuq il-muniti: is-salib Malti fuq il-€1 u l-€2, l-arma fuq l-10, l-20 u l-50 ċenteżmu, u l-artal tat-tempju tal-Imnajdra fuq l-iżgħar muniti. U hemm problema waħda max-xmajjar: Malta m'għandha l-ebda waħda. Għandha l-widien, li jimtlew bl-ilma biss wara x-xita. Għalhekk il-karti tagħna jsegwu l-ilma bil-mod Malti, mill-irdumijiet ta' Ħad-Dingli 'l isfel minn Wied il-Luq fil-Buskett, mis-Salini u tul l-irdumijiet tal-għasafar tal-baħar, sa Filfla u l-baħar miftuħ.",
@@ -74,12 +85,12 @@
     "it": "Guarda l'edizione maltese"
    },
    "video": {
-    "src": "article-img/malta-euro-banknotes-concept/malta-euro.mp4",
-    "poster": "article-img/malta-euro-banknotes-concept/poster.jpg",
+    "src": "article-img/malta-euro-banknotes-concept/malta-euro.mp4?v=2",
+    "poster": "article-img/malta-euro-banknotes-concept/poster.jpg?v=2",
     "caption": {
-     "en": "32 seconds, six notes. Concept art by CompareMalta.ai, not legal tender.",
-     "mt": "32 sekonda, sitt karti. Arti konċettwali ta' CompareMalta.ai, mhux flus legali.",
-     "it": "32 secondi, sei banconote. Concept di CompareMalta.ai, non ha corso legale."
+     "en": "37 seconds with sound, six notes. Concept art by CompareMalta.ai, not legal tender.",
+     "mt": "37 sekonda bil-ħoss, sitt karti. Arti konċettwali ta' CompareMalta.ai, mhux flus legali.",
+     "it": "37 secondi con audio, sei banconote. Concept di CompareMalta.ai, non ha corso legale."
     }
    }
   },
@@ -329,6 +340,17 @@
   "mt": "Trid tara d-disinn veru li għażel il-BĊE? Aqra l-artiklu tagħna dwar il-karti l-ġodda tax-xmajjar u l-għasafar u l-istorja tal-ewwel euro.",
   "it": "Vuoi vedere il vero design scelto dalla BCE? Leggi il nostro articolo sulle nuove banconote con fiumi e uccelli e la storia del primo euro."
  },
+ "outro_links": [
+  {
+   "label": {
+    "en": "Read: Rivers and birds, the real new euro notes",
+    "mt": "Aqra: Xmajjar u għasafar, il-karti l-ġodda veri tal-euro",
+    "it": "Leggi: Fiumi e uccelli, le vere nuove banconote in euro"
+   },
+   "href": "#article/new-euro-banknotes-rivers-and-birds",
+   "url": "https://comparemalta.ai/en/articles/new-euro-banknotes-rivers-and-birds/"
+  }
+ ],
  "sources": [
   {
    "name": "ECB: ECB selects design for new euro banknotes (14 December 2026)",

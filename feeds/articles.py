@@ -302,6 +302,8 @@ def static_pages(seo):
                 if sec.get("intro"):
                     body.append(f'<p class="art-body">{html.escape(_txt(sec["intro"], lang))}</p>')
                 md += [f"## {h}", ""]
+                if sec.get("links"):
+                    body.append('<p class="art-acts">' + " ".join(f'<a class="btn blue" href="{html.escape(x["url"].replace("/en/", f"/{lang}/"))}">{html.escape(_txt(x["label"], lang))} →</a>' for x in sec["links"]) + "</p>")
                 sv = sec.get("video")
                 if sv:
                     body.append(f'<figure class="art-video"><video src="../../../{html.escape(sv["src"])}" poster="../../../{html.escape(sv.get("poster") or "")}" controls playsinline preload="none"></video>'
@@ -373,6 +375,10 @@ def static_pages(seo):
             if a.get("outro"):
                 body.append(f'<p class="art-body" style="margin-top:28px">{html.escape(_txt(a["outro"], lang))}</p>')
                 md += [_txt(a["outro"], lang), ""]
+            ol = a.get("outro_links") or []
+            if ol:
+                body.append('<p class="art-acts">' + " ".join(f'<a class="btn blue" href="{html.escape(x["url"].replace("/en/", f"/{lang}/"))}">{html.escape(_txt(x["label"], lang))} →</a>' for x in ol) + "</p>")
+                md += [f"[{_txt(x['label'], lang)}]({x['url'].replace('/en/', f'/{lang}/')})" for x in ol] + [""]
             CK = {"en": ("Check your bill", "Upload your card payment (POS) statement, or your mobile or internet bill. Blue reads the prices, you check them, and we show what you would pay with the providers we compare.", "Check my bill"),
                   "mt": ("Iċċekkja l-kont tiegħek", "Tella' l-istqarrija tal-ħlas bil-karta (POS), jew il-kont tal-mowbajl jew tal-internet. Blue jaqra l-prezzijiet, inti tiċċekkjahom, u nuruk kemm tħallas mal-fornituri li nqabblu.", "Iċċekkja l-kont"),
                   "it": ("Controlla la tua bolletta", "Carica l'estratto conto dei pagamenti con carta (POS) o la bolletta del cellulare o di internet. Blue legge i prezzi, tu li controlli e ti mostriamo quanto pagheresti con i fornitori che confrontiamo.", "Controlla la bolletta")}[lang]
