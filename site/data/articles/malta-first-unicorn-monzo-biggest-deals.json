@@ -31,21 +31,22 @@
  "hero_query": "File:Valletta vom Grand Harbour aus gesehen. - panoramio.jpg",
  "sponsor": {
   "name": "Fora by ForInvest",
-  "url": "https://apps.apple.com/app/id6443715908",
+  "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+  "logo_url": "https://www.forinvest.com/assets/images/forinvest-logo.png",
   "label": {
    "en": "Gold Supporter",
    "mt": "Gold Supporter",
    "it": "Gold Supporter"
   },
   "cta": {
-   "en": "Get the Fora app",
-   "mt": "Niżżel l-app Fora",
-   "it": "Scarica l'app Fora"
+   "en": "Discover Fora",
+   "mt": "Skopri Fora",
+   "it": "Scopri Fora"
   },
   "text": {
-   "en": "This article is supported by Fora, the free investment app from ForInvest: live market data, global financial news and analysis, watchlists and your portfolio in one place.",
-   "mt": "Dan l-artiklu huwa appoġġjat minn Fora, l-app tal-investiment b'xejn ta' ForInvest: data tas-swieq live, aħbarijiet u analiżi finanzjarja globali, watchlists u l-portafoll tiegħek f'post wieħed.",
-   "it": "Questo articolo è sostenuto da Fora, l'app di investimento gratuita di ForInvest: dati di mercato in tempo reale, notizie e analisi finanziarie globali, watchlist e il tuo portafoglio in un unico posto."
+   "en": "This article is supported by Fora, the social investment app from ForInvest: real time global market updates on a timeline built around your watchlist, with news, analysis tools, expert forecasts and alerts.",
+   "mt": "Dan l-artiklu huwa appoġġjat minn Fora, l-app tal-investiment soċjali ta' ForInvest: aġġornamenti tas-swieq globali f'ħin reali fuq timeline mibnija madwar il-watchlist tiegħek, b'aħbarijiet, għodod ta' analiżi, previżjonijiet ta' esperti u allerti.",
+   "it": "Questo articolo è sostenuto da Fora, l'app di social investing di ForInvest: aggiornamenti in tempo reale sui mercati globali in una timeline costruita sulla tua watchlist, con notizie, strumenti di analisi, previsioni degli esperti e alert."
   }
  },
  "sections": [
