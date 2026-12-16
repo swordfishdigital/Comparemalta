@@ -1473,5 +1473,14 @@
    "file": "File:Smart City Malta 01.jpg"
   },
   "v": 2
+ },
+ "malta-first-unicorn-monzo-biggest-deals/01": {
+  "query": "https://a.storyblok.com/f/292369123727031/1890x1410/5ac5a82eb0/subscriptions_blue-coral-card.avif/m/1600x1194/filters:quality(85):format(jpeg)?x=.jpg",
+  "credit": {
+   "site": "monzo.com",
+   "url": "https://monzo.com/"
+  },
+  "v": 3,
+  "crop": null
  }
 }
