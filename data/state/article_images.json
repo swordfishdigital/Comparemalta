@@ -1405,5 +1405,19 @@
   },
   "v": 3,
   "crop": null
+ },
+ "open-personal-bank-account-malta-best-rates/14": {
+  "query": "https://www.hsbc.com.mt/content/dam/hsbc/hbmt/images/credit-cards/16-9/13430-visa-international-credit-2000x1125.jpg/jcr:content/renditions/cq5dam.web.1680.1000.jpeg",
+  "credit": {
+   "site": "hsbc.com.mt",
+   "url": "https://www.hsbc.com.mt/credit-cards/products/visa/"
+  },
+  "v": 3,
+  "crop": [
+   0.13,
+   0.0,
+   0.62,
+   1.0
+  ]
  }
 }

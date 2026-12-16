@@ -690,12 +690,17 @@
      "image_site": "https://www.hsbc.com.mt/content/dam/hsbc/hbmt/images/credit-cards/16-9/13430-visa-international-credit-2000x1125.jpg/jcr:content/renditions/cq5dam.web.1680.1000.jpeg",
      "url": "https://www.hsbc.com.mt/credit-cards/products/visa/",
      "image_crop": [
-      0.55,
-      0.02,
-      0.98,
-      0.98
+      0.13,
+      0.0,
+      0.62,
+      1.0
      ],
-     "image_alt": "HSBC Visa Credit Card"
+     "image_alt": "HSBC Visa Credit Card",
+     "image": "article-img/open-personal-bank-account-malta-best-rates/14.jpg",
+     "credit": {
+      "site": "hsbc.com.mt",
+      "url": "https://www.hsbc.com.mt/credit-cards/products/visa/"
+     }
     }
    ]
   },
