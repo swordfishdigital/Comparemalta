@@ -209,6 +209,11 @@ CSS_EXTRA = """
 .seo-table th{background:#0d2a4a;color:#fff;font-weight:600;font-size:13px}
 .seo-table td.prov{display:flex;gap:10px;align-items:center;font-weight:600}.seo-table img{width:28px;height:28px;border-radius:7px;object-fit:contain;background:#fff}
 .seo-scroll{overflow-x:auto;border:1px solid #e6ebf2;border-radius:12px}
+.seo-table th{white-space:normal;line-height:1.25}
+@media (max-width:900px){.seo-table thead{display:none}.seo-table,.seo-table tbody{display:block}
+.seo-table tr{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px 14px;padding:12px 14px;border-bottom:1px solid #e6ebf2}
+.seo-table td{display:block;border:0;padding:0}.seo-table td.prov{grid-column:1/-1;display:flex}
+.seo-table td[data-l]::before{content:attr(data-l);display:block;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:#5b6b80;font-weight:600;margin-bottom:2px}}
 .seo-sec{margin-top:34px}.seo-sec h2{font-family:'Space Grotesk',Inter,sans-serif;color:#0d2a4a;font-size:24px;margin:0 0 12px}
 .seo-faq details{border:1px solid #e6ebf2;border-radius:10px;padding:12px 14px;margin:8px 0;background:#fff}.seo-faq summary{font-weight:600;cursor:pointer}
 .seo-cta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
@@ -344,8 +349,8 @@ def category_page(lang, slug, cfg, data, cols, cats, nav, updated):
     for r in rows:
         logo = f'<img src="../../{esc(r["logo"])}" alt="" loading="lazy">' if r.get("logo") else ""
         name = f'<a href="{esc(r["url"])}" rel="nofollow noopener" target="_blank">{esc(r["provider"])}</a>' if r.get("url") else esc(r["provider"])
-        cells = "".join(f"<td>{esc(fmt(r.get(c['key']), c.get('fmt'), lang))}</td>" for c in show)
-        body.append(f'<tr><td class="prov">{logo}{name}</td>{cells}{"" if no_score else f"<td><b>{nf(r.get('score', 0), 1, lang)}</b></td>"}</tr>')
+        cells = "".join(f"<td data-l=\"{esc(cols[lang].get(c['key'], c['key']))}\">{esc(fmt(r.get(c['key']), c.get('fmt'), lang))}</td>" for c in show)
+        body.append(f'<tr><td class="prov">{logo}{name}</td>{cells}{"" if no_score else f"<td data-l=\"Blue score\"><b>{nf(r.get('score', 0), 1, lang)}</b></td>"}</tr>')
 
     notes = "".join(f"<li><b>{esc(product_name(r))}</b>: {esc(r['note'])}</li>" for r in rows if r.get("note"))
     notes = f'<ul class="seo-muted" style="margin-top:12px">{notes}</ul>' if notes else ""
