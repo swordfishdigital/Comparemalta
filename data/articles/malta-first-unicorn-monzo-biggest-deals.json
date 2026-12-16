@@ -29,6 +29,25 @@
   "it": "Questa settimana la banca digitale britannica Monzo ha raccolto quasi 500 milioni di dollari a una valutazione di 9,4 miliardi, e usa una licenza bancaria irlandese per crescere in Europa. Ricorda quanto può diventare grande il fintech europeo.\nQuando avrà Malta una startup da 1 miliardo? L'isola ospita già un unicorno, il gruppo di jet privati VistaJet, e fondatori maltesi hanno creato o cofondato aziende che hanno superato la soglia all'estero. Ecco i più grandi round e valutazioni di Malta finora, in classifica, e il nostro parere su chi può arrivarci per primo."
  },
  "hero_query": "File:Valletta vom Grand Harbour aus gesehen. - panoramio.jpg",
+ "sponsor": {
+  "name": "Fora by ForInvest",
+  "url": "https://apps.apple.com/app/id6443715908",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "Get the Fora app",
+   "mt": "Niżżel l-app Fora",
+   "it": "Scarica l'app Fora"
+  },
+  "text": {
+   "en": "This article is supported by Fora, the free investment app from ForInvest: live market data, global financial news and analysis, watchlists and your portfolio in one place.",
+   "mt": "Dan l-artiklu huwa appoġġjat minn Fora, l-app tal-investiment b'xejn ta' ForInvest: data tas-swieq live, aħbarijiet u analiżi finanzjarja globali, watchlists u l-portafoll tiegħek f'post wieħed.",
+   "it": "Questo articolo è sostenuto da Fora, l'app di investimento gratuita di ForInvest: dati di mercato in tempo reale, notizie e analisi finanziarie globali, watchlist e il tuo portafoglio in un unico posto."
+  }
+ },
  "sections": [
   {
    "heading": {
