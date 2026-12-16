@@ -649,3 +649,11 @@ tr.best td{background:rgba(43,76,196,.04)}
 .tbl table.stack td.key{font-size:18px}
 @media (max-width:560px){.tbl table.stack tr{grid-template-columns:1fr 1fr;padding:12px}}
 .tbl table.stack tr.best{background:rgba(43,76,196,.04)}.tbl table.stack tr.best td{background:transparent}
+
+.art-promo.art-tip.art-gold,.art-promo.art-gold{max-width:760px;margin:26px auto;padding:16px 18px;grid-template-columns:280px 1fr;gap:20px;align-items:center;border:2px solid transparent;border-radius:18px;background:linear-gradient(#fffaf0,#fffaf0) padding-box,linear-gradient(90deg,#a87400,#ffd700,#fff4b8,#d4a017,#ffd700,#a87400) border-box;background-size:100% 100%,300% 100%;animation:tipflow 5s linear infinite,goldglow 3s ease-in-out infinite}
+@keyframes goldglow{0%,100%{box-shadow:0 0 12px rgba(255,190,0,.35)}50%{box-shadow:0 0 28px rgba(255,190,0,.75),0 0 56px rgba(255,215,0,.3)}}
+@keyframes tipflow{from{background-position:0 0,0 0}to{background-position:0 0,300% 0}}
+.art-gold .ph{aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:#0f1a2b}.art-gold .ph img{width:100%;height:100%;object-fit:cover;padding:0}
+.art-gold .eyebrow,.art-gold .seo-muted b{color:#a16207;letter-spacing:.08em;text-transform:uppercase;font-size:12px}.art-gold h3{font-size:20px;margin:0 0 6px}
+@media (max-width:640px){.art-promo.art-tip.art-gold,.art-promo.art-gold{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.art-promo.art-gold{animation:none;box-shadow:0 0 18px rgba(255,190,0,.5)}}
