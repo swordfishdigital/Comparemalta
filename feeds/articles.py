@@ -373,7 +373,7 @@ def static_pages(seo):
                   "it": ("Controlla la tua bolletta", "Carica l'estratto conto dei pagamenti con carta (POS) o la bolletta del cellulare o di internet. Blue legge i prezzi, tu li controlli e ti mostriamo quanto pagheresti con i fornitori che confrontiamo.", "Controlla la bolletta")}[lang]
             body.append(f'<aside class="art-spon-card"><p class="seo-muted"><b>{CK[0]}</b></p><p class="art-body">{html.escape(CK[1])}</p><p><a class="btn blue" href="/?lang={lang}#check">{CK[2]} →</a></p></aside>')
             sp = a.get("sponsor")
-            if sp:
+            if sp and sp.get("card") is not False:
                 body.append(f'<aside class="art-spon-card"><p class="seo-muted"><b>{html.escape(_txt(sp["label"], lang))} {html.escape(sp["name"])}</b></p><p class="art-body">{html.escape(_txt(sp["text"], lang))}</p><p><a class="btn blue" href="{html.escape(sp["url"])}" rel="noopener sponsored" target="_blank">{html.escape(_txt(sp["cta"], lang))} ↗</a></p></aside>')
                 md += [f"*{_txt(sp['label'], lang)} [{sp['name']}]({sp['url']})*: {_txt(sp['text'], lang)}", ""]
             srcs = a.get("sources") or []

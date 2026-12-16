@@ -657,3 +657,8 @@ tr.best td{background:rgba(43,76,196,.04)}
 .art-gold .eyebrow,.art-gold .seo-muted b{color:#a16207;letter-spacing:.08em;text-transform:uppercase;font-size:12px}.art-gold h3{font-size:20px;margin:0 0 6px}
 @media (max-width:640px){.art-promo.art-tip.art-gold,.art-promo.art-gold{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.art-promo.art-gold{animation:none;box-shadow:0 0 18px rgba(255,190,0,.5)}}
+@property --ga{syntax:'<angle>';inherits:false;initial-value:0deg}
+.art-spon.gold{border:2px solid transparent;padding:7px 16px;background:linear-gradient(#fffaf0,#fffaf0) padding-box,conic-gradient(from var(--ga),#b8860b,#d4a017 55%,#ffd700 70%,#fffbe0 78%,#ffd700 86%,#b8860b) border-box;animation:goldspin 2.6s linear infinite,goldglow 2.6s ease-in-out infinite;color:#5c3d00;font-weight:600}
+.art-spon.gold span{color:#a16207;text-transform:uppercase;letter-spacing:.08em;font-size:11.5px;font-weight:700}.art-spon.gold:hover{border-color:transparent}
+@keyframes goldspin{to{--ga:360deg}}
+@media (prefers-reduced-motion:reduce){.art-spon.gold{animation:none}}
