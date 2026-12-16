@@ -197,7 +197,7 @@
        "url": "https://onboarding.medirect.com.mt/start"
       }
      ],
-     "image_query": "File:Malta - Sliema - Tigné Point 01 ies.jpg"
+     "no_photo": true
     },
     {
      "name": "Bank of Valletta",
@@ -228,7 +228,7 @@
        "url": "https://join.bov.com"
       }
      ],
-     "image_query": "File:Malta - Valletta - Republic Street 04.jpg"
+     "image_query": "File:Malta - Euros (Coins) ( -cc ) (2298582957).jpg"
     },
     {
      "name": "APS Bank",
