@@ -1396,5 +1396,14 @@
    "file": "File:Malta - Valletta - Republic Street 02.jpg"
   },
   "v": 2
+ },
+ "open-personal-bank-account-malta-best-rates/13": {
+  "query": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-Credit-Cards.jpg",
+  "credit": {
+   "site": "apsbank.com.mt",
+   "url": "https://www.apsbank.com.mt/credit-cards/"
+  },
+  "v": 3,
+  "crop": null
  }
 }
