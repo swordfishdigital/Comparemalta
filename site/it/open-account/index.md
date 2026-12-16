@@ -1,4 +1,4 @@
-# Apri un Conto Online a Malta: confronto e migliori offerte
+# Aprire un Conto Online a Malta: Personale e Aziendale
 
 _Aggiornato il 16 dicembre 2026 · https://comparemalta.ai/it/open-account/_
 

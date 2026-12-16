@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-16T04:56:16+00:00",
+ "updated": "2026-12-16T06:46:18+00:00",
  "items": [
+  {
+   "id": "1a85d5589322",
+   "title": "Today's front pages - December 16, 2026",
+   "url": "https://timesofmalta.com/article/today-front-pages-december-16-2026.1138646",
+   "source": "Times of Malta",
+   "published": "2026-12-16T06:18:00+00:00",
+   "summary": "Malta's daily newspapers.",
+   "image": "news-img/1a85d5589322.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/5988de5f688c44873d5708b8bc562f0501c653fb-1797402409-96eb1804-1920x1280.jpg"
+  },
+  {
+   "id": "36163d0cc5be",
+   "title": "Trump hits out at Zelensky as Ukraine war divides G20 leaders",
+   "url": "https://timesofmalta.com/article/trump-hits-zelensky-ukraine-war-divides-g20-leaders.1138645",
+   "source": "Times of Malta",
+   "published": "2026-12-16T05:45:00+00:00",
+   "summary": "US President Donald Trump speaks during a news conference as the US Secretary of State Marco Rubio looks on, following the G20 Leaders' Summit.",
+   "image": "news-img/36163d0cc5be.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/7f21e19a9bba3584a55e0e4181902715cf7e89aa-1797400072-fe25e8d0-1920x1280.jpg"
+  },
+  {
+   "id": "4cf54cc99f8b",
+   "title": "Paceville’s answer to NY’s Flatiron is approved despite height limit",
+   "url": "https://timesofmalta.com/article/paceville-answer-ny-flatiron-approved-despite-height-limit.1138644",
+   "source": "Times of Malta",
+   "published": "2026-12-16T05:30:00+00:00",
+   "summary": "New York’s Flatiron, left, and the design of the Paceville hotel, which pushes past height limitations. PHOTO: SHUTTERSTOCK",
+   "image": "news-img/4cf54cc99f8b.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0d5f8f19f38e7bf6d5072adf7d330beba0699745-1797399252-70c3aa16-1920x1280.jpg"
+  },
+  {
+   "id": "9d7e14876f9d",
+   "title": "Announcements – December 16, 2026",
+   "url": "https://timesofmalta.com/article/announcements-december-16-2026.1138634",
+   "source": "Times of Malta",
+   "published": "2026-12-16T05:30:00+00:00",
+   "summary": "Photo: Times of Malta",
+   "image": "news-img/9d7e14876f9d.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a17a30fe8eace9ca7b5d44511c139af49434abeb-1797348534-97954729-1920x1280.jpg"
+  },
+  {
+   "id": "eb940f3c6366",
+   "title": "Letters to the editor – December 16, 2026",
+   "url": "https://timesofmalta.com/article/letters-editor-december-16-2026.1138612",
+   "source": "Times of Malta",
+   "published": "2026-12-16T05:30:00+00:00",
+   "summary": "Image: Times of Malta",
+   "image": "news-img/eb940f3c6366.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a94e1cdb86fd4ca37af7ce6b639119832d465a67-1797331947-97bc9bdd-1920x1280.jpeg"
+  },
+  {
+   "id": "6b973c784d49",
+   "title": "Editorial: We cannot heal by forgetting",
+   "url": "https://timesofmalta.com/article/editorial-past-belongs-us.1138604",
+   "source": "Times of Malta",
+   "published": "2026-12-16T05:30:00+00:00",
+   "summary": "The three victims murdered during turbulent political times (from left) Raymond Caruana, Daphne Caruana Galizia, Karin Grech. Photos: PN/Times of Malta",
+   "image": "news-img/6b973c784d49.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/cae51721f2f071fc64cc9665b66cfa4ef73fedbc-1797328003-973052d7-1920x1280.jpg"
+  },
+  {
+   "id": "beb2d8bee1f0",
+   "title": "Impartiality on paper, but sidelined on the screen",
+   "url": "https://timesofmalta.com/article/pbs-impartiality-paper-sidelined-screen-pn-case.1138603",
+   "source": "Times of Malta",
+   "published": "2026-12-16T05:30:00+00:00",
+   "summary": "PBS receives approximately €9 million in taxpayers’ money, entrusted to an institution whose responsibility is to serve the entire country, not one political interest. File photo",
+   "image": "news-img/beb2d8bee1f0.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/5330d12d0b0e76a228ac007a9519cfa410454145-1797327472-f06d132a-1920x1280.jpg"
+  },
+  {
+   "id": "f6c7a4de61e3",
+   "title": "This Christmas, I see a sea of troubles",
+   "url": "https://timesofmalta.com/article/sea-troubles-arms.1138602",
+   "source": "Times of Malta",
+   "published": "2026-12-16T05:30:00+00:00",
+   "summary": "Members of the Palestinian Civil Defence use heavy machinery to clear the rubble of a building that collapsed in the Tal al-Hawa neighbourhood of Gaza City. Photo: AFP",
+   "image": "news-img/f6c7a4de61e3.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/4bba44440596b94968f194e75a476f6659aec2d9-1797327180-c0dc9409-1920x1280.jpg"
+  },
+  {
+   "id": "f565aea88dba",
+   "title": "Joe Debono Grech and siblings awarded compensation over pre-1995 rent",
+   "url": "https://newsbook.com.mt/en/joe-debono-grech-and-siblings-awarded-compensation-over-pre-1995-rent/",
+   "source": "Newsbook",
+   "published": "2026-12-16T05:30:00+00:00",
+   "summary": "Former minister Joe Debono Grech and his siblings have been awarded over €20,000 in compensation in relation to a protected pre-1995 rent of a residential property that they inherited from their parents.\nThe post Joe Deb",
+   "image": "news-img/f565aea88dba.jpg",
+   "topic": "Property",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/03/12134528/Joe-Debono-Grech.jpg"
+  },
+  {
+   "id": "b4e616a8b700",
+   "title": "Project Green owes €1m in taxes amid spending on ads, business class flights",
+   "url": "https://timesofmalta.com/article/project-green-owes-1m-taxes-amid-spending-ads-business-class-flights.1138640",
+   "source": "Times of Malta",
+   "published": "2026-12-16T05:24:00+00:00",
+   "summary": "Project Green has accumulated losses of €3 million since it was set up. Photo: Facebook/Project Green",
+   "image": "news-img/b4e616a8b700.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/b1638968dc6ec91331c12711a3056b40ac4fbd70-1797354620-9bc3f12b-1920x1280.jpg"
+  },
   {
    "id": "76eab118c811",
    "title": "G20 must remember Russia is the 'aggressor' in Ukraine: Zelensky",
@@ -178,17 +288,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/54f183b1834dfc1cb5ae8278db6ac60ddc3f9c51-1797344744-a38ee4b9-1920x1280.jpg"
   },
   {
-   "id": "8ba0407c414b",
-   "title": "Tracing the roots of femicide",
-   "url": "https://timesofmalta.com/article/tracing-roots-femicide.1138445",
-   "source": "Times of Malta",
-   "published": "2026-12-15T15:00:00+00:00",
-   "summary": "Images from the campaign",
-   "image": "news-img/8ba0407c414b.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/4577bd5d52a60e1e3b82aea47f5581032d66b6a5-1796995484-cea906fa-1920x1280.jpg"
-  },
-  {
    "id": "3b3c22d9bbb1",
    "title": "Sending It Privately Is Not Consent To Distribute It: Understanding Image-Based Abuse",
    "url": "https://lovinmalta.com/news/sending-it-privately-is-not-consent-to-distribute-it-understanding-image-based-abuse/",
@@ -209,17 +308,6 @@
    "image": "news-img/cde10f91aa1c.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-34-1-1024x536.jpg"
-  },
-  {
-   "id": "10ec5fd3165a",
-   "title": "Explosion wounds more than 50 in Colombia village attack: mayor",
-   "url": "https://timesofmalta.com/article/explosion-wounds-50-colombia-village-attack-mayor.1138629",
-   "source": "Times of Malta",
-   "published": "2026-12-15T14:45:00+00:00",
-   "summary": "On Sunday night, 14 people in Cauca were shot dead in what the government suspects was a guerrilla attack on gangsters. Photo: AFP",
-   "image": "news-img/10ec5fd3165a.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/7ce9d5e90c9465ea6d724c5453540f20c1298ebc-1797346720-dd2efd36-1920x1280.jpg"
   },
   {
    "id": "3751f1a432a1",
@@ -277,39 +365,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/09/nick-fewings-inaz3Iqs0LQ-unsplash-scaled.jpg"
   },
   {
-   "id": "234b6ff922a5",
-   "title": "Russia using schools to erase Ukrainian identity: UN report",
-   "url": "https://timesofmalta.com/article/russia-using-schools-erase-ukrainian-identity-un-report.1138623",
-   "source": "Times of Malta",
-   "published": "2026-12-15T13:57:00+00:00",
-   "summary": "Russia's President Vladimir Putin is displayed on a screen as he delivers remarks remotely during the first plenary session at the G20 Leaders' Summit. Photo: AFP",
-   "image": "news-img/234b6ff922a5.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a625922bc0b893d667daaf7c7a2b4d47b04965a1-1797343046-f24db595-1920x1280.jpg"
-  },
-  {
-   "id": "f9c34d324859",
-   "title": "Over 3,100 married women to receive a pension for the first time",
-   "url": "https://timesofmalta.com/article/3100-married-women-receive-pension-first-time.1138622",
-   "source": "Times of Malta",
-   "published": "2026-12-15T13:44:00+00:00",
-   "summary": "Social Policy Minister Michael Falzon (second from left) announcing the start of the measure. Photo: DOI/Pierre Sammut",
-   "image": "news-img/f9c34d324859.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/0b0dbf008e8897b9cb36de53cc73f3c69d7c13b9-1797342296-f5205503-1920x1280.jpg"
-  },
-  {
-   "id": "2284f485fb1b",
-   "title": "Three evacuated after fire at Paola home",
-   "url": "https://timesofmalta.com/article/three-evacuated-fire-paola-home.1138621",
-   "source": "Times of Malta",
-   "published": "2026-12-15T13:43:00+00:00",
-   "summary": "Officers responded to a house fire in Paola. Photo: CPD",
-   "image": "news-img/2284f485fb1b.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/8d7936124e653d2f287f516a528ae564e9f2f815-1797341832-b28de368-1920x1280.jpeg"
-  },
-  {
    "id": "d8d15ef40d0b",
    "title": "Swieqi deputy mayor backs rezoning mayor deemed ‘stab in the back’",
    "url": "https://newsbook.com.mt/en/swieqi-deputy-mayor-backs-rezoning-mayor-deemed-stab-in-the-back/",
@@ -332,28 +387,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-32-1-1024x536.jpg"
   },
   {
-   "id": "6b5d3c25c76b",
-   "title": "Tribunal puts Malta’s first crematorium on hold pending appeal",
-   "url": "https://timesofmalta.com/article/siggiewi-crematorium-planning-appeal-eprt.1138620",
-   "source": "Times of Malta",
-   "published": "2026-12-15T13:32:00+00:00",
-   "summary": "An urn used for cremation. The Siġġiewi facility seeks to have room for more than 2,500 of them. Photo: Shutterstock",
-   "image": "news-img/6b5d3c25c76b.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/f57ef090c21b5a991af4e9eaede270cdc820d25b-1797341654-b8122187-1920x1280.jpg"
-  },
-  {
-   "id": "eb1adacc3229",
-   "title": "Two bidders vie for new Mater Dei electricity distribution centre",
-   "url": "https://timesofmalta.com/article/two-bidders-submit-offers-new-mater-dei-distribution-centre.1138619",
-   "source": "Times of Malta",
-   "published": "2026-12-15T13:31:00+00:00",
-   "summary": "FMS and Enemalta had jointly announced plans to build a new distribution centre for Malta’s main general hospital in October. Photo: Times of Malta",
-   "image": "news-img/eb1adacc3229.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/1c7d0a7447325be16bb9ac88983dc50bd94e45ef-1797339700-7f50f55c-1920x1280.jpg"
-  },
-  {
    "id": "81dcd25ea5f2",
    "title": "European Parliament Approves Simpler Packaging Rules To Ease Burden On Small Businesses",
    "url": "https://lovinmalta.com/news/local/european-parliament-approves-simpler-packaging-rules-to-ease-burden-on-small-businesses/",
@@ -374,28 +407,6 @@
    "image": "news-img/cf98d4c62eb0.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-30-2-1024x536.jpg"
-  },
-  {
-   "id": "8504d04c55c8",
-   "title": "Fine arts on display before Dar tal-Providenza auction",
-   "url": "https://timesofmalta.com/article/fine-arts-display-dar-talprovidenza-auction.1138618",
-   "source": "Times of Malta",
-   "published": "2026-12-15T12:43:00+00:00",
-   "summary": "Speaker Carmelo Abela and Fr Martin Micallef, director of Dar tal-Providenza at the opening of the fine arts exhibition.",
-   "image": "news-img/8504d04c55c8.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/08e434d00d38141e2cf3915d11063603f995f1f2-1797339125-20f921ec-1920x1280.jpeg"
-  },
-  {
-   "id": "e8864dee3b25",
-   "title": "Barefoot and handcuffed man yells for ambulance in court",
-   "url": "https://timesofmalta.com/article/barefoot-handcuffed-man-screams-ambulance-pleading-guilty.1138617",
-   "source": "Times of Malta",
-   "published": "2026-12-15T12:32:00+00:00",
-   "summary": "The 29-year-old appeared in court with handcuffs around his swollen arms and without shoes as he repeatedly pleaded for medical assistance. Photo: Matthew Mirabelli",
-   "image": "news-img/e8864dee3b25.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/54f183b1834dfc1cb5ae8278db6ac60ddc3f9c51-1797339176-5a143051-1920x1280.jpg"
   },
   {
    "id": "04e6f7d9239b",
@@ -506,17 +517,6 @@
    "image": "news-img/91cc642bd53e.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2025/02/WhatsApp-Image-2022-03-02-at-12.36.11.jpeg"
-  },
-  {
-   "id": "0fb29ac5e597",
-   "title": "Fiscal council sounds alarm over government’s fast-rising expenditure",
-   "url": "https://newsbook.com.mt/en/fiscal-council-sounds-alarm-over-governments-fast-rising-expenditure/",
-   "source": "Newsbook",
-   "published": "2026-12-15T09:57:07+00:00",
-   "summary": "Once more, the government’s budget has left the Malta Fiscal Advisory Council concerned about the significant increase in spending, with the council warning that this left Malta’s public finances more vulnerable to futur",
-   "image": "news-img/0fb29ac5e597.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/05/08104456/Robert-Abela-Elezzjoni-2026-Int-Malta-7-218x150.jpeg"
   },
   {
    "id": "cdc7fbb55a8e",

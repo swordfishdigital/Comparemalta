@@ -1,4 +1,4 @@
-# L-aħjar Iftaħ Kont Online f'Malta
+# Iftaħ Kont Bankarju Online f'Malta: Personali u tan-Negozju
 
 _Aġġornat 16 Diċembru 2026 · https://comparemalta.ai/mt/open-account/_
 

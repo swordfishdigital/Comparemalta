@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:18:55+00:00",
+ "updated": "2026-12-16T06:46:13+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -47,45 +47,45 @@
    "name": "BIST 100",
    "symbol": "XU100.IS",
    "price": 10896.56,
-   "change_pct": 0.78
+   "change_pct": 0.53
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3709.8,
-   "change_pct": -0.96
+   "price": 3698.7,
+   "change_pct": -1.2
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 81.74,
-   "change_pct": -9.36
+   "price": 82.32,
+   "change_pct": -2.89
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0762,
-   "change_pct": -1.19
+   "price": 1.074,
+   "change_pct": -1.4
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 41119,
-   "change_pct": -3.18
+   "price": 41361,
+   "change_pct": 1.29
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1281.48,
-   "change_pct": -0.46
+   "price": 1296.63,
+   "change_pct": 2.34
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 50.96,
-   "change_pct": -1.78
+   "price": 51.5,
+   "change_pct": 0.63
   }
  ],
  "mse": [
