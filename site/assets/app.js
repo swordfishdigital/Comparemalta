@@ -490,7 +490,7 @@ const tx = v => v && typeof v === "object" ? (v[lang] || v.en || "") : (v || "")
 const artItems = arts => (arts?.items || []).map(a => ({kind: "article", id: "a-" + a.slug, slug: a.slug, title: tx(a.title), summary: tx(a.summary),
   topic: tx(a.topic), source: "CompareMalta.ai", published: a.date, image: a.hero_image || "", url: "#article/" + a.slug, pin: a.home_pin_until || "", sponsor: a.sponsor || null, author: a.author || ""}));
 // "Powered by" chip for sponsored articles; cards are links, so the chip opens the sponsor's site itself
-const sponChip = sp => sp ? `<span class="spon-chip" role="link" tabindex="0" data-sp="${esc(sp.url)}" title="${esc(sp.name)}"><small>${esc(tx(sp.label) || "Powered by")}</small>${sp.logo ? `<img src="${esc(sp.logo)}" alt="${esc(sp.name)}" loading="lazy">` : `<b>${esc(sp.name)}</b>`}</span>` : "";
+const sponChip = sp => sp ? `<span class="spon-chip${sp.gold ? " gold" : ""}" role="link" tabindex="0" data-sp="${esc(sp.url)}" title="${esc(sp.name)}"><small>${esc(tx(sp.label) || "Powered by")}</small>${sp.logo ? `<img src="${esc(sp.logo)}" alt="${esc(sp.name)}" loading="lazy">` : `<b>${esc(sp.name)}</b>`}</span>` : "";
 document.addEventListener("click", e => { const c = e.target.closest && e.target.closest("[data-sp]"); if (!c) return; e.preventDefault(); e.stopPropagation(); window.open(c.dataset.sp, "_blank", "noopener"); }, true);
 /* "Ad watch": banks' and fintechs' own ads, shown as editorial with Blue's take. Not paid placements, so never labelled sponsored.
    The video is the advertiser's official YouTube upload; nothing loads from YouTube until the visitor presses play. */
