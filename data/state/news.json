@@ -1,16 +1,445 @@
 {
- "updated": "2026-12-15T12:08:31+00:00",
+ "updated": "2026-12-16T00:19:02+00:00",
  "items": [
   {
-   "id": "6f5f94062d5a",
-   "title": "Three injured in plane collision on JFK airport taxiway",
-   "url": "https://timesofmalta.com/article/three-injured-plane-collision-jfk-airport-taxiway.1138614",
+   "id": "76eab118c811",
+   "title": "G20 must remember Russia is the 'aggressor' in Ukraine: Zelensky",
+   "url": "https://timesofmalta.com/article/g20-remember-russia-aggressor-ukraine-zelensky.1138643",
    "source": "Times of Malta",
-   "published": "2026-12-15T11:43:00+00:00",
-   "summary": "JFK Airport. AFP file photo.",
-   "image": "news-img/6f5f94062d5a.jpg",
+   "published": "2026-12-15T20:36:00+00:00",
+   "summary": "Stock photo of Ukraine's President Volodymyr Zelensky earlier this month. Photo: AFP",
+   "image": "news-img/76eab118c811.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/8fadfc96accf4fb0377b6cc42d3573c22a458d5d-1797367320-35e7fe26-1920x1280.jpg"
+  },
+  {
+   "id": "125556f61f34",
+   "title": "PN approves new statute, deputy leaders' election in coming weeks",
+   "url": "https://timesofmalta.com/article/pn-approves-new-statute-deputy-leaders-election-coming-weeks.1138642",
+   "source": "Times of Malta",
+   "published": "2026-12-15T18:51:00+00:00",
+   "summary": "PN leader Alex Borg addressing the General Council on Tuesday evening. Photo: PN",
+   "image": "news-img/125556f61f34.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/e70ffc4a795e1e69915966461e10a5cc65a8f481-1797361275-dfbb68a9-1920x1280.jpeg"
+  },
+  {
+   "id": "af1d381cf5a5",
+   "title": "Labour MEP welcomes easing of EU car emissions targets",
+   "url": "https://timesofmalta.com/article/labour-mep-welcomes-easing-eu-car-emissions-targets.1138641",
+   "source": "Times of Malta",
+   "published": "2026-12-15T17:36:00+00:00",
+   "summary": "MEP Daniel Attard negotiated on behalf of the Socialists and Democrats in Parliament's Committee on Industry on the revision of CO2 standards. Photo: PL",
+   "image": "news-img/af1d381cf5a5.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/38194d98385263dcb51dc46a329095258edfed8b-1797356255-7b45335f-1920x1280.jpeg"
+  },
+  {
+   "id": "83b844772c3e",
+   "title": "Stivala Group completes acquisition of Sliema Townsquare site",
+   "url": "https://timesofmalta.com/article/stivala-group-completes-acquisition-sliema-townsquare-site.1138639",
+   "source": "Times of Malta",
+   "published": "2026-12-15T17:03:00+00:00",
+   "summary": "The Townsquare site in Sliema is set to be radically redeveloped. File photo: Times of Malta.",
+   "image": "news-img/83b844772c3e.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/2c2069083c32b43e3ad766900cdc97fafd6ba1a7-1797354159-7a2c7f63-1920x1280.jpg"
+  },
+  {
+   "id": "c944926fb2ad",
+   "title": "Israel tells EU it will act on settlers in reset of ties",
+   "url": "https://timesofmalta.com/article/israel-tells-eu-act-settlers-reset-ties.1138637",
+   "source": "Times of Malta",
+   "published": "2026-12-15T17:00:00+00:00",
+   "summary": "A man and child stand in a flooded area by tents sheltering the displaced at the Nuseirat camp for Palestinian refugees in the central Gaza Strip on December 14, 2026. Photo: AFP",
+   "image": "news-img/c944926fb2ad.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/156d613f422b039eee431b71fb9797c67411df96-1797354286-c2af4e41-1920x1280.jpg"
+  },
+  {
+   "id": "0b95712cf38d",
+   "title": "UK authorities track down Vitals expert Jeremy Harbinson",
+   "url": "https://newsbook.com.mt/en/uk-authorities-track-down-vitals-expert-jeremy-harbinson/",
+   "source": "Newsbook",
+   "published": "2026-12-15T16:57:34+00:00",
+   "summary": "British authorities have tracked down forensic accountant and Vitals inquiry expert Jeremy Harbinson, and served him with a summons to testify in the corruption cases opened as a result of the inquiry, The Times is repor",
+   "image": "news-img/0b95712cf38d.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/11/14093004/Jeremy-Harbinson.jpg"
+  },
+  {
+   "id": "48c8ebb14d19",
+   "title": "John Agius Felt He Had To Take The Law Into His Own Hands After Alleged Disputes, Court Hears",
+   "url": "https://lovinmalta.com/court/john-agius-felt-he-had-to-take-the-law-into-his-own-hands-after-alleged-disputes-court-hears/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T16:34:42+00:00",
+   "summary": "A 74-year-old man accused in connection with the Ta’ Ġiorni shooting told police he felt he had to take the law into his own hands following years of alleged disputes over neighbouring properties. The compilation of evid",
+   "image": "news-img/48c8ebb14d19.jpg",
+   "topic": "Property",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-35-1-1024x536.jpg"
+  },
+  {
+   "id": "f7343c488b0c",
+   "title": "Magistrate expresses concern as destitute man jailed for theft from homeless shelter",
+   "url": "https://newsbook.com.mt/en/magistrate-expresses-concern-as-destitute-man-jailed-for-theft-from-homeless-shelter/",
+   "source": "Newsbook",
+   "published": "2026-12-15T16:25:41+00:00",
+   "summary": "A man was jailed for 11 months over the theft of two mobile phones from Dar Papa Franġisku – Caritas Malta’s emergency homeless shelter – with the court highlighting that the defendant would be destitute if he had not be",
+   "image": "news-img/f7343c488b0c.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/08/05124212/dar-papa-frangisku_16-scaled.jpg"
+  },
+  {
+   "id": "e218c1639172",
+   "title": "UK authorities track down elusive Vitals expert Jeremy Harbinson",
+   "url": "https://timesofmalta.com/article/uk-authorities-track-elusive-vitals-expert-jeremy-harbinson.1138638",
+   "source": "Times of Malta",
+   "published": "2026-12-15T16:20:00+00:00",
+   "summary": "Jeremy Harbinson has been served with a summons to testify in court tomorrow. File photo.",
+   "image": "news-img/e218c1639172.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/cabf5b125737872e62a486897df5f80e123e7889-1797351277-28ea2947-1920x1280.png"
+  },
+  {
+   "id": "9c8c03fd3fe3",
+   "title": "Ta’ Ġiorni shooting accused ‘decided to take the law into his own hands’",
+   "url": "https://timesofmalta.com/article/ta-giorni-shooting-accused-decided-take-law-hands.1138636",
+   "source": "Times of Malta",
+   "published": "2026-12-15T16:00:00+00:00",
+   "summary": "Court hears testimony from police officers involved in the Ta’ Ġiorni shooting case Photo: Chris Sant Fournier/ Jay Nabbe",
+   "image": "news-img/9c8c03fd3fe3.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/ae2dead5ccabf667cd3adeac333dfff282866c44-1797350778-e01522d5-1920x1280.png"
+  },
+  {
+   "id": "7817694c5ae1",
+   "title": "Trade union membership exceeds 117,000, up 3% on previous year",
+   "url": "https://businessnow.mt/trade-union-membership-exceeds-117000-up-3-on-previous-year/",
+   "source": "Business Now",
+   "published": "2026-12-15T15:57:33+00:00",
+   "summary": "Employers’ associations reported a total of 8,199 members\nThe post Trade union membership exceeds 117,000, up 3% on previous year appeared first on BusinessNow.mt.",
+   "image": "news-img/7817694c5ae1.jpg",
    "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/45cdfc82239df73423a086fd1270334526804088-1797335407-e70f4941-1920x1280.png"
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/keith-azzopardi-tanti.jpg"
+  },
+  {
+   "id": "0f9e37ac1291",
+   "title": "Planning appeals reform ‘a victory for residents’ – Il-Kollettiv",
+   "url": "https://newsbook.com.mt/en/planning-appeals-reform-a-victory-for-residents-il-kollettiv/",
+   "source": "Newsbook",
+   "published": "2026-12-15T15:42:29+00:00",
+   "summary": "Il-Kollettiv welcomed Parliament’s unanimous approval of the planning appeals reform on Monday, describing this approval as a victory for residents and as a major defeat for developers who sought to undermine the right t",
+   "image": "news-img/0f9e37ac1291.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/10/24145316/Budget-2023-houses-djar-scaled.jpg"
+  },
+  {
+   "id": "c94e735b0bd4",
+   "title": "Criminal Court urges EU to act 'now' to protect it against US sanctions",
+   "url": "https://timesofmalta.com/article/criminal-court-urges-eu-act-now-protect-us-sanctions.1138635",
+   "source": "Times of Malta",
+   "published": "2026-12-15T15:40:00+00:00",
+   "summary": "ICC vice presidents Rosario Salvatore Aitala and Reine Alapini-Gansou pose with the prize next to EP president Roberta Metsola. Photo: AFP",
+   "image": "news-img/c94e735b0bd4.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/2354f329e00c22f77987ed5a34fe94b791e7009f-1797349554-c0888e62-1920x1280.jpg"
+  },
+  {
+   "id": "3903d6f2e22a",
+   "title": "Il-Kollettiv welcomes planning appeals reform after parliamentary approval",
+   "url": "https://timesofmalta.com/article/ilkollettiv-welcomes-planning-appeals-reform.1138633",
+   "source": "Times of Malta",
+   "published": "2026-12-15T15:40:00+00:00",
+   "summary": "Il-Kollettiv described the legislation as the first planning reform in favour of residents. Photo: Matthew Mirabelli",
+   "image": "news-img/3903d6f2e22a.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/33baddeae35aea20c50b9898e2cd820d36b63a65-1797349551-5a95434a-1920x1280.jpg"
+  },
+  {
+   "id": "91db7e266f72",
+   "title": "MICAS to host five Maltese artists in 2027",
+   "url": "https://timesofmalta.com/article/micas-host-five-maltese-artists-2027.1138630",
+   "source": "Times of Malta",
+   "published": "2026-12-15T15:00:00+00:00",
+   "summary": "‘The Incredulity of St Thomas’ (ca.1680), by Mattia Preti, oil on canvas, 100 x 128cm (private collection).",
+   "image": "news-img/91db7e266f72.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/7dd69aea98c1ded7aa3d968002287189b758630f-1797346805-699ff11f-1920x1280.jpg"
+  },
+  {
+   "id": "40cfca298ce7",
+   "title": "Court upholds three-year jail term for masseur who sexually assaulted client",
+   "url": "https://timesofmalta.com/article/court-upholds-threeyear-jail-term-masseur-sexually-assaulted-client.1138627",
+   "source": "Times of Malta",
+   "published": "2026-12-15T15:00:00+00:00",
+   "summary": "Court rejects claims that discrepancies in victim’s testimony amounted to reasonable doubt Photo: Matthew Mirabelli",
+   "image": "news-img/40cfca298ce7.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/54f183b1834dfc1cb5ae8278db6ac60ddc3f9c51-1797344744-a38ee4b9-1920x1280.jpg"
+  },
+  {
+   "id": "8ba0407c414b",
+   "title": "Tracing the roots of femicide",
+   "url": "https://timesofmalta.com/article/tracing-roots-femicide.1138445",
+   "source": "Times of Malta",
+   "published": "2026-12-15T15:00:00+00:00",
+   "summary": "Images from the campaign",
+   "image": "news-img/8ba0407c414b.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/4577bd5d52a60e1e3b82aea47f5581032d66b6a5-1796995484-cea906fa-1920x1280.jpg"
+  },
+  {
+   "id": "3b3c22d9bbb1",
+   "title": "Sending It Privately Is Not Consent To Distribute It: Understanding Image-Based Abuse",
+   "url": "https://lovinmalta.com/news/sending-it-privately-is-not-consent-to-distribute-it-understanding-image-based-abuse/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T14:55:38+00:00",
+   "summary": "Technology has transformed the way we communicate, share experiences and build relationships. Smartphones, social media, messaging platforms, devices and AI facilitate our exchanges within seconds. New opportunities for ",
+   "image": "news-img/3b3c22d9bbb1.jpg",
+   "topic": "Tech",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-73-1024x577.jpg"
+  },
+  {
+   "id": "cde10f91aa1c",
+   "title": "Public Invited To Traditional Christmas Eve Celebration At AFM’s Luqa Barracks",
+   "url": "https://lovinmalta.com/christmas/public-invited-to-traditional-christmas-eve-celebration-at-afms-luqa-barracks/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T14:54:17+00:00",
+   "summary": "The Armed Forces of Malta (AFM) is inviting the public to celebrate Christmas Eve with a special evening of festive music, Mass and traditional Christmas treats at Luqa Barracks. Organised by the AFM Chaplaincy, the annu",
+   "image": "news-img/cde10f91aa1c.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-34-1-1024x536.jpg"
+  },
+  {
+   "id": "10ec5fd3165a",
+   "title": "Explosion wounds more than 50 in Colombia village attack: mayor",
+   "url": "https://timesofmalta.com/article/explosion-wounds-50-colombia-village-attack-mayor.1138629",
+   "source": "Times of Malta",
+   "published": "2026-12-15T14:45:00+00:00",
+   "summary": "On Sunday night, 14 people in Cauca were shot dead in what the government suspects was a guerrilla attack on gangsters. Photo: AFP",
+   "image": "news-img/10ec5fd3165a.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/7ce9d5e90c9465ea6d724c5453540f20c1298ebc-1797346720-dd2efd36-1920x1280.jpg"
+  },
+  {
+   "id": "3751f1a432a1",
+   "title": "ION Harbour To Feature On BBC’s MasterChef: The Professionals",
+   "url": "https://lovinmalta.com/news/local/ion-harbour-to-feature-on-bbcs-masterchef-the-professionals/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T14:20:47+00:00",
+   "summary": "Malta is set to take centre stage on British television this Thursday as the finalists of BBC One’s MasterChef: The Professionals head to Valletta for one of their biggest challenges yet. The penultimate episode of the p",
+   "image": "news-img/3751f1a432a1.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-33-1-1024x536.jpg"
+  },
+  {
+   "id": "c375a8db1b83",
+   "title": "Three residents evacuated after fire breaks out in Paola home",
+   "url": "https://newsbook.com.mt/en/three-residents-evacuated-after-fire-breaks-out-in-paola-home/",
+   "source": "Newsbook",
+   "published": "2026-12-15T14:20:03+00:00",
+   "summary": "Three residents were evacuated and no injuries were reported after a fire broke out at a Paola residence early on Tuesday morning.\nThe post Three residents evacuated after fire breaks out in Paola home appeared first on ",
+   "image": "news-img/c375a8db1b83.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/15142418/Paola-Nar-1-747x420.jpeg"
+  },
+  {
+   "id": "46f78bb7966c",
+   "title": "Planning tribunal suspends Siġġiewi crematorium permit while appeal is heard",
+   "url": "https://newsbook.com.mt/en/planning-tribunal-suspends-siggiewi-crematorium-permit-while-appeal-is-heard/",
+   "source": "Newsbook",
+   "published": "2026-12-15T14:11:36+00:00",
+   "summary": "The Environment and Planning Review Tribunal has agreed to put plans to develop Malta’s first crematorium on hold for three months while an appeal against the controversial permit it was granted is decided.Pla\nThe post P",
+   "image": "news-img/46f78bb7966c.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/06/18170057/siggiewi-crematorium-1.jpg"
+  },
+  {
+   "id": "6c58a37dfe24",
+   "title": "Up To €67.8 Million Bid For New Electricity Distribution Centre At Mater Dei Hospital",
+   "url": "https://lovinmalta.com/news/local/up-to-e67-8-million-bid-for-new-electricity-distribution-centre-at-mater-dei-hospital/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T14:10:07+00:00",
+   "summary": "A new electricity distribution centre at Mater Dei Hospital could cost up to €67.8 million, with four offers submitted for the project. The Foundation for Medical Services announced on Tuesday that the tendering process ",
+   "image": "news-img/6c58a37dfe24.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-15T143956.180-1024x536.jpg"
+  },
+  {
+   "id": "1798e3ff730e",
+   "title": "Maltese firms continue to invest actively and show strong adoption of advanced digital technologies – EIB",
+   "url": "https://businessnow.mt/maltese-firms-continue-to-invest-actively-and-show-strong-adoption-of-advanced-digital-technologies-eib/",
+   "source": "Business Now",
+   "published": "2026-12-15T14:03:40+00:00",
+   "summary": "Investment expectations remain positive but have weakened\nThe post Maltese firms continue to invest actively and show strong adoption of advanced digital technologies – EIB appeared first on BusinessNow.mt.",
+   "image": "news-img/1798e3ff730e.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/09/nick-fewings-inaz3Iqs0LQ-unsplash-scaled.jpg"
+  },
+  {
+   "id": "234b6ff922a5",
+   "title": "Russia using schools to erase Ukrainian identity: UN report",
+   "url": "https://timesofmalta.com/article/russia-using-schools-erase-ukrainian-identity-un-report.1138623",
+   "source": "Times of Malta",
+   "published": "2026-12-15T13:57:00+00:00",
+   "summary": "Russia's President Vladimir Putin is displayed on a screen as he delivers remarks remotely during the first plenary session at the G20 Leaders' Summit. Photo: AFP",
+   "image": "news-img/234b6ff922a5.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a625922bc0b893d667daaf7c7a2b4d47b04965a1-1797343046-f24db595-1920x1280.jpg"
+  },
+  {
+   "id": "f9c34d324859",
+   "title": "Over 3,100 married women to receive a pension for the first time",
+   "url": "https://timesofmalta.com/article/3100-married-women-receive-pension-first-time.1138622",
+   "source": "Times of Malta",
+   "published": "2026-12-15T13:44:00+00:00",
+   "summary": "Social Policy Minister Michael Falzon (second from left) announcing the start of the measure. Photo: DOI/Pierre Sammut",
+   "image": "news-img/f9c34d324859.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0b0dbf008e8897b9cb36de53cc73f3c69d7c13b9-1797342296-f5205503-1920x1280.jpg"
+  },
+  {
+   "id": "2284f485fb1b",
+   "title": "Three evacuated after fire at Paola home",
+   "url": "https://timesofmalta.com/article/three-evacuated-fire-paola-home.1138621",
+   "source": "Times of Malta",
+   "published": "2026-12-15T13:43:00+00:00",
+   "summary": "Officers responded to a house fire in Paola. Photo: CPD",
+   "image": "news-img/2284f485fb1b.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/8d7936124e653d2f287f516a528ae564e9f2f815-1797341832-b28de368-1920x1280.jpeg"
+  },
+  {
+   "id": "d8d15ef40d0b",
+   "title": "Swieqi deputy mayor backs rezoning mayor deemed ‘stab in the back’",
+   "url": "https://newsbook.com.mt/en/swieqi-deputy-mayor-backs-rezoning-mayor-deemed-stab-in-the-back/",
+   "source": "Newsbook",
+   "published": "2026-12-15T13:32:53+00:00",
+   "summary": "Swieqi’s deputy mayor has broken ranks with the local council he forms part of as he declared himself in favour of a controversial rezoning of a row of dwellings that will enable their redevelopment into apartment blocks",
+   "image": "news-img/d8d15ef40d0b.jpg",
+   "topic": "Property",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/01202216/pc-58-22-218x150.jpg"
+  },
+  {
+   "id": "284d1d821b97",
+   "title": "Three Residents Safely Evacuated After Early Morning Fire In Paola",
+   "url": "https://lovinmalta.com/news/local/three-residents-safely-evacuated-after-early-morning-fire-in-paola/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T13:32:04+00:00",
+   "summary": "Three residents were safely evacuated from a residence in Paola after a fire broke out in the early hours of this morning. Civil Protection Department (CPD) firefighters from Fire Station 4 rushed to the scene shortly be",
+   "image": "news-img/284d1d821b97.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-32-1-1024x536.jpg"
+  },
+  {
+   "id": "6b5d3c25c76b",
+   "title": "Tribunal puts Malta’s first crematorium on hold pending appeal",
+   "url": "https://timesofmalta.com/article/siggiewi-crematorium-planning-appeal-eprt.1138620",
+   "source": "Times of Malta",
+   "published": "2026-12-15T13:32:00+00:00",
+   "summary": "An urn used for cremation. The Siġġiewi facility seeks to have room for more than 2,500 of them. Photo: Shutterstock",
+   "image": "news-img/6b5d3c25c76b.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/f57ef090c21b5a991af4e9eaede270cdc820d25b-1797341654-b8122187-1920x1280.jpg"
+  },
+  {
+   "id": "eb1adacc3229",
+   "title": "Two bidders vie for new Mater Dei electricity distribution centre",
+   "url": "https://timesofmalta.com/article/two-bidders-submit-offers-new-mater-dei-distribution-centre.1138619",
+   "source": "Times of Malta",
+   "published": "2026-12-15T13:31:00+00:00",
+   "summary": "FMS and Enemalta had jointly announced plans to build a new distribution centre for Malta’s main general hospital in October. Photo: Times of Malta",
+   "image": "news-img/eb1adacc3229.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/1c7d0a7447325be16bb9ac88983dc50bd94e45ef-1797339700-7f50f55c-1920x1280.jpg"
+  },
+  {
+   "id": "81dcd25ea5f2",
+   "title": "European Parliament Approves Simpler Packaging Rules To Ease Burden On Small Businesses",
+   "url": "https://lovinmalta.com/news/local/european-parliament-approves-simpler-packaging-rules-to-ease-burden-on-small-businesses/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T13:01:31+00:00",
+   "summary": "Small Maltese and Gozitan businesses selling their products across Europe could benefit from simpler packaging rules following a vote in the European Parliament today. The European Parliament has approved an agreement ai",
+   "image": "news-img/81dcd25ea5f2.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-31-2-1024x536.jpg"
+  },
+  {
+   "id": "cf98d4c62eb0",
+   "title": "European Parliament Approves Tougher Laws To Combat Child Sexual Abuse",
+   "url": "https://lovinmalta.com/news/local/european-parliament-approves-tougher-laws-to-combat-child-sexual-abuse/",
+   "source": "Lovin Malta",
+   "published": "2026-12-15T12:45:41+00:00",
+   "summary": "The European Parliament has approved new legislation aimed at tackling child sexual abuse, introducing tougher penalties, criminalising new forms of online abuse and giving survivors more time to seek justice. The legisl",
+   "image": "news-img/cf98d4c62eb0.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-30-2-1024x536.jpg"
+  },
+  {
+   "id": "8504d04c55c8",
+   "title": "Fine arts on display before Dar tal-Providenza auction",
+   "url": "https://timesofmalta.com/article/fine-arts-display-dar-talprovidenza-auction.1138618",
+   "source": "Times of Malta",
+   "published": "2026-12-15T12:43:00+00:00",
+   "summary": "Speaker Carmelo Abela and Fr Martin Micallef, director of Dar tal-Providenza at the opening of the fine arts exhibition.",
+   "image": "news-img/8504d04c55c8.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/08e434d00d38141e2cf3915d11063603f995f1f2-1797339125-20f921ec-1920x1280.jpeg"
+  },
+  {
+   "id": "e8864dee3b25",
+   "title": "Barefoot and handcuffed man yells for ambulance in court",
+   "url": "https://timesofmalta.com/article/barefoot-handcuffed-man-screams-ambulance-pleading-guilty.1138617",
+   "source": "Times of Malta",
+   "published": "2026-12-15T12:32:00+00:00",
+   "summary": "The 29-year-old appeared in court with handcuffs around his swollen arms and without shoes as he repeatedly pleaded for medical assistance. Photo: Matthew Mirabelli",
+   "image": "news-img/e8864dee3b25.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/54f183b1834dfc1cb5ae8278db6ac60ddc3f9c51-1797339176-5a143051-1920x1280.jpg"
+  },
+  {
+   "id": "04e6f7d9239b",
+   "title": "Mtarfa’s new parish priest takes possession",
+   "url": "https://newsbook.com.mt/en/mtarfas-new-parish-priest-takes-possession/",
+   "source": "Newsbook",
+   "published": "2026-12-15T12:24:23+00:00",
+   "summary": "Mtarfa’s new parish priest Fr Karl Andrew Schembri has formally taken possession of the parish on Sunday, the feast day of the town’s patron saint.\nThe post Mtarfa’s new parish priest takes possession appeared first on N",
+   "image": "news-img/04e6f7d9239b.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/15120546/Parrocca-Mtarfa-Pussess-tal-Kappillan-Fr-Karl-Andrew-Schembri-1.jpeg"
+  },
+  {
+   "id": "321d81d34d97",
+   "title": "MEPs back ‘Made in EU’ rules to prioritise European products in public contracts",
+   "url": "https://businessnow.mt/meps-back-made-in-eu-rules-to-prioritise-european-products-in-public-contracts/",
+   "source": "Business Now",
+   "published": "2026-12-15T12:18:25+00:00",
+   "summary": "The proposed Industrial Accelerator Act wants to strengthen European manufacturing, reduce reliance on foreign suppliers and boost industrial investment\nThe post MEPs back ‘Made in EU’ rules to prioritise European produc",
+   "image": "news-img/321d81d34d97.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/07/pexels-dusan-cvetanovic-254415846-12541596.jpg"
+  },
+  {
+   "id": "2d653580ed52",
+   "title": "Premju Galizia 2026: Malta’s finest architecture takes centre stage",
+   "url": "https://businessnow.mt/premju-galizia-2026-maltas-finest-architecture-takes-centre-stage/",
+   "source": "Business Now",
+   "published": "2026-12-15T12:06:12+00:00",
+   "summary": "A contemporary art space beneath Floriana's bastions, a school, and a restored church were among the projects honoured\nThe post Premju Galizia 2026: Malta’s finest architecture takes centre stage appeared first on Busine",
+   "image": "news-img/2d653580ed52.jpg",
+   "topic": "Malta",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/Premju-ELG-016-header.jpg"
+  },
+  {
+   "id": "711a024758ec",
+   "title": "Pregnant mother spared jail over immigration law breach on appeal",
+   "url": "https://newsbook.com.mt/en/pregnant-mother-spared-jail-over-immigration-law-breach-on-appeal/",
+   "source": "Newsbook",
+   "published": "2026-12-15T11:59:31+00:00",
+   "summary": "A pregnant mother of seven was spared jail for breaching immigration laws on appeal, with a judge recommending the introduction of a “mother and baby unit” that would allow dependent children to remain with parents who h",
+   "image": "news-img/711a024758ec.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/04/03095804/STOCK-Qorti.jpg"
   },
   {
    "id": "32e6b9bdd75e",
@@ -57,28 +486,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-29-2-1024x536.jpg"
   },
   {
-   "id": "d0cc10e9bdac",
-   "title": "Pregnant mother of seven spared jail",
-   "url": "https://timesofmalta.com/article/mother-seven-spared-jail-appeal-court-finds-exceptional-circumstances.1138610",
-   "source": "Times of Malta",
-   "published": "2026-12-15T10:52:00+00:00",
-   "summary": "A judge suggested establishing a mother and baby unit for inmates with dependents. Photo: Matthew Mirabelli",
-   "image": "news-img/d0cc10e9bdac.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/9d296d6b3e4a9ccd69e0104f2fece8ef6d50da3a-1797331473-759443a0-1920x1280.jpg"
-  },
-  {
-   "id": "fecde8b8eba1",
-   "title": "Cable for Malta's second interconnector on its way from the USA",
-   "url": "https://timesofmalta.com/article/cable-malta-second-interconnector-way-usa.1138611",
-   "source": "Times of Malta",
-   "published": "2026-12-15T10:47:00+00:00",
-   "summary": "The cable being transferred to a specialised ship for shipment to Malta (Facebook/Miriam Dalli)",
-   "image": "news-img/fecde8b8eba1.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/b618183b56e09e1b619384f635fe8b2934bf9eea-1797332185-8019eaf3-1920x1280.jpeg"
-  },
-  {
    "id": "02684a3a4315",
    "title": "One In Three Maltese Businesses Now Using AI As Malta Overtakes EU Average",
    "url": "https://lovinmalta.com/news/local/one-in-three-maltese-businesses-now-using-ai-as-malta-overtakes-eu-average/",
@@ -88,39 +495,6 @@
    "image": "news-img/02684a3a4315.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-15T112841.869-1024x536.jpg"
-  },
-  {
-   "id": "13284148f2c9",
-   "title": "Victoria Lines pathway works at standstill three months after concrete removal",
-   "url": "https://timesofmalta.com/article/victoria-lines-pathway-works-standstill-three-months-concrete-removal.1138524",
-   "source": "Times of Malta",
-   "published": "2026-12-15T10:37:00+00:00",
-   "summary": "The Victoria Lines pathway in Għargħur following the removal of concrete. Photo: Matthew Mirabelli",
-   "image": "news-img/13284148f2c9.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/2753cf8abb9923a4c3d1e439c0d6b19d49852549-1797163766-b0ea6fab-1920x1280.jpeg"
-  },
-  {
-   "id": "3678d9ef7313",
-   "title": "Jobs growth maintains strong momentum",
-   "url": "https://timesofmalta.com/article/jobs-growth-maintains-strong-momentum.1138609",
-   "source": "Times of Malta",
-   "published": "2026-12-15T10:34:00+00:00",
-   "summary": "Full-time and part-time jobs have risen sharply. (File)",
-   "image": "news-img/3678d9ef7313.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/fb0f3a47d1cd3187de71123a0a5fe7d9069421f2-1797331504-12fa84ca-1920x1280.jpg"
-  },
-  {
-   "id": "e683bc0b8f24",
-   "title": "'Some of them I do not like': Trump on G20 leaders",
-   "url": "https://timesofmalta.com/article/some-like-trump-g20-leaders.1138608",
-   "source": "Times of Malta",
-   "published": "2026-12-15T10:30:00+00:00",
-   "summary": "World leaders and their spouses pose for a \"family photo\" photograph during the G20 Leaders' Banquet Dinner at Mar-a-Lago in Palm Beach, Florida. Photo: AFP",
-   "image": "news-img/e683bc0b8f24.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/14b8e5d43ef3b44ccd7acdabd5eb0c0635159986-1797330589-9063228f-1920x1280.jpg"
   },
   {
    "id": "91cc642bd53e",
@@ -134,28 +508,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2025/02/WhatsApp-Image-2022-03-02-at-12.36.11.jpeg"
   },
   {
-   "id": "2cd96f067edd",
-   "title": "Alfred Buttigieg explores body language in solo exhibition",
-   "url": "https://timesofmalta.com/article/alfred-buttigieg-explores-body-language-solo-exhibition.1138607",
-   "source": "Times of Malta",
-   "published": "2026-12-15T10:13:00+00:00",
-   "summary": "‘Disenchantment’ by Alfred Buttigieg",
-   "image": "news-img/2cd96f067edd.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/0904de5b79ff61178fcb79512d4637674c4abe14-1797329839-d848e80a-1920x1280.jpg"
-  },
-  {
-   "id": "fa6434ba91db",
-   "title": "Fiscal watchdog sounds alarm over Malta’s soaring public spending",
-   "url": "https://timesofmalta.com/article/government-urged-contain-expenditure-growth.1138606",
-   "source": "Times of Malta",
-   "published": "2026-12-15T10:09:00+00:00",
-   "summary": "The government-appointed Fiscal Advisory Council is concerned about the rapid growth of government expenditure.",
-   "image": "news-img/fa6434ba91db.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/21c897024f8dfecaffa1e6a7c178fd51ba166ec1-1797330457-7d3d7dc0-1920x1280.jpg"
-  },
-  {
    "id": "0fb29ac5e597",
    "title": "Fiscal council sounds alarm over government’s fast-rising expenditure",
    "url": "https://newsbook.com.mt/en/fiscal-council-sounds-alarm-over-governments-fast-rising-expenditure/",
@@ -165,17 +517,6 @@
    "image": "news-img/0fb29ac5e597.jpg",
    "topic": "Business",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/05/08104456/Robert-Abela-Elezzjoni-2026-Int-Malta-7-218x150.jpeg"
-  },
-  {
-   "id": "e09fcde128ba",
-   "title": "Heroin possession case comes to an end after 15 years",
-   "url": "https://timesofmalta.com/article/heroin-possession-case-comes-end-15-years.1138605",
-   "source": "Times of Malta",
-   "published": "2026-12-15T09:55:00+00:00",
-   "summary": "A man was spared prison despite drug convictions, thanks to successfully undergoing rehabilitation.",
-   "image": "news-img/e09fcde128ba.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1797329108-f05cbf55-1920x1280.jpg"
   },
   {
    "id": "cdc7fbb55a8e",
@@ -189,94 +530,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-15T103319.084-1024x536.jpg"
   },
   {
-   "id": "2f06238df637",
-   "title": "Watch: Fire Breaks Out At St Paul’s Bay Apartment Block As Emergency Services Rush To Scene",
-   "url": "https://lovinmalta.com/news/local/watch-fire-breaks-out-at-st-pauls-bay-apartment-block-as-emergency-services-rush-to-scene/",
-   "source": "Lovin Malta",
-   "published": "2026-12-15T09:12:38+00:00",
-   "summary": "Emergency services responded to an incident at an apartment block in St Paul’s Bay on Monday evening, following reports of a fire.   View this post on Instagram   A post shared by Lovin Malta (@lovinmalta) Footage sent t",
-   "image": "news-img/2f06238df637.jpg",
-   "topic": "Property",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-15T093844.949-1024x536.jpg"
-  },
-  {
-   "id": "d03b81b50093",
-   "title": "Make Christmas extra special with Welbee’s this festive season",
-   "url": "https://timesofmalta.com/article/make-christmas-extra-special-welbee-festive-season-a2.1138586",
-   "source": "Times of Malta",
-   "published": "2026-12-15T09:11:00+00:00",
-   "summary": "Welbee’s is helping families across Malta celebrate Christmas with more convenience, value and festive cheer.",
-   "image": "news-img/d03b81b50093.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/8aee56e3e627ff39f20c897aeddf4d0d5c000de4-1797270387-4fac7a0d-1920x1280.png"
-  },
-  {
-   "id": "6575831be92d",
-   "title": "Watch: Aurelio Belli’s Wife Heartbreaking Story Is A Reminder Of Why Every L-Istrina Donation Matters",
-   "url": "https://lovinmalta.com/news/local/watch-aurelio-bellis-wife-heartbreaking-story-is-a-reminder-of-why-every-l-istrina-donation-matters/",
-   "source": "Lovin Malta",
-   "published": "2026-12-15T09:01:28+00:00",
-   "summary": "Last year, Gloriana and her husband Aurelio sat side by side at L-Istrina, answering phone calls and receiving donations. This Christmas, however, Gloriana and her daughter will be facing their first festive season witho",
-   "image": "news-img/6575831be92d.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-28-2-1024x536.jpg"
-  },
-  {
-   "id": "bfd267cae045",
-   "title": "Government jobs ‘key pull factor’ in private sector resignations",
-   "url": "https://timesofmalta.com/article/government-jobs-key-pull-factor-private-sector-resignations.1138584",
-   "source": "Times of Malta",
-   "published": "2026-12-15T08:59:00+00:00",
-   "summary": "The private sector is increasingly losing workers to government jobs. File photo",
-   "image": "news-img/bfd267cae045.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/db707004fc76de56b19d1b8d1d8b7c3b6ea3abc7-1797269915-efc65ba7-1920x1280.jpg"
-  },
-  {
-   "id": "af5a6f15acbf",
-   "title": "UPE calls for school planning to 2035",
-   "url": "https://timesofmalta.com/article/upe-calls-school-planning-2035.1138601",
-   "source": "Times of Malta",
-   "published": "2026-12-15T08:55:00+00:00",
-   "summary": "The UPE policy document.",
-   "image": "news-img/af5a6f15acbf.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/c76e79c8bdbd0696c5576462501228fc2095f87e-1797325437-bc124b3b-1920x1280.png"
-  },
-  {
-   "id": "cf8066fe2308",
-   "title": "Marsalforn Fast Ferry Terminal Could Generate €12.6 Million In Annual Economic Benefits",
-   "url": "https://lovinmalta.com/news/local/marsalforn-fast-ferry-terminal-could-generate-e12-6-million-in-annual-economic-benefits/",
-   "source": "Lovin Malta",
-   "published": "2026-12-15T08:45:33+00:00",
-   "summary": "Getting to Gozo could become a whole lot easier if a proposed fast ferry terminal in Marsalforn gets the green light. A new feasibility study by the Gozo Regional Development Authority (GRDA), reported by MaltaToday, has",
-   "image": "news-img/cf8066fe2308.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-27-2-1024x536.jpg"
-  },
-  {
-   "id": "7ddd41b754e0",
-   "title": "Don’t be alarmed if you notice a heavy presence of emergency vehicles at the airport.",
-   "url": "https://newsbook.com.mt/en/dont-be-alarmed-if-you-notice-a-heavy-presence-of-emergency-vehicles-at-the-airport/",
-   "source": "Newsbook",
-   "published": "2026-12-15T08:37:17+00:00",
-   "summary": "Malta International Airport is advising the public not to be alarmed if they notice a large presence of emergency vehicles at the airport.\nThe post Don’t be alarmed if you notice a heavy presence of emergency vehicles at",
-   "image": "news-img/7ddd41b754e0.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/15092346/Ajruport-Ezercizzju-MIA.jpg"
-  },
-  {
-   "id": "15dd3e2618b6",
-   "title": "Resident puts out fire in apartment block",
-   "url": "https://newsbook.com.mt/en/resident-puts-out-fire-in-apartment-block/",
-   "source": "Newsbook",
-   "published": "2026-12-15T08:29:31+00:00",
-   "summary": "A resident helped prevent a potentially more serious situation at an apartment block in Buġibba after a fire broke out.\nThe post Resident puts out fire in apartment block appeared first on Newsbook.",
-   "image": "news-img/15dd3e2618b6.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/15081657/Bugibba-nar.jpg"
-  },
-  {
    "id": "219b94f466ce",
    "title": "Malta among five EU countries to register decline in labour productivity per worker",
    "url": "https://businessnow.mt/malta-among-five-eu-countries-to-register-decline-in-labour-productivity-per-worker/",
@@ -288,193 +541,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2023/12/pexels-mikhail-nilov-7988079-e1701787306487.jpg"
   },
   {
-   "id": "2f0b9463317a",
-   "title": "“I feel lonely at night. Who can help me?” – Boy asks Pope Leo",
-   "url": "https://newsbook.com.mt/en/i-feel-lonely-at-night-who-can-help-me-boy-asks-pope-leo/",
-   "source": "Newsbook",
-   "published": "2026-12-15T08:02:26+00:00",
-   "summary": "A young boy who shares the same name as Pope Leo XIV asked the Pope what he could do when he wakes up during the night feeling lonely and excluded. He also asked how he could know that Jesus is present with him during th",
-   "image": "news-img/2f0b9463317a.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14115152/Pope-leo-loneliness.jpeg"
-  },
-  {
-   "id": "a51a4745c8c3",
-   "title": "Have you seen the new euro banknotes?",
-   "url": "https://timesofmalta.com/article/seen-new-euro-banknotes.1138597",
-   "source": "Times of Malta",
-   "published": "2026-12-15T07:45:00+00:00",
-   "summary": "A social media influencer walks past a screen displaying the new euro banknote designs during their unveiling at the European Central Bank.",
-   "image": "news-img/a51a4745c8c3.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/f411bf78917a458dad2c2b7dfa5eb97953ffedd7-1797321040-79466833-1920x1280.jpg"
-  },
-  {
-   "id": "76c7915b7d4b",
-   "title": "World leaders sound the alarm on AI: 'It could be catastrophic'",
-   "url": "https://timesofmalta.com/article/world-leaders-sound-alarm-ai-it-coud-catastrophic.1138596",
-   "source": "Times of Malta",
-   "published": "2026-12-15T07:42:00+00:00",
-   "summary": "World leaders at the G20 summit in Miami. Photo: AFP",
-   "image": "news-img/76c7915b7d4b.jpg",
-   "topic": "Tech",
-   "image_src": "https://cdn-attachments.timesofmalta.com/f2889cf7b73e634b6b6a1a3c9c10d2f99b36b9e9-1797321445-3faab58e-1920x1280.jpg"
-  },
-  {
-   "id": "c3806cbac3bb",
-   "title": "63% of businesses reported the same or increased sales during Black Friday",
-   "url": "https://newsbook.com.mt/en/63-of-businesses-reported-the-same-or-increased-sales-during-black-friday/",
-   "source": "Newsbook",
-   "published": "2026-12-15T07:33:46+00:00",
-   "summary": "63% of businesses that took part in a survey on this year’s Black Friday reported that their sales had either increased or remained at the same level compared to last year.\nThe post 63% of businesses reported the same or",
-   "image": "news-img/c3806cbac3bb.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/27131618/shopping-bags-black-friday-2026-valletta-5.jpg"
-  },
-  {
-   "id": "3f96f7d646fb",
-   "title": "Watch: Malta Calls For Greater Support For Island Economies During EU Single Market Talks In Rome",
-   "url": "https://lovinmalta.com/news/watch-malta-calls-for-greater-support-for-island-economies-during-eu-single-market-talks-in-rome/",
-   "source": "Lovin Malta",
-   "published": "2026-12-15T07:31:02+00:00",
-   "summary": "Malta has highlighted the challenges faced by smaller Member States and island communities during discussions on the future of the European Single Market and EU cohesion policy in Rome. Minister for European Funds, Socia",
-   "image": "news-img/3f96f7d646fb.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-19-1024x536.jpg"
-  },
-  {
-   "id": "6cd053bfb48a",
-   "title": "Blue Lagoon’s future opens up to virtual visitors",
-   "url": "https://timesofmalta.com/article/wait-blue-lagoon-future-opens-virtual-visitor.1138484",
-   "source": "Times of Malta",
-   "published": "2026-12-15T07:25:00+00:00",
-   "summary": "Users of the app can toggle between how Comino’s Blue Lagoon currently looks (above) and how Mizzi Studio envisages it will look after the project (below). Screengrabs: Mizzi Studio",
-   "image": "news-img/6cd053bfb48a.jpg",
-   "topic": "Tech",
-   "image_src": "https://cdn-attachments.timesofmalta.com/29aa40d1226f527b60baa44371271e0c7bc71383-1797076032-26d5ae4b-1920x1280.jpg"
-  },
-  {
-   "id": "ce334670bd95",
-   "title": "Watch: Dingli Taken Over By Adorable Sausage Dogs For Festive Christmas Parade",
-   "url": "https://lovinmalta.com/lifestyle/pets/watch-dingli-taken-over-by-adorable-sausage-dogs-for-festive-christmas-parade/",
-   "source": "Lovin Malta",
-   "published": "2026-12-15T07:24:48+00:00",
-   "summary": "Dingli welcomed some particularly adorable four-legged visitors last Sunday as the annual ‘Sausages on Wheels’ event returned for another edition of festive fun. Dachshunds and their owners took to the streets of Dingli ",
-   "image": "news-img/ce334670bd95.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-4-5-1024x536.jpg"
-  },
-  {
-   "id": "8359178bd9b6",
-   "title": "India rescuers face 'unbearable' heat in race to save trapped miners",
-   "url": "https://timesofmalta.com/article/india-rescuers-face-unbearable-heat-race-save-trapped-miners.1138594",
-   "source": "Times of Malta",
-   "published": "2026-12-15T07:23:00+00:00",
-   "summary": "Rescue personnel conduct a search operation for workers trapped after a blast at the Chinakuri coal mine near Asansol, in India's West Bengal state.",
-   "image": "news-img/8359178bd9b6.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/b2fe9e7637a950e3e90a4a5c76cfb077ce4a8f77-1797319584-a0fd59ff-1920x1280.jpg"
-  },
-  {
-   "id": "fdb184f6cea2",
-   "title": "Say Hello To The New Look Of Euro Banknotes | Lovin Malta",
-   "url": "https://lovinmalta.com/news/news-international/say-hello-to-the-new-look-of-euro-banknotes/",
-   "source": "Lovin Malta",
-   "published": "2026-12-15T07:11:01+00:00",
-   "summary": "The European Central Bank (ECB) has unveiled the first major redesign of euro banknotes since the currency entered circulation in 2002. Almost 10 million people voted in an online consultation to choose their favourite d",
-   "image": "news-img/fdb184f6cea2.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-3-3-1024x536.jpg"
-  },
-  {
-   "id": "40cce9fc4f77",
-   "title": "Today’s Mass and Rosary",
-   "url": "https://newsbook.com.mt/en/join-daily-online-prayer-here-mass-rosary/",
-   "source": "Newsbook",
-   "published": "2026-12-15T07:02:20+00:00",
-   "summary": "On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am. \nThe post Today’s Mass and Rosary appeared first on Newsbook.",
-   "image": "news-img/40cce9fc4f77.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
-  },
-  {
-   "id": "5f3f9dad53d7",
-   "title": "December 15: The front page of Times of Malta 10, 25 and 50 years ago",
-   "url": "https://timesofmalta.com/article/december-15-front-page-times-malta-10-25-50-years-ago.1138145",
-   "source": "Times of Malta",
-   "published": "2026-12-15T07:02:00+00:00",
-   "summary": "Times of Malta through the years.",
-   "image": "news-img/5f3f9dad53d7.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/5203b86677a297a00e84799b1810a973a7f07d55-1796395021-7df47ee1-1920x1280.jpg"
-  },
-  {
-   "id": "f29f9e24ff77",
-   "title": "Today's front pages - December 15, 2026",
-   "url": "https://timesofmalta.com/article/today-front-pages-december-15-2026.1138593",
-   "source": "Times of Malta",
-   "published": "2026-12-15T06:31:00+00:00",
-   "summary": "Malta's newspapers. (File)",
-   "image": "news-img/f29f9e24ff77.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/fd50c8871e55e8b82002458763d2ccd8f47fd0a5-1797316720-d6eb8e0a-1920x1280.jpeg"
-  },
-  {
-   "id": "28e663cdfaa2",
-   "title": "Minister to consider wider tagging and house arrests to ease prison overcrowding",
-   "url": "https://timesofmalta.com/article/minister-look-wider-tagging-house-arrests-ease-overcrowded-prison.1138590",
-   "source": "Times of Malta",
-   "published": "2026-12-15T06:28:00+00:00",
-   "summary": "Home Affairs Minister Glenn Bedingfield, who is six months into his new job, sat down for a wide-ranging interview with Times of Malta. Photo: Morta Pociūtė",
-   "image": "news-img/28e663cdfaa2.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/76545c5ea512ae4450deb49bd0b5d0b4f993ea73-1797273829-2e8ca71e-1920x1280.jpeg"
-  },
-  {
-   "id": "82aa71d89b8c",
-   "title": "Announcements – December 15, 2026",
-   "url": "https://timesofmalta.com/article/announcements-december-15-2026.1138585",
-   "source": "Times of Malta",
-   "published": "2026-12-15T05:30:00+00:00",
-   "summary": "Image: Times of Malta",
-   "image": "news-img/82aa71d89b8c.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a17a30fe8eace9ca7b5d44511c139af49434abeb-1797270615-5c24ed0e-1920x1280.jpg"
-  },
-  {
-   "id": "c5b6bc59dc3a",
-   "title": "Parents with depression fear losing custody when seeking help from schools, study finds",
-   "url": "https://newsbook.com.mt/en/parents-with-depression-fear-losing-custody-when-seeking-help-from-schools-study-finds/",
-   "source": "Newsbook",
-   "published": "2026-12-15T05:30:00+00:00",
-   "summary": "Parents with depression engage with schools to address their children’s needs but can withdraw when they fear judgement or the loss of custody, according to a qualitative study published in the Malta Medical Journal.\nThe",
-   "image": "news-img/c5b6bc59dc3a.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/30093755/skola-school-tfal-children-studenti-7.jpeg"
-  },
-  {
-   "id": "d8b0150b4e61",
-   "title": "Mark Camilleri loses constitutional case on Rosianne Cutajar-Yorgen Fenech chats",
-   "url": "https://newsbook.com.mt/en/mark-camilleri-loses-constitutional-case-on-rosianne-cutajar-yorgen-fenech-chats/",
-   "source": "Newsbook",
-   "published": "2026-12-14T18:46:37+00:00",
-   "summary": "The Constitutional Court has rejected an appeal by Mark Camilleri over criminal proceedings that were initiated against him for publishing chats between minister Rosianne Cutajar and Yorgen Fenech, stating that these pro",
-   "image": "news-img/d8b0150b4e61.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/02/02143156/Untitled-design1.jpg"
-  },
-  {
-   "id": "cbe744efd1a2",
-   "title": "Din l-Art Ħelwa questions unchecked illegal dumping of construction waste in Gozo",
-   "url": "https://newsbook.com.mt/en/din-l-art-helwa-questions-unchecked-illegal-dumping-of-construction-waste-in-gozo/",
-   "source": "Newsbook",
-   "published": "2026-12-14T17:41:03+00:00",
-   "summary": "Din l-Art Ħelwa Għawdex questioned how the illegal dumping of construction waste in Gozo was being allowed to take place with apparent impunity, insisting that the authorities should ensure a “consistent and proportionat",
-   "image": "news-img/cbe744efd1a2.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14184007/05e157dc-a8be-4757-a361-74dc8d836425.jpg"
-  },
-  {
    "id": "8a9afc63e561",
    "title": "BOV puts customer dignity at the heart of dementia support",
    "url": "https://newsbook.com.mt/en/bov-puts-customer-dignity-at-the-heart-of-dementia-support/",
@@ -484,28 +550,6 @@
    "image": "news-img/8a9afc63e561.jpg",
    "topic": "Business",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14182241/PR-Image-04-1-747x420.jpg"
-  },
-  {
-   "id": "6dba8dec08bd",
-   "title": "MSC Cruises Is Offering Up To 30% Off Selected Sailings This Christmas",
-   "url": "https://lovinmalta.com/sponsored/msc-cruises-is-offering-up-to-30-off-selected-sailings-this-christmas/",
-   "source": "Lovin Malta",
-   "published": "2026-12-14T16:55:14+00:00",
-   "summary": "Set sail from Valletta or cruise further afield with the MSC Magic Season Sale. MSC… easy as 1, 2, 3. Go on, try getting that out of your head now. While you’re humming it, here’s something worth dropping into the group ",
-   "image": "news-img/6dba8dec08bd.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/MSC-Christmas-Lovin-Malta-1024x577.jpg"
-  },
-  {
-   "id": "891177fdfa41",
-   "title": "€20,000 Investment To Help People With Disabilities Develop Skills And Gain Independence",
-   "url": "https://lovinmalta.com/news/local/e20000-investment-to-help-people-with-disabilities-develop-skills-and-gain-independence/",
-   "source": "Lovin Malta",
-   "published": "2026-12-14T16:15:30+00:00",
-   "summary": "A new pilot programme aimed at helping people with disabilities develop their skills, prepare for employment and lead more independent lives has been launched through a €20,000 investment. An agreement has been signed be",
-   "image": "news-img/891177fdfa41.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-26-2-1024x536.jpg"
   },
   {
    "id": "7a53174eb15b",
@@ -539,50 +583,6 @@
    "image": "news-img/1b200fffac36.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/pexels-towfiqu-barbhuiya-3440682-14658819.jpg"
-  },
-  {
-   "id": "a4176a3443a2",
-   "title": "Prime Minister inaugurates Palazzo Giuseppe boutique hotel in Gozo",
-   "url": "https://businessnow.mt/prime-minister-inaugurates-palazzo-giuseppe-boutique-hotel-in-gozo/",
-   "source": "Business Now",
-   "published": "2026-12-14T11:36:02+00:00",
-   "summary": "Palazzo Giuseppe is a historic building that previously served as a residence and has been transformed into a boutique hotel\nThe post Prime Minister inaugurates Palazzo Giuseppe boutique hotel in Gozo appeared first on B",
-   "image": "news-img/a4176a3443a2.jpg",
-   "topic": "Politics",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/prime-minister.jpg"
-  },
-  {
-   "id": "2563a3fed4c7",
-   "title": "The brewery that almost wasn’t",
-   "url": "https://businessnow.mt/the-brewery-that-almost-wasnt/",
-   "source": "Business Now",
-   "published": "2026-12-13T06:55:00+00:00",
-   "summary": "Louis and Michael Farrugia on legacy, leadership, and why the willingness to adapt is the true secret to Farsons’ success\nThe post The brewery that almost wasn’t appeared first on BusinessNow.mt.",
-   "image": "news-img/2563a3fed4c7.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/BusinessNow-Farsons-55-header.jpg"
-  },
-  {
-   "id": "960ed28d4f7b",
-   "title": "Financial Arbiter rules insurer must honour agreed policy terms despite alleged typing error",
-   "url": "https://businessnow.mt/financial-arbiter-rules-insurer-must-honour-agreed-policy-terms-despite-alleged-typing-error/",
-   "source": "Business Now",
-   "published": "2026-12-11T14:54:13+00:00",
-   "summary": "HSBC has been ordered to maintain accidental death cover for two policyholders until December 2029 at the originally agreed premium\nThe post Financial Arbiter rules insurer must honour agreed policy terms despite alleged",
-   "image": "news-img/960ed28d4f7b.jpg",
-   "topic": "Malta",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/images.jpg"
-  },
-  {
-   "id": "861fd4f92412",
-   "title": "Malta Employers and MDIA sign agreement to support AI adoption and digital innovation among businesses",
-   "url": "https://businessnow.mt/malta-employers-and-mdia-sign-agreement-to-support-ai-adoption-and-digital-innovation-among-businesses/",
-   "source": "Business Now",
-   "published": "2026-12-11T13:29:23+00:00",
-   "summary": "The agreement builds on the recent SME Week conference hosted by Malta Employers\nThe post Malta Employers and MDIA sign agreement to support AI adoption and digital innovation among businesses  appeared first on Business",
-   "image": "news-img/861fd4f92412.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/MEA-MDIA-scaled.jpg"
   },
   {
    "id": "fc87b5158292",
