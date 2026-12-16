@@ -352,7 +352,7 @@ def category_page(lang, slug, cfg, data, cols, cats, nav, updated):
     srcs = sorted({r.get("source_url") or r.get("url") for r in rows if (r.get("source_url") or r.get("url")) and "google." not in (r.get("source_url") or r.get("url"))})
     alternates = {l: url(l, slug) for l in LANGS}
     canonical = alternates[lang]
-    title = f"{s['best'].format(t=t)} ({s['month'].format(m=MONTHS[lang][int(updated[5:7]) - 1].capitalize() if lang == 'en' else MONTHS[lang][int(updated[5:7]) - 1], y=updated[:4])}) | CompareMalta.ai"
+    title = f"{(cfg.get(f'seo_h1_{lang}') or s['best'].format(t=t))} ({s['month'].format(m=MONTHS[lang][int(updated[5:7]) - 1].capitalize() if lang == 'en' else MONTHS[lang][int(updated[5:7]) - 1], y=updated[:4])}) | CompareMalta.ai"
     desc = (answer[:155].rsplit(" ", 1)[0] + "…") if len(answer) > 158 else answer
 
     item_type = "Restaurant" if slug == "restaurants" else ("FinancialProduct" if slug in FINANCIAL else "Product")
@@ -378,11 +378,11 @@ def category_page(lang, slug, cfg, data, cols, cats, nav, updated):
          "inLanguage": lang, "dateModified": updated, "isPartOf": {"@id": f"{BASE}/#site"}, "publisher": {"@id": f"{BASE}/#org"},
          "about": t, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".seo-h1", ".seo-answer"]},
          "breadcrumb": crumbs([(S[lang]["home"], url(lang)), (t, canonical)])},
-        {"@context": "https://schema.org", "@type": "ItemList", "name": s["best"].format(t=t), "numberOfItems": len(rows),
+        {"@context": "https://schema.org", "@type": "ItemList", "name": (cfg.get(f"seo_h1_{lang}") or s["best"].format(t=t)), "numberOfItems": len(rows),
          "itemListOrder": "https://schema.org/ItemListOrderDescending", "itemListElement": items},
         {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
-        {"@context": "https://schema.org", "@type": "Dataset", "name": f"{s['best'].format(t=t)}: CompareMalta.ai", "description": answer,
+        {"@context": "https://schema.org", "@type": "Dataset", "name": f"{(cfg.get(f'seo_h1_{lang}') or s['best'].format(t=t))}: CompareMalta.ai", "description": answer,
          "url": canonical, "dateModified": updated, "inLanguage": lang, "creator": {"@id": f"{BASE}/#org"},
          "isAccessibleForFree": True, "spatialCoverage": "Malta",
          "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/data/cat-{slug}.json"},
@@ -392,7 +392,7 @@ def category_page(lang, slug, cfg, data, cols, cats, nav, updated):
 <main class="seo-wrap">
 <div class="seo-crumb"><a href="../">{esc(s['home'])}</a> › {esc(t)}</div>
 <p class="seo-muted">{esc(s['updated'].format(d=d))}</p>
-<h1 class="seo-h1">{esc(s['best'].format(t=t))}</h1>
+<h1 class="seo-h1">{esc((cfg.get(f'seo_h1_{lang}') or s['best'].format(t=t)))}</h1>
 <p class="seo-intro">{esc(intro_of(cfg, lang))}</p>
 <section class="seo-answer"><h2>{esc(s['quick'])}</h2><p>{esc(answer)}</p></section>
 <div class="seo-cta"><a class="btn navy" href="../../?lang={lang}#{slug}">{esc(s['interactive'])}</a><a class="btn blue" href="../../?lang={lang}#ask">{esc(s['ask'])}</a></div>
@@ -402,7 +402,7 @@ def category_page(lang, slug, cfg, data, cols, cats, nav, updated):
 <section class="seo-sec"><h2>{esc(s['sources'])}</h2><p class="seo-muted">{esc(s['src_txt'])}</p><ul class="seo-muted">{''.join(f'<li><a href="{esc(u)}" rel="nofollow noopener">{esc(u)}</a></li>' for u in srcs)}</ul></section>
 </main>""" + footer(lang, 2, cats)
 
-    md = [f"# {s['best'].format(t=t)}", "", f"_{s['updated'].format(d=d)} · {canonical}_", "", f"## {s['quick']}", "", answer, "",
+    md = [f"# {(cfg.get(f'seo_h1_{lang}') or s['best'].format(t=t))}", "", f"_{s['updated'].format(d=d)} · {canonical}_", "", f"## {s['quick']}", "", answer, "",
           f"## {s['table']}", "", "| " + " | ".join([cols[lang].get('provider', 'Provider')] + [cols[lang].get(c['key'], c['key']) for c in show] + ([] if no_score else ["Blue score"])) + " |",
           "|" + "---|" * (len(show) + (1 if no_score else 2))]
     for r in rows:
