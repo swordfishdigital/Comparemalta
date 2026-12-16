@@ -31,6 +31,8 @@
  "hero_query": "File:Valletta vom Grand Harbour aus gesehen. - panoramio.jpg",
  "sponsor": {
   "name": "Fora by ForInvest",
+  "gold": true,
+  "card": false,
   "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
   "label": {
    "en": "Gold Supporter",
