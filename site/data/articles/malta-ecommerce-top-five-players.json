@@ -195,7 +195,26 @@
       "en": "Rank card: Amazon, 469K monthly visits",
       "mt": "Amazon, 469K żjara",
       "it": "Amazon, 469K visite"
-     }
+     },
+     "url": "https://www.amazon.de/",
+     "actions": [
+      {
+       "label": {
+        "en": "amazon.de",
+        "mt": "amazon.de",
+        "it": "amazon.de"
+       },
+       "url": "https://www.amazon.de/"
+      },
+      {
+       "label": {
+        "en": "amazon.co.uk",
+        "mt": "amazon.co.uk",
+        "it": "amazon.co.uk"
+       },
+       "url": "https://www.amazon.co.uk/"
+      }
+     ]
     },
     {
      "name": "AliExpress",
@@ -225,7 +244,18 @@
       "en": "Rank card: AliExpress, 325K monthly visits",
       "mt": "AliExpress, 325K żjara",
       "it": "AliExpress, 325K visite"
-     }
+     },
+     "url": "https://www.aliexpress.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "aliexpress.com",
+        "mt": "aliexpress.com",
+        "it": "aliexpress.com"
+       },
+       "url": "https://www.aliexpress.com/"
+      }
+     ]
     },
     {
      "name": "Homemate",
@@ -255,7 +285,26 @@
       "en": "Rank card: Homemate, 292K monthly visits",
       "mt": "Homemate, 292K żjara",
       "it": "Homemate, 292K visite"
-     }
+     },
+     "url": "https://www.homemate.com.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "homemate.com.mt",
+        "mt": "homemate.com.mt",
+        "it": "homemate.com.mt"
+       },
+       "url": "https://www.homemate.com.mt/"
+      },
+      {
+       "label": {
+        "en": "Homemate on Wolt",
+        "mt": "Homemate on Wolt",
+        "it": "Homemate on Wolt"
+       },
+       "url": "https://wolt.com/en/mlt/malta/venue/homemate"
+      }
+     ]
     },
     {
      "promo": true,
@@ -329,7 +378,26 @@
       "en": "Rank card: eBay, 264K monthly visits",
       "mt": "eBay, 264K żjara",
       "it": "eBay, 264K visite"
-     }
+     },
+     "url": "https://www.ebay.co.uk/",
+     "actions": [
+      {
+       "label": {
+        "en": "ebay.co.uk",
+        "mt": "ebay.co.uk",
+        "it": "ebay.co.uk"
+       },
+       "url": "https://www.ebay.co.uk/"
+      },
+      {
+       "label": {
+        "en": "ebay.com",
+        "mt": "ebay.com",
+        "it": "ebay.com"
+       },
+       "url": "https://www.ebay.com/"
+      }
+     ]
     },
     {
      "name": "Temu",
@@ -359,7 +427,18 @@
       "en": "Rank card: Temu, 189K monthly visits",
       "mt": "Temu, 189K żjara",
       "it": "Temu, 189K visite"
-     }
+     },
+     "url": "https://www.temu.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "temu.com",
+        "mt": "temu.com",
+        "it": "temu.com"
+       },
+       "url": "https://www.temu.com/"
+      }
+     ]
     }
    ]
   },
@@ -369,6 +448,48 @@
     "mt": "Kbar ukoll f'Malta",
     "it": "Grandi anche a Malta"
    },
+   "links": [
+    {
+     "label": {
+      "en": "next.com.mt",
+      "mt": "next.com.mt",
+      "it": "next.com.mt"
+     },
+     "url": "https://www.next.com.mt/"
+    },
+    {
+     "label": {
+      "en": "shein.com",
+      "mt": "shein.com",
+      "it": "shein.com"
+     },
+     "url": "https://www.shein.com/"
+    },
+    {
+     "label": {
+      "en": "asos.com",
+      "mt": "asos.com",
+      "it": "asos.com"
+     },
+     "url": "https://www.asos.com/"
+    },
+    {
+     "label": {
+      "en": "Wolt Malta",
+      "mt": "Wolt Malta",
+      "it": "Wolt Malta"
+     },
+     "url": "https://wolt.com/en/mlt/malta"
+    },
+    {
+     "label": {
+      "en": "Bolt Food Malta",
+      "mt": "Bolt Food Malta",
+      "it": "Bolt Food Malta"
+     },
+     "url": "https://food.bolt.eu/"
+    }
+   ],
    "intro": {
     "en": "Fashion has its own race. Next's Maltese site leads with about 108,000 visits a month, ahead of Shein at about 63,000 and ASOS at about 50,000. And the thing Malta buys online most often is not a parcel at all: meals from restaurants top the national statistics, which is why Wolt and Bolt Food matter so much. Wolt has grown beyond food into groceries, flowers, pharmacy and hardware, and Friday is its busiest day in Malta.",
     "mt": "Il-moda għandha t-tellieqa tagħha. Is-sit Malti ta' Next imexxi b'madwar 108,000 żjara fix-xahar, qabel Shein b'madwar 63,000 u ASOS b'madwar 50,000. U l-ħaġa li Malta tixtri l-aktar online mhix pakkett: l-ikel mir-ristoranti jinsab fuq nett tal-istatistika nazzjonali, u għalhekk Wolt u Bolt Food huma daqshekk importanti. Wolt kiber lil hinn mill-ikel għal grocery, fjuri, spiżerija u hardware, u l-Ġimgħa hija l-iktar jum impenjat tiegħu f'Malta.",
@@ -386,6 +507,26 @@
     "mt": "L-UE qed ittemm it-trattament mingħajr dazju għal pakketti rħas minn barra l-UE. Reġim doganali ġdid għall-importazzjonijiet ta' valur baxx ġie adottat fi Frar 2026, u l-MaltaPost qalet lill-klijenti li se tapplikah għall-oġġetti li jidħlu Malta. Dan jolqot l-aktar lil Temu, Shein u AliExpress, u jnaqqas id-differenza fil-prezz mas-siti ta' Amazon fl-UE u mal-ħwienet hawn Malta. Jekk tixtri ħafna minn barra, iċċekkja kemm tiċċarġjak il-karta tiegħek għal ħlasijiet f'muniti oħra, u ħallas bl-euro fejn il-bejjiegħ iħallik.",
     "it": "L'UE sta mettendo fine all'esenzione dai dazi per i pacchi economici extra UE. Un nuovo regime doganale per le importazioni di basso valore è stato adottato a febbraio 2026, e MaltaPost ha comunicato che lo applicherà agli articoli in arrivo a Malta. Colpisce soprattutto Temu, Shein e AliExpress, e riduce il divario di prezzo con i siti UE di Amazon e con i negozi qui a Malta. Se compri spesso all'estero, controlla quanto ti addebita la carta per i pagamenti in altre valute e paga in euro quando il venditore lo consente."
    }
+  }
+ ],
+ "outro_links": [
+  {
+   "label": {
+    "en": "Compare credit cards",
+    "mt": "Qabbel il-karti tal-kreditu",
+    "it": "Confronta le carte di credito"
+   },
+   "href": "#credit-cards",
+   "url": "https://comparemalta.ai/en/credit-cards/"
+  },
+  {
+   "label": {
+    "en": "Open an account online",
+    "mt": "Iftaħ kont online",
+    "it": "Apri un conto online"
+   },
+   "href": "#open-account",
+   "url": "https://comparemalta.ai/en/open-account/"
   }
  ],
  "outro": {
