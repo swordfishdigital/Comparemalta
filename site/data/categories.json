@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:56:07+00:00",
+ "updated": "2026-12-17T11:27:17+00:00",
  "config": {
   "open-account": {
    "title": "Online Hesap Aç",
@@ -1392,7 +1392,7 @@
    "count": 7,
    "best": "MeDirect",
    "providers": 5,
-   "live": 4
+   "live": 7
   },
   {
    "slug": "personal-loans",
@@ -1406,7 +1406,7 @@
    "count": 5,
    "best": "Bank of Valletta",
    "providers": 4,
-   "live": 4
+   "live": 5
   },
   {
    "slug": "credit-cards",
@@ -1438,10 +1438,10 @@
   },
   {
    "slug": "telco-broadband",
-   "count": 4,
+   "count": 9,
    "best": "Epic",
-   "providers": 1,
-   "live": 4
+   "providers": 3,
+   "live": 9
   },
   {
    "slug": "insurance",
@@ -1473,9 +1473,9 @@
   }
  ],
  "coverage": {
-  "products": 106,
+  "products": 111,
   "providers": 36,
   "categories": 16,
-  "live": 102
+  "live": 111
  }
 }

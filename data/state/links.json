@@ -514,5 +514,13 @@
  "https://n26.com/en-it/free-bank-account": {
   "ok": true,
   "checked": "2026-12-17T10:53:42+00:00"
+ },
+ "https://www.go.com.mt/": {
+  "ok": true,
+  "checked": "2026-12-17T11:27:17+00:00"
+ },
+ "https://www.melita.com/": {
+  "ok": true,
+  "checked": "2026-12-17T11:27:17+00:00"
  }
 }
