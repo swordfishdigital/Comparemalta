@@ -22,7 +22,7 @@ def _places(key, query):
         yield {"provider": p["displayName"]["text"], "area": p.get("formattedAddress", "").split(",")[-2].strip() if "," in p.get("formattedAddress", "") else "",
                "cuisine": p.get("primaryTypeDisplayName", {}).get("text", "Restoran"), "price_level": PRICE.get(p.get("priceLevel"), 2),
                "rating": p.get("rating"), "reviews": p.get("userRatingCount", 0), "highlight": "",
-               "url": p.get("websiteUri") or p.get("googleMapsUri"), "maps": p.get("googleMapsUri"),
+               "url": p.get("websiteUri") or p.get("googleMapsUri"), "maps": p.get("googleMapsUri"), "source_url": p.get("googleMapsUri"), "checked": now_iso(),
                # Places photo: served through our /img proxy (see README) so the API key never reaches the browser.
                "photo": f"/img/place?name={p['photos'][0]['name']}" if p.get("photos") else None}
 

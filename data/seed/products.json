@@ -2,83 +2,67 @@
  "business-accounts": [
   {
    "provider": "wamo",
-   "product": "wamo Business",
+   "product": "Freemium",
+   "url": "https://wamo.io/pricing",
+   "source_url": "https://wamo.io/pricing",
+   "checked": "2026-12-17T10:00:00+00:00",
    "monthly_fee": 0,
-   "sepa_fee": 0,
+   "sepa_fee": 0.99,
    "multi_currency": true,
-   "onboarding_days": 1,
+   "onboarding_days": null,
    "licence": "EMI (FIN-FSA)",
-   "url": "https://wamo.io"
+   "note": "€0.99 per local transfer"
   },
   {
-   "provider": "Bank of Valletta",
-   "product": "Business Current Account",
-   "monthly_fee": 6.0,
-   "sepa_fee": 1.5,
+   "provider": "wamo",
+   "product": "Start",
+   "url": "https://wamo.io/pricing",
+   "source_url": "https://wamo.io/pricing",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "monthly_fee": 20,
+   "sepa_fee": null,
    "multi_currency": true,
-   "onboarding_days": 21,
-   "licence": "Bank (MFSA)",
-   "url": "https://www.bov.com"
+   "onboarding_days": null,
+   "licence": "EMI (FIN-FSA)"
   },
   {
-   "provider": "HSBC Malta",
-   "product": "Business Banking",
-   "monthly_fee": 10.0,
-   "sepa_fee": 1.0,
+   "provider": "wamo",
+   "product": "Grow",
+   "url": "https://wamo.io/pricing",
+   "source_url": "https://wamo.io/pricing",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "monthly_fee": 59,
+   "sepa_fee": null,
    "multi_currency": true,
-   "onboarding_days": 30,
-   "licence": "Bank (MFSA)",
-   "url": "https://www.hsbc.com.mt"
-  },
-  {
-   "provider": "APS Bank",
-   "product": "Business Account",
-   "monthly_fee": 5.0,
-   "sepa_fee": 1.0,
-   "multi_currency": false,
-   "onboarding_days": 21,
-   "licence": "Bank (MFSA)",
-   "url": "https://www.apsbank.com.mt"
-  },
-  {
-   "provider": "BNF Bank",
-   "product": "Business Current",
-   "monthly_fee": 4.0,
-   "sepa_fee": 0.75,
-   "multi_currency": true,
-   "onboarding_days": 20,
-   "licence": "Bank (MFSA)",
-   "url": "https://www.bnf.bank"
+   "onboarding_days": null,
+   "licence": "EMI (FIN-FSA)",
+   "note": "Up to 10 sub-accounts"
   },
   {
    "provider": "Revolut Business",
    "product": "Basic",
-   "monthly_fee": 10.0,
-   "sepa_fee": 0,
+   "url": "https://www.revolut.com/en-MT/business/business-account-plans/",
+   "source_url": "https://www.revolut.com/en-MT/business/business-account-plans/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "monthly_fee": 10,
+   "sepa_fee": 0.2,
    "multi_currency": true,
-   "onboarding_days": 2,
+   "onboarding_days": null,
    "licence": "Bank (Lithuania)",
-   "url": "https://www.revolut.com/business"
+   "note": "10 free local transfers a month, then €0.20. €1,000 a month at the interbank rate"
   },
   {
-   "provider": "Wise Business",
-   "product": "Business Account",
-   "monthly_fee": 0,
-   "sepa_fee": 0.5,
+   "provider": "Revolut Business",
+   "product": "Grow",
+   "url": "https://www.revolut.com/en-MT/business/business-account-plans/",
+   "source_url": "https://www.revolut.com/en-MT/business/business-account-plans/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "monthly_fee": 35,
+   "sepa_fee": 0.2,
    "multi_currency": true,
-   "onboarding_days": 3,
-   "licence": "EMI (Belgium)",
-   "url": "https://wise.com/business"
-  },
-  {
-   "provider": "Finom",
-   "product": "Start",
-   "monthly_fee": 0,
-   "sepa_fee": 0,
-   "multi_currency": false,
-   "onboarding_days": 2,
-   "licence": "EMI (Netherlands)",
-   "url": "https://finom.co"
+   "onboarding_days": null,
+   "licence": "Bank (Lithuania)",
+   "note": "100 free local transfers a month, then €0.20"
   }
  ],
  "pos": [
@@ -253,58 +237,40 @@
  ],
  "bank-accounts": [
   {
-   "provider": "Bank of Valletta",
+   "provider": "MeDirect",
    "product": "Current Account",
-   "monthly_fee": 1.5,
-   "card_fee": 10,
-   "atm_abroad_pct": 2.0,
+   "url": "https://www.medirect.com.mt/pay/account/",
+   "source_url": "https://www.medirect.com.mt/pay/account/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "monthly_fee": 0,
+   "card_fee": 0,
+   "atm_abroad_pct": null,
    "app": true,
-   "url": "https://www.bov.com"
-  },
-  {
-   "provider": "HSBC Malta",
-   "product": "Current Account",
-   "monthly_fee": 2.0,
-   "card_fee": 12,
-   "atm_abroad_pct": 2.5,
-   "app": true,
-   "url": "https://www.hsbc.com.mt"
-  },
-  {
-   "provider": "APS Bank",
-   "product": "Personal Current",
-   "monthly_fee": 1.0,
-   "card_fee": 8,
-   "atm_abroad_pct": 2.0,
-   "app": true,
-   "url": "https://www.apsbank.com.mt"
+   "note": "Free ATM withdrawals up to €350 a month. No FX fee on currencies you hold"
   },
   {
    "provider": "BNF Bank",
    "product": "Current Account",
+   "url": "https://www.bnf.bank/personal/current-account",
+   "source_url": "https://www.bnf.bank/personal/current-account",
+   "checked": "2026-12-17T10:00:00+00:00",
    "monthly_fee": 0,
-   "card_fee": 10,
-   "atm_abroad_pct": 1.75,
+   "card_fee": null,
+   "atm_abroad_pct": null,
    "app": true,
-   "url": "https://www.bnf.bank"
+   "note": "No monthly service fees"
   },
   {
-   "provider": "Lombard Bank",
+   "provider": "HSBC Malta",
    "product": "Current Account",
-   "monthly_fee": 1.0,
-   "card_fee": 10,
-   "atm_abroad_pct": 2.0,
-   "app": true,
-   "url": "https://www.lombardmalta.com"
-  },
-  {
-   "provider": "MeDirect",
-   "product": "Current Account",
-   "monthly_fee": 0,
+   "url": "https://www.hsbc.com.mt/accounts/products/current/",
+   "source_url": "https://www.hsbc.com.mt/accounts/products/current/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "monthly_fee": null,
    "card_fee": 0,
-   "atm_abroad_pct": 0,
+   "atm_abroad_pct": null,
    "app": true,
-   "url": "https://www.medirect.com.mt"
+   "note": "Free international debit card, SMS alerts and online banking. New fee sheet from 1 January 2027"
   }
  ],
  "savings": [
@@ -388,262 +354,269 @@
  ],
  "personal-loans": [
   {
+   "provider": "APS Bank",
+   "product": "Personal Loan",
+   "url": "https://www.apsbank.com.mt/personal-loans/",
+   "source_url": "https://www.apsbank.com.mt/personal-loans/",
+   "checked": "2026-12-15T12:00:00+00:00",
+   "apr": 4.75,
+   "aprc": 4.91,
+   "max_amount": null,
+   "max_term_years": null,
+   "fees": null
+  },
+  {
    "provider": "Bank of Valletta",
    "product": "Personal Loan",
-   "apr": 6.75,
-   "aprc": 7.2,
-   "max_amount": 75000,
-   "max_term_years": 10,
-   "fees": 60,
-   "url": "https://www.bov.com"
+   "url": "https://www.bov.com/personal-loan-product-detail",
+   "source_url": "https://www.bov.com/personal-loan-product-detail",
+   "checked": "2026-12-15T12:00:00+00:00",
+   "apr": 4.75,
+   "aprc": 4.9,
+   "max_amount": null,
+   "max_term_years": null,
+   "fees": null,
+   "note": "APRC on BOV's €25,000 example. Fully secured loans from 3.95%"
+  },
+  {
+   "provider": "Bank of Valletta",
+   "product": "Green Personal Loan",
+   "url": "https://www.bov.com/bov-green-personal-loan",
+   "source_url": "https://www.bov.com/bov-green-personal-loan",
+   "checked": "2026-12-15T12:00:00+00:00",
+   "apr": 3.25,
+   "aprc": null,
+   "max_amount": null,
+   "max_term_years": null,
+   "fees": null,
+   "note": "For energy-efficient purchases"
   },
   {
    "provider": "HSBC Malta",
    "product": "Personal Loan",
-   "apr": 6.9,
-   "aprc": 7.4,
-   "max_amount": 60000,
-   "max_term_years": 10,
-   "fees": 75,
-   "url": "https://www.hsbc.com.mt"
-  },
-  {
-   "provider": "APS Bank",
-   "product": "Personal Loan",
+   "url": "https://www.hsbc.com.mt/loans/products/personal/",
+   "source_url": "https://www.hsbc.com.mt/loans/products/personal/",
+   "checked": "2026-12-17T10:00:00+00:00",
    "apr": 6.5,
-   "aprc": 6.95,
-   "max_amount": 50000,
-   "max_term_years": 10,
-   "fees": 50,
-   "url": "https://www.apsbank.com.mt"
-  },
-  {
-   "provider": "BNF Bank",
-   "product": "Personal Loan",
-   "apr": 6.25,
-   "aprc": 6.8,
-   "max_amount": 50000,
-   "max_term_years": 8,
-   "fees": 50,
-   "url": "https://www.bnf.bank"
-  },
-  {
-   "provider": "Lombard Bank",
-   "product": "Personal Loan",
-   "apr": 6.5,
-   "aprc": 7.0,
-   "max_amount": 40000,
+   "aprc": 6.7,
+   "max_amount": 70000,
    "max_term_years": 7,
-   "fees": 40,
-   "url": "https://www.lombardmalta.com"
+   "fees": null,
+   "note": "APRC on €15,000 over 7 years. Up to €70,000 for Premier, €50,000 for Advance"
   }
  ],
  "mortgages": [
   {
    "provider": "Bank of Valletta",
-   "product": "Home Loan",
-   "rate_type": "Variable",
-   "rate": 3.5,
-   "ltv": 90,
-   "max_term": 40,
+   "product": "HomeFirst",
+   "url": "https://www.bov.com/bov-homefirst-loan",
+   "source_url": "https://www.bov.com/bov-homefirst-loan",
+   "checked": "2026-12-15T12:00:00+00:00",
+   "rate_type": "Fixed 3Y, then variable",
+   "rate": 1.5,
+   "ltv": null,
+   "max_term": null,
    "first_time": true,
-   "url": "https://www.bov.com"
-  },
-  {
-   "provider": "HSBC Malta",
-   "product": "Home Loan",
-   "rate_type": "Variable",
-   "rate": 3.6,
-   "ltv": 90,
-   "max_term": 40,
-   "first_time": true,
-   "url": "https://www.hsbc.com.mt"
-  },
-  {
-   "provider": "APS Bank",
-   "product": "Home Loan",
-   "rate_type": "Variable",
-   "rate": 3.45,
-   "ltv": 90,
-   "max_term": 40,
-   "first_time": true,
-   "url": "https://www.apsbank.com.mt"
+   "note": "1.50% fixed for 3 years, then 2.85%. APRC 2.64%"
   },
   {
    "provider": "BNF Bank",
-   "product": "Home Loan Fixed 5Y",
-   "rate_type": "Fixed 5Y",
-   "rate": 3.75,
-   "ltv": 85,
-   "max_term": 35,
-   "first_time": false,
-   "url": "https://www.bnf.bank"
-  },
-  {
-   "provider": "Lombard Bank",
-   "product": "Home Loan",
-   "rate_type": "Variable",
-   "rate": 3.55,
-   "ltv": 85,
-   "max_term": 35,
+   "product": "Home Loan (2-year fixed)",
+   "url": "https://www.bnf.bank/personal/home-loan",
+   "source_url": "https://www.bnf.bank/personal/home-loan",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "rate_type": "Fixed 2Y",
+   "rate": 2.1,
+   "ltv": 90,
+   "max_term": null,
    "first_time": true,
-   "url": "https://www.lombardmalta.com"
+   "note": "Variable option 2.70%. First-time buyers contribute at least 10%"
   },
   {
-   "provider": "MeDirect",
-   "product": "Home Loan",
+   "provider": "APS Bank",
+   "product": "Fixed Interest Rate Home Loan",
+   "url": "https://www.apsbank.com.mt/home-loans/",
+   "source_url": "https://www.apsbank.com.mt/home-loans/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "rate_type": "Fixed 5Y, then variable",
+   "rate": 2.45,
+   "ltv": null,
+   "max_term": null,
+   "first_time": true,
+   "note": "2.45% fixed for 5 years, then 2.90%. APRC 2.81%. Processing and legal fees refunded for first-time buyers"
+  },
+  {
+   "provider": "HSBC Malta",
+   "product": "Classic Home Loan",
+   "url": "https://www.hsbc.com.mt/home-loans/products/classic-home-loan/",
+   "source_url": "https://www.hsbc.com.mt/home-loans/products/classic-home-loan/",
+   "checked": "2026-12-17T10:00:00+00:00",
    "rate_type": "Variable",
-   "rate": 3.4,
+   "rate": 2.85,
    "ltv": 90,
    "max_term": 40,
    "first_time": true,
-   "url": "https://www.medirect.com.mt"
+   "note": "APRC 2.9%. 90% LTV on a primary residence, 75% on a second home"
+  },
+  {
+   "provider": "BNF Bank",
+   "product": "Home Loan (variable)",
+   "url": "https://www.bnf.bank/personal/home-loan",
+   "source_url": "https://www.bnf.bank/personal/home-loan",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "rate_type": "Variable",
+   "rate": 2.7,
+   "ltv": 90,
+   "max_term": null,
+   "first_time": true,
+   "note": "Home loan base rate 2.20%"
   }
  ],
  "credit-cards": [
   {
-   "provider": "Bank of Valletta",
-   "product": "Visa Classic",
-   "annual_fee": 25,
-   "apr": 17.9,
-   "fx_fee": 2.75,
-   "rewards": "None",
-   "url": "https://www.bov.com"
-  },
-  {
-   "provider": "Bank of Valletta",
-   "product": "Visa Gold",
-   "annual_fee": 60,
-   "apr": 16.9,
-   "fx_fee": 2.75,
-   "rewards": "Travel insurance",
-   "url": "https://www.bov.com"
+   "provider": "APS Bank",
+   "product": "Classic or Gold Credit Card",
+   "url": "https://www.apsbank.com.mt/credit-cards/",
+   "source_url": "https://www.apsbank.com.mt/credit-cards/",
+   "checked": "2026-12-15T12:00:00+00:00",
+   "annual_fee": 0,
+   "apr": 7.8,
+   "fx_fee": null,
+   "rewards": "Cashback, purchase protection"
   },
   {
    "provider": "HSBC Malta",
-   "product": "Visa Credit",
-   "annual_fee": 30,
-   "apr": 18.5,
-   "fx_fee": 2.99,
-   "rewards": "Points",
-   "url": "https://www.hsbc.com.mt"
+   "product": "Visa Credit Card",
+   "url": "https://www.hsbc.com.mt/credit-cards/products/visa/",
+   "source_url": "https://www.hsbc.com.mt/credit-cards/products/visa/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "annual_fee": 21,
+   "apr": null,
+   "fx_fee": null,
+   "rewards": "Up to 56 days interest free",
+   "note": "€30 a year for both the Visa and the Mastercard"
   },
   {
-   "provider": "APS Bank",
-   "product": "Mastercard Credit",
-   "annual_fee": 20,
-   "apr": 16.5,
-   "fx_fee": 2.5,
-   "rewards": "None",
-   "url": "https://www.apsbank.com.mt"
+   "provider": "HSBC Malta",
+   "product": "Advance Credit Card",
+   "url": "https://www.hsbc.com.mt/credit-cards/products/advance-visa-platinum/",
+   "source_url": "https://www.hsbc.com.mt/credit-cards/products/advance-visa-platinum/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "annual_fee": 0,
+   "apr": null,
+   "fx_fee": null,
+   "rewards": "€20 cashback per 5,000 points",
+   "note": "No fee for HSBC Advance customers who meet the eligibility criteria"
   },
   {
    "provider": "BNF Bank",
-   "product": "Visa Credit",
-   "annual_fee": 0,
-   "apr": 17.0,
-   "fx_fee": 2.5,
-   "rewards": "First year free",
-   "url": "https://www.bnf.bank"
+   "product": "Gold Credit Card",
+   "url": "https://www.bnf.bank/personal/gold-credit-card",
+   "source_url": "https://www.bnf.bank/personal/gold-credit-card",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "annual_fee": null,
+   "apr": null,
+   "fx_fee": null,
+   "rewards": "0.25% cashback, travel insurance",
+   "note": "Minimum gross income €25,000. Fees in BNF's credit card fee sheet"
   }
  ],
  "fintech": [
   {
    "provider": "Revolut",
    "product": "Standard",
+   "url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "source_url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "checked": "2026-12-17T10:00:00+00:00",
    "monthly_fee": 0,
-   "fx_markup": 0.5,
+   "fx_markup": null,
    "iban": "LT",
    "licence": "Bank (Lithuania)",
-   "url": "https://www.revolut.com"
+   "note": "Exchange up to €1,000 a month without fair-usage fee, then 1%"
+  },
+  {
+   "provider": "Revolut",
+   "product": "Plus",
+   "url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "source_url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "monthly_fee": 3.99,
+   "fx_markup": null,
+   "iban": "LT",
+   "licence": "Bank (Lithuania)",
+   "note": "Fair-usage fee above €1,000 a month: 0.5%"
   },
   {
    "provider": "Revolut",
    "product": "Premium",
+   "url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "source_url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "checked": "2026-12-17T10:00:00+00:00",
    "monthly_fee": 9.99,
-   "fx_markup": 0,
+   "fx_markup": null,
    "iban": "LT",
-   "licence": "Bank (Lithuania)",
-   "url": "https://www.revolut.com"
+   "licence": "Bank (Lithuania)"
+  },
+  {
+   "provider": "Revolut",
+   "product": "Metal",
+   "url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "source_url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "monthly_fee": 17.99,
+   "fx_markup": null,
+   "iban": "LT",
+   "licence": "Bank (Lithuania)"
   },
   {
    "provider": "Wise",
    "product": "Wise Account",
+   "url": "https://wise.com/mt/pricing/card-fees",
+   "source_url": "https://wise.com/mt/pricing/card-fees",
+   "checked": "2026-12-17T10:00:00+00:00",
    "monthly_fee": 0,
-   "fx_markup": 0.45,
+   "fx_markup": 0,
    "iban": "BE",
    "licence": "EMI (Belgium)",
-   "url": "https://wise.com"
+   "note": "Mid-market rate plus a conversion fee. Card €8. Free ATM up to €250 a month, then 2.69%"
   },
   {
    "provider": "N26",
    "product": "Standard",
+   "url": "https://n26.com/en-it/free-bank-account",
+   "source_url": "https://n26.com/en-it/free-bank-account",
+   "checked": "2026-12-17T10:00:00+00:00",
    "monthly_fee": 0,
    "fx_markup": 0,
    "iban": "DE",
    "licence": "Bank (Germany)",
-   "url": "https://n26.com"
-  },
-  {
-   "provider": "Bank of Valletta",
-   "product": "BOV Mobile + Apple Pay",
-   "monthly_fee": 0,
-   "fx_markup": 2.75,
-   "iban": "MT",
-   "licence": "Card issuer",
-   "url": "https://www.bov.com"
+   "note": "No foreign transaction fee on card payments. Physical card €10"
   }
  ],
  "money-transfer": [
   {
    "provider": "Wise",
-   "corridor": "EUR→GBP",
-   "fee": 4.3,
+   "product": "Bank transfer",
+   "url": "https://wise.com/mt/wishes/",
+   "source_url": "https://wise.com/mt/wishes/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "corridor": "EUR→USD",
+   "fee": 1.54,
    "fx_margin": 0,
-   "speed": "Same day",
-   "url": "https://wise.com"
+   "speed": null,
+   "note": "Plus 0.47% of the amount converted, at the mid-market rate"
   },
   {
    "provider": "Revolut",
-   "corridor": "EUR→GBP",
-   "fee": 0,
-   "fx_margin": 0.5,
-   "speed": "Instant",
-   "url": "https://www.revolut.com"
-  },
-  {
-   "provider": "Bank of Valletta",
-   "corridor": "EUR→GBP",
-   "fee": 12,
-   "fx_margin": 2.5,
-   "speed": "1-2 days",
-   "url": "https://www.bov.com"
-  },
-  {
-   "provider": "Western Union",
-   "corridor": "EUR→TRY",
-   "fee": 5,
-   "fx_margin": 2.0,
-   "speed": "Minutes",
-   "url": "https://www.westernunion.com"
-  },
-  {
-   "provider": "Wise",
-   "corridor": "EUR→TRY",
-   "fee": 6.1,
+   "product": "Standard plan",
+   "url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "source_url": "https://www.revolut.com/en-MT/our-pricing-plans/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "corridor": "EUR→any currency",
+   "fee": null,
    "fx_margin": 0,
-   "speed": "Same day",
-   "url": "https://wise.com"
-  },
-  {
-   "provider": "wamo",
-   "corridor": "EUR→USD (business)",
-   "fee": 0,
-   "fx_margin": 0.7,
-   "speed": "Instant (convert)",
-   "url": "https://wamo.io/currency-exchange",
-   "source_url": "https://wamo.io/currency-exchange",
-   "note": "Business accounts only. No FX fee, margin included in the rate (about 0.6% to 0.9% against mid-market on 14 Dec 2026). Sending abroad adds your plan's transfer fee."
+   "speed": null,
+   "note": "No fair-usage fee up to €1,000 a month, 1% above that"
   }
  ],
  "fx": [
@@ -812,49 +785,52 @@
  ],
  "telco-broadband": [
   {
-   "provider": "GO",
-   "product": "Fibre 1Gbps",
-   "speed_mbps": 1000,
-   "price": 40,
+   "provider": "Epic",
+   "product": "Fibre 300Mbps",
+   "url": "https://www.epic.com.mt/",
+   "source_url": "https://www.epic.com.mt/?p=354292",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 300,
+   "price": 26.99,
    "tv": false,
-   "contract": "24 months",
-   "url": "https://www.go.com.mt"
-  },
-  {
-   "provider": "GO",
-   "product": "Fibre 1Gbps + TV",
-   "speed_mbps": 1000,
-   "price": 55,
-   "tv": true,
-   "contract": "24 months",
-   "url": "https://www.go.com.mt"
-  },
-  {
-   "provider": "Melita",
-   "product": "Internet 500",
-   "speed_mbps": 500,
-   "price": 35,
-   "tv": false,
-   "contract": "12 months",
-   "url": "https://www.melita.com"
-  },
-  {
-   "provider": "Melita",
-   "product": "Internet 1G + TV",
-   "speed_mbps": 1000,
-   "price": 58,
-   "tv": true,
-   "contract": "12 months",
-   "url": "https://www.melita.com"
+   "contract": null,
+   "note": "Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra"
   },
   {
    "provider": "Epic",
-   "product": "Epic Fibre 1G",
-   "speed_mbps": 1000,
-   "price": 39,
+   "product": "Fibre 500Mbps",
+   "url": "https://www.epic.com.mt/",
+   "source_url": "https://www.epic.com.mt/?p=354292",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 500,
+   "price": 31.99,
    "tv": false,
-   "contract": "24 months",
-   "url": "https://www.epic.com.mt"
+   "contract": null,
+   "note": "Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra"
+  },
+  {
+   "provider": "Epic",
+   "product": "Fibre 1Gbps",
+   "url": "https://www.epic.com.mt/",
+   "source_url": "https://www.epic.com.mt/?p=354292",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 1000,
+   "price": 41.99,
+   "tv": false,
+   "contract": null,
+   "note": "Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra"
+  },
+  {
+   "provider": "Epic",
+   "product": "Fibre 3Gbps",
+   "url": "https://www.epic.com.mt/",
+   "source_url": "https://www.epic.com.mt/?p=354292",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 3000,
+   "price": 45.99,
+   "tv": false,
+   "contract": null,
+   "note": "Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra. Only in Attard, Balzan, Birkirkara, Mosta, Qormi and San Gwann"
   }
  ],
  "insurance": [
@@ -1189,49 +1165,52 @@
  ],
  "investing": [
   {
-   "provider": "Calamatta Cuschieri",
-   "product": "Trading Account",
-   "trade_fee": 10,
-   "custody_pct": 0.2,
+   "provider": "Moneybase (Calamatta Cuschieri)",
+   "product": "Moneybase Invest",
+   "url": "https://moneybase.com/",
+   "source_url": "https://moneybase.com/blog/product/announcing-even-lower-investment-rates/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "trade_fee": 1.25,
+   "custody_pct": 0,
    "mse_access": true,
    "licence": "MFSA",
-   "url": "https://www.cc.com.mt"
-  },
-  {
-   "provider": "Rizzo Farrugia",
-   "product": "Stockbroking",
-   "trade_fee": 12,
-   "custody_pct": 0.2,
-   "mse_access": true,
-   "licence": "MFSA",
-   "url": "https://www.rizzofarrugia.com"
+   "note": "European stocks and ETFs, incl. the Malta Stock Exchange, from €1.25. Free safe custody"
   },
   {
    "provider": "MeDirect",
-   "product": "Investment Account",
-   "trade_fee": 8,
-   "custody_pct": 0.15,
-   "mse_access": true,
+   "product": "Online investing",
+   "url": "https://www.medirect.com.mt/invest/",
+   "source_url": "https://www.medirect.com.mt/updates/news/all-news/medirect-enhances-investment-offering-with-lower-simpler-pricing/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "trade_fee": 2.5,
+   "custody_pct": null,
+   "mse_access": null,
    "licence": "MFSA",
-   "url": "https://www.medirect.com.mt"
+   "note": "0.10% of the trade value, minimum €2.50"
   },
   {
    "provider": "Interactive Brokers",
-   "product": "IBKR Pro",
-   "trade_fee": 3,
-   "custody_pct": 0,
-   "mse_access": false,
+   "product": "IBKR Pro (tiered)",
+   "url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks-europe.php",
+   "source_url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks-europe.php",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "trade_fee": 1.25,
+   "custody_pct": null,
+   "mse_access": null,
    "licence": "Broker (Ireland)",
-   "url": "https://www.interactivebrokers.ie"
+   "note": "European stocks: minimum €1.25 a trade on tiered pricing, €3 on fixed"
   },
   {
    "provider": "Trade Republic",
-   "product": "Securities Account",
+   "product": "Securities account",
+   "url": "https://traderepublic.com/",
+   "source_url": "https://support.traderepublic.com/en-gr/719-Wie-teuer-ist-eine-Depoter%C3%B6ffnung",
+   "checked": "2026-12-17T10:00:00+00:00",
    "trade_fee": 1,
    "custody_pct": 0,
-   "mse_access": false,
+   "mse_access": null,
    "licence": "Bank (Germany)",
-   "url": "https://traderepublic.com"
+   "note": "€1 external settlement cost per order. No securities account fee"
   }
  ],
  "restaurants": [
@@ -1245,117 +1224,165 @@
    "highlight": "Turkish kebab and döner chain, 7 branches across Malta, delivery",
    "url": "https://kebabfactory.com.mt",
    "maps": "https://www.google.com/maps/search/?api=1&query=Kebab+Factory+Malta",
-   "featured": true
+   "featured": true,
+   "source_url": "https://kebabfactory.com.mt",
+   "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "ION Harbour by Simon Rogan",
+   "area": "Valletta",
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "Two MICHELIN stars (2026)",
+   "url": "https://www.google.com/search?q=ION+Harbour+by+Simon+Rogan+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=ION+Harbour+by+Simon+Rogan+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
   },
   {
    "provider": "Under Grain",
    "area": "Valletta",
-   "cuisine": "Modern European",
-   "price_level": 4,
-   "rating": 4.7,
-   "reviews": 900,
-   "highlight": "Michelin star",
-   "url": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Valletta+Malta"
-  },
-  {
-   "provider": "ION Harbour",
-   "area": "Valletta",
-   "cuisine": "Fine dining",
-   "price_level": 4,
-   "rating": 4.8,
-   "reviews": 600,
-   "highlight": "Two Michelin stars, harbour view",
-   "url": "https://www.google.com/maps/search/?api=1&query=ION+Harbour+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=ION+Harbour+Valletta+Malta"
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "One MICHELIN star (2026)",
+   "url": "https://www.google.com/search?q=Under+Grain+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
   },
   {
    "provider": "Noni",
    "area": "Valletta",
-   "cuisine": "Modern Maltese",
-   "price_level": 4,
-   "rating": 4.7,
-   "reviews": 800,
-   "highlight": "Michelin star",
-   "url": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Noni+Valletta+Malta"
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "One MICHELIN star (2026)",
+   "url": "https://www.google.com/search?q=Noni+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Noni+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "Rosamì",
+   "area": "St Julian's",
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "One MICHELIN star and the MICHELIN Service Award (2026)",
+   "url": "https://www.google.com/search?q=Rosamì+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Rosamì+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "Fernandõ Gastrotheque",
+   "area": "Sliema",
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "One MICHELIN star (2026)",
+   "url": "https://www.google.com/search?q=Fernandõ+Gastrotheque+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Fernandõ+Gastrotheque+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "Le GV",
+   "area": "Sliema",
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "One MICHELIN star (2026)",
+   "url": "https://www.google.com/search?q=Le+GV+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Le+GV+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "De Mondion",
+   "area": "Mdina",
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "One MICHELIN star (2026)",
+   "url": "https://www.google.com/search?q=De+Mondion+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=De+Mondion+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
   },
   {
    "provider": "Rubino",
    "area": "Valletta",
-   "cuisine": "Traditional Maltese",
-   "price_level": 2,
-   "rating": 4.6,
-   "reviews": 1500,
-   "highlight": "Cassata Siciliana",
-   "url": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta"
-  },
-  {
-   "provider": "Ta' Kris",
-   "area": "Sliema",
-   "cuisine": "Traditional Maltese",
-   "price_level": 2,
-   "rating": 4.5,
-   "reviews": 3500,
-   "highlight": "Rabbit stew (stuffat tal-fenek)",
-   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Kris+Sliema+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Kris+Sliema+Malta"
-  },
-  {
-   "provider": "Diar il-Bniet",
-   "area": "Dingli",
-   "cuisine": "Farm-to-table",
-   "price_level": 2,
-   "rating": 4.6,
-   "reviews": 2500,
-   "highlight": "Produce from its own farm",
-   "url": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Diar+il-Bniet+Dingli+Malta"
-  },
-  {
-   "provider": "Tartarun",
-   "area": "Marsaxlokk",
-   "cuisine": "Seafood",
-   "price_level": 3,
-   "rating": 4.6,
-   "reviews": 1400,
-   "highlight": "Catch of the day",
-   "url": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta"
-  },
-  {
-   "provider": "Ta' Rikardu",
-   "area": "Gozo (Victoria)",
-   "cuisine": "Gozitan",
-   "price_level": 2,
-   "rating": 4.5,
-   "reviews": 1800,
-   "highlight": "Ġbejniet cheese",
-   "url": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Rikardu+Gozo+%28Victoria%29+Malta"
-  },
-  {
-   "provider": "Crust",
-   "area": "St. Julian's",
-   "cuisine": "Pizza",
-   "price_level": 1,
-   "rating": 4.5,
-   "reviews": 1200,
-   "highlight": "Sourdough pizza",
-   "url": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta"
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "Bib Gourmand (2026)",
+   "url": "https://www.google.com/search?q=Rubino+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
   },
   {
    "provider": "Commando",
    "area": "Mellieħa",
-   "cuisine": "Modern Mediterranean",
-   "price_level": 3,
-   "rating": 4.6,
-   "reviews": 1300,
-   "highlight": "Tasting menu",
-   "url": "https://www.google.com/maps/search/?api=1&query=Commando+Mellie%C4%A7a+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Commando+Mellie%C4%A7a+Malta"
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "Bib Gourmand (2026)",
+   "url": "https://www.google.com/search?q=Commando+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Commando+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "Grain Street",
+   "area": "Valletta",
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "Bib Gourmand (2026)",
+   "url": "https://www.google.com/search?q=Grain+Street+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Grain+Street+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "Verbena",
+   "area": "Mġarr",
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "Bib Gourmand, new in 2026",
+   "url": "https://www.google.com/search?q=Verbena+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Verbena+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "AYU",
+   "area": null,
+   "cuisine": null,
+   "price_level": null,
+   "rating": null,
+   "reviews": null,
+   "highlight": "Bib Gourmand (2026)",
+   "url": "https://www.google.com/search?q=AYU+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=AYU+Malta",
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-17T10:00:00+00:00"
   }
  ],
  "groceries": [

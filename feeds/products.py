@@ -134,6 +134,11 @@ def run(status):
                         r["stale"] = True
                 except ValueError:
                     pass
+        # no sample data on the site: a row is published only once its figures were checked on the provider's own page
+        dropped = [r["provider"] for r in rows if r.get("demo")]
+        if dropped:
+            status.stale(f"products.{slug}.unverified", f"{len(dropped)} unverified row(s) hidden: {', '.join(dropped[:5])}")
+        rows = [r for r in rows if not r.get("demo")]
         if slug == "pos":
             derive_pos_costs(rows)
         score(rows, cfg["score"])
@@ -142,6 +147,8 @@ def run(status):
             r["logo"] = None if slug == "restaurants" else logos.logo_for(r.get("url"))
             r["logo_light"] = bool(r["logo"]) and logos.logo_light(r.get("url"))
         built[slug] = rows
+        if not any((r.get("score") or 0) > 0 for r in rows):
+            cfg["no_score"] = True  # nothing to score yet (e.g. restaurants before ratings load): no score column, no "best pick"
     links.apply(built, status)
     for slug, rows in built.items():
         save_json(OUT / f"cat-{slug}.json", {"slug": slug, "updated": now_iso(), "items": rows})

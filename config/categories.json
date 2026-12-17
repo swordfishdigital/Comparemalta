@@ -120,11 +120,6 @@
     "fmt": "bool"
    },
    {
-    "key": "onboarding_days",
-    "label": "Açılış (gün)",
-    "fmt": "num"
-   },
-   {
     "key": "licence",
     "label": "Lisans"
    }
@@ -132,17 +127,12 @@
   "score": [
    {
     "key": "monthly_fee",
-    "w": 0.5,
+    "w": 0.7,
     "dir": "low"
    },
    {
     "key": "sepa_fee",
     "w": 0.3,
-    "dir": "low"
-   },
-   {
-    "key": "onboarding_days",
-    "w": 0.2,
     "dir": "low"
    }
   ],
@@ -179,15 +169,6 @@
      "en": "Cheapest transfers",
      "mt": "L-irħas trasferimenti",
      "it": "Bonifici più economici"
-    }
-   },
-   {
-    "key": "onboarding_days",
-    "dir": "low",
-    "label": {
-     "en": "Fastest to open",
-     "mt": "L-iktar malajr biex tiftaħ",
-     "it": "Apertura più rapida"
     }
    }
   ]
@@ -312,11 +293,6 @@
     "fmt": "eur"
    },
    {
-    "key": "atm_abroad_pct",
-    "label": "Yurt dışı ATM",
-    "fmt": "pct"
-   },
-   {
     "key": "app",
     "label": "Mobil uygulama",
     "fmt": "bool"
@@ -330,11 +306,6 @@
    },
    {
     "key": "card_fee",
-    "w": 0.3,
-    "dir": "low"
-   },
-   {
-    "key": "atm_abroad_pct",
     "w": 0.3,
     "dir": "low"
    }
@@ -352,15 +323,6 @@
      "en": "Lowest monthly fee",
      "mt": "L-inqas miżata fix-xahar",
      "it": "Canone più basso"
-    }
-   },
-   {
-    "key": "atm_abroad_pct",
-    "dir": "low",
-    "label": {
-     "en": "Best for cash abroad",
-     "mt": "L-aħjar għall-flus barra",
-     "it": "Migliore per prelievi all'estero"
     }
    }
   ]
@@ -482,22 +444,12 @@
     "key": "max_term_years",
     "label": "Maks. vade (yıl)",
     "fmt": "num"
-   },
-   {
-    "key": "fees",
-    "label": "Dosya masrafı",
-    "fmt": "eur"
    }
   ],
   "score": [
    {
     "key": "aprc",
     "w": 0.8,
-    "dir": "low"
-   },
-   {
-    "key": "fees",
-    "w": 0.2,
     "dir": "low"
    }
   ],
@@ -536,15 +488,6 @@
      "en": "Lowest total cost (APRC)",
      "mt": "L-inqas spiża totali (APRC)",
      "it": "Costo totale più basso (TAEG)"
-    }
-   },
-   {
-    "key": "fees",
-    "dir": "low",
-    "label": {
-     "en": "Lowest set-up fees",
-     "mt": "L-inqas miżati tal-bidu",
-     "it": "Spese iniziali più basse"
     }
    }
   ]
@@ -688,11 +631,6 @@
     "fmt": "pct"
    },
    {
-    "key": "fx_fee",
-    "label": "Döviz ücreti",
-    "fmt": "pct"
-   },
-   {
     "key": "rewards",
     "label": "Ödül"
    }
@@ -706,11 +644,6 @@
    {
     "key": "apr",
     "w": 0.35,
-    "dir": "low"
-   },
-   {
-    "key": "fx_fee",
-    "w": 0.3,
     "dir": "low"
    }
   ],
@@ -737,15 +670,6 @@
      "mt": "L-inqas APR jekk iżżomm bilanċ",
      "it": "TAN più basso se rateizzi"
     }
-   },
-   {
-    "key": "fx_fee",
-    "dir": "low",
-    "label": {
-     "en": "Best for spending abroad",
-     "mt": "L-aħjar biex tonfoq barra",
-     "it": "Migliore per spese all'estero"
-    }
    }
   ]
  },
@@ -769,11 +693,6 @@
     "fmt": "eur"
    },
    {
-    "key": "fx_markup",
-    "label": "Döviz marjı",
-    "fmt": "pct"
-   },
-   {
     "key": "iban",
     "label": "IBAN"
    },
@@ -785,12 +704,7 @@
   "score": [
    {
     "key": "monthly_fee",
-    "w": 0.5,
-    "dir": "low"
-   },
-   {
-    "key": "fx_markup",
-    "w": 0.5,
+    "w": 1.0,
     "dir": "low"
    }
   ],
@@ -807,15 +721,6 @@
      "en": "Lowest monthly fee",
      "mt": "L-inqas miżata fix-xahar",
      "it": "Canone più basso"
-    }
-   },
-   {
-    "key": "fx_markup",
-    "dir": "low",
-    "label": {
-     "en": "Best exchange rate",
-     "mt": "L-aħjar rata tal-kambju",
-     "it": "Miglior cambio"
     }
    }
   ]
@@ -843,21 +748,12 @@
     "key": "fx_margin",
     "label": "Kur marjı",
     "fmt": "pct"
-   },
-   {
-    "key": "speed",
-    "label": "Hız"
    }
   ],
   "score": [
    {
-    "key": "fee",
-    "w": 0.5,
-    "dir": "low"
-   },
-   {
     "key": "fx_margin",
-    "w": 0.5,
+    "w": 1.0,
     "dir": "low"
    }
   ],
@@ -1074,10 +970,6 @@
     "key": "tv",
     "label": "TV",
     "fmt": "bool"
-   },
-   {
-    "key": "contract",
-    "label": "Taahhüt"
    }
   ],
   "score": [
@@ -1341,18 +1233,7 @@
     "label": "Öne çıkan"
    }
   ],
-  "score": [
-   {
-    "key": "rating",
-    "w": 0.8,
-    "dir": "high"
-   },
-   {
-    "key": "reviews",
-    "w": 0.2,
-    "dir": "high"
-   }
-  ],
+  "score": [],
   "intro_en": "Malta & Gozo restaurants by area, cuisine and budget, with fresh picks every day.",
   "title_mt": "Restoranti",
   "intro_mt": "Restoranti f'Malta u Għawdex skont iż-żona, il-kċina u l-baġit, b'għażliet ġodda kuljum.",
