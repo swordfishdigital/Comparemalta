@@ -831,6 +831,61 @@
    "tv": false,
    "contract": null,
    "note": "Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra. Only in Attard, Balzan, Birkirkara, Mosta, Qormi and San Gwann"
+  },
+  {
+   "provider": "GO",
+   "product": "Boost Mix 300Mbps",
+   "url": "https://www.go.com.mt/",
+   "source_url": "https://www.go.com.mt/homepack/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 300,
+   "price": 27.99,
+   "tv": true,
+   "note": "24-month agreement. One TV stream free. €1 off a month with direct debit"
+  },
+  {
+   "provider": "GO",
+   "product": "Super Mix 500Mbps",
+   "url": "https://www.go.com.mt/",
+   "source_url": "https://www.go.com.mt/homepack/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 500,
+   "price": 30.99,
+   "tv": true,
+   "note": "24-month agreement. First 3 months free. One TV stream free. €1 off with direct debit"
+  },
+  {
+   "provider": "GO",
+   "product": "Giga Mix 1Gbps",
+   "url": "https://www.go.com.mt/",
+   "source_url": "https://www.go.com.mt/homepack/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 1000,
+   "price": 40.99,
+   "tv": true,
+   "note": "24-month agreement. First 6 months free, free Smart Wi-Fi. One TV stream free"
+  },
+  {
+   "provider": "Melita",
+   "product": "Internet Fibre Power 100Mbps",
+   "url": "https://www.melita.com/",
+   "source_url": "https://www.melita.com/internet/fibre-powered-internet/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 100,
+   "price": 19.95,
+   "tv": false,
+   "note": "24-month contract. €24.95 on a monthly contract. €5 off with an Endless mobile plan"
+  },
+  {
+   "provider": "Melita",
+   "product": "Internet Fibre Power 1Gbps",
+   "url": "https://www.melita.com/",
+   "source_url": "https://www.melita.com/internet/fibre-powered-internet/",
+   "checked": "2026-12-17T10:00:00+00:00",
+   "speed_mbps": 1000,
+   "price": 36.95,
+   "tv": false,
+   "note": "24-month contract. €41.95 on a monthly contract. €5 off with an Endless mobile plan"
   }
  ],
  "insurance": [
