@@ -303,7 +303,7 @@ def static_pages(seo):
                     body.append(f'<p class="art-body">{html.escape(_txt(sec["intro"], lang))}</p>')
                 md += [f"## {h}", ""]
                 if sec.get("links"):
-                    body.append('<p class="art-acts">' + " ".join(f'<a class="btn blue" href="{html.escape(x["url"].replace("/en/", f"/{lang}/"))}">{html.escape(_txt(x["label"], lang))} →</a>' for x in sec["links"]) + "</p>")
+                    body.append('<p class="art-acts">' + " ".join((f'<a class="btn blue" href="{html.escape(x["url"].replace("/en/", f"/{lang}/"))}">{html.escape(_txt(x["label"], lang))} →</a>' if x.get("href") else f'<a class="btn" href="{html.escape(x["url"])}" target="_blank" rel="noopener">{html.escape(_txt(x["label"], lang))} ↗</a>') for x in sec["links"]) + "</p>")
                 sv = sec.get("video")
                 if sv:
                     body.append(f'<figure class="art-video"><video src="../../../{html.escape(sv["src"])}" poster="../../../{html.escape(sv.get("poster") or "")}" controls playsinline preload="none"></video>'
