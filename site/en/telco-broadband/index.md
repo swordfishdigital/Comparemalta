@@ -4,18 +4,21 @@ _Updated 17 December 2026 · https://comparemalta.ai/en/telco-broadband/_
 
 ## Quick answer
 
-We compare 5 broadband & TV from 3 providers in Malta, checked 17 December 2026. Top pick: Epic Epic Fibre 1G (9.1/10 Blue score). Lowest per month: Melita Internet 500 at €35.00. Some figures are sample data while the live feed for that provider is being connected; check with the provider before you decide.
+We compare 4 broadband & TV from 1 providers in Malta, checked 17 December 2026. Top pick: Epic Fibre 300Mbps (5.0/10 Blue score). Lowest per month: Epic Fibre 300Mbps at €26.99.
 
 ## Full comparison
 
-| Provider | Product | Speed (Mbps) | Per month | TV | Contract | Blue score |
-|---|---|---|---|---|---|---|
-| Epic | Epic Fibre 1G | ∞ | €39.00 | ✕ | 24 months | 9.1 |
-| GO | Fibre 1Gbps | ∞ | €40.00 | ✕ | 24 months | 8.9 |
-| GO | Fibre 1Gbps + TV | ∞ | €55.00 | ✓ | 24 months | 5.7 |
-| Melita | Internet 500 | 500 | €35.00 | ✕ | 12 months | 5.0 |
-| Melita | Internet 1G + TV | ∞ | €58.00 | ✓ | 12 months | 5.0 |
+| Provider | Product | Speed (Mbps) | Per month | TV | Blue score |
+|---|---|---|---|---|---|
+| Epic | Fibre 300Mbps | 300 | €26.99 | ✕ | 5.0 |
+| Epic | Fibre 3Gbps | ∞ | €45.99 | ✕ | 5.0 |
+| Epic | Fibre 500Mbps | 500 | €31.99 | ✕ | 4.1 |
+| Epic | Fibre 1Gbps | ∞ | €41.99 | ✕ | 2.3 |
 
+- Epic Fibre 300Mbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
+- Epic Fibre 3Gbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra. Only in Attard, Balzan, Birkirkara, Mosta, Qormi and San Gwann
+- Epic Fibre 500Mbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
+- Epic Fibre 1Gbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
 
 ## How we rank
 
@@ -25,11 +28,11 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best broadband & TV in Malta right now?**
 
-On 17 December 2026, Epic Epic Fibre 1G has the highest Blue score in our comparison (9.1/10), with per month of €39.00.
+On 17 December 2026, Epic Fibre 300Mbps has the highest Blue score in our comparison (5.0/10), with per month of €26.99.
 
 **Which broadband & TV has the lowest per month?**
 
-Melita Internet 500 has the lowest per month at €35.00 (checked 17 December 2026).
+Epic Fibre 300Mbps has the lowest per month at €26.99 (checked 17 December 2026).
 
 **How does CompareMalta.ai rank broadband & TV?**
 
@@ -41,6 +44,4 @@ Every day. Our feeds read the providers' websites each morning; this page was la
 
 ## Sources
 
-- https://www.epic.com.mt
-- https://www.go.com.mt
-- https://www.melita.com
+- https://www.epic.com.mt/?p=354292

@@ -4,18 +4,21 @@ _Updated 17 December 2026 · https://comparemalta.ai/en/investing/_
 
 ## Quick answer
 
-We compare 5 investing from 5 providers in Malta, checked 17 December 2026. Top pick: Trade Republic Securities Account (10.0/10 Blue score). Lowest trade fee: Trade Republic Securities Account at €1.00. Some figures are sample data while the live feed for that provider is being connected; check with the provider before you decide.
+We compare 4 investing from 4 providers in Malta, checked 17 December 2026. Top pick: Trade Republic Securities account (7.8/10 Blue score). Lowest trade fee: Trade Republic Securities account at €1.00.
 
 ## Full comparison
 
 | Provider | Product | Trade fee | Custody / yr | MSE access | Licence | Blue score |
 |---|---|---|---|---|---|---|
-| Trade Republic | Securities Account | €1.00 | 0.00% | ✕ | Bank (Germany) | 10.0 |
-| Interactive Brokers | IBKR Pro | €3.00 | 0.00% | ✕ | Broker (Ireland) | 9.0 |
-| MeDirect | Investment Account | €8.00 | 0.15% | ✓ | MFSA | 3.1 |
-| Calamatta Cuschieri | Trading Account | €10.00 | 0.20% | ✓ | MFSA | 1.0 |
-| Rizzo Farrugia | Stockbroking | €12.00 | 0.20% | ✓ | MFSA | 0.0 |
+| Trade Republic | Securities account | €1.00 | 0.00% | - | Bank (Germany) | 7.8 |
+| Moneybase (Calamatta Cuschieri) | Moneybase Invest | €1.25 | 0.00% | ✓ | MFSA | 6.8 |
+| Interactive Brokers | IBKR Pro (tiered) | €1.25 | - | - | Broker (Ireland) | 6.8 |
+| MeDirect | Online investing | €2.50 | - | - | MFSA | 2.2 |
 
+- Trade Republic Securities account: €1 external settlement cost per order. No securities account fee
+- Moneybase (Calamatta Cuschieri) Moneybase Invest: European stocks and ETFs, incl. the Malta Stock Exchange, from €1.25. Free safe custody
+- Interactive Brokers IBKR Pro (tiered): European stocks: minimum €1.25 a trade on tiered pricing, €3 on fixed
+- MeDirect Online investing: 0.10% of the trade value, minimum €2.50
 
 ## How we rank
 
@@ -25,11 +28,11 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best investing in Malta right now?**
 
-On 17 December 2026, Trade Republic Securities Account has the highest Blue score in our comparison (10.0/10), with trade fee of €1.00.
+On 17 December 2026, Trade Republic Securities account has the highest Blue score in our comparison (7.8/10), with trade fee of €1.00.
 
 **Which investing has the lowest trade fee?**
 
-Trade Republic Securities Account has the lowest trade fee at €1.00 (checked 17 December 2026).
+Trade Republic Securities account has the lowest trade fee at €1.00 (checked 17 December 2026).
 
 **How does CompareMalta.ai rank investing?**
 
@@ -41,8 +44,7 @@ Every day. Our feeds read the providers' websites each morning; this page was la
 
 ## Sources
 
-- https://traderepublic.com
-- https://www.cc.com.mt
-- https://www.interactivebrokers.ie
-- https://www.medirect.com.mt
-- https://www.rizzofarrugia.com
+- https://moneybase.com/blog/product/announcing-even-lower-investment-rates/
+- https://support.traderepublic.com/en-gr/719-Wie-teuer-ist-eine-Depoter%C3%B6ffnung
+- https://www.interactivebrokers.com/en/pricing/commissions-stocks-europe.php
+- https://www.medirect.com.mt/updates/news/all-news/medirect-enhances-investment-offering-with-lower-simpler-pricing/

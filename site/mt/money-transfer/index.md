@@ -4,38 +4,35 @@ _Aġġornat 17 Diċembru 2026 · https://comparemalta.ai/mt/money-transfer/_
 
 ## Tweġiba qasira
 
-Inqabblu 6 prodotti ta' Trasferiment ta' Flus minn 5-il fornitur f'Malta, iċċekkjati 17 Diċembru 2026. L-ewwel għażla: Revolut (9.0/10 Blue score). L-iktar baxx miżata: Revolut b'€0. Xi figuri huma data ta' kampjun sakemm jitqabbad il-feed live ta' dak il-fornitur; iċċekkja mal-fornitur qabel tiddeċiedi.
+Inqabblu 2 prodotti ta' Trasferiment ta' Flus minn 2-il fornitur f'Malta, iċċekkjati 17 Diċembru 2026. L-ewwel għażla: Wise Bank transfer (5.0/10 Blue score). L-iktar baxx marġni tal-kambju: Wise Bank transfer b'0.00%.
 
 ## Paragun sħiħ
 
-| Fornitur | Rotta | Miżata | Marġni tal-kambju | Ħeffa | Blue score |
-|---|---|---|---|---|---|
-| Revolut | EUR→GBP | €0 | 0.50% | Instant | 9.0 |
-| wamo | EUR→USD (business) | €0 | 0.70% | Instant (convert) | 8.6 |
-| Wise | EUR→GBP | €4.30 | 0.00% | Same day | 8.2 |
-| Wise | EUR→TRY | €6.10 | 0.00% | Same day | 7.5 |
-| Western Union | EUR→TRY | €5.00 | 2.00% | Minutes | 3.9 |
-| Bank of Valletta | EUR→GBP | €12.00 | 2.50% | 1-2 days | 0.0 |
+| Fornitur | Rotta | Miżata | Marġni tal-kambju | Blue score |
+|---|---|---|---|---|
+| Wise | EUR→USD | €1.54 | 0.00% | 5.0 |
+| Revolut | EUR→any currency | - | 0.00% | 5.0 |
 
-- wamo: Business accounts only. No FX fee, margin included in the rate (about 0.6% to 0.9% against mid-market on 14 Dec 2026). Sending abroad adds your plan's transfer fee.
+- Wise Bank transfer: Plus 0.47% of the amount converted, at the mid-market rate
+- Revolut Standard plan: No fair-usage fee up to €1,000 a month, 1% above that
 
 ## Kif nikklassifikaw
 
-L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, terminu, depożitu, munita) u qatt ma nqabblu tipi differenti ta' prodott flimkien; imbagħad jirbaħ l-inqas spiża totali. Il-Blue score (0 sa 10) jiġbor dan għall-veduta standard u jiżen: Miżata 50%, Marġni tal-kambju 50%. Ħadd ma jista' jħallas għal post aħjar.
+L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, terminu, depożitu, munita) u qatt ma nqabblu tipi differenti ta' prodott flimkien; imbagħad jirbaħ l-inqas spiża totali. Il-Blue score (0 sa 10) jiġbor dan għall-veduta standard u jiżen: Marġni tal-kambju 100%. Ħadd ma jista' jħallas għal post aħjar.
 
 ## Mistoqsijiet u tweġibiet
 
 **X'inhu l-aħjar Trasferiment ta' Flus f'Malta bħalissa?**
 
-Fil-17 Diċembru 2026, Revolut għandu l-ogħla Blue score fil-paragun tagħna (9.0/10), b'miżata ta' €0.
+Fil-17 Diċembru 2026, Wise Bank transfer għandu l-ogħla Blue score fil-paragun tagħna (5.0/10), b'marġni tal-kambju ta' 0.00%.
 
-**Liema Trasferiment ta' Flus għandu l-iktar baxx miżata?**
+**Liema Trasferiment ta' Flus għandu l-iktar baxx marġni tal-kambju?**
 
-Revolut għandu l-iktar baxx miżata, €0 (iċċekkjat 17 Diċembru 2026).
+Wise Bank transfer għandu l-iktar baxx marġni tal-kambju, 0.00% (iċċekkjat 17 Diċembru 2026).
 
 **Kif jikklassifika CompareMalta.ai Trasferiment ta' Flus?**
 
-Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Miżata 50%, Marġni tal-kambju 50%. Il-klassifiki huma indipendenti u ma jinxtrawx.
+Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Marġni tal-kambju 100%. Il-klassifiki huma indipendenti u ma jinxtrawx.
 
 **Kemm-il darba jiġu aġġornati dawn il-Trasferiment ta' Flus?**
 
@@ -43,8 +40,5 @@ Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-pa�
 
 ## Sorsi
 
-- https://wamo.io/currency-exchange
-- https://wise.com
-- https://www.bov.com
-- https://www.revolut.com
-- https://www.westernunion.com
+- https://wise.com/mt/wishes/
+- https://www.revolut.com/en-MT/our-pricing-plans/

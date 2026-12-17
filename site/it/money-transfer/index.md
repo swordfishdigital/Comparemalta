@@ -4,38 +4,35 @@ _Aggiornato il 17 dicembre 2026 · https://comparemalta.ai/it/money-transfer/_
 
 ## Risposta rapida
 
-Confrontiamo 6 offerte di trasferimenti di denaro di 5 fornitori a Malta, verificate il 17 dicembre 2026. Prima scelta: Revolut (9,0/10 Blue score). Commissione più basso: Revolut con €0. Alcuni valori sono dati di esempio finché non colleghiamo il feed live di quel fornitore; verifica con il fornitore prima di decidere.
+Confrontiamo 2 offerte di trasferimenti di denaro di 2 fornitori a Malta, verificate il 17 dicembre 2026. Prima scelta: Wise Bank transfer (5,0/10 Blue score). Margine cambio più basso: Wise Bank transfer con 0,00%.
 
 ## Confronto completo
 
-| Fornitore | Tratta | Commissione | Margine cambio | Velocità | Blue score |
-|---|---|---|---|---|---|
-| Revolut | EUR→GBP | €0 | 0,50% | Instant | 9,0 |
-| wamo | EUR→USD (business) | €0 | 0,70% | Instant (convert) | 8,6 |
-| Wise | EUR→GBP | €4,30 | 0,00% | Same day | 8,2 |
-| Wise | EUR→TRY | €6,10 | 0,00% | Same day | 7,5 |
-| Western Union | EUR→TRY | €5,00 | 2,00% | Minutes | 3,9 |
-| Bank of Valletta | EUR→GBP | €12,00 | 2,50% | 1-2 days | 0,0 |
+| Fornitore | Tratta | Commissione | Margine cambio | Blue score |
+|---|---|---|---|---|
+| Wise | EUR→USD | €1,54 | 0,00% | 5,0 |
+| Revolut | EUR→any currency | - | 0,00% | 5,0 |
 
-- wamo: Business accounts only. No FX fee, margin included in the rate (about 0.6% to 0.9% against mid-market on 14 Dec 2026). Sending abroad adds your plan's transfer fee.
+- Wise Bank transfer: Plus 0.47% of the amount converted, at the mid-market rate
+- Revolut Standard plan: No fair-usage fee up to €1,000 a month, 1% above that
 
 ## Come classifichiamo
 
-Prima nascondiamo i prodotti non adatti alle tue esigenze (importo, durata, anticipo, valuta) e non mettiamo mai in classifica insieme prodotti di tipo diverso; poi vince il costo totale più basso. Il Blue score (da 0 a 10) riassume questo nella vista predefinita e pesa: Commissione 50%, Margine cambio 50%. Nessuno può pagare per una posizione migliore.
+Prima nascondiamo i prodotti non adatti alle tue esigenze (importo, durata, anticipo, valuta) e non mettiamo mai in classifica insieme prodotti di tipo diverso; poi vince il costo totale più basso. Il Blue score (da 0 a 10) riassume questo nella vista predefinita e pesa: Margine cambio 100%. Nessuno può pagare per una posizione migliore.
 
 ## Domande e risposte
 
 **Qual è la migliore offerta di trasferimenti di denaro a Malta in questo momento?**
 
-Il 17 dicembre 2026, Revolut ha il Blue score più alto del nostro confronto (9,0/10), con commissione pari a €0.
+Il 17 dicembre 2026, Wise Bank transfer ha il Blue score più alto del nostro confronto (5,0/10), con margine cambio pari a 0,00%.
 
-**Quale offerta di trasferimenti di denaro ha il valore più basso di commissione?**
+**Quale offerta di trasferimenti di denaro ha il valore più basso di margine cambio?**
 
-Revolut ha il valore più basso di commissione: €0 (verificato il 17 dicembre 2026).
+Wise Bank transfer ha il valore più basso di margine cambio: 0,00% (verificato il 17 dicembre 2026).
 
 **Come classifica CompareMalta.ai le offerte di trasferimenti di denaro?**
 
-Ogni prodotto riceve un Blue score da 0 a 10 con questi pesi: Commissione 50%, Margine cambio 50%. Le classifiche sono indipendenti e non si possono comprare.
+Ogni prodotto riceve un Blue score da 0 a 10 con questi pesi: Margine cambio 100%. Le classifiche sono indipendenti e non si possono comprare.
 
 **Ogni quanto vengono aggiornati questi dati?**
 
@@ -43,8 +40,5 @@ Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pag
 
 ## Fonti
 
-- https://wamo.io/currency-exchange
-- https://wise.com
-- https://www.bov.com
-- https://www.revolut.com
-- https://www.westernunion.com
+- https://wise.com/mt/wishes/
+- https://www.revolut.com/en-MT/our-pricing-plans/

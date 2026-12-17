@@ -4,19 +4,23 @@ _Updated 17 December 2026 · https://comparemalta.ai/en/mortgages/_
 
 ## Quick answer
 
-We compare 6 home loans from 6 providers in Malta, checked 17 December 2026. Top pick for each option: Fixed 5Y: BNF Bank Home Loan Fixed 5Y (3.75%); Variable: APS Bank Home Loan (2.45%). Some figures are sample data while the live feed for that provider is being connected; check with the provider before you decide.
+We compare 5 home loans from 4 providers in Malta, checked 17 December 2026. Top pick for each option: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2.10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1.50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2.45%); Variable: BNF Bank Home Loan (variable) (2.70%).
 
 ## Full comparison
 
 | Provider | Product | Type | Rate | Max LTV | Max term | First-time buyer | Blue score |
 |---|---|---|---|---|---|---|---|
-| APS Bank | Home Loan | Variable | 2.45% | 90% | 40 | ✓ | 10.0 |
-| MeDirect | Home Loan | Variable | 3.40% | 90% | 40 | ✓ | 2.7 |
-| Bank of Valletta | Home Loan | Variable | 3.50% | 90% | 40 | ✓ | 1.9 |
-| Lombard Bank | Home Loan | Variable | 3.55% | 85% | 35 | ✓ | 1.5 |
-| HSBC Malta | Home Loan | Variable | 3.60% | 90% | 40 | ✓ | 1.2 |
-| BNF Bank | Home Loan Fixed 5Y | Fixed 5Y | 3.75% | 85% | 35 | ✕ | 0.0 |
+| Bank of Valletta | HomeFirst | Fixed 3Y, then variable | 1.50% | - | - | ✓ | 10.0 |
+| BNF Bank | Home Loan (2-year fixed) | Fixed 2Y | 2.10% | 90% | - | ✓ | 5.6 |
+| APS Bank | Fixed Interest Rate Home Loan | Fixed 5Y, then variable | 2.45% | - | - | ✓ | 3.0 |
+| BNF Bank | Home Loan (variable) | Variable | 2.70% | 90% | - | ✓ | 1.1 |
+| HSBC Malta | Classic Home Loan | Variable | 2.85% | 90% | 40 | ✓ | 0.0 |
 
+- Bank of Valletta HomeFirst: 1.50% fixed for 3 years, then 2.85%. APRC 2.64%
+- BNF Bank Home Loan (2-year fixed): Variable option 2.70%. First-time buyers contribute at least 10%
+- APS Bank Fixed Interest Rate Home Loan: 2.45% fixed for 5 years, then 2.90%. APRC 2.81%. Processing and legal fees refunded for first-time buyers
+- BNF Bank Home Loan (variable): Home loan base rate 2.20%
+- HSBC Malta Classic Home Loan: APRC 2.9%. 90% LTV on a primary residence, 75% on a second home
 
 ## How we rank
 
@@ -26,7 +30,7 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best home loans in Malta right now?**
 
-Top pick for each option: Fixed 5Y: BNF Bank Home Loan Fixed 5Y (3.75%); Variable: APS Bank Home Loan (2.45%). On 17 December 2026, APS Bank Home Loan has the highest Blue score in our comparison (10.0/10), with rate of 2.45%.
+Top pick for each option: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2.10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1.50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2.45%); Variable: BNF Bank Home Loan (variable) (2.70%). On 17 December 2026, Bank of Valletta HomeFirst has the highest Blue score in our comparison (10.0/10), with rate of 1.50%.
 
 **How does CompareMalta.ai rank home loans?**
 
@@ -38,9 +42,7 @@ Every day. Our feeds read the providers' websites each morning; this page was la
 
 ## Sources
 
-- https://www.apsbank.com.mt/home-loans
-- https://www.bnf.bank
-- https://www.bov.com
-- https://www.hsbc.com.mt
-- https://www.lombardmalta.com
-- https://www.medirect.com.mt
+- https://www.apsbank.com.mt/home-loans/
+- https://www.bnf.bank/personal/home-loan
+- https://www.bov.com/bov-homefirst-loan
+- https://www.hsbc.com.mt/home-loans/products/classic-home-loan/

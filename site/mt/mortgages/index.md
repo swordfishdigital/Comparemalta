@@ -4,19 +4,23 @@ _Aġġornat 17 Diċembru 2026 · https://comparemalta.ai/mt/mortgages/_
 
 ## Tweġiba qasira
 
-Inqabblu 6 prodotti ta' Self għad-Dar minn 6-il fornitur f'Malta, iċċekkjati 17 Diċembru 2026. L-ewwel għażla għal kull għażla: Fixed 5Y: BNF Bank Home Loan Fixed 5Y (3.75%); Variable: APS Bank Home Loan (2.45%). Xi figuri huma data ta' kampjun sakemm jitqabbad il-feed live ta' dak il-fornitur; iċċekkja mal-fornitur qabel tiddeċiedi.
+Inqabblu 5 prodotti ta' Self għad-Dar minn 4-il fornitur f'Malta, iċċekkjati 17 Diċembru 2026. L-ewwel għażla għal kull għażla: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2.10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1.50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2.45%); Variable: BNF Bank Home Loan (variable) (2.70%).
 
 ## Paragun sħiħ
 
 | Fornitur | Prodott | Tip | Rata | LTV massimu | Terminu massimu | L-ewwel dar | Blue score |
 |---|---|---|---|---|---|---|---|
-| APS Bank | Home Loan | Variable | 2.45% | 90% | 40 | ✓ | 10.0 |
-| MeDirect | Home Loan | Variable | 3.40% | 90% | 40 | ✓ | 2.7 |
-| Bank of Valletta | Home Loan | Variable | 3.50% | 90% | 40 | ✓ | 1.9 |
-| Lombard Bank | Home Loan | Variable | 3.55% | 85% | 35 | ✓ | 1.5 |
-| HSBC Malta | Home Loan | Variable | 3.60% | 90% | 40 | ✓ | 1.2 |
-| BNF Bank | Home Loan Fixed 5Y | Fixed 5Y | 3.75% | 85% | 35 | ✕ | 0.0 |
+| Bank of Valletta | HomeFirst | Fixed 3Y, then variable | 1.50% | - | - | ✓ | 10.0 |
+| BNF Bank | Home Loan (2-year fixed) | Fixed 2Y | 2.10% | 90% | - | ✓ | 5.6 |
+| APS Bank | Fixed Interest Rate Home Loan | Fixed 5Y, then variable | 2.45% | - | - | ✓ | 3.0 |
+| BNF Bank | Home Loan (variable) | Variable | 2.70% | 90% | - | ✓ | 1.1 |
+| HSBC Malta | Classic Home Loan | Variable | 2.85% | 90% | 40 | ✓ | 0.0 |
 
+- Bank of Valletta HomeFirst: 1.50% fixed for 3 years, then 2.85%. APRC 2.64%
+- BNF Bank Home Loan (2-year fixed): Variable option 2.70%. First-time buyers contribute at least 10%
+- APS Bank Fixed Interest Rate Home Loan: 2.45% fixed for 5 years, then 2.90%. APRC 2.81%. Processing and legal fees refunded for first-time buyers
+- BNF Bank Home Loan (variable): Home loan base rate 2.20%
+- HSBC Malta Classic Home Loan: APRC 2.9%. 90% LTV on a primary residence, 75% on a second home
 
 ## Kif nikklassifikaw
 
@@ -26,7 +30,7 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Self għad-Dar f'Malta bħalissa?**
 
-L-ewwel għażla għal kull għażla: Fixed 5Y: BNF Bank Home Loan Fixed 5Y (3.75%); Variable: APS Bank Home Loan (2.45%). Fil-17 Diċembru 2026, APS Bank Home Loan għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'rata ta' 2.45%.
+L-ewwel għażla għal kull għażla: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2.10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1.50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2.45%); Variable: BNF Bank Home Loan (variable) (2.70%). Fil-17 Diċembru 2026, Bank of Valletta HomeFirst għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'rata ta' 1.50%.
 
 **Kif jikklassifika CompareMalta.ai Self għad-Dar?**
 
@@ -38,9 +42,7 @@ Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-pa�
 
 ## Sorsi
 
-- https://www.apsbank.com.mt/home-loans
-- https://www.bnf.bank
-- https://www.bov.com
-- https://www.hsbc.com.mt
-- https://www.lombardmalta.com
-- https://www.medirect.com.mt
+- https://www.apsbank.com.mt/home-loans/
+- https://www.bnf.bank/personal/home-loan
+- https://www.bov.com/bov-homefirst-loan
+- https://www.hsbc.com.mt/home-loans/products/classic-home-loan/

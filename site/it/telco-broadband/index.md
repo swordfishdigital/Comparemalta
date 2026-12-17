@@ -4,18 +4,21 @@ _Aggiornato il 17 dicembre 2026 · https://comparemalta.ai/it/telco-broadband/_
 
 ## Risposta rapida
 
-Confrontiamo 5 offerte di internet casa e TV di 3 fornitori a Malta, verificate il 17 dicembre 2026. Prima scelta: Epic Epic Fibre 1G (9,1/10 Blue score). Al mese più basso: Melita Internet 500 con €35,00. Alcuni valori sono dati di esempio finché non colleghiamo il feed live di quel fornitore; verifica con il fornitore prima di decidere.
+Confrontiamo 4 offerte di internet casa e TV di 1 fornitori a Malta, verificate il 17 dicembre 2026. Prima scelta: Epic Fibre 300Mbps (5,0/10 Blue score). Al mese più basso: Epic Fibre 300Mbps con €26,99.
 
 ## Confronto completo
 
-| Fornitore | Prodotto | Velocità (Mbps) | Al mese | TV | Contratto | Blue score |
-|---|---|---|---|---|---|---|
-| Epic | Epic Fibre 1G | ∞ | €39,00 | ✕ | 24 months | 9,1 |
-| GO | Fibre 1Gbps | ∞ | €40,00 | ✕ | 24 months | 8,9 |
-| GO | Fibre 1Gbps + TV | ∞ | €55,00 | ✓ | 24 months | 5,7 |
-| Melita | Internet 500 | 500 | €35,00 | ✕ | 12 months | 5,0 |
-| Melita | Internet 1G + TV | ∞ | €58,00 | ✓ | 12 months | 5,0 |
+| Fornitore | Prodotto | Velocità (Mbps) | Al mese | TV | Blue score |
+|---|---|---|---|---|---|
+| Epic | Fibre 300Mbps | 300 | €26,99 | ✕ | 5,0 |
+| Epic | Fibre 3Gbps | ∞ | €45,99 | ✕ | 5,0 |
+| Epic | Fibre 500Mbps | 500 | €31,99 | ✕ | 4,1 |
+| Epic | Fibre 1Gbps | ∞ | €41,99 | ✕ | 2,3 |
 
+- Epic Fibre 300Mbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
+- Epic Fibre 3Gbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra. Only in Attard, Balzan, Birkirkara, Mosta, Qormi and San Gwann
+- Epic Fibre 500Mbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
+- Epic Fibre 1Gbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
 
 ## Come classifichiamo
 
@@ -25,11 +28,11 @@ Prima nascondiamo i prodotti non adatti alle tue esigenze (importo, durata, anti
 
 **Qual è la migliore offerta di internet casa e TV a Malta in questo momento?**
 
-Il 17 dicembre 2026, Epic Epic Fibre 1G ha il Blue score più alto del nostro confronto (9,1/10), con al mese pari a €39,00.
+Il 17 dicembre 2026, Epic Fibre 300Mbps ha il Blue score più alto del nostro confronto (5,0/10), con al mese pari a €26,99.
 
 **Quale offerta di internet casa e TV ha il valore più basso di al mese?**
 
-Melita Internet 500 ha il valore più basso di al mese: €35,00 (verificato il 17 dicembre 2026).
+Epic Fibre 300Mbps ha il valore più basso di al mese: €26,99 (verificato il 17 dicembre 2026).
 
 **Come classifica CompareMalta.ai le offerte di internet casa e TV?**
 
@@ -41,6 +44,4 @@ Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pag
 
 ## Fonti
 
-- https://www.epic.com.mt
-- https://www.go.com.mt
-- https://www.melita.com
+- https://www.epic.com.mt/?p=354292

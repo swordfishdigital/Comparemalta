@@ -4,18 +4,21 @@ _Aġġornat 17 Diċembru 2026 · https://comparemalta.ai/mt/telco-broadband/_
 
 ## Tweġiba qasira
 
-Inqabblu 5 prodotti ta' Internet u TV minn 3-il fornitur f'Malta, iċċekkjati 17 Diċembru 2026. L-ewwel għażla: Epic Epic Fibre 1G (9.1/10 Blue score). L-iktar baxx fix-xahar: Melita Internet 500 b'€35.00. Xi figuri huma data ta' kampjun sakemm jitqabbad il-feed live ta' dak il-fornitur; iċċekkja mal-fornitur qabel tiddeċiedi.
+Inqabblu 4 prodotti ta' Internet u TV minn 1-il fornitur f'Malta, iċċekkjati 17 Diċembru 2026. L-ewwel għażla: Epic Fibre 300Mbps (5.0/10 Blue score). L-iktar baxx fix-xahar: Epic Fibre 300Mbps b'€26.99.
 
 ## Paragun sħiħ
 
-| Fornitur | Prodott | Veloċità (Mbps) | Fix-xahar | TV | Kuntratt | Blue score |
-|---|---|---|---|---|---|---|
-| Epic | Epic Fibre 1G | ∞ | €39.00 | ✕ | 24 months | 9.1 |
-| GO | Fibre 1Gbps | ∞ | €40.00 | ✕ | 24 months | 8.9 |
-| GO | Fibre 1Gbps + TV | ∞ | €55.00 | ✓ | 24 months | 5.7 |
-| Melita | Internet 500 | 500 | €35.00 | ✕ | 12 months | 5.0 |
-| Melita | Internet 1G + TV | ∞ | €58.00 | ✓ | 12 months | 5.0 |
+| Fornitur | Prodott | Veloċità (Mbps) | Fix-xahar | TV | Blue score |
+|---|---|---|---|---|---|
+| Epic | Fibre 300Mbps | 300 | €26.99 | ✕ | 5.0 |
+| Epic | Fibre 3Gbps | ∞ | €45.99 | ✕ | 5.0 |
+| Epic | Fibre 500Mbps | 500 | €31.99 | ✕ | 4.1 |
+| Epic | Fibre 1Gbps | ∞ | €41.99 | ✕ | 2.3 |
 
+- Epic Fibre 300Mbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
+- Epic Fibre 3Gbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra. Only in Attard, Balzan, Birkirkara, Mosta, Qormi and San Gwann
+- Epic Fibre 500Mbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
+- Epic Fibre 1Gbps: Half price for the first 12 months. €2 off a month with AutoPay. Excise tax extra
 
 ## Kif nikklassifikaw
 
@@ -25,11 +28,11 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Internet u TV f'Malta bħalissa?**
 
-Fil-17 Diċembru 2026, Epic Epic Fibre 1G għandu l-ogħla Blue score fil-paragun tagħna (9.1/10), b'fix-xahar ta' €39.00.
+Fil-17 Diċembru 2026, Epic Fibre 300Mbps għandu l-ogħla Blue score fil-paragun tagħna (5.0/10), b'fix-xahar ta' €26.99.
 
 **Liema Internet u TV għandu l-iktar baxx fix-xahar?**
 
-Melita Internet 500 għandu l-iktar baxx fix-xahar, €35.00 (iċċekkjat 17 Diċembru 2026).
+Epic Fibre 300Mbps għandu l-iktar baxx fix-xahar, €26.99 (iċċekkjat 17 Diċembru 2026).
 
 **Kif jikklassifika CompareMalta.ai Internet u TV?**
 
@@ -41,6 +44,4 @@ Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-pa�
 
 ## Sorsi
 
-- https://www.epic.com.mt
-- https://www.go.com.mt
-- https://www.melita.com
+- https://www.epic.com.mt/?p=354292

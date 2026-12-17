@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:33:14+00:00",
+ "updated": "2026-12-17T10:53:38+00:00",
  "date": "2026-12-17",
  "picks": [
   {
@@ -12,29 +12,9 @@
    "highlight": "Turkish kebab and döner chain, 7 branches across Malta, delivery",
    "url": "https://kebabfactory.com.mt",
    "maps": "https://www.google.com/maps/search/?api=1&query=Kebab+Factory+Malta",
-   "featured": true
-  },
-  {
-   "provider": "Crust",
-   "area": "St. Julian's",
-   "cuisine": "Pizza",
-   "price_level": 1,
-   "rating": 4.5,
-   "reviews": 1200,
-   "highlight": "Sourdough pizza",
-   "url": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta"
-  },
-  {
-   "provider": "Tartarun",
-   "area": "Marsaxlokk",
-   "cuisine": "Seafood",
-   "price_level": 3,
-   "rating": 4.6,
-   "reviews": 1400,
-   "highlight": "Catch of the day",
-   "url": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta"
+   "featured": true,
+   "source_url": "https://kebabfactory.com.mt",
+   "checked": "2026-12-17T10:00:00+00:00"
   }
  ]
 }
