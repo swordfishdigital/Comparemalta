@@ -62,36 +62,24 @@
    "table": {
     "columns": [
      {
-      "en": "Rank",
-      "mt": "Post",
-      "it": "Posizione"
+      "label": {
+       "en": "Monthly visits from Malta",
+       "mt": "Żjarat fix-xahar minn Malta",
+       "it": "Visite mensili da Malta"
+      }
      },
      {
-      "en": "Player",
-      "mt": "Plejer",
-      "it": "Protagonista"
-     },
-     {
-      "en": "Monthly visits from Malta",
-      "mt": "Żjarat fix-xahar minn Malta",
-      "it": "Visite mensili da Malta"
-     },
-     {
-      "en": "Origin",
-      "mt": "Oriġini",
-      "it": "Origine"
+      "label": {
+       "en": "Origin",
+       "mt": "Oriġini",
+       "it": "Origine"
+      }
      }
     ],
     "rows": [
      {
-      "name": "Amazon",
+      "name": "1. Amazon",
       "cells": [
-       {
-        "p": "1"
-       },
-       {
-        "p": "Amazon"
-       },
        {
         "p": "469K"
        },
@@ -105,14 +93,8 @@
       ]
      },
      {
-      "name": "AliExpress",
+      "name": "2. AliExpress",
       "cells": [
-       {
-        "p": "2"
-       },
-       {
-        "p": "AliExpress"
-       },
        {
         "p": "325K"
        },
@@ -126,14 +108,8 @@
       ]
      },
      {
-      "name": "Homemate",
+      "name": "3. Homemate",
       "cells": [
-       {
-        "p": "3"
-       },
-       {
-        "p": "Homemate"
-       },
        {
         "p": "292K"
        },
@@ -147,14 +123,8 @@
       ]
      },
      {
-      "name": "eBay",
+      "name": "4. eBay",
       "cells": [
-       {
-        "p": "4"
-       },
-       {
-        "p": "eBay"
-       },
        {
         "p": "264K"
        },
@@ -168,14 +138,8 @@
       ]
      },
      {
-      "name": "Temu",
+      "name": "5. Temu",
       "cells": [
-       {
-        "p": "5"
-       },
-       {
-        "p": "Temu"
-       },
        {
         "p": "189K"
        },
