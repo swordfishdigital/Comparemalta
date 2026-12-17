@@ -26,7 +26,7 @@
   "mt": "Fl-2025, 65.1% ta' dawk li jużaw l-internet f'Malta xtraw xi ħaġa online, madwar 279,000 persuna, skont l-Uffiċċju Nazzjonali tal-Istatistika. Is-suq jiswa madwar $450m sa $480m fis-sena, u huwa frammentat ħafna: l-ebda kumpanija ma għandha aktar minn 5%.\nMela min huma l-akbar plejers? Ikklassifikajnihom skont iż-żjarat fix-xahar minn Malta f'Ottubru 2026, billi għaddejna s-siti ta' kull marka flimkien, u biss siti fejn tista' tixtri tassew.",
   "it": "Nel 2025 il 65,1% degli utenti internet a Malta ha comprato qualcosa online, circa 279.000 persone, secondo l'Ufficio nazionale di statistica. Il mercato vale tra 450 e 480 milioni di dollari l'anno ed è molto frammentato: nessuna azienda supera il 5%.\nChi sono allora i protagonisti? Li abbiamo classificati in base alle visite mensili da Malta a ottobre 2026, sommando i siti di ogni marchio e contando solo i siti dove si può davvero comprare."
  },
- "hero_photo": "hero.jpg",
+ "hero_photo": "hero-v2.jpg",
  "hero_credit": {
   "own": true,
   "author": "CompareMalta.ai"
@@ -186,7 +186,7 @@
       "it": "Non esiste un Amazon Malta, eppure Amazon è il nome più grande dello shopping online maltese. Sommando il sito tedesco e quello britannico arrivano circa 469.000 visite al mese da Malta, più di chiunque altro. Amazon.de riceve ormai il doppio delle visite di amazon.co.uk, e dopo la Brexit solo gli ordini dai siti UE arrivano senza formalità doganali. Si comprano elettronica, libri, giocattoli e articoli per la casa, ma alcuni prodotti, come le batterie, non sempre vengono spediti a Malta."
      },
      "no_map": true,
-     "image": "article-img/malta-ecommerce-top-five-players/rank-1.jpg",
+     "image": "article-img/malta-ecommerce-top-five-players/rank-1-v2.jpg",
      "credit": {
       "own": true,
       "author": "CompareMalta.ai"
@@ -216,7 +216,7 @@
       "it": "Come singolo sito, AliExpress è il sito retail più visitato a Malta, con circa 325.000 visite al mese. Il servizio Choice, lanciato nel 2023, ha reso le consegne più rapide e prevedibili, ed è lì che molti maltesi comprano accessori per telefoni, gadget e ricambi. La maggior parte degli ordini arriva ancora dalla Cina, quindi il nuovo dazio UE sui pacchi di basso valore conterà."
      },
      "no_map": true,
-     "image": "article-img/malta-ecommerce-top-five-players/rank-2.jpg",
+     "image": "article-img/malta-ecommerce-top-five-players/rank-2-v2.jpg",
      "credit": {
       "own": true,
       "author": "CompareMalta.ai"
@@ -246,7 +246,7 @@
       "it": "La sorpresa della classifica. Homemate, la catena per casa, ferramenta e giardino, riceve circa 292.000 visite al mese, più di Temu, eBay o della sola Amazon UK. È il negozio con sede a Malta più visitato, e puoi anche ordinare dai punti vendita di Mrieħel, Mosta e Żejtun tramite Wolt con consegna a domicilio."
      },
      "no_map": true,
-     "image": "article-img/malta-ecommerce-top-five-players/rank-3.jpg",
+     "image": "article-img/malta-ecommerce-top-five-players/rank-3-v2.jpg",
      "credit": {
       "own": true,
       "author": "CompareMalta.ai"
@@ -320,7 +320,7 @@
       "it": "Il vecchio preferito. Nel sondaggio 2021 della Malta Communications Authority, il 57% degli acquirenti online indicava eBay come il sito più usato, davanti ad Amazon. Da allora è sceso, ma ebay.co.uk ed ebay.com insieme raccolgono ancora circa 264.000 visite al mese, per elettronica usata, ricambi auto e oggetti da collezione che sull'isola non si trovano."
      },
      "no_map": true,
-     "image": "article-img/malta-ecommerce-top-five-players/rank-4.jpg",
+     "image": "article-img/malta-ecommerce-top-five-players/rank-4-v2.jpg",
      "credit": {
       "own": true,
       "author": "CompareMalta.ai"
@@ -350,7 +350,7 @@
       "it": "Il più veloce a crescere. Temu è arrivato a Malta solo a ottobre 2023 e raccoglie già circa 189.000 visite al mese. A febbraio 2025 ha firmato un accordo con MaltaPost per l'ultimo miglio, quindi i suoi pacchi viaggiano ora sulla rete postale nazionale. Temu, come Shein e AliExpress, deve fare i conti con il nuovo dazio doganale UE sui pacchi economici extra UE."
      },
      "no_map": true,
-     "image": "article-img/malta-ecommerce-top-five-players/rank-5.jpg",
+     "image": "article-img/malta-ecommerce-top-five-players/rank-5-v2.jpg",
      "credit": {
       "own": true,
       "author": "CompareMalta.ai"
@@ -452,5 +452,5 @@
   }
  ],
  "author": "Hiero Sanchez",
- "hero_image": "article-img/malta-ecommerce-top-five-players/hero.jpg"
+ "hero_image": "article-img/malta-ecommerce-top-five-players/hero-v2.jpg"
 }

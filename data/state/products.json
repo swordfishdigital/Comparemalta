@@ -3,77 +3,77 @@
   "values": {
    "rate": 2.45
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.apsbank.com.mt/home-loans"
  },
  "savings::MeDirect|Fixed Term Deposit 1 Year": {
   "values": {
    "rate": 2.35
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.medirect.com.mt/save/fixed-term-deposit/"
  },
  "savings::MeDirect|Fixed Term Deposit 2 Years": {
   "values": {
    "rate": 2.4
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.medirect.com.mt/save/fixed-term-deposit/"
  },
  "savings::BNF Bank|Fixed Term Account 1 Year": {
   "values": {
    "rate": 2.2
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.bnf.bank/support/articles/interest-rates"
  },
  "savings::BNF Bank|Fixed Term Account 2 Years": {
   "values": {
    "rate": 2.25
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.bnf.bank/support/articles/interest-rates"
  },
  "savings::APS Bank|Fixed Term Deposit 1 Year": {
   "values": {
    "rate": 2.0
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.apsbank.com.mt/interest-rates/"
  },
  "savings::Lombard Bank|Term Deposit 1 Year": {
   "values": {
    "rate": 1.0
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.lombardmalta.com/en/on-euro-deposits"
  },
  "savings::HSBC Malta|Term Deposit 12 Months": {
   "values": {
    "rate": 1.0
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.hsbc.com.mt/savings-accounts/products/term-deposit/"
  },
  "telco-mobile::GO|Freedom Data (data only)": {
   "values": {
    "price": 15.99
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/"
  },
  "telco-mobile::GO|Freedom Data & Talk": {
   "values": {
    "price": 26.99
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/"
  },
  "telco-mobile::GO|Freedom Plus": {
   "values": {
    "price": 30.99
   },
-  "checked": "2026-12-17T08:05:42+00:00",
+  "checked": "2026-12-17T08:24:31+00:00",
   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/"
  }
 }
