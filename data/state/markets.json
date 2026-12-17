@@ -1,145 +1,145 @@
 {
- "updated": "2026-12-17T11:27:08+00:00",
+ "updated": "2026-12-17T19:52:41+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 6974.08,
-   "change_pct": -3.91
+   "price": 7184.63,
+   "change_pct": 1.96
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 47916.42,
-   "change_pct": -5.56
+   "price": 48908.73,
+   "change_pct": -0.49
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 26252.682,
-   "change_pct": -2.23
+   "price": 27318.148,
+   "change_pct": 5.15
   },
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 25087.69,
-   "change_pct": -2.02
+   "price": 25175.51,
+   "change_pct": -1.68
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10536.89,
-   "change_pct": -3.13
+   "price": 10596.25,
+   "change_pct": -2.58
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8040.85,
-   "change_pct": -2.3
+   "price": 8074.45,
+   "change_pct": -1.89
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6023.09,
-   "change_pct": -0.86
+   "price": 6051.28,
+   "change_pct": -0.4
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 10902.29,
-   "change_pct": 1.17
+   "price": 10891.46,
+   "change_pct": 1.07
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3691.8,
-   "change_pct": 0.06
+   "price": 3732.0,
+   "change_pct": 1.15
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 86.47,
-   "change_pct": 1.99
+   "price": 87.4,
+   "change_pct": 3.09
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0703,
-   "change_pct": -0.55
+   "price": 1.0727,
+   "change_pct": -0.33
   },
   {
    "name": "FTSE MIB",
    "symbol": "FTSEMIB.MI",
-   "price": 49020.74,
-   "change_pct": -1.54
+   "price": 49244.13,
+   "change_pct": -1.09
   },
   {
    "name": "IBEX 35",
    "symbol": "^IBEX",
-   "price": 18809.3,
-   "change_pct": -1.22
+   "price": 18838.2,
+   "change_pct": -1.07
   },
   {
    "name": "AEX",
    "symbol": "^AEX",
-   "price": 1097.99,
-   "change_pct": -0.36
+   "price": 1102.0,
+   "change_pct": 0.0
   },
   {
    "name": "SMI",
    "symbol": "^SSMI",
-   "price": 14661.81,
-   "change_pct": -1.39
+   "price": 14667.93,
+   "change_pct": -1.35
   },
   {
    "name": "Silver (USD/oz)",
    "symbol": "SI=F",
-   "price": 43.325,
-   "change_pct": 3.82
+   "price": 43.895,
+   "change_pct": 5.19
   },
   {
    "name": "WTI",
    "symbol": "CL=F",
-   "price": 79.85,
-   "change_pct": 3.01
+   "price": 80.66,
+   "change_pct": 4.05
   },
   {
    "name": "EU gas TTF (EUR/MWh)",
    "symbol": "TTF=F",
-   "price": 66.965,
-   "change_pct": -4.87
+   "price": 69.3,
+   "change_pct": -1.55
   },
   {
    "name": "Copper (USD/lb)",
    "symbol": "HG=F",
-   "price": 5.452,
-   "change_pct": 4.15
+   "price": 5.489,
+   "change_pct": 4.85
   },
   {
    "name": "Wheat (USc/bu)",
    "symbol": "ZW=F",
-   "price": 549.5,
-   "change_pct": 3.92
+   "price": 551.25,
+   "change_pct": 4.26
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 42739,
-   "change_pct": 4.14
+   "price": 42778,
+   "change_pct": 4.28
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1341.5,
-   "change_pct": 4.49
+   "price": 1387.35,
+   "change_pct": 9.7
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 53.19,
-   "change_pct": 2.88
+   "price": 53.8,
+   "change_pct": 6.77
   }
  ],
  "mse": [
@@ -338,8 +338,8 @@
   {
    "symbol": "TRI",
    "name": "Trident Estates plc",
-   "price": 1.1,
-   "change_pct": 5.77
+   "price": 1.2,
+   "change_pct": 15.38
   },
   {
    "symbol": "VBL",
@@ -350,7 +350,7 @@
  ],
  "mse_index": {
   "name": "MSE Equity Total Return Index",
-  "value": 10814.791,
-  "change_pct": 0.107
+  "value": 10839.755,
+  "change_pct": null
  }
 }
