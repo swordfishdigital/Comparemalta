@@ -251,7 +251,16 @@
    "BIST 100": "XU100.IS",
    "Gold (USD/oz)": "GC=F",
    "Brent": "BZ=F",
-   "EUR/USD": "EURUSD=X"
+   "EUR/USD": "EURUSD=X",
+   "FTSE MIB": "FTSEMIB.MI",
+   "IBEX 35": "^IBEX",
+   "AEX": "^AEX",
+   "SMI": "^SSMI",
+   "Silver (USD/oz)": "SI=F",
+   "WTI": "CL=F",
+   "EU gas TTF (EUR/MWh)": "TTF=F",
+   "Copper (USD/lb)": "HG=F",
+   "Wheat (USc/bu)": "ZW=F"
   },
   "crypto": [
    "bitcoin",
@@ -294,15 +303,18 @@
   "show": [
    "USD",
    "GBP",
-   "TRY",
    "CHF",
-   "JPY",
    "SEK",
    "NOK",
    "DKK",
    "PLN",
+   "CZK",
+   "HUF",
+   "RON",
+   "JPY",
    "CNY",
-   "AED"
+   "AED",
+   "TRY"
   ],
   "ecb_dfr": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=csvdata"
  },
