@@ -1,0 +1,492 @@
+{
+ "slug": "malta-ecommerce-top-five-players",
+ "date": "2026-12-17T09:45:00+00:00",
+ "topic": {
+  "en": "Shopping",
+  "mt": "Xiri",
+  "it": "Shopping"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Who runs online shopping in Malta? The five biggest players, from Amazon to Homemate",
+  "mt": "Min imexxi x-xiri online f'Malta? L-akbar ħamsa, minn Amazon sa Homemate",
+  "it": "Chi comanda lo shopping online a Malta? I cinque protagonisti, da Amazon a Homemate"
+ },
+ "summary": {
+  "en": "Two in three internet users in Malta now shop online, and most of the money goes abroad. We ranked the five biggest players by how often Malta visits them: Amazon, AliExpress, Homemate, eBay and Temu, plus Shein, Wolt and the new EU duty on cheap parcels.",
+  "mt": "Tnejn minn kull tlieta li jużaw l-internet f'Malta issa jixtru online, u l-biċċa l-kbira tal-flus imorru barra. Ikklassifikajna l-akbar ħamsa skont kemm iżuruhom minn Malta: Amazon, AliExpress, Homemate, eBay u Temu, flimkien ma' Shein, Wolt u d-dazju l-ġdid tal-UE fuq pakketti rħas.",
+  "it": "Due utenti internet su tre a Malta ormai comprano online, e gran parte dei soldi va all'estero. Abbiamo classificato i cinque protagonisti in base a quanto vengono visitati da Malta: Amazon, AliExpress, Homemate, eBay e Temu, più Shein, Wolt e il nuovo dazio UE sui pacchi economici."
+ },
+ "intro": {
+  "en": "In 2025, 65.1% of internet users in Malta bought something online, about 279,000 people, according to the National Statistics Office. The market is worth around $450m to $480m a year, and it is highly fragmented: no single company holds more than 5%.\nSo who are the biggest players? We ranked them by monthly visits from Malta in October 2026, counting each brand's sites together and only sites where you can actually buy.",
+  "mt": "Fl-2025, 65.1% ta' dawk li jużaw l-internet f'Malta xtraw xi ħaġa online, madwar 279,000 persuna, skont l-Uffiċċju Nazzjonali tal-Istatistika. Is-suq jiswa madwar $450m sa $480m fis-sena, u huwa frammentat ħafna: l-ebda kumpanija ma għandha aktar minn 5%.\nMela min huma l-akbar plejers? Ikklassifikajnihom skont iż-żjarat fix-xahar minn Malta f'Ottubru 2026, billi għaddejna s-siti ta' kull marka flimkien, u biss siti fejn tista' tixtri tassew.",
+  "it": "Nel 2025 il 65,1% degli utenti internet a Malta ha comprato qualcosa online, circa 279.000 persone, secondo l'Ufficio nazionale di statistica. Il mercato vale tra 450 e 480 milioni di dollari l'anno ed è molto frammentato: nessuna azienda supera il 5%.\nChi sono allora i protagonisti? Li abbiamo classificati in base alle visite mensili da Malta a ottobre 2026, sommando i siti di ogni marchio e contando solo i siti dove si può davvero comprare."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sponsor": {
+  "name": "Fora by ForInvest",
+  "gold": true,
+  "card": false,
+  "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "Discover Fora",
+   "mt": "Skopri Fora",
+   "it": "Scopri Fora"
+  },
+  "text": {
+   "en": "This article is supported by Fora, the social investment app from ForInvest.",
+   "mt": "Dan l-artiklu huwa appoġġjat minn Fora, l-app tal-investiment soċjali ta' ForInvest.",
+   "it": "Questo articolo è sostenuto da Fora, l'app di social investing di ForInvest."
+  }
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "The top five at a glance",
+    "mt": "L-ewwel ħamsa f'daqqa t'għajn",
+    "it": "I primi cinque in sintesi"
+   },
+   "table": {
+    "columns": [
+     {
+      "en": "Rank",
+      "mt": "Post",
+      "it": "Posizione"
+     },
+     {
+      "en": "Player",
+      "mt": "Plejer",
+      "it": "Protagonista"
+     },
+     {
+      "en": "Monthly visits from Malta",
+      "mt": "Żjarat fix-xahar minn Malta",
+      "it": "Visite mensili da Malta"
+     },
+     {
+      "en": "Origin",
+      "mt": "Oriġini",
+      "it": "Origine"
+     }
+    ],
+    "rows": [
+     {
+      "name": "Amazon",
+      "cells": [
+       {
+        "p": "1"
+       },
+       {
+        "p": "Amazon"
+       },
+       {
+        "p": "469K"
+       },
+       {
+        "p": {
+         "en": "Foreign",
+         "mt": "Barrani",
+         "it": "Estero"
+        }
+       }
+      ]
+     },
+     {
+      "name": "AliExpress",
+      "cells": [
+       {
+        "p": "2"
+       },
+       {
+        "p": "AliExpress"
+       },
+       {
+        "p": "325K"
+       },
+       {
+        "p": {
+         "en": "Foreign",
+         "mt": "Barrani",
+         "it": "Estero"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Homemate",
+      "cells": [
+       {
+        "p": "3"
+       },
+       {
+        "p": "Homemate"
+       },
+       {
+        "p": "292K"
+       },
+       {
+        "p": {
+         "en": "Based in Malta",
+         "mt": "Malti",
+         "it": "Con sede a Malta"
+        }
+       }
+      ]
+     },
+     {
+      "name": "eBay",
+      "cells": [
+       {
+        "p": "4"
+       },
+       {
+        "p": "eBay"
+       },
+       {
+        "p": "264K"
+       },
+       {
+        "p": {
+         "en": "Foreign",
+         "mt": "Barrani",
+         "it": "Estero"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Temu",
+      "cells": [
+       {
+        "p": "5"
+       },
+       {
+        "p": "Temu"
+       },
+       {
+        "p": "189K"
+       },
+       {
+        "p": {
+         "en": "Foreign",
+         "mt": "Barrani",
+         "it": "Estero"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Semrush Traffic Analytics, retail websites in Malta, October 2026. Amazon counts amazon.de and amazon.co.uk, eBay counts ebay.co.uk and ebay.com. Lidl Malta's site (200K) is left out because it is mainly used for weekly offers rather than online orders.",
+     "mt": "Semrush Traffic Analytics, siti tal-bejgħ bl-imnut f'Malta, Ottubru 2026. Amazon jgħodd amazon.de u amazon.co.uk, eBay jgħodd ebay.co.uk u ebay.com. Is-sit ta' Lidl Malta (200K) mhux inkluż għax jintuża l-aktar għall-offerti tal-ġimgħa u mhux għal ordnijiet online.",
+     "it": "Semrush Traffic Analytics, siti retail a Malta, ottobre 2026. Amazon somma amazon.de e amazon.co.uk, eBay somma ebay.co.uk ed ebay.com. Il sito di Lidl Malta (200K) è escluso perché si usa soprattutto per le offerte settimanali, non per ordinare online."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "The five biggest players",
+    "mt": "L-akbar ħames plejers",
+    "it": "I cinque protagonisti"
+   },
+   "items": [
+    {
+     "name": "Amazon",
+     "badge": {
+      "en": "469K visits a month",
+      "mt": "469K żjara fix-xahar",
+      "it": "469K visite al mese"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Foreign marketplace, via amazon.de and amazon.co.uk",
+      "mt": "Suq barrani, permezz ta' amazon.de u amazon.co.uk",
+      "it": "Marketplace estero, tramite amazon.de e amazon.co.uk"
+     },
+     "text": {
+      "en": "There is no Amazon Malta, yet Amazon is the biggest name in Maltese online shopping. Count its German and UK sites together and they draw about 469,000 visits a month from Malta, more than anyone else. Amazon.de now gets twice the visits of amazon.co.uk, and since Brexit only orders from EU sites arrive without customs formalities. People buy electronics, books, toys and home goods, but some items, such as batteries, are not always shipped to Malta.",
+      "mt": "M'hemmx Amazon Malta, iżda Amazon huwa l-akbar isem fix-xiri online f'Malta. Jekk tgħodd flimkien is-siti Ġermaniż u Ingliż, jiġbdu madwar 469,000 żjara fix-xahar minn Malta, aktar minn ħaddieħor. Amazon.de issa jieħu d-doppju taż-żjarat ta' amazon.co.uk, u wara l-Brexit biss l-ordnijiet minn siti tal-UE jaslu mingħajr formalitajiet tad-dwana. In-nies jixtru elettronika, kotba, ġugarelli u oġġetti għad-dar, iżda xi oġġetti, bħall-batteriji, mhux dejjem jintbagħtu lejn Malta.",
+      "it": "Non esiste un Amazon Malta, eppure Amazon è il nome più grande dello shopping online maltese. Sommando il sito tedesco e quello britannico arrivano circa 469.000 visite al mese da Malta, più di chiunque altro. Amazon.de riceve ormai il doppio delle visite di amazon.co.uk, e dopo la Brexit solo gli ordini dai siti UE arrivano senza formalità doganali. Si comprano elettronica, libri, giocattoli e articoli per la casa, ma alcuni prodotti, come le batterie, non sempre vengono spediti a Malta."
+     },
+     "no_map": true,
+     "image": "article-img/malta-ecommerce-top-five-players/rank-1.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Rank card: Amazon, 469K monthly visits",
+      "mt": "Amazon, 469K żjara",
+      "it": "Amazon, 469K visite"
+     }
+    },
+    {
+     "name": "AliExpress",
+     "badge": {
+      "en": "325K visits a month",
+      "mt": "325K żjara fix-xahar",
+      "it": "325K visite al mese"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Foreign marketplace, China",
+      "mt": "Suq barrani, iċ-Ċina",
+      "it": "Marketplace estero, Cina"
+     },
+     "text": {
+      "en": "As a single website, AliExpress is the most visited retail site in Malta, with about 325,000 visits a month. Its Choice service, launched in 2023, made delivery faster and more predictable, and it is where many Maltese shoppers go for phone accessories, gadgets and spare parts. Most orders still come from China, so the new EU duty on low value parcels will matter here.",
+      "mt": "Bħala sit wieħed, AliExpress huwa l-iktar sit tal-bejgħ bl-imnut li jżuruh f'Malta, b'madwar 325,000 żjara fix-xahar. Is-servizz Choice tiegħu, imniedi fl-2023, għamel il-kunsinna aktar mgħaġġla u aktar prevedibbli, u huwa fejn ħafna xerrejja Maltin imorru għal aċċessorji tat-telefon, gadgets u spare parts. Il-biċċa l-kbira tal-ordnijiet għadhom jiġu miċ-Ċina, għalhekk id-dazju l-ġdid tal-UE fuq pakketti ta' valur baxx se jkun importanti hawn.",
+      "it": "Come singolo sito, AliExpress è il sito retail più visitato a Malta, con circa 325.000 visite al mese. Il servizio Choice, lanciato nel 2023, ha reso le consegne più rapide e prevedibili, ed è lì che molti maltesi comprano accessori per telefoni, gadget e ricambi. La maggior parte degli ordini arriva ancora dalla Cina, quindi il nuovo dazio UE sui pacchi di basso valore conterà."
+     },
+     "no_map": true,
+     "image": "article-img/malta-ecommerce-top-five-players/rank-2.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Rank card: AliExpress, 325K monthly visits",
+      "mt": "AliExpress, 325K żjara",
+      "it": "AliExpress, 325K visite"
+     }
+    },
+    {
+     "name": "Homemate",
+     "badge": {
+      "en": "292K visits a month",
+      "mt": "292K żjara fix-xahar",
+      "it": "292K visite al mese"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Shop based in Malta, home and DIY",
+      "mt": "Ħanut Malti, dar u DIY",
+      "it": "Negozio maltese, casa e fai da te"
+     },
+     "text": {
+      "en": "The surprise of the list. Homemate, the home, hardware and garden chain, gets about 292,000 visits a month, more than Temu, eBay or Amazon UK on its own. It is the most visited shop based in Malta, and you can also order from its Mrieħel, Mosta and Żejtun stores through Wolt for home delivery.",
+      "mt": "Is-sorpriża tal-lista. Homemate, il-katina tad-dar, tal-hardware u tal-ġnien, tieħu madwar 292,000 żjara fix-xahar, aktar minn Temu, eBay jew Amazon UK waħdu. Huwa l-iktar ħanut ibbażat f'Malta li jżuruh, u tista' wkoll tordna mill-ħwienet tiegħu tal-Imrieħel, il-Mosta u Ħaż-Żejtun permezz ta' Wolt għal kunsinna d-dar.",
+      "it": "La sorpresa della classifica. Homemate, la catena per casa, ferramenta e giardino, riceve circa 292.000 visite al mese, più di Temu, eBay o della sola Amazon UK. È il negozio con sede a Malta più visitato, e puoi anche ordinare dai punti vendita di Mrieħel, Mosta e Żejtun tramite Wolt con consegna a domicilio."
+     },
+     "no_map": true,
+     "image": "article-img/malta-ecommerce-top-five-players/rank-3.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Rank card: Homemate, 292K monthly visits",
+      "mt": "Homemate, 292K żjara",
+      "it": "Homemate, 292K visite"
+     }
+    },
+    {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "Fora by ForInvest",
+     "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+     "badge": {
+      "en": "Gold Supporter",
+      "mt": "Gold Supporter",
+      "it": "Gold Supporter"
+     },
+     "image_site": "https://www.forinvest.com/assets/forinvest/i/hero-fora.png",
+     "image_crop": [
+      0.24,
+      0.04,
+      1.0,
+      0.62
+     ],
+     "image_alt": {
+      "en": "The Fora investment app on a phone",
+      "mt": "L-app tal-investiment Fora fuq mowbajl",
+      "it": "L'app di investimento Fora su uno smartphone"
+     },
+     "text": {
+      "en": "Shop the platforms, or follow them on the market. Fora is the social investment app from ForInvest: real time global market updates on a timeline built around your watchlist, with news, analysis tools, expert forecasts and alerts.",
+      "mt": "Ixtri mill-pjattaformi, jew segwihom fis-suq. Fora hija l-app tal-investiment soċjali ta' ForInvest: aġġornamenti tas-swieq globali f'ħin reali fuq timeline mibnija madwar il-watchlist tiegħek, b'aħbarijiet, għodod ta' analiżi, previżjonijiet ta' esperti u allerti.",
+      "it": "Compra sulle piattaforme, oppure seguile in borsa. Fora è l'app di social investing di ForInvest: aggiornamenti in tempo reale sui mercati globali in una timeline costruita sulla tua watchlist, con notizie, strumenti di analisi, previsioni degli esperti e alert."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Discover Fora",
+        "mt": "Skopri Fora",
+        "it": "Scopri Fora"
+       },
+       "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+      }
+     ],
+     "image": "article-img/malta-ecommerce-top-five-players/04.jpg",
+     "credit": {
+      "site": "forinvest.com",
+      "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+     }
+    },
+    {
+     "name": "eBay",
+     "badge": {
+      "en": "264K visits a month",
+      "mt": "264K żjara fix-xahar",
+      "it": "264K visite al mese"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Foreign marketplace, via ebay.co.uk and ebay.com",
+      "mt": "Suq barrani, permezz ta' ebay.co.uk u ebay.com",
+      "it": "Marketplace estero, tramite ebay.co.uk ed ebay.com"
+     },
+     "text": {
+      "en": "The old favourite. In the Malta Communications Authority's 2021 survey, 57% of online shoppers said eBay was the site they used most, ahead of Amazon. It has slipped since, but ebay.co.uk and ebay.com still draw about 264,000 visits a month together, for used electronics, car parts and collectables you cannot find on the island.",
+      "mt": "Il-favorit il-qadim. Fl-istħarriġ tal-2021 tal-Awtorità ta' Malta għall-Komunikazzjoni, 57% tax-xerrejja online qalu li eBay kien is-sit li jużaw l-aktar, qabel Amazon. Minn dak iż-żmien niżel, iżda ebay.co.uk u ebay.com flimkien għadhom jiġbdu madwar 264,000 żjara fix-xahar, għal elettronika użata, spare parts tal-karozzi u oġġetti tal-kollezzjoni li ma ssibx fil-gżira.",
+      "it": "Il vecchio preferito. Nel sondaggio 2021 della Malta Communications Authority, il 57% degli acquirenti online indicava eBay come il sito più usato, davanti ad Amazon. Da allora è sceso, ma ebay.co.uk ed ebay.com insieme raccolgono ancora circa 264.000 visite al mese, per elettronica usata, ricambi auto e oggetti da collezione che sull'isola non si trovano."
+     },
+     "no_map": true,
+     "image": "article-img/malta-ecommerce-top-five-players/rank-4.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Rank card: eBay, 264K monthly visits",
+      "mt": "eBay, 264K żjara",
+      "it": "eBay, 264K visite"
+     }
+    },
+    {
+     "name": "Temu",
+     "badge": {
+      "en": "189K visits a month",
+      "mt": "189K żjara fix-xahar",
+      "it": "189K visite al mese"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Foreign marketplace, China",
+      "mt": "Suq barrani, iċ-Ċina",
+      "it": "Marketplace estero, Cina"
+     },
+     "text": {
+      "en": "The fastest riser. Temu only arrived in Malta in October 2023 and already draws about 189,000 visits a month. In February 2025 it signed a deal with MaltaPost for the last mile, so its parcels now travel through the national post network. Temu, like Shein and AliExpress, faces the new EU customs duty on cheap parcels from outside the EU.",
+      "mt": "L-iktar wieħed li tela' malajr. Temu wasal Malta biss f'Ottubru 2023 u diġà jiġbed madwar 189,000 żjara fix-xahar. Fi Frar 2025 iffirma ftehim mal-MaltaPost għall-aħħar parti tal-kunsinna, għalhekk il-pakketti tiegħu issa jgħaddu min-netwerk postali nazzjonali. Temu, bħal Shein u AliExpress, qed jiffaċċja d-dazju doganali l-ġdid tal-UE fuq pakketti rħas minn barra l-UE.",
+      "it": "Il più veloce a crescere. Temu è arrivato a Malta solo a ottobre 2023 e raccoglie già circa 189.000 visite al mese. A febbraio 2025 ha firmato un accordo con MaltaPost per l'ultimo miglio, quindi i suoi pacchi viaggiano ora sulla rete postale nazionale. Temu, come Shein e AliExpress, deve fare i conti con il nuovo dazio doganale UE sui pacchi economici extra UE."
+     },
+     "no_map": true,
+     "image": "article-img/malta-ecommerce-top-five-players/rank-5.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Rank card: Temu, 189K monthly visits",
+      "mt": "Temu, 189K żjara",
+      "it": "Temu, 189K visite"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Also big in Malta",
+    "mt": "Kbar ukoll f'Malta",
+    "it": "Grandi anche a Malta"
+   },
+   "intro": {
+    "en": "Fashion has its own race. Next's Maltese site leads with about 108,000 visits a month, ahead of Shein at about 63,000 and ASOS at about 50,000. And the thing Malta buys online most often is not a parcel at all: meals from restaurants top the national statistics, which is why Wolt and Bolt Food matter so much. Wolt has grown beyond food into groceries, flowers, pharmacy and hardware, and Friday is its busiest day in Malta.",
+    "mt": "Il-moda għandha t-tellieqa tagħha. Is-sit Malti ta' Next imexxi b'madwar 108,000 żjara fix-xahar, qabel Shein b'madwar 63,000 u ASOS b'madwar 50,000. U l-ħaġa li Malta tixtri l-aktar online mhix pakkett: l-ikel mir-ristoranti jinsab fuq nett tal-istatistika nazzjonali, u għalhekk Wolt u Bolt Food huma daqshekk importanti. Wolt kiber lil hinn mill-ikel għal grocery, fjuri, spiżerija u hardware, u l-Ġimgħa hija l-iktar jum impenjat tiegħu f'Malta.",
+    "it": "La moda ha una gara tutta sua. Il sito maltese di Next guida con circa 108.000 visite al mese, davanti a Shein con circa 63.000 e ASOS con circa 50.000. E la cosa che Malta compra più spesso online non è un pacco: i pasti dai ristoranti sono in cima alle statistiche nazionali, ed è per questo che Wolt e Bolt Food contano così tanto. Wolt è andato oltre il cibo con spesa, fiori, farmacia e ferramenta, e il venerdì è il suo giorno più intenso a Malta."
+   }
+  },
+  {
+   "heading": {
+    "en": "What changes in 2026",
+    "mt": "X'jinbidel fl-2026",
+    "it": "Cosa cambia nel 2026"
+   },
+   "intro": {
+    "en": "The EU is ending the duty free treatment of cheap parcels from outside the EU. A new customs regime for low value imports was adopted in February 2026, and MaltaPost has told customers it will apply it to items entering Malta. That mostly hits Temu, Shein and AliExpress, and it narrows the price gap with Amazon's EU sites and with shops here in Malta. If you shop abroad often, check what your card charges for payments in other currencies, and pay in euro where the seller lets you.",
+    "mt": "L-UE qed ittemm it-trattament mingħajr dazju għal pakketti rħas minn barra l-UE. Reġim doganali ġdid għall-importazzjonijiet ta' valur baxx ġie adottat fi Frar 2026, u l-MaltaPost qalet lill-klijenti li se tapplikah għall-oġġetti li jidħlu Malta. Dan jolqot l-aktar lil Temu, Shein u AliExpress, u jnaqqas id-differenza fil-prezz mas-siti ta' Amazon fl-UE u mal-ħwienet hawn Malta. Jekk tixtri ħafna minn barra, iċċekkja kemm tiċċarġjak il-karta tiegħek għal ħlasijiet f'muniti oħra, u ħallas bl-euro fejn il-bejjiegħ iħallik.",
+    "it": "L'UE sta mettendo fine all'esenzione dai dazi per i pacchi economici extra UE. Un nuovo regime doganale per le importazioni di basso valore è stato adottato a febbraio 2026, e MaltaPost ha comunicato che lo applicherà agli articoli in arrivo a Malta. Colpisce soprattutto Temu, Shein e AliExpress, e riduce il divario di prezzo con i siti UE di Amazon e con i negozi qui a Malta. Se compri spesso all'estero, controlla quanto ti addebita la carta per i pagamenti in altre valute e paga in euro quando il venditore lo consente."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Shopping online a lot? Compare Malta's credit cards and online accounts on CompareMalta.ai to keep card fees down.",
+  "mt": "Tixtri ħafna online? Qabbel il-karti tal-kreditu u l-kontijiet online ta' Malta fuq CompareMalta.ai biex iżżomm il-miżati tal-karta baxxi.",
+  "it": "Compri spesso online? Confronta le carte di credito e i conti online di Malta su CompareMalta.ai per tenere basse le commissioni."
+ },
+ "sources": [
+  {
+   "name": "NSO: ICT Usage by Households 2025",
+   "url": "https://nso.gov.mt/ict-usage-by-households-2025/"
+  },
+  {
+   "name": "NSO: ICT Usage by Households 2023",
+   "url": "https://nso.gov.mt/ict-usage-by-households-2023/"
+  },
+  {
+   "name": "Semrush: Top retail websites in Malta",
+   "url": "https://www.semrush.com/trending-websites/mt/retail"
+  },
+  {
+   "name": "Semrush: Top apparel and fashion websites in Malta",
+   "url": "https://www.semrush.com/trending-websites/mt/apparel-and-fashion"
+  },
+  {
+   "name": "MCA: Internet and eCommerce Use by Consumers 2021 (via Business Now)",
+   "url": "https://businessnow.mt/mca-e-commerce-survey-finds-significant-growth-for-online-grocery-shopping-in-malta/"
+  },
+  {
+   "name": "IBISWorld: E-Commerce in Malta",
+   "url": "https://www.ibisworld.com/malta/industry/e-commerce/200600/"
+  },
+  {
+   "name": "ECDB: E-commerce market in Malta",
+   "url": "https://ecdb.com/resources/sample-data/market/mt/all"
+  },
+  {
+   "name": "Mordor Intelligence: Malta e-commerce market",
+   "url": "https://www.mordorintelligence.com/industry-reports/malta-ecommerce-market"
+  },
+  {
+   "name": "MaltaPost: Temu partners with MaltaPost",
+   "url": "https://www.maltapost.com/news-details?id=6442"
+  },
+  {
+   "name": "MaltaPost: EU customs changes for low value goods",
+   "url": "https://www.maltapost.com/news-details?id=6540"
+  },
+  {
+   "name": "Alibaba Group: What is AliExpress Choice?",
+   "url": "https://www.alibabagroup.com/document-1696296090350911488"
+  },
+  {
+   "name": "Wolt: Homemate on Wolt",
+   "url": "https://wolt.com/en/mlt/malta/venue/homemate-zejtun"
+  },
+  {
+   "name": "MaltaToday: Friday is Malta's peak delivery day",
+   "url": "https://www.maltatoday.com.mt/business/business_news/142637/friday_is_maltas_peak_delivery_day"
+  },
+  {
+   "name": "UĦM: Food delivery tops online commerce in Malta",
+   "url": "https://weekly.uhm.org.mt/en/article/l-ikel-mir-ristoranti-l-iktar-servizz-popolari-bl-internet/"
+  }
+ ],
+ "author": "Hiero Sanchez",
+ "hero_image": "article-img/malta-ecommerce-top-five-players/hero.jpg"
+}

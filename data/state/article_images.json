@@ -1501,5 +1501,19 @@
    1.0,
    0.62
   ]
+ },
+ "malta-ecommerce-top-five-players/04": {
+  "query": "https://www.forinvest.com/assets/forinvest/i/hero-fora.png",
+  "credit": {
+   "site": "forinvest.com",
+   "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+  },
+  "v": 3,
+  "crop": [
+   0.24,
+   0.04,
+   1.0,
+   0.62
+  ]
  }
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T22:43:10+00:00",
- "date": "2026-12-16",
+ "updated": "2026-12-17T07:57:18+00:00",
+ "date": "2026-12-17",
  "picks": [
   {
    "provider": "Kebab Factory",
@@ -15,6 +15,17 @@
    "featured": true
   },
   {
+   "provider": "Crust",
+   "area": "St. Julian's",
+   "cuisine": "Pizza",
+   "price_level": 1,
+   "rating": 4.5,
+   "reviews": 1200,
+   "highlight": "Sourdough pizza",
+   "url": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Crust+St.+Julian%27s+Malta"
+  },
+  {
    "provider": "Tartarun",
    "area": "Marsaxlokk",
    "cuisine": "Seafood",
@@ -24,17 +35,6 @@
    "highlight": "Catch of the day",
    "url": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta",
    "maps": "https://www.google.com/maps/search/?api=1&query=Tartarun+Marsaxlokk+Malta"
-  },
-  {
-   "provider": "Rubino",
-   "area": "Valletta",
-   "cuisine": "Traditional Maltese",
-   "price_level": 2,
-   "rating": 4.6,
-   "reviews": 1500,
-   "highlight": "Cassata Siciliana",
-   "url": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Valletta+Malta"
   }
  ]
 }

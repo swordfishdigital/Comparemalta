@@ -1,10 +1,10 @@
 # Best Mobile Plans in Malta
 
-_Updated 16 December 2026 · https://comparemalta.ai/en/telco-mobile/_
+_Updated 17 December 2026 · https://comparemalta.ai/en/telco-mobile/_
 
 ## Quick answer
 
-We compare 9 mobile plans from 3 providers in Malta, checked 16 December 2026. Top pick: GO Freedom Data (data only) (8.0/10 Blue score). Lowest per month: Melita Endless Data (data only) at €14.95.
+We compare 9 mobile plans from 3 providers in Malta, checked 17 December 2026. Top pick: GO Freedom Data (data only) (8.0/10 Blue score). Lowest per month: Melita Endless Data (data only) at €14.95.
 
 ## Full comparison
 
@@ -38,11 +38,11 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best mobile plans in Malta right now?**
 
-On 16 December 2026, GO Freedom Data (data only) has the highest Blue score in our comparison (8.0/10), with per month of €15.99.
+On 17 December 2026, GO Freedom Data (data only) has the highest Blue score in our comparison (8.0/10), with per month of €15.99.
 
 **Which mobile plans has the lowest per month?**
 
-Melita Endless Data (data only) has the lowest per month at €14.95 (checked 16 December 2026).
+Melita Endless Data (data only) has the lowest per month at €14.95 (checked 17 December 2026).
 
 **How does CompareMalta.ai rank mobile plans?**
 
@@ -50,7 +50,7 @@ Every product gets a Blue score from 0 to 10 from these weights: Per month 50%, 
 
 **How often are these mobile plans updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 16 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 17 December 2026.
 
 ## Sources
 
