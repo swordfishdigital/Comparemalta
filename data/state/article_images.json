@@ -1543,5 +1543,59 @@
    1.0,
    0.62
   ]
+ },
+ "where-to-buy-currency-gold-silver-malta/03": {
+  "query": "https://wise.com/",
+  "credit": {
+   "site": "wise.com",
+   "url": "https://wise.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-to-buy-currency-gold-silver-malta/05": {
+  "query": "https://n26.com/en-eu",
+  "credit": {
+   "site": "n26.com",
+   "url": "https://n26.com/en-eu"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-to-buy-currency-gold-silver-malta/06": {
+  "query": "https://wamo.io/currency-exchange",
+  "credit": {
+   "site": "wamo.io",
+   "url": "https://wamo.io/currency-exchange"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-to-buy-currency-gold-silver-malta/09": {
+  "query": "https://www.bullionvault.com/",
+  "credit": {
+   "site": "bullionvault.com",
+   "url": "https://www.bullionvault.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-to-buy-currency-gold-silver-malta/10": {
+  "query": "https://moneybase.com/",
+  "credit": {
+   "site": "moneybase.com",
+   "url": "https://moneybase.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-to-buy-currency-gold-silver-malta/11": {
+  "query": "https://mintedconnect.com/en",
+  "credit": {
+   "site": "mintedconnect.com",
+   "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+  },
+  "v": 3,
+  "crop": null
  }
 }
