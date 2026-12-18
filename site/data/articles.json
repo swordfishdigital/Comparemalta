@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-18T01:55:37+00:00",
+ "updated": "2026-12-18T06:37:09+00:00",
  "items": [
+  {
+   "slug": "malta-property-prices-by-locality-top-agencies",
+   "date": "2026-12-18T06:30:00+00:00",
+   "topic": {
+    "en": "Property",
+    "mt": "Proprjetà",
+    "it": "Immobili"
+   },
+   "title": {
+    "en": "Malta house prices by locality, the 7 agencies to know, and where to find a home online",
+    "mt": "Il-prezzijiet tad-djar f'Malta skont il-lokalità, is-7 aġenziji li trid tkun taf, u fejn issib dar online",
+    "it": "Prezzi delle case a Malta per località, le 7 agenzie da conoscere e dove cercare casa online"
+   },
+   "summary": {
+    "en": "A flat in Sliema costs 61% more per square metre than the national average, one in Xewkija 43% less. We compared 18 localities with official NSO data, mapped where homes are selling in 2026, and picked the seven agencies and the websites to start your search.",
+    "mt": "Appartament f'Tas-Sliema jiswa 61% aktar għal kull metru kwadru mill-medja nazzjonali, wieħed fix-Xewkija 43% inqas. Qabbilna 18-il lokalità bid-data uffiċjali tal-NSO, urejna fejn qed jinbiegħu d-djar fl-2026, u għażilna s-seba' aġenziji u s-siti biex tibda t-tfittxija.",
+    "it": "Un appartamento a Sliema costa il 61% in più al metro quadro della media nazionale, uno a Xewkija il 43% in meno. Abbiamo confrontato 18 località con i dati ufficiali NSO, visto dove si vende nel 2026 e scelto le sette agenzie e i siti da cui partire."
+   },
+   "hero_image": "article-img/malta-property-prices-by-locality-top-agencies/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "Fora by ForInvest",
+    "gold": true,
+    "card": false,
+    "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Discover Fora",
+     "mt": "Skopri Fora",
+     "it": "Scopri Fora"
+    },
+    "text": {
+     "en": "This article is supported by Fora, the social investment app from ForInvest.",
+     "mt": "Dan l-artiklu huwa appoġġjat minn Fora, l-app tal-investiment soċjali ta' ForInvest.",
+     "it": "Questo articolo è sostenuto da Fora, l'app di social investing di ForInvest."
+    }
+   },
+   "author": "Patricia Van Der Boer"
+  },
   {
    "slug": "malta-ecommerce-top-five-players",
    "date": "2026-12-17T08:00:00+00:00",

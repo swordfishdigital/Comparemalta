@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-17T19:52:51+00:00
+Last updated: 2026-12-18T06:37:30+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [Malta house prices by locality, the 7 agencies to know, and where to find a home online](https://comparemalta.ai/en/articles/malta-property-prices-by-locality-top-agencies/) (2026-12-18)
 - [Who runs online shopping in Malta? The five biggest players, from Amazon to Homemate](https://comparemalta.ai/en/articles/malta-ecommerce-top-five-players/) (2026-12-17)
 - [What if the new euro were Maltese? Six concept banknotes, from Dingli to Filfla](https://comparemalta.ai/en/articles/malta-euro-banknotes-concept/) (2026-12-17)
 - [When will Malta get its first startup unicorn? Monzo's $9.4bn round and Malta's biggest deals so far](https://comparemalta.ai/en/articles/malta-first-unicorn-monzo-biggest-deals/) (2026-12-16)

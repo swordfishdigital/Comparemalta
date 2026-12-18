@@ -1,0 +1,886 @@
+{
+ "slug": "malta-property-prices-by-locality-top-agencies",
+ "date": "2026-12-18T06:30:00+00:00",
+ "topic": {
+  "en": "Property",
+  "mt": "Proprjetà",
+  "it": "Immobili"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Malta house prices by locality, the 7 agencies to know, and where to find a home online",
+  "mt": "Il-prezzijiet tad-djar f'Malta skont il-lokalità, is-7 aġenziji li trid tkun taf, u fejn issib dar online",
+  "it": "Prezzi delle case a Malta per località, le 7 agenzie da conoscere e dove cercare casa online"
+ },
+ "summary": {
+  "en": "A flat in Sliema costs 61% more per square metre than the national average, one in Xewkija 43% less. We compared 18 localities with official NSO data, mapped where homes are selling in 2026, and picked the seven agencies and the websites to start your search.",
+  "mt": "Appartament f'Tas-Sliema jiswa 61% aktar għal kull metru kwadru mill-medja nazzjonali, wieħed fix-Xewkija 43% inqas. Qabbilna 18-il lokalità bid-data uffiċjali tal-NSO, urejna fejn qed jinbiegħu d-djar fl-2026, u għażilna s-seba' aġenziji u s-siti biex tibda t-tfittxija.",
+  "it": "Un appartamento a Sliema costa il 61% in più al metro quadro della media nazionale, uno a Xewkija il 43% in meno. Abbiamo confrontato 18 località con i dati ufficiali NSO, visto dove si vende nel 2026 e scelto le sette agenzie e i siti da cui partire."
+ },
+ "intro": {
+  "en": "Home prices in Malta are still climbing. The National Statistics Office's price index rose 6.9% in the year to the second quarter of 2026, with apartments up 7.4% and maisonettes up 4.3%. Buyers are not slowing down either: in November 2026, 1,439 promise of sale agreements were signed, 16% more than a year earlier, worth €584.2 million.\nBut a national average hides huge gaps between towns. Here is what you pay where, which agencies to call, and where to look online.",
+  "mt": "Il-prezzijiet tad-djar f'Malta għadhom telgħin. L-indiċi tal-prezzijiet tal-Uffiċċju Nazzjonali tal-Istatistika tela' 6.9% fis-sena sat-tieni kwart tal-2026, bl-appartamenti jogħlew 7.4% u l-maisonettes 4.3%. U x-xerrejja mhumiex qed jieqfu: f'Novembru 2026 ġew iffirmati 1,439 konvenju, 16% aktar minn sena qabel, b'valur ta' €584.2 miljun.\nIżda medja nazzjonali taħbi differenzi kbar bejn il-lokalitajiet. Hawn kemm tħallas u fejn, liema aġenziji ċċempel, u fejn tfittex online.",
+  "it": "I prezzi delle case a Malta continuano a salire. L'indice dei prezzi dell'Ufficio nazionale di statistica è cresciuto del 6,9% nell'anno fino al secondo trimestre 2026, con gli appartamenti a +7,4% e le maisonette a +4,3%. Nemmeno gli acquirenti rallentano: a novembre 2026 sono stati firmati 1.439 preliminari (konvenju), il 16% in più di un anno prima, per 584,2 milioni di euro.\nMa una media nazionale nasconde differenze enormi tra località. Ecco quanto si paga e dove, quali agenzie chiamare e dove cercare online."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sponsor": {
+  "name": "Fora by ForInvest",
+  "gold": true,
+  "card": false,
+  "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "Discover Fora",
+   "mt": "Skopri Fora",
+   "it": "Scopri Fora"
+  },
+  "text": {
+   "en": "This article is supported by Fora, the social investment app from ForInvest.",
+   "mt": "Dan l-artiklu huwa appoġġjat minn Fora, l-app tal-investiment soċjali ta' ForInvest.",
+   "it": "Questo articolo è sostenuto da Fora, l'app di social investing di ForInvest."
+  }
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "Prices by locality",
+    "mt": "Il-prezzijiet skont il-lokalità",
+    "it": "Prezzi per località"
+   },
+   "intro": {
+    "en": "The NSO compares apartment prices per square metre in each locality with the national average, set at 100. Sliema is the most expensive place to buy a flat, 61% above average, followed by St Julian's and Pembroke. The biggest climber in 2025 was Ta' Xbiex, up from 13th to 6th. At the other end, Gozo is about a third cheaper than Malta: its price level is 68, against 104 for Malta.",
+    "mt": "L-NSO iqabbel il-prezz tal-appartamenti għal kull metru kwadru f'kull lokalità mal-medja nazzjonali, li hija 100. Tas-Sliema hija l-iktar post għali biex tixtri flat, 61% fuq il-medja, segwita minn San Ġiljan u Pembroke. L-akbar qabża fl-2025 kienet ta' Ta' Xbiex, mit-13 għas-6 post. Fit-tarf l-ieħor, Għawdex huwa madwar terz orħos minn Malta: il-livell tal-prezz tiegħu huwa 68, kontra 104 għal Malta.",
+    "it": "L'NSO confronta il prezzo al metro quadro degli appartamenti in ogni località con la media nazionale, fissata a 100. Sliema è il posto più caro per comprare, il 61% sopra la media, seguita da St Julian's e Pembroke. Il balzo maggiore nel 2025 è di Ta' Xbiex, dal 13° al 6° posto. All'altro estremo, Gozo costa circa un terzo meno di Malta: il suo livello di prezzo è 68, contro 104 per Malta."
+   },
+   "figure": {
+    "src": "article-img/malta-property-prices-by-locality-top-agencies/levels.jpg",
+    "alt": {
+     "en": "Bar chart: apartment price levels by locality in 2025, from Sliema +61% to Xewkija -43%",
+     "mt": "Chart: livelli tal-prezzijiet skont il-lokalità, 2025",
+     "it": "Grafico: livelli di prezzo per località, 2025"
+    }
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "vs national average, 2025",
+       "mt": "kontra l-medja, 2025",
+       "it": "rispetto alla media, 2025"
+      }
+     },
+     {
+      "label": {
+       "en": "2024",
+       "mt": "2024",
+       "it": "2024"
+      }
+     },
+     {
+      "label": {
+       "en": "Index 2025",
+       "mt": "Indiċi 2025",
+       "it": "Indice 2025"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "Sliema",
+      "cells": [
+       {
+        "p": "+61%"
+       },
+       {
+        "p": "+58%"
+       },
+       {
+        "p": "161.0"
+       }
+      ]
+     },
+     {
+      "name": "St Julian's",
+      "cells": [
+       {
+        "p": "+57%"
+       },
+       {
+        "p": "+44%"
+       },
+       {
+        "p": "157.4"
+       }
+      ]
+     },
+     {
+      "name": "Pembroke",
+      "cells": [
+       {
+        "p": "+43%"
+       },
+       {
+        "p": "+46%"
+       },
+       {
+        "p": "142.6"
+       }
+      ]
+     },
+     {
+      "name": "Swieqi",
+      "cells": [
+       {
+        "p": "+39%"
+       },
+       {
+        "p": "+39%"
+       },
+       {
+        "p": "139.5"
+       }
+      ]
+     },
+     {
+      "name": "Għargħur",
+      "cells": [
+       {
+        "p": "+28%"
+       },
+       {
+        "p": "+35%"
+       },
+       {
+        "p": "128.3"
+       }
+      ]
+     },
+     {
+      "name": "Ta' Xbiex",
+      "cells": [
+       {
+        "p": "+23%"
+       },
+       {
+        "p": "+9%"
+       },
+       {
+        "p": "122.6"
+       }
+      ]
+     },
+     {
+      "name": "Naxxar",
+      "cells": [
+       {
+        "p": "+16%"
+       },
+       {
+        "p": "+18%"
+       },
+       {
+        "p": "115.7"
+       }
+      ]
+     },
+     {
+      "name": "San Ġwann",
+      "cells": [
+       {
+        "p": "+14%"
+       },
+       {
+        "p": "+8%"
+       },
+       {
+        "p": "113.8"
+       }
+      ]
+     },
+     {
+      "name": "Attard",
+      "cells": [
+       {
+        "p": "+12%"
+       },
+       {
+        "p": "+17%"
+       },
+       {
+        "p": "111.6"
+       }
+      ]
+     },
+     {
+      "name": "Mellieħa",
+      "cells": [
+       {
+        "p": "+11%"
+       },
+       {
+        "p": "+5%"
+       },
+       {
+        "p": "110.9"
+       }
+      ]
+     },
+     {
+      "name": "Gżira",
+      "cells": [
+       {
+        "p": "+10%"
+       },
+       {
+        "p": "+13%"
+       },
+       {
+        "p": "109.5"
+       }
+      ]
+     },
+     {
+      "name": "Mosta",
+      "cells": [
+       {
+        "p": "+8%"
+       },
+       {
+        "p": "+10%"
+       },
+       {
+        "p": "108.1"
+       }
+      ]
+     },
+     {
+      "name": "St Paul's Bay",
+      "cells": [
+       {
+        "p": "-4%"
+       },
+       {
+        "p": "-7%"
+       },
+       {
+        "p": "95.7"
+       }
+      ]
+     },
+     {
+      "name": "Birkirkara",
+      "cells": [
+       {
+        "p": "-6%"
+       },
+       {
+        "p": "-2%"
+       },
+       {
+        "p": "94.1"
+       }
+      ]
+     },
+     {
+      "name": "Qormi",
+      "cells": [
+       {
+        "p": "-14%"
+       },
+       {
+        "p": "-12%"
+       },
+       {
+        "p": "85.7"
+       }
+      ]
+     },
+     {
+      "name": "Ħamrun",
+      "cells": [
+       {
+        "p": "-15%"
+       },
+       {
+        "p": "-14%"
+       },
+       {
+        "p": "85.3"
+       }
+      ]
+     },
+     {
+      "name": "Victoria (Gozo)",
+      "cells": [
+       {
+        "p": "-37%"
+       },
+       {
+        "p": "-34%"
+       },
+       {
+        "p": "63.4"
+       }
+      ]
+     },
+     {
+      "name": "Xewkija (Gozo)",
+      "cells": [
+       {
+        "p": "-43%"
+       },
+       {
+        "p": "-39%"
+       },
+       {
+        "p": "57.1"
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "NSO, Relative Apartment Price Levels by Locality (May 2026). National average for Malta and Gozo = 100. 2025 figures are provisional, penthouses are excluded, and localities with too few sales are not published, Valletta among them.",
+     "mt": "NSO, Relative Apartment Price Levels by Locality (Mejju 2026). Medja nazzjonali għal Malta u Għawdex = 100. Iċ-ċifri tal-2025 huma provviżorji, il-penthouses mhumiex inklużi, u l-lokalitajiet b'ftit wisq bejgħ mhumiex ippubblikati, fosthom il-Belt Valletta.",
+     "it": "NSO, Relative Apartment Price Levels by Locality (maggio 2026). Media nazionale Malta e Gozo = 100. I dati 2025 sono provvisori, gli attici sono esclusi e le località con troppe poche vendite non sono pubblicate, tra cui La Valletta."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Where homes are selling in 2026",
+    "mt": "Fejn qed jinbiegħu d-djar fl-2026",
+    "it": "Dove si vende nel 2026"
+   },
+   "intro": {
+    "en": "From January to November 2026, 12,716 final deeds of sale were registered, 4.5% more than in the same months of 2025. The Northern Harbour district, from Sliema to Birkirkara, is still the busiest, but the fastest growth is in Gozo (+9.6%) and the Southern Harbour (+8.9%), where prices are lower. In November alone, St Paul's Bay led with 103 deeds, followed by Birkirkara with 60 and Mosta with 45. The average final deed that month was worth about €332,000.",
+    "mt": "Minn Jannar sa Novembru 2026 ġew irreġistrati 12,716-il kuntratt finali tal-bejgħ, 4.5% aktar mill-istess xhur tal-2025. Id-distrett tal-Port tat-Tramuntana, minn Tas-Sliema sa Birkirkara, għadu l-iktar wieħed attiv, iżda l-akbar tkabbir qed ikun f'Għawdex (+9.6%) u fil-Port tan-Nofsinhar (+8.9%), fejn il-prezzijiet huma aktar baxxi. F'Novembru biss, San Pawl il-Baħar mexxa b'103 kuntratti, segwit minn Birkirkara b'60 u l-Mosta b'45. Il-kuntratt finali medju dak ix-xahar kien jiswa madwar €332,000.",
+    "it": "Da gennaio a novembre 2026 sono stati registrati 12.716 atti definitivi di vendita, il 4,5% in più degli stessi mesi del 2025. Il distretto del Northern Harbour, da Sliema a Birkirkara, resta il più attivo, ma la crescita più forte è a Gozo (+9,6%) e nel Southern Harbour (+8,9%), dove i prezzi sono più bassi. Solo a novembre, St Paul's Bay è in testa con 103 atti, seguita da Birkirkara con 60 e Mosta con 45. L'atto definitivo medio quel mese valeva circa 332.000 euro."
+   },
+   "figure": {
+    "src": "article-img/malta-property-prices-by-locality-top-agencies/districts.jpg",
+    "alt": {
+     "en": "Bar chart: final deeds of sale by district, January to November 2026",
+     "mt": "Chart: kuntratti finali skont id-distrett, 2026",
+     "it": "Grafico: atti definitivi per distretto, 2026"
+    },
+    "caption": {
+     "en": "A deed can cover more than one property, including garages, so the average deed value is a guide, not the price of a typical home.",
+     "mt": "Kuntratt wieħed jista' jkopri aktar minn proprjetà waħda, inklużi garaxxijiet, għalhekk il-valur medju huwa gwida u mhux il-prezz ta' dar tipika.",
+     "it": "Un atto può riguardare più di un immobile, garage compresi, quindi il valore medio è un'indicazione, non il prezzo di una casa tipo."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "The 7 estate agencies to know",
+    "mt": "Is-7 aġenziji tal-proprjetà li trid tkun taf",
+    "it": "Le 7 agenzie immobiliari da conoscere"
+   },
+   "intro": {
+    "en": "We picked the five biggest networks, by offices and agents as each agency publishes them, plus two specialists: one for renting and one for the luxury market. We have no commercial relationship with any of them.",
+    "mt": "Għażilna l-akbar ħames netwerks, skont l-uffiċċji u l-aġenti kif tippubblikahom kull aġenzija, flimkien ma' żewġ speċjalisti: wieħed għall-kiri u wieħed għas-suq tal-lussu. M'għandna l-ebda relazzjoni kummerċjali ma' ħadd minnhom.",
+    "it": "Abbiamo scelto le cinque reti più grandi, per uffici e agenti come li pubblica ciascuna agenzia, più due specialisti: uno per l'affitto e uno per il lusso. Non abbiamo rapporti commerciali con nessuna di loro."
+   },
+   "items": [
+    {
+     "name": "RE/MAX Malta",
+     "badge": {
+      "en": "32+ offices",
+      "mt": "32+ uffiċċju",
+      "it": "32+ uffici"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Franchise network, since 2004",
+      "mt": "Netwerk ta' franchise, mill-2004",
+      "it": "Rete in franchising, dal 2004"
+     },
+     "text": {
+      "en": "Founded in 2004 by the Buttigieg brothers, RE/MAX Malta was the first real estate franchise on the islands. It now says it runs more than 32 offices across Malta and Gozo with over 400 associates, and calls its website the most visited property platform in the country. Good for: a wide choice of listings and agents who specialise by area or buyer type.",
+      "mt": "Imwaqqaf fl-2004 mill-aħwa Buttigieg, RE/MAX Malta kien l-ewwel franchise tal-proprjetà fil-gżejjer. Illum jgħid li għandu aktar minn 32 uffiċċju madwar Malta u Għawdex b'aktar minn 400 aġent, u jsejjaħ is-sit tiegħu l-pjattaforma tal-proprjetà l-aktar miżjura fil-pajjiż. Tajjeb għal: għażla wiesgħa ta' proprjetajiet u aġenti speċjalizzati skont iż-żona jew it-tip ta' xerrej.",
+      "it": "Fondata nel 2004 dai fratelli Buttigieg, RE/MAX Malta è stato il primo franchising immobiliare delle isole. Oggi dichiara oltre 32 uffici tra Malta e Gozo con più di 400 agenti, e definisce il suo sito la piattaforma immobiliare più visitata del paese. Ideale per: ampia scelta di annunci e agenti specializzati per zona o tipo di acquirente."
+     },
+     "no_map": true,
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/agency-1.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "RE/MAX Malta card: 32+ offices, since 2004",
+      "mt": "RE/MAX Malta: 32+ uffiċċju",
+      "it": "RE/MAX Malta: 32+ uffici"
+     },
+     "url": "https://remax-malta.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "remax-malta.com",
+        "mt": "remax-malta.com",
+        "it": "remax-malta.com"
+       },
+       "url": "https://remax-malta.com/"
+      }
+     ]
+    },
+    {
+     "name": "Alliance Real Estate",
+     "badge": {
+      "en": "30 offices",
+      "mt": "30 uffiċċju",
+      "it": "30 uffici"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Independent network, since 2020",
+      "mt": "Netwerk indipendenti, mill-2020",
+      "it": "Rete indipendente, dal 2020"
+     },
+     "text": {
+      "en": "Alliance launched as an independent brand in 2020 with seven founding branches. By its own account it has grown to 30 offices and close to 400 property advisors, which makes it the fastest growing network on this list. It covers sales and letting, residential and commercial, in Malta and Gozo.",
+      "mt": "Alliance nieda bħala marka indipendenti fl-2020 b'seba' fergħat fundaturi. Skont il-kumpanija, kiber għal 30 uffiċċju u kważi 400 konsulent tal-proprjetà, u dan jagħmlu l-iktar netwerk li kiber malajr f'din il-lista. Ikopri bejgħ u kiri, residenzjali u kummerċjali, f'Malta u Għawdex.",
+      "it": "Alliance è nata come marchio indipendente nel 2020 con sette filiali fondatrici. Secondo l'azienda è cresciuta fino a 30 uffici e quasi 400 consulenti, la rete cresciuta più in fretta di questa lista. Copre vendita e affitto, residenziale e commerciale, a Malta e Gozo."
+     },
+     "no_map": true,
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/agency-2.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Alliance card: 30 offices, since 2020",
+      "mt": "Alliance: 30 uffiċċju",
+      "it": "Alliance: 30 uffici"
+     },
+     "url": "https://alliance.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "alliance.mt",
+        "mt": "alliance.mt",
+        "it": "alliance.mt"
+       },
+       "url": "https://alliance.mt/"
+      }
+     ]
+    },
+    {
+     "name": "Frank Salt Real Estate",
+     "badge": {
+      "en": "20 branches",
+      "mt": "20 fergħa",
+      "it": "20 filiali"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Family owned, since 1969",
+      "mt": "Tal-familja, mill-1969",
+      "it": "A conduzione familiare, dal 1969"
+     },
+     "text": {
+      "en": "Frank Salt has been selling and letting property since 1969 and is the oldest and biggest family-owned agency on the islands. It has 20 branches and just under 200 agents, plus separate letting, commercial, property management and home interiors teams. Good for: long experience and a strong letting arm.",
+      "mt": "Frank Salt ilu jbigħ u jikri proprjetà mill-1969 u huwa l-eqdem u l-akbar aġenzija tal-familja fil-gżejjer. Għandu 20 fergħa u ftit inqas minn 200 aġent, flimkien ma' timijiet separati għall-kiri, għall-kummerċjali, għall-immaniġġjar tal-proprjetà u għall-interjuri. Tajjeb għal: esperjenza twila u taqsima tal-kiri b'saħħitha.",
+      "it": "Frank Salt vende e affitta immobili dal 1969 ed è la più antica e grande agenzia a conduzione familiare delle isole. Ha 20 filiali e poco meno di 200 agenti, più team dedicati ad affitti, commerciale, gestione immobiliare e interni. Ideale per: lunga esperienza e un forte settore affitti."
+     },
+     "no_map": true,
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/agency-3.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Frank Salt card: 20 branches, since 1969",
+      "mt": "Frank Salt: 20 fergħa",
+      "it": "Frank Salt: 20 filiali"
+     },
+     "url": "https://franksalt.com.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "franksalt.com.mt",
+        "mt": "franksalt.com.mt",
+        "it": "franksalt.com.mt"
+       },
+       "url": "https://franksalt.com.mt/"
+      }
+     ]
+    },
+    {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "Fora by ForInvest",
+     "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+     "badge": {
+      "en": "Gold Supporter",
+      "mt": "Gold Supporter",
+      "it": "Gold Supporter"
+     },
+     "image_site": "https://www.forinvest.com/assets/forinvest/i/hero-fora.png",
+     "image_crop": [
+      0.24,
+      0.04,
+      1.0,
+      0.62
+     ],
+     "image_alt": {
+      "en": "The Fora investment app on a phone",
+      "mt": "L-app tal-investiment Fora fuq mowbajl",
+      "it": "L'app di investimento Fora su uno smartphone"
+     },
+     "text": {
+      "en": "Bricks are one way to invest. Fora is the social investment app from ForInvest: real time global market updates on a timeline built around your watchlist, with news, analysis tools, expert forecasts and alerts.",
+      "mt": "Il-briks huma mod wieħed kif tinvesti. Fora hija l-app tal-investiment soċjali ta' ForInvest: aġġornamenti tas-swieq globali f'ħin reali fuq timeline mibnija madwar il-watchlist tiegħek, b'aħbarijiet, għodod ta' analiżi, previżjonijiet ta' esperti u allerti.",
+      "it": "Il mattone è un modo di investire. Fora è l'app di social investing di ForInvest: aggiornamenti in tempo reale sui mercati globali in una timeline costruita sulla tua watchlist, con notizie, strumenti di analisi, previsioni degli esperti e alert."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Discover Fora",
+        "mt": "Skopri Fora",
+        "it": "Scopri Fora"
+       },
+       "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+      }
+     ],
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/04.jpg",
+     "credit": {
+      "site": "forinvest.com",
+      "url": "https://www.forinvest.com/fora?utm_source=comparemalta&utm_medium=article&utm_campaign=gold"
+     }
+    },
+    {
+     "name": "Dhalia Real Estate",
+     "badge": {
+      "en": "150+ consultants",
+      "mt": "150+ konsulent",
+      "it": "150+ consulenti"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Privately owned, since 1982",
+      "mt": "Privata, mill-1982",
+      "it": "Privata, dal 1982"
+     },
+     "text": {
+      "en": "Dhalia was founded in 1982 and describes itself as Malta's largest privately owned real estate agency, with more than 150 property consultants across Malta and Gozo. It handles residential and commercial sales and letting, and is a member of the Leading Real Estate Companies of the World network.",
+      "mt": "Dhalia twaqqfet fl-1982 u tiddeskrivi lilha nfisha bħala l-akbar aġenzija privata tal-proprjetà f'Malta, b'aktar minn 150 konsulent madwar Malta u Għawdex. Tieħu ħsieb bejgħ u kiri residenzjali u kummerċjali, u hija membru tan-netwerk Leading Real Estate Companies of the World.",
+      "it": "Dhalia è stata fondata nel 1982 e si definisce la più grande agenzia immobiliare privata di Malta, con oltre 150 consulenti tra Malta e Gozo. Si occupa di vendita e affitto residenziale e commerciale ed è membro della rete Leading Real Estate Companies of the World."
+     },
+     "no_map": true,
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/agency-4.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Dhalia card: 150+ consultants, since 1982",
+      "mt": "Dhalia: 150+ konsulent",
+      "it": "Dhalia: 150+ consulenti"
+     },
+     "url": "https://dhalia.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "dhalia.com",
+        "mt": "dhalia.com",
+        "it": "dhalia.com"
+       },
+       "url": "https://dhalia.com/"
+      }
+     ]
+    },
+    {
+     "name": "QuickLets",
+     "badge": {
+      "en": "Letting specialist",
+      "mt": "Speċjalista tal-kiri",
+      "it": "Specialista affitti"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Rentals only, since 2013",
+      "mt": "Kiri biss, mill-2013",
+      "it": "Solo affitti, dal 2013"
+     },
+     "text": {
+      "en": "If you want to rent, start here. QuickLets was founded in December 2013, works only on lettings and calls itself the largest letting agency on the island. Its sister brand Zanzi Homes handles sales, so the group covers both sides of the market.",
+      "mt": "Jekk trid tikri, ibda minn hawn. QuickLets twaqqfet f'Diċembru 2013, taħdem biss fuq il-kiri u ssejjaħ lilha nfisha l-akbar aġenzija tal-kiri fil-gżira. Il-marka oħt tagħha, Zanzi Homes, tieħu ħsieb il-bejgħ, għalhekk il-grupp ikopri ż-żewġ naħat tas-suq.",
+      "it": "Se cerchi in affitto, comincia da qui. QuickLets è nata a dicembre 2013, lavora solo sugli affitti e si definisce la più grande agenzia di locazione dell'isola. Il marchio gemello Zanzi Homes segue le vendite, così il gruppo copre entrambi i lati del mercato."
+     },
+     "no_map": true,
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/agency-5.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "QuickLets card: letting specialist, since 2013",
+      "mt": "QuickLets: speċjalista tal-kiri",
+      "it": "QuickLets: specialista affitti"
+     },
+     "url": "https://quicklets.com.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "quicklets.com.mt",
+        "mt": "quicklets.com.mt",
+        "it": "quicklets.com.mt"
+       },
+       "url": "https://quicklets.com.mt/"
+      },
+      {
+       "label": {
+        "en": "Zanzi Homes (sales)",
+        "mt": "Zanzi Homes (sales)",
+        "it": "Zanzi Homes (sales)"
+       },
+       "url": "https://zanzihomes.com/"
+      }
+     ]
+    },
+    {
+     "name": "Belair Property",
+     "badge": {
+      "en": "Since 1967",
+      "mt": "Mill-1967",
+      "it": "Dal 1967"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Malta's longest running name",
+      "mt": "L-isem l-iktar antik",
+      "it": "Il nome più longevo"
+     },
+     "text": {
+      "en": "Belair was established in 1967, which makes it the longest running name on this list. It is smaller than the big networks and says it would rather be the best than the biggest. It also has a team for relocation and residency, useful if you are moving to Malta from abroad.",
+      "mt": "Belair twaqqfet fl-1967, u dan jagħmilha l-isem l-iktar antik f'din il-lista. Hija iżgħar min-netwerks il-kbar u tgħid li tippreferi tkun l-aħjar milli l-akbar. Għandha wkoll tim għar-rilokazzjoni u r-residenza, utli jekk qed tiġi tgħix Malta minn barra.",
+      "it": "Belair è nata nel 1967 ed è il nome più longevo di questa lista. È più piccola delle grandi reti e dice di preferire essere la migliore piuttosto che la più grande. Ha anche un team per trasferimenti e residenza, utile se ti trasferisci a Malta dall'estero."
+     },
+     "no_map": true,
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/agency-6.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Belair Property card: since 1967",
+      "mt": "Belair Property: mill-1967",
+      "it": "Belair Property: dal 1967"
+     },
+     "url": "https://www.belair.com.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "belair.com.mt",
+        "mt": "belair.com.mt",
+        "it": "belair.com.mt"
+       },
+       "url": "https://www.belair.com.mt/"
+      }
+     ]
+    },
+    {
+     "name": "Malta Sotheby's International Realty",
+     "badge": {
+      "en": "Luxury",
+      "mt": "Lussu",
+      "it": "Lusso"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "High end homes, since 2013",
+      "mt": "Djar ta' lussu, mill-2013",
+      "it": "Immobili di pregio, dal 2013"
+     },
+     "text": {
+      "en": "Launched in Malta in 2013, Malta Sotheby's International Realty focuses on the luxury end of the market, from Portomaso to Tigné Point, where it has its offices. Its listings also appear on the global Sotheby's International Realty network, which matters if you are selling a high end home to foreign buyers.",
+      "mt": "Imnieda f'Malta fl-2013, Malta Sotheby's International Realty tiffoka fuq is-suq tal-lussu, minn Portomaso sa Tigné Point, fejn għandha l-uffiċċji tagħha. Il-proprjetajiet tagħha jidhru wkoll fuq in-netwerk globali ta' Sotheby's International Realty, u dan jgħin jekk qed tbigħ dar ta' lussu lil xerrejja barranin.",
+      "it": "Arrivata a Malta nel 2013, Malta Sotheby's International Realty si concentra sul mercato di lusso, da Portomaso a Tigné Point, dove ha i suoi uffici. I suoi annunci compaiono anche sulla rete globale Sotheby's International Realty, utile se vendi un immobile di pregio ad acquirenti stranieri."
+     },
+     "no_map": true,
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/agency-7.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Malta Sotheby's card: luxury, since 2013",
+      "mt": "Malta Sotheby's: lussu",
+      "it": "Malta Sotheby's: lusso"
+     },
+     "url": "https://www.maltasothebysrealty.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "maltasothebysrealty.com",
+        "mt": "maltasothebysrealty.com",
+        "it": "maltasothebysrealty.com"
+       },
+       "url": "https://www.maltasothebysrealty.com/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Where to find a home online",
+    "mt": "Fejn issib dar online",
+    "it": "Dove cercare casa online"
+   },
+   "intro": {
+    "en": "Most listings in Malta live on agency websites, and the same flat is often listed by several agencies at different prices, so compare before you call. PropertyMarket.com.mt pulls listings from many agents into one search, with over 37,000 homes for sale and 19,000 to rent. The big networks run their own portals, and QuickLets has the widest choice of rentals. Facebook Marketplace and local groups are busy too, but never pay a deposit before you have seen the property and the owner's papers. If you rent, the landlord must register the lease with the Housing Authority within ten days of the start.",
+    "mt": "Il-biċċa l-kbira tal-proprjetajiet f'Malta jinsabu fuq is-siti tal-aġenziji, u l-istess flat spiss ikun reklamat minn diversi aġenziji bi prezzijiet differenti, għalhekk qabbel qabel iċċempel. PropertyMarket.com.mt jiġbor proprjetajiet minn ħafna aġenti f'tiftixa waħda, b'aktar minn 37,000 dar għall-bejgħ u 19,000 għall-kiri. In-netwerks il-kbar għandhom il-portali tagħhom, u QuickLets għandu l-akbar għażla ta' kiri. Facebook Marketplace u l-gruppi lokali huma attivi wkoll, iżda qatt tħallas depożitu qabel ma tara l-proprjetà u l-karti tas-sid. Jekk tikri, is-sid irid jirreġistra l-kuntratt mal-Awtorità tad-Djar fi żmien għaxart ijiem mill-bidu.",
+    "it": "Gran parte degli annunci a Malta è sui siti delle agenzie, e lo stesso appartamento spesso compare presso più agenzie a prezzi diversi: confronta prima di chiamare. PropertyMarket.com.mt riunisce gli annunci di molti agenti in un'unica ricerca, con oltre 37.000 case in vendita e 19.000 in affitto. Le grandi reti hanno i propri portali e QuickLets ha la scelta più ampia di affitti. Anche Facebook Marketplace e i gruppi locali sono molto attivi, ma non pagare mai un deposito prima di aver visto l'immobile e i documenti del proprietario. Se affitti, il proprietario deve registrare il contratto presso la Housing Authority entro dieci giorni dall'inizio."
+   },
+   "links": [
+    {
+     "label": {
+      "en": "PropertyMarket.com.mt",
+      "mt": "PropertyMarket.com.mt",
+      "it": "PropertyMarket.com.mt"
+     },
+     "url": "https://www.propertymarket.com.mt/"
+    },
+    {
+     "label": {
+      "en": "RE/MAX Malta",
+      "mt": "RE/MAX Malta",
+      "it": "RE/MAX Malta"
+     },
+     "url": "https://remax-malta.com/"
+    },
+    {
+     "label": {
+      "en": "Frank Salt",
+      "mt": "Frank Salt",
+      "it": "Frank Salt"
+     },
+     "url": "https://franksalt.com.mt/"
+    },
+    {
+     "label": {
+      "en": "Dhalia",
+      "mt": "Dhalia",
+      "it": "Dhalia"
+     },
+     "url": "https://dhalia.com/"
+    },
+    {
+     "label": {
+      "en": "Alliance",
+      "mt": "Alliance",
+      "it": "Alliance"
+     },
+     "url": "https://alliance.mt/"
+    },
+    {
+     "label": {
+      "en": "QuickLets (rent)",
+      "mt": "QuickLets (rent)",
+      "it": "QuickLets (rent)"
+     },
+     "url": "https://quicklets.com.mt/"
+    },
+    {
+     "label": {
+      "en": "Housing Authority: rent registration",
+      "mt": "Housing Authority: rent registration",
+      "it": "Housing Authority: rent registration"
+     },
+     "url": "https://housingauthority.gov.mt/mt/services/rent-registration/"
+    }
+   ]
+  }
+ ],
+ "outro_links": [
+  {
+   "label": {
+    "en": "Compare home loans",
+    "mt": "Qabbel is-self tad-djar",
+    "it": "Confronta i mutui"
+   },
+   "href": "#mortgages",
+   "url": "https://comparemalta.ai/en/mortgages/"
+  },
+  {
+   "label": {
+    "en": "Compare savings rates",
+    "mt": "Qabbel ir-rati tat-tfaddil",
+    "it": "Confronta i tassi di risparmio"
+   },
+   "href": "#savings",
+   "url": "https://comparemalta.ai/en/savings/"
+  }
+ ],
+ "outro": {
+  "en": "Found the place? Compare home loan rates from BOV, HSBC, APS and BNF on CompareMalta.ai before you sign the promise of sale.",
+  "mt": "Sibt il-post? Qabbel ir-rati tas-self tad-djar ta' BOV, HSBC, APS u BNF fuq CompareMalta.ai qabel ma tiffirma l-konvenju.",
+  "it": "Trovata la casa? Confronta i tassi dei mutui di BOV, HSBC, APS e BNF su CompareMalta.ai prima di firmare il konvenju."
+ },
+ "sources": [
+  {
+   "name": "NSO: Relative Apartment Price Levels by Locality (2025)",
+   "url": "https://nso.gov.mt/events/statistical-insight-relative-apartment-price-levels-by-locality/"
+  },
+  {
+   "name": "NSO: Residential Property Price Index Q2/2026",
+   "url": "https://nso.gov.mt/residential-property-price-index-rppi-q2-2026/"
+  },
+  {
+   "name": "NSO: Residential Property Transactions, November 2026",
+   "url": "https://nso.gov.mt/residential-property-transactions-november-2026/"
+  },
+  {
+   "name": "RE/MAX Malta: about us and offices",
+   "url": "https://remax-malta.com/blog/whats-it-like-to-be-a-re-max-agent"
+  },
+  {
+   "name": "Alliance: new CEO announcement (LinkedIn)",
+   "url": "https://mt.linkedin.com/in/marco-millo-98684473"
+  },
+  {
+   "name": "Frank Salt Real Estate",
+   "url": "https://franksalt.com.mt/commercial-rent"
+  },
+  {
+   "name": "Dhalia: Why Dhalia",
+   "url": "https://dhalia.com/why-dhalia"
+  },
+  {
+   "name": "QuickLets: leadership team",
+   "url": "https://www.quicklets.com.mt/leadership-team"
+  },
+  {
+   "name": "Belair Property (Who's Who Malta)",
+   "url": "https://whoswho.mt/en/company-profiles-in-malta-belair-property-the-stress-is-on-being-the-best-not-the-biggest"
+  },
+  {
+   "name": "Malta Sotheby's International Realty: about us",
+   "url": "https://maltasothebysrealty.com/about-us"
+  },
+  {
+   "name": "PropertyMarket.com.mt: listings (press release)",
+   "url": "https://business.starkvilledailynews.com/starkvilledailynews/article/abnewswire-2025-10-8-propertymarketcommt-welcomes-10-new-partner-agents-cementing-its-position-as-maltas-largest-real-estate-platform"
+  },
+  {
+   "name": "Housing Authority: rent registration",
+   "url": "https://housingauthority.gov.mt/mt/services/rent-registration/"
+  }
+ ],
+ "author": "Patricia Van Der Boer",
+ "hero_image": "article-img/malta-property-prices-by-locality-top-agencies/hero.jpg"
+}
