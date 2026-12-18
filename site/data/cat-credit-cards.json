@@ -1,6 +1,6 @@
 {
  "slug": "credit-cards",
- "updated": "2026-12-18T11:21:47+00:00",
+ "updated": "2026-12-18T11:26:22+00:00",
  "items": [
   {
    "provider": "APS Bank",
@@ -54,7 +54,7 @@
    "product": "Visa Credit Card",
    "url": "https://www.hsbc.com.mt/credit-cards/products/visa/",
    "source_url": "https://www.hsbc.com.mt/credit-cards/products/visa/",
-   "checked": "2026-12-18T11:21:47+00:00",
+   "checked": "2026-12-18T11:26:22+00:00",
    "annual_fee": 21.0,
    "apr": null,
    "fx_fee": null,
