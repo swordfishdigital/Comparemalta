@@ -307,7 +307,7 @@
       "it": "Se hai un'azienda, wamo è un'ottima alternativa. Il margine è incluso nel tasso senza commissione di cambio separata e la conversione tra i tuoi saldi è immediata. Nel nostro confronto giornaliero di stamattina, cambiare 1.000 euro in dollari USA costava lo 0,60% con wamo contro lo 0,62% con Wise, e lo 0,56% in franchi svizzeri. wamo pubblica i suoi cambi in tempo reale con un calcolatore, così puoi verificare il prezzo per la tua valuta prima di convertire. È per aziende registrate nel SEE o in Svizzera."
      },
      "no_map": true,
-     "image": "article-img/where-to-buy-currency-gold-silver-malta/06.jpg",
+     "image": "article-img/where-to-buy-currency-gold-silver-malta/06-brand.jpg",
      "credit": {
       "site": "wamo.io",
       "url": "https://wamo.io/currency-exchange"
@@ -336,7 +336,8 @@
        "url": "https://comparemalta.ai/en/fx/"
       }
      ],
-     "image_site": "https://wamo.io/currency-exchange"
+     "image_site": "https://framerusercontent.com/images/FMBb09Q8h6BG3t69NRvg4bGXE.png?scale-down-to=2048",
+     "image_overlay": "article-img/where-to-buy-currency-gold-silver-malta/wamo-logo-white.png"
     }
    ],
    "links": [
