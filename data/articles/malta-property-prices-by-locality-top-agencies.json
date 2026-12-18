@@ -384,6 +384,85 @@
   },
   {
    "heading": {
+    "en": "Start your search online: PropertyMarket.com.mt",
+    "mt": "Ibda t-tfittxija online: PropertyMarket.com.mt",
+    "it": "Inizia la ricerca online: PropertyMarket.com.mt"
+   },
+   "intro": {
+    "en": "Before you call any agency, see what is on the market. This is the one online tool we would open first.",
+    "mt": "Qabel ma ċċempel lil xi aġenzija, ara x'hemm fis-suq. Din hija l-għodda online li l-ewwel nifthu aħna.",
+    "it": "Prima di chiamare un'agenzia, guarda cosa c'è sul mercato. È il primo strumento online che apriremmo noi."
+   },
+   "items": [
+    {
+     "name": "PropertyMarket.com.mt",
+     "badge": {
+      "en": "Start here",
+      "mt": "Ibda minn hawn",
+      "it": "Inizia da qui"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Property portal: listings from 25+ agents in one search",
+      "mt": "Portal tal-proprjetà: proprjetajiet minn aktar minn 25 aġent f'tiftixa waħda",
+      "it": "Portale immobiliare: annunci di oltre 25 agenzie in un'unica ricerca"
+     },
+     "text": {
+      "en": "The quickest way to see the market in one place. Instead of opening a dozen agency websites, PropertyMarket.com.mt brings listings from more than 25 estate agents into one search. On 18 December 2026 it showed 24,576 properties for sale and 17,892 to rent across Malta and Gozo. You can browse by locality, from Sliema to Qormi, or by type, from apartments and maisonettes to houses of character, and sellers can ask for a valuation.",
+      "mt": "L-iktar mod mgħaġġel biex tara s-suq f'post wieħed. Minflok ma tiftaħ tużżana siti tal-aġenziji, PropertyMarket.com.mt jiġbor proprjetajiet minn aktar minn 25 aġent f'tiftixa waħda. Fit-18 ta' Diċembru 2026 kellu 24,576 proprjetà għall-bejgħ u 17,892 għall-kiri madwar Malta u Għawdex. Tista' tfittex skont il-lokalità, minn Tas-Sliema sa Ħal Qormi, jew skont it-tip, minn appartamenti u maisonettes sa djar tal-karattru, u min qed ibigħ jista' jitlob valutazzjoni.",
+      "it": "Il modo più rapido per vedere il mercato in un solo posto. Invece di aprire una dozzina di siti di agenzie, PropertyMarket.com.mt riunisce gli annunci di oltre 25 agenzie in un'unica ricerca. Il 18 dicembre 2026 contava 24.576 immobili in vendita e 17.892 in affitto tra Malta e Gozo. Puoi cercare per località, da Sliema a Qormi, o per tipo, dagli appartamenti alle maisonette fino alle case di carattere, e chi vende può chiedere una valutazione."
+     },
+     "no_map": true,
+     "image": "article-img/malta-property-prices-by-locality-top-agencies/propertymarket.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "url": "https://www.propertymarket.com.mt/",
+     "image_alt": {
+      "en": "PropertyMarket.com.mt: 24,576 homes for sale and 17,892 to rent",
+      "mt": "PropertyMarket.com.mt: 24,576 għall-bejgħ u 17,892 għall-kiri",
+      "it": "PropertyMarket.com.mt: 24.576 in vendita e 17.892 in affitto"
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Homes for sale",
+        "mt": "Djar għall-bejgħ",
+        "it": "Case in vendita"
+       },
+       "url": "https://www.propertymarket.com.mt/for-sale/"
+      },
+      {
+       "label": {
+        "en": "Homes to rent",
+        "mt": "Djar għall-kiri",
+        "it": "Case in affitto"
+       },
+       "url": "https://www.propertymarket.com.mt/to-rent/"
+      },
+      {
+       "label": {
+        "en": "Apartments for sale",
+        "mt": "Appartamenti għall-bejgħ",
+        "it": "Appartamenti in vendita"
+       },
+       "url": "https://www.propertymarket.com.mt/for-sale/apartments"
+      },
+      {
+       "label": {
+        "en": "Property valuation",
+        "mt": "Valutazzjoni",
+        "it": "Valutazione"
+       },
+       "url": "https://www.propertymarket.com.mt/property-valuation/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
     "en": "The 7 estate agencies to know",
     "mt": "Is-7 aġenziji tal-proprjetà li trid tkun taf",
     "it": "Le 7 agenzie immobiliari da conoscere"
@@ -737,18 +816,26 @@
     "it": "Dove cercare casa online"
    },
    "intro": {
-    "en": "Most listings in Malta live on agency websites, and the same flat is often listed by several agencies at different prices, so compare before you call. PropertyMarket.com.mt pulls listings from many agents into one search, with over 37,000 homes for sale and 19,000 to rent. The big networks run their own portals, and QuickLets has the widest choice of rentals. Facebook Marketplace and local groups are busy too, but never pay a deposit before you have seen the property and the owner's papers. If you rent, the landlord must register the lease with the Housing Authority within ten days of the start.",
-    "mt": "Il-biċċa l-kbira tal-proprjetajiet f'Malta jinsabu fuq is-siti tal-aġenziji, u l-istess flat spiss ikun reklamat minn diversi aġenziji bi prezzijiet differenti, għalhekk qabbel qabel iċċempel. PropertyMarket.com.mt jiġbor proprjetajiet minn ħafna aġenti f'tiftixa waħda, b'aktar minn 37,000 dar għall-bejgħ u 19,000 għall-kiri. In-netwerks il-kbar għandhom il-portali tagħhom, u QuickLets għandu l-akbar għażla ta' kiri. Facebook Marketplace u l-gruppi lokali huma attivi wkoll, iżda qatt tħallas depożitu qabel ma tara l-proprjetà u l-karti tas-sid. Jekk tikri, is-sid irid jirreġistra l-kuntratt mal-Awtorità tad-Djar fi żmien għaxart ijiem mill-bidu.",
-    "it": "Gran parte degli annunci a Malta è sui siti delle agenzie, e lo stesso appartamento spesso compare presso più agenzie a prezzi diversi: confronta prima di chiamare. PropertyMarket.com.mt riunisce gli annunci di molti agenti in un'unica ricerca, con oltre 37.000 case in vendita e 19.000 in affitto. Le grandi reti hanno i propri portali e QuickLets ha la scelta più ampia di affitti. Anche Facebook Marketplace e i gruppi locali sono molto attivi, ma non pagare mai un deposito prima di aver visto l'immobile e i documenti del proprietario. Se affitti, il proprietario deve registrare il contratto presso la Housing Authority entro dieci giorni dall'inizio."
+    "en": "Most listings in Malta live on agency websites, and the same flat is often listed by several agencies at different prices, so compare before you call. Start with PropertyMarket.com.mt, above, for one search across agencies. The big networks run their own portals, and QuickLets has the widest choice of rentals. Facebook Marketplace and local groups are busy too, but never pay a deposit before you have seen the property and the owner's papers. If you rent, the landlord must register the lease with the Housing Authority within ten days of the start.",
+    "mt": "Il-biċċa l-kbira tal-proprjetajiet f'Malta jinsabu fuq is-siti tal-aġenziji, u l-istess flat spiss ikun reklamat minn diversi aġenziji bi prezzijiet differenti, għalhekk qabbel qabel iċċempel. Ibda minn PropertyMarket.com.mt, hawn fuq, għal tiftixa waħda fost ħafna aġenziji. In-netwerks il-kbar għandhom il-portali tagħhom, u QuickLets għandu l-akbar għażla ta' kiri. Facebook Marketplace u l-gruppi lokali huma attivi wkoll, iżda qatt tħallas depożitu qabel ma tara l-proprjetà u l-karti tas-sid. Jekk tikri, is-sid irid jirreġistra l-kuntratt mal-Awtorità tad-Djar fi żmien għaxart ijiem mill-bidu.",
+    "it": "Gran parte degli annunci a Malta è sui siti delle agenzie, e lo stesso appartamento spesso compare presso più agenzie a prezzi diversi: confronta prima di chiamare. Parti da PropertyMarket.com.mt, qui sopra, per un'unica ricerca tra le agenzie. Le grandi reti hanno i propri portali e QuickLets ha la scelta più ampia di affitti. Anche Facebook Marketplace e i gruppi locali sono molto attivi, ma non pagare mai un deposito prima di aver visto l'immobile e i documenti del proprietario. Se affitti, il proprietario deve registrare il contratto presso la Housing Authority entro dieci giorni dall'inizio."
    },
    "links": [
     {
      "label": {
-      "en": "PropertyMarket.com.mt",
-      "mt": "PropertyMarket.com.mt",
-      "it": "PropertyMarket.com.mt"
+      "en": "PropertyMarket.com.mt: for sale",
+      "mt": "PropertyMarket.com.mt: for sale",
+      "it": "PropertyMarket.com.mt: for sale"
      },
-     "url": "https://www.propertymarket.com.mt/"
+     "url": "https://www.propertymarket.com.mt/for-sale/"
+    },
+    {
+     "label": {
+      "en": "PropertyMarket.com.mt: to rent",
+      "mt": "PropertyMarket.com.mt: to rent",
+      "it": "PropertyMarket.com.mt: to rent"
+     },
+     "url": "https://www.propertymarket.com.mt/to-rent/"
     },
     {
      "label": {
@@ -868,8 +955,8 @@
    "url": "https://maltasothebysrealty.com/about-us"
   },
   {
-   "name": "PropertyMarket.com.mt: listings (press release)",
-   "url": "https://business.starkvilledailynews.com/starkvilledailynews/article/abnewswire-2025-10-8-propertymarketcommt-welcomes-10-new-partner-agents-cementing-its-position-as-maltas-largest-real-estate-platform"
+   "name": "PropertyMarket.com.mt: properties for sale and to rent (counted 18 Dec 2026)",
+   "url": "https://www.propertymarket.com.mt/for-sale/"
   },
   {
    "name": "Housing Authority: rent registration",
