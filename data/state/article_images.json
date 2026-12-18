@@ -1606,5 +1606,86 @@
   },
   "v": 3,
   "crop": null
+ },
+ "15-books-to-read-this-winter/01": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/2419/9780241988749.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780241988749"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/02": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/5299/9781529926941.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781529926941"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/03": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/9181/9781918107050.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781918107050"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/04": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/3497/9780349727677.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780349727677"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/06": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/0350/9781035086955.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781035086955"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/09": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/2418/9780241836552.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780241836552"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/10": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/7873/9781787336001.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781787336001"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/12": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/9126/9781912681303.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781912681303"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/15": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/3043/9780304358441.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780304358441"
+  },
+  "v": 3,
+  "crop": null
  }
 }
