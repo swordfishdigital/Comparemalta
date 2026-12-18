@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-18T16:37:28+00:00",
+ "updated": "2026-12-18T20:55:50+00:00",
  "items": [
+  {
+   "id": "8fe50aa86125",
+   "title": "Ukraine's ambassador to the UK resigns",
+   "url": "https://timesofmalta.com/article/ukraine-ambassador-uk-resigns.1138815",
+   "source": "Times of Malta",
+   "published": "2026-12-18T19:42:00+00:00",
+   "summary": "Valery Zalushny previously served as commander-in-chief of the Armed Forces of Ukraine. File photo: Shutterstock",
+   "image": "news-img/8fe50aa86125.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/7e8761a863493157e63a864e367cde15ec4d6208-1797623012-a3e14559-1920x1280.jpg"
+  },
+  {
+   "id": "c445c7567cf4",
+   "title": "Luigi Mangione faces sentencing over killing of US health care boss",
+   "url": "https://timesofmalta.com/article/luigi-mangione-faces-sentencing-killing-us-health-care-boss.1138814",
+   "source": "Times of Malta",
+   "published": "2026-12-18T19:02:00+00:00",
+   "summary": "Luigi Mangione is charged with the shooting of a US health executive in New York. Photo: AFP",
+   "image": "news-img/c445c7567cf4.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/e519608827f78e05d6a18631cf7c3b0af58a6a32-1797620607-ad9dbe1c-1920x1280.jpg"
+  },
+  {
+   "id": "9912e500707e",
+   "title": "2-year jail term for man who used stolen credit card details to buy electronics",
+   "url": "https://newsbook.com.mt/en/2-year-jail-term-for-man-who-used-stolen-credit-card-details-to-buy-electronics/",
+   "source": "Newsbook",
+   "published": "2026-12-18T17:39:26+00:00",
+   "summary": "A 25-year-old man was jailed for two years after admitting to using credit card details lifted from others to buy thousands of euros in consumer electronics, whilst his flatmate was remanded in custody after pleading not",
+   "image": "news-img/9912e500707e.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/04/03095804/STOCK-Qorti.jpg"
+  },
+  {
+   "id": "8beaeb52de44",
+   "title": "Suspended sentence for man who fired shotgun to frighten neighbour",
+   "url": "https://newsbook.com.mt/en/suspended-sentence-for-man-who-fired-shotgun-to-frighten-neighbour/",
+   "source": "Newsbook",
+   "published": "2026-12-18T17:06:20+00:00",
+   "summary": "A 50-year-old man was spared jail after admitting to firing a shotgun in an attempt to intimidate his neighbour, with a magistrate opting to hand down a suspended sentence instead.\nThe post Suspended sentence for man who",
+   "image": "news-img/8beaeb52de44.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/08/25152659/Shotgun.jpg"
+  },
+  {
+   "id": "0386762b58b4",
+   "title": "MHRA calls for emergency traffic plan after prolonged Coast Road closure",
+   "url": "https://newsbook.com.mt/en/mhra-calls-for-emergency-traffic-plan-after-prolonged-coast-road-closure/",
+   "source": "Newsbook",
+   "published": "2026-12-18T16:47:35+00:00",
+   "summary": "The Malta Hotels and Restaurants Association highlighted the traffic disruptions caused by a fatal workplace accident on Thursday as it insisted that traffic management must become “an integral component of Malta’s natio",
+   "image": "news-img/0386762b58b4.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/17095500/WhatsApp-Image-2026-12-17-at-09.52.05-218x150.jpeg"
+  },
   {
    "id": "ecccd2c6135a",
    "title": "Aeroitalia touches down at Malta International Airport for the very first time",
@@ -146,7 +201,7 @@
   },
   {
    "id": "6084d5f5dacc",
-   "title": "Gozo Channel hit by industrial action in run-up to Christmas",
+   "title": "Gozo Channel resumes normal scheduled service following industrial action",
    "url": "https://timesofmalta.com/article/gozo-ferry-crew-go-strike-leaving-long-queues-cirkewwa-thursday-night.1138800",
    "source": "Times of Malta",
    "published": "2026-12-18T14:18:00+00:00",
@@ -190,11 +245,11 @@
   },
   {
    "id": "7d86d7d3169f",
-   "title": "Industrial action leaves Gozo Channel one vessel short",
+   "title": "Gozo Channel operations back to normal amid industrial dispute",
    "url": "https://newsbook.com.mt/en/industrial-action-leaving-gozo-channel-one-vessel-short/",
    "source": "Newsbook",
    "published": "2026-12-18T14:03:23+00:00",
-   "summary": "Industrial action by the Malta Tug Crew Union is disrupting Gozo Channel’s operations as from Friday, with one of its vessels unable to operate due to a lack of crew.\nThe post Industrial action leaves Gozo Channel one ve",
+   "summary": "Industrial action by the Malta Tug Crew Union is disrupting Gozo Channel’s operations as from Friday, with one of its vessels unable to operate due to a lack of crew.\nThe post Gozo Channel operations back to normal amid ",
    "image": "news-img/7d86d7d3169f.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/02155456/gozo-channel-ferry-8.jpg"
@@ -223,7 +278,7 @@
   },
   {
    "id": "81e206b76a9b",
-   "title": "Fish Fridays numbers don’t add up, PN insists",
+   "title": "Fish Fridays numbers don’t add up, PN points out",
    "url": "https://newsbook.com.mt/en/fish-fridays-numbers-dont-add-up-pn-insists/",
    "source": "Newsbook",
    "published": "2026-12-18T13:30:33+00:00",
@@ -387,17 +442,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/8283a36c1be885e306069e855b52d2331b110e33-1797597047-005c781e-1920x1280.jpeg"
   },
   {
-   "id": "31b50a22486f",
-   "title": "Spain hit by series of cyberattacks",
-   "url": "https://timesofmalta.com/article/spain-hit-series-cyberattacks.1138782",
-   "source": "Times of Malta",
-   "published": "2026-12-18T12:20:00+00:00",
-   "summary": "There is no known link between the attacks. File photo: Shutterstock/PabloLagarto",
-   "image": "news-img/31b50a22486f.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/d3c945e69e252b384afbc2ccb477387d508626e8-1797596834-afc8b56f-1920x1280.jpg"
-  },
-  {
    "id": "2ba4cd720c3b",
    "title": "Tuna farming company ordered to pay injured diver €209,624",
    "url": "https://newsbook.com.mt/en/tuna-farm-operator-ordered-to-pay-injured-diver-e209624-in-compensation/",
@@ -418,28 +462,6 @@
    "image": "news-img/6fd598b60ff4.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/18124936/Tallinja-ghall-Istrina-Image1-1024x519.jpeg"
-  },
-  {
-   "id": "021f12fdbbb4",
-   "title": "Archbishop Charles Scicluna inaugurates hospital in Ghana",
-   "url": "https://timesofmalta.com/article/archbishop-charles-scicluna-inaugurates-hospital-ghana.1138774",
-   "source": "Times of Malta",
-   "published": "2026-12-18T12:05:00+00:00",
-   "summary": "Photo of the Archbishop's visit: Archdiocese of Malta",
-   "image": "news-img/021f12fdbbb4.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/6393eb9a9ec2ace7785ff6c6cc229a02cca699dd-1797592038-0e5f0b72-1920x1280.jpeg"
-  },
-  {
-   "id": "3289c2870ecf",
-   "title": "Energy subsidy letters spark alarm among elderly who mistake savings for hefty bills",
-   "url": "https://newsbook.com.mt/en/energy-subsidy-letters-spark-alarm-among-elderly-who-mistake-savings-for-hefty-bills/",
-   "source": "Newsbook",
-   "published": "2026-12-18T11:38:54+00:00",
-   "summary": "Letters being sent out by Automated Revenue Management Services (ARMS) informing households how much they have saved through government energy subsidies since 2021 have triggered widespread confusion and distress, partic",
-   "image": "news-img/3289c2870ecf.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/18123228/ARMS-subsidy-letter.jpeg"
   },
   {
    "id": "6ec979c79e7a",
@@ -464,17 +486,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-18T115047.940-1024x536.jpg"
   },
   {
-   "id": "9af3e62188c4",
-   "title": "Over 100 swimmers to join Neil Agius for L-Istrina charity swim on Boxing Day",
-   "url": "https://newsbook.com.mt/en/over-100-swimmers-to-join-neil-agius-for-l-istrina-charity-swim-on-boxing-day/",
-   "source": "Newsbook",
-   "published": "2026-12-18T10:45:39+00:00",
-   "summary": "More than 100 people have signed up to join ultra-endurance swimmer Neil Agius in the pool for his 12-hour Boxing Day swim in aid of L-Istrina.\nThe post Over 100 swimmers to join Neil Agius for L-Istrina charity swim on ",
-   "image": "news-img/9af3e62188c4.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/18114442/Neil-Agius-charity-swim.jpeg"
-  },
-  {
    "id": "c3846e09314e",
    "title": "6,000km From Malta, Climate Walker Appeals For Help As Freezing Winter Sets In",
    "url": "https://lovinmalta.com/news/local/6000km-from-malta-climate-walker-appeals-for-help-as-freezing-winter-sets-in/",
@@ -484,17 +495,6 @@
    "image": "news-img/c3846e09314e.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-18T102511.947-1024x536.jpg"
-  },
-  {
-   "id": "2f617277250c",
-   "title": "Transgender youth in Maltese schools: A sociological perspective on inclusion and exclusion",
-   "url": "https://newsbook.com.mt/en/transgender-youth-in-maltese-schools-a-sociological-perspective-on-inclusion-and-exclusion/",
-   "source": "Newsbook",
-   "published": "2026-12-18T10:09:20+00:00",
-   "summary": "Malta has made significant progress in recognising the rights of transgender and LGBTIQ+ persons, with some of the strongest legislation in Europe and one of the most progressive policies on transgender inclusion in scho",
-   "image": "news-img/2f617277250c.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/10/28160911/BUDGET-2025-skola-school-klassi-studenti-tfal.jpg"
   },
   {
    "id": "0f9532f24efc",
