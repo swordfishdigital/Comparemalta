@@ -27,10 +27,10 @@
   "mt": "Lejliet twal, ftit jiem liberi u munzell kotba: ix-xitwa hija l-istaġun tal-qari. Għażilna 15, fi tliet gruppi.\nTliet ismijiet kbar biex tibda, seba' mill-aqwa kotba tal-2026, u ħamsa li jġibu lil Malta fuq il-paġna, mill-aħħar rebbieħ tal-Premju Nazzjonali tal-Ktieb sal-klassiku Ingliż dwar l-assedju. Il-biċċa l-kbira jinsabu fil-ħwienet tal-kotba ta' Malta jew klikk 'il bogħod, u diversi huma qosra biżżejjed għal tmiem il-ġimgħa wieħed.",
   "it": "Serate lunghe, qualche giorno libero e una pila di libri: l'inverno è la stagione della lettura. Ne abbiamo scelti 15, in tre gruppi.\nTre grandi nomi per cominciare, sette dei migliori libri del 2026 e cinque che portano Malta sulla pagina, dall'ultimo vincitore del National Book Prize al classico inglese sull'assedio. Quasi tutti si trovano nelle librerie di Malta o a un clic, e diversi sono abbastanza brevi per un weekend."
  },
- "hero_photo": "hero-room.jpg",
+ "hero_photo": "hero-reader.jpg",
  "hero_credit": {
-  "own": true,
-  "author": "CompareMalta.ai"
+  "site": "Liana Tril, Pexels",
+  "url": "https://www.pexels.com/photo/10935417/"
  },
  "sponsor": {
   "name": "Minted Connect",
@@ -1160,5 +1160,5 @@
  ],
  "_preview": true,
  "author": "Olivia Baron",
- "hero_image": "article-img/15-books-to-read-this-winter/hero-room.jpg"
+ "hero_image": "article-img/15-books-to-read-this-winter/hero-reader.jpg"
 }
