@@ -186,6 +186,27 @@ def _site_picture(slug, key, page, cache, home=None, crop=None, min_w=600):
         return {}
 
 
+def _overlay(image, logo):
+    """Company photo with its white logo on the left, like the brand pictures companies publish (N26 style)."""
+    from PIL import Image
+    src, mark = OUT.parent / image, OUT.parent / logo
+    if not (src.exists() and mark.exists()):
+        return image
+    im = Image.open(src).convert("RGB")
+    w, h = im.size
+    shade = Image.new("L", (w, h), 0)
+    for x in range(int(w * .6)):
+        a = int(150 * (1 - x / (w * .6)))
+        shade.paste(a, (x, 0, x + 1, h))
+    im = Image.composite(Image.new("RGB", (w, h), (20, 16, 30)), im, shade)
+    lg = Image.open(mark).convert("RGBA")
+    lw = int(w * .40); lg = lg.resize((lw, round(lg.height * lw / lg.width)), Image.LANCZOS)
+    im.paste(lg, (int(w * .07), (h - lg.height) // 2), lg)
+    out = src.with_name(src.stem + "-brand.jpg")
+    im.save(out, "JPEG", quality=86, progressive=True)
+    return image.rsplit("/", 1)[0] + "/" + out.name
+
+
 def load_all():
     """Published articles, newest first, with pictures resolved."""
     cache = load_json(STATE / "article_images.json", {})
@@ -215,6 +236,8 @@ def load_all():
             for it in sec.get("items", []):
                 n += 1
                 it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, "https://openlibrary.org" if it.get("cover") else it.get("url"), it.get("image_crop"), 280 if it.get("cover") else 600)) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
+                if it.get("image_overlay") and str(it.get("image", "")).startswith("article-img/"):
+                    it["image"] = _overlay(it["image"], it["image_overlay"])
         out.append(a)
     save_json(STATE / "article_images.json", cache)
     out.sort(key=lambda a: a["date"], reverse=True)
