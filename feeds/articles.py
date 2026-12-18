@@ -207,6 +207,42 @@ def _overlay(image, logo):
     return image.rsplit("/", 1)[0] + "/" + out.name
 
 
+def _avatar(slug, image, url, key):
+    """Our card with the account's own profile picture (logo, cover art or illustration) in the right-hand slot."""
+    from io import BytesIO
+    from PIL import Image, ImageDraw
+    card = OUT.parent / image
+    if not card.exists():
+        return None
+    raw = IMG / slug / f"{key}-avatar.png"
+    try:
+        if not raw.exists():
+            Image.open(BytesIO(http_get(url, timeout=20).content)).convert("RGBA").save(raw)
+        av = Image.open(raw).convert("RGBA")
+    except Exception as e:  # noqa: BLE001  keep our plain card
+        log.warning("articles: no avatar for %s/%s: %s", slug, key, e)
+        return None
+    im = Image.open(card).convert("RGB")
+    box, cx, cy = 340, 930, 370
+    if abs(av.width / av.height - 1) < .15:  # square profile picture: a circle
+        av = av.resize((box, box), Image.LANCZOS)
+        mask = Image.new("L", (box * 4, box * 4), 0); ImageDraw.Draw(mask).ellipse((0, 0, box * 4, box * 4), fill=255)
+        mask = mask.resize((box, box), Image.LANCZOS)
+        ring = Image.new("L", (box * 4 + 48, box * 4 + 48), 0); ImageDraw.Draw(ring).ellipse((0, 0, box * 4 + 48, box * 4 + 48), fill=255)
+        ring = ring.resize((box + 12, box + 12), Image.LANCZOS)
+        im.paste((255, 255, 255), (cx - (box + 12) // 2, cy - (box + 12) // 2), ring)
+    else:  # wide banner or cover: fit it in a rounded box
+        r = min(box * 1.2 / av.width, box / av.height)
+        av = av.resize((round(av.width * r), round(av.height * r)), Image.LANCZOS)
+        mask = Image.new("L", (av.width * 4, av.height * 4), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, av.width * 4, av.height * 4), 96, fill=255)
+        mask = mask.resize(av.size, Image.LANCZOS)
+    a = av.getchannel("A"); mask = Image.composite(mask, Image.new("L", av.size, 0), a)
+    im.paste(av.convert("RGB"), (cx - av.width // 2, cy - av.height // 2), mask)
+    out = card.with_name(card.stem + "-av.jpg")
+    im.save(out, "JPEG", quality=88, progressive=True)
+    return image.rsplit("/", 1)[0] + "/" + out.name
+
+
 def load_all():
     """Published articles, newest first, with pictures resolved."""
     cache = load_json(STATE / "article_images.json", {})
@@ -238,6 +274,10 @@ def load_all():
                 it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, it.get("image_credit_url") or ("https://openlibrary.org" if it.get("cover") else it.get("url")), it.get("image_crop"), it.get("image_min_w") or (280 if it.get("cover") else 600))) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
                 if it.get("image_overlay") and str(it.get("image", "")).startswith("article-img/"):
                     it["image"] = _overlay(it["image"], it["image_overlay"])
+                if it.get("image_avatar") and str(it.get("image", "")).startswith("article-img/"):
+                    av = _avatar(slug, it["image"], it["image_avatar"], f"{n:02d}")
+                    if av:
+                        it["image"] = av
         out.append(a)
     save_json(STATE / "article_images.json", cache)
     out.sort(key=lambda a: a["date"], reverse=True)
