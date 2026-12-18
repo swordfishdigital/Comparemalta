@@ -26,7 +26,7 @@
   "mt": "Id-deheb qrib l-ogħla livelli tiegħu: dalgħodu kien qed jinbiegħ għal madwar €3,450 l-uqija, jew madwar €111 il-gramma, u l-fidda għal madwar €40 l-uqija. Aktar nies f'Malta qed jistaqsu fejn jixtruh, u fejn jiksbu muniti barranin mingħajr ma jitilfu flus fuq ir-rata.\nHawn il-postijiet li jgħoddu, personalment u online, u x'għandek tkun taf qabel tagħżel bejn munita f'idejk u deheb f'app.",
   "it": "L'oro è vicino ai massimi: stamattina quotava circa 3.450 euro l'oncia, circa 111 euro al grammo, e l'argento circa 40 euro l'oncia. Sempre più persone a Malta si chiedono dove comprarlo e dove procurarsi valuta estera senza perdere sul cambio.\nEcco i posti che contano, di persona e online, e cosa sapere prima di scegliere tra una moneta in mano e l'oro in un'app."
  },
- "hero_photo": "hero.jpg",
+ "hero_photo": "hero-map.jpg",
  "hero_credit": {
   "own": true,
   "author": "CompareMalta.ai"
@@ -155,24 +155,29 @@
     "mt": "Muniti barranin, online",
     "it": "Valuta estera, online"
    },
+   "intro": {
+    "en": "For most people the cheapest currency is in an app, not at a counter. Here are the four we would look at first, three for personal use and one for businesses.",
+    "mt": "Għall-biċċa l-kbira tan-nies l-irħas munita tinsab f'app, mhux fuq kontatur. Hawn l-erbgħa li nħarsu lejhom l-ewwel, tlieta għall-użu personali u waħda għan-negozji.",
+    "it": "Per la maggior parte delle persone la valuta più conveniente è in un'app, non allo sportello. Ecco le quattro da guardare per prime, tre per uso personale e una per le aziende."
+   },
    "items": [
     {
-     "name": "Wise, Revolut and N26",
+     "name": "Wise",
      "badge": {
-      "en": "Close to the market rate",
-      "mt": "Qrib ir-rata tas-suq",
-      "it": "Vicino al tasso di mercato"
+      "en": "Mid-market rate",
+      "mt": "Rata nofsana tas-suq",
+      "it": "Tasso medio di mercato"
      },
      "badge_kind": "other",
      "cuisine": {
-      "en": "Currency in an app",
-      "mt": "Muniti f'app",
-      "it": "Valute in un'app"
+      "en": "Multi-currency account and card",
+      "mt": "Kont u karta b'ħafna muniti",
+      "it": "Conto e carta multivaluta"
      },
      "text": {
-      "en": "For most people, the cheapest way to get another currency is an app. Wise converts at the mid-market rate and shows its fee before you pay. Revolut's free Standard plan lets you exchange up to €1,000 a month without its fair-usage fee, then charges 1%. N26's free Standard account charges no fee on card payments in other currencies. Avoid weekend exchanges in apps that add a mark-up, and always pay in the local currency when a card terminal asks.",
-      "mt": "Għall-biċċa l-kbira tan-nies, l-irħas mod biex tikseb munita oħra huwa app. Wise jikkonverti bir-rata nofsana tas-suq u juri l-miżata qabel tħallas. Il-pjan b'xejn Standard ta' Revolut iħallik tibdel sa €1,000 fix-xahar mingħajr il-miżata tal-użu ġust, imbagħad jitlob 1%. Il-kont b'xejn Standard ta' N26 ma jitlob l-ebda miżata fuq ħlasijiet bil-karta f'muniti oħra. Evita l-kambju fi tmiem il-ġimgħa f'apps li jżidu marġni, u dejjem ħallas bil-munita lokali meta t-terminal jistaqsik.",
-      "it": "Per la maggior parte delle persone il modo più economico per avere un'altra valuta è un'app. Wise converte al tasso medio di mercato e mostra la commissione prima di pagare. Il piano gratuito Standard di Revolut permette di cambiare fino a 1.000 euro al mese senza commissione di uso equo, poi applica l'1%. Il conto gratuito Standard di N26 non applica commissioni sui pagamenti con carta in altre valute. Evita i cambi nel weekend nelle app che aggiungono un ricarico e paga sempre nella valuta locale quando il terminale lo chiede."
+      "en": "Wise converts at the mid-market rate and shows its fee before you pay, so you always see the full cost. You can hold and spend 40 currencies on one card, and it is usually the cheapest way to send money abroad.",
+      "mt": "Wise jikkonverti bir-rata nofsana tas-suq u juri l-miżata qabel tħallas, għalhekk dejjem tara l-ispiża kollha. Tista' żżomm u tonfoq 40 munita fuq karta waħda, u ġeneralment huwa l-irħas mod biex tibgħat flus barra.",
+      "it": "Wise converte al tasso medio di mercato e mostra la commissione prima di pagare, così vedi sempre il costo totale. Puoi detenere e spendere 40 valute con una carta, ed è di solito il modo più economico per inviare denaro all'estero."
      },
      "no_map": true,
      "image": "article-img/where-to-buy-currency-gold-silver-malta/apps.jpg",
@@ -181,9 +186,9 @@
       "author": "CompareMalta.ai"
      },
      "image_alt": {
-      "en": "Wise, Revolut and N26 card",
-      "mt": "Wise, Revolut and N26",
-      "it": "Wise, Revolut and N26"
+      "en": "Wise",
+      "mt": "Wise",
+      "it": "Wise"
      },
      "url": "https://wise.com/",
      "actions": [
@@ -194,7 +199,41 @@
         "it": "wise.com"
        },
        "url": "https://wise.com/"
-      },
+      }
+     ],
+     "image_site": "https://wise.com/"
+    },
+    {
+     "name": "Revolut",
+     "badge": {
+      "en": "€1,000 a month free",
+      "mt": "€1,000 fix-xahar b'xejn",
+      "it": "1.000 euro al mese gratis"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Exchange in the app",
+      "mt": "Kambju fl-app",
+      "it": "Cambio nell'app"
+     },
+     "text": {
+      "en": "Revolut's free Standard plan lets you exchange up to €1,000 a month without its fair-usage fee, then charges 1%. Paid plans raise or remove the limit. Avoid exchanging at weekends, when Revolut adds a mark-up.",
+      "mt": "Il-pjan b'xejn Standard ta' Revolut iħallik tibdel sa €1,000 fix-xahar mingħajr il-miżata tal-użu ġust, imbagħad jitlob 1%. Il-pjanijiet bi ħlas jgħollu jew ineħħu l-limitu. Evita l-kambju fi tmiem il-ġimgħa, meta Revolut iżid marġni.",
+      "it": "Il piano gratuito Standard di Revolut permette di cambiare fino a 1.000 euro al mese senza commissione di uso equo, poi applica l'1%. I piani a pagamento alzano o tolgono il limite. Evita i cambi nel weekend, quando Revolut aggiunge un ricarico."
+     },
+     "no_map": true,
+     "image": "article-img/where-to-buy-currency-gold-silver-malta/apps.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Revolut",
+      "mt": "Revolut",
+      "it": "Revolut"
+     },
+     "url": "https://www.revolut.com/en-MT/",
+     "actions": [
       {
        "label": {
         "en": "revolut.com",
@@ -202,7 +241,41 @@
         "it": "revolut.com"
        },
        "url": "https://www.revolut.com/en-MT/"
-      },
+      }
+     ],
+     "image_site": "https://www.revolut.com/en-MT/"
+    },
+    {
+     "name": "N26",
+     "badge": {
+      "en": "No fee on card payments abroad",
+      "mt": "L-ebda miżata fuq ħlasijiet barra",
+      "it": "Nessuna commissione sui pagamenti all'estero"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Spend in any currency",
+      "mt": "Onfoq f'kull munita",
+      "it": "Spendi in ogni valuta"
+     },
+     "text": {
+      "en": "N26's free Standard account charges no fee on card payments in other currencies, at the Mastercard rate. Good for travel spending, though it does not hold balances in other currencies. Whatever card you use, pay in the local currency when a terminal asks.",
+      "mt": "Il-kont b'xejn Standard ta' N26 ma jitlob l-ebda miżata fuq ħlasijiet bil-karta f'muniti oħra, bir-rata ta' Mastercard. Tajjeb għall-ivvjaġġar, għalkemm ma jżommx bilanċi f'muniti oħra. Tkun liema tkun il-karta, ħallas bil-munita lokali meta t-terminal jistaqsik.",
+      "it": "Il conto gratuito Standard di N26 non applica commissioni sui pagamenti con carta in altre valute, al tasso Mastercard. Ottimo per i viaggi, ma non tiene saldi in altre valute. Con qualunque carta, paga nella valuta locale quando il terminale lo chiede."
+     },
+     "no_map": true,
+     "image": "article-img/where-to-buy-currency-gold-silver-malta/apps.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "N26",
+      "mt": "N26",
+      "it": "N26"
+     },
+     "url": "https://n26.com/en-eu",
+     "actions": [
       {
        "label": {
         "en": "n26.com",
@@ -211,7 +284,58 @@
        },
        "url": "https://n26.com/en-eu"
       }
-     ]
+     ],
+     "image_site": "https://n26.com/en-eu"
+    },
+    {
+     "name": "wamo",
+     "badge": {
+      "en": "For businesses",
+      "mt": "Għan-negozji",
+      "it": "Per le aziende"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Business account with live FX rates",
+      "mt": "Kont tan-negozju b'rati FX live",
+      "it": "Conto business con cambi in tempo reale"
+     },
+     "text": {
+      "en": "If you run a company, wamo is a strong alternative. Its margin is built into the rate with no separate FX fee, and converting between your balances is instant. In our daily comparison this morning, changing €1,000 cost 0.60% into US dollars with wamo, against 0.62% with Wise, and 0.56% into Swiss francs. wamo publishes its live rates with a calculator, so you can check the price for your currency before you convert. It is for businesses registered in the EEA or Switzerland.",
+      "mt": "Jekk tmexxi kumpanija, wamo hija alternattiva b'saħħitha. Il-marġni tagħha huwa inkluż fir-rata mingħajr miżata separata tal-kambju, u l-konverżjoni bejn il-bilanċi tiegħek isseħħ mill-ewwel. Fit-tqabbil tagħna ta' kuljum dalgħodu, biex tibdel €1,000 f'dollari Amerikani kienet tiswa 0.60% ma' wamo, meta mqabbla ma' 0.62% ma' Wise, u 0.56% fi franki Żvizzeri. wamo tippubblika r-rati live tagħha b'kalkolatur, biex tiċċekkja l-prezz għall-munita tiegħek qabel tikkonverti. Hija għal negozji rreġistrati fiż-ŻEE jew fl-Isvizzera.",
+      "it": "Se hai un'azienda, wamo è un'ottima alternativa. Il margine è incluso nel tasso senza commissione di cambio separata e la conversione tra i tuoi saldi è immediata. Nel nostro confronto giornaliero di stamattina, cambiare 1.000 euro in dollari USA costava lo 0,60% con wamo contro lo 0,62% con Wise, e lo 0,56% in franchi svizzeri. wamo pubblica i suoi cambi in tempo reale con un calcolatore, così puoi verificare il prezzo per la tua valuta prima di convertire. È per aziende registrate nel SEE o in Svizzera."
+     },
+     "no_map": true,
+     "image": "article-img/where-to-buy-currency-gold-silver-malta/apps.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "wamo",
+      "mt": "wamo",
+      "it": "wamo"
+     },
+     "url": "https://wamo.io/currency-exchange",
+     "actions": [
+      {
+       "label": {
+        "en": "Open wamo's FX calculator",
+        "mt": "Iftaħ il-kalkolatur FX ta' wamo",
+        "it": "Apri il calcolatore di cambio di wamo"
+       },
+       "url": "https://wamo.io/currency-exchange"
+      },
+      {
+       "label": {
+        "en": "Compare today's FX rates",
+        "mt": "Qabbel ir-rati tal-lum",
+        "it": "Confronta i cambi di oggi"
+       },
+       "url": "https://comparemalta.ai/en/fx/"
+      }
+     ],
+     "image_site": "https://wamo.io/currency-exchange"
     }
    ],
    "links": [
@@ -292,7 +416,7 @@
       "author": "CompareMalta.ai"
      },
      "image_alt": {
-      "en": "Lombard Bank and MaltaCoins card",
+      "en": "Lombard Bank and MaltaCoins",
       "mt": "Lombard Bank and MaltaCoins",
       "it": "Lombard Bank and MaltaCoins"
      },
@@ -314,7 +438,8 @@
        },
        "url": "https://www.lombardmalta.com/melita-bullion-coin-2023"
       }
-     ]
+     ],
+     "image_site": "https://maltacoins.com/"
     },
     {
      "name": "Central Bank of Malta",
@@ -341,7 +466,7 @@
       "author": "CompareMalta.ai"
      },
      "image_alt": {
-      "en": "Central Bank of Malta card",
+      "en": "Central Bank of Malta",
       "mt": "Central Bank of Malta",
       "it": "Central Bank of Malta"
      },
@@ -363,7 +488,8 @@
        },
        "url": "https://www.maltacoincentre.com/"
       }
-     ]
+     ],
+     "image_site": "https://www.maltacoincentre.com/"
     }
    ]
   },
@@ -404,7 +530,7 @@
       "author": "CompareMalta.ai"
      },
      "image_alt": {
-      "en": "BullionVault card",
+      "en": "BullionVault",
       "mt": "BullionVault",
       "it": "BullionVault"
      },
@@ -418,7 +544,8 @@
        },
        "url": "https://www.bullionvault.com/"
       }
-     ]
+     ],
+     "image_site": "https://www.bullionvault.com/"
     },
     {
      "name": "Gold ETCs through a broker",
@@ -445,7 +572,7 @@
       "author": "CompareMalta.ai"
      },
      "image_alt": {
-      "en": "Gold ETCs through a broker card",
+      "en": "Gold ETCs through a broker",
       "mt": "Gold ETCs through a broker",
       "it": "Gold ETCs through a broker"
      },
@@ -467,7 +594,8 @@
        },
        "url": "https://www.interactivebrokers.com/"
       }
-     ]
+     ],
+     "image_site": "https://moneybase.com/"
     },
     {
      "promo": true,
@@ -485,6 +613,7 @@
       "own": true,
       "author": "CompareMalta.ai"
      },
+     "image_site": "https://mintedconnect.com/en",
      "image_alt": {
       "en": "Minted Connect: the unified API for precious metals",
       "mt": "Minted Connect: API waħda għall-metalli prezzjużi",
@@ -595,6 +724,14 @@
   {
    "name": "Minted Connect",
    "url": "https://mintedconnect.com/en"
+  },
+  {
+   "name": "wamo: live currency exchange rates",
+   "url": "https://wamo.io/currency-exchange"
+  },
+  {
+   "name": "CompareMalta.ai FX comparison (wamo, Wise and others, 18 Dec 2026)",
+   "url": "https://comparemalta.ai/en/fx/"
   },
   {
    "name": "Gold and silver price: Comex futures (Yahoo Finance), euro rate: ECB, 18 Dec 2026",
