@@ -1741,5 +1741,14 @@
   },
   "v": 3,
   "crop": null
+ },
+ "malta-most-followed-youtube-channels-podcasts/07": {
+  "query": "https://mintedconnect.com/en",
+  "credit": {
+   "site": "mintedconnect.com",
+   "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=creators"
+  },
+  "v": 3,
+  "crop": null
  }
 }

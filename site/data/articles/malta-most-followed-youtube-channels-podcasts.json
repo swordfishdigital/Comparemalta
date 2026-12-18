@@ -1,0 +1,800 @@
+{
+ "slug": "malta-most-followed-youtube-channels-podcasts",
+ "date": "2026-12-19T07:00:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Media",
+  "mt": "Midja",
+  "it": "Media"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Malta's most-followed YouTube channels and most-listened podcasts",
+  "mt": "L-aktar kanali YouTube segwiti u l-aktar podcasts mismugħa f'Malta",
+  "it": "I canali YouTube più seguiti e i podcast più ascoltati di Malta"
+ },
+ "summary": {
+  "en": "A Maltese doctor turned meme king with 2.86 million subscribers, a college that beat the University by 70 to one, and the podcasts Malta actually listens to: our list, with the numbers.",
+  "mt": "Tabib Malti li sar sultan tal-memes b'2.86 miljun abbonat, kulleġġ li għeleb lill-Università 70 għal wieħed, u l-podcasts li Malta verament tisma': il-lista tagħna, bin-numri.",
+  "it": "Un medico maltese diventato re dei meme con 2,86 milioni di iscritti, un college che batte l'Università 70 a uno e i podcast che Malta ascolta davvero: la nostra lista, con i numeri."
+ },
+ "intro": {
+  "en": "Malta is small, but its creators are not. We ranked the YouTube channels by subscribers and the podcasts by the best public signal each one has, from chart places to paying members.\nYouTube's own Malta rankings are led by channels that simply set their country to Malta, from a children's cartoon brand to a crypto exchange, so we only list creators who are Maltese or who make their videos here. Malta has no official podcast ratings, so for podcasts we use Apple Podcasts chart places, YouTube views and Patreon members.",
+  "mt": "Malta żgħira, imma l-kreaturi tagħha mhumiex. Ikklassifikajna l-kanali YouTube skont l-abbonati u l-podcasts skont l-aħjar sinjal pubbliku li għandu kull wieħed, minn postijiet fiċ-charts sa membri li jħallsu.\nIl-klassifiki ta' YouTube għal Malta huma mmexxija minn kanali li sempliċement issettjaw il-pajjiż tagħhom għal Malta, minn marka ta' cartoons għat-tfal sa crypto exchange, għalhekk nelenkaw biss kreaturi Maltin jew li jagħmlu l-vidjows tagħhom hawn. Malta m'għandhiex klassifiki uffiċjali tal-podcasts, għalhekk għall-podcasts nużaw il-postijiet fiċ-charts ta' Apple Podcasts, il-views fuq YouTube u l-membri fuq Patreon.",
+  "it": "Malta è piccola, ma i suoi creatori no. Abbiamo classificato i canali YouTube per iscritti e i podcast in base al miglior segnale pubblico di ciascuno, dalle posizioni in classifica ai membri paganti.\nLe classifiche YouTube per Malta sono guidate da canali che hanno semplicemente impostato Malta come paese, da un marchio di cartoni animati per bambini a un exchange di criptovalute, quindi elenchiamo solo creatori maltesi o che girano i loro video qui. Malta non ha dati ufficiali di ascolto dei podcast, quindi per i podcast usiamo le posizioni nella classifica di Apple Podcasts, le visualizzazioni su YouTube e i membri su Patreon."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sponsor": {
+  "name": "Minted Connect",
+  "gold": true,
+  "card": false,
+  "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=creators",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "Discover Minted Connect",
+   "mt": "Skopri Minted Connect",
+   "it": "Scopri Minted Connect"
+  },
+  "text": {
+   "en": "This article is supported by Minted Connect, the unified API for precious metals.",
+   "mt": "Dan l-artiklu huwa appoġġjat minn Minted Connect, l-API waħda għall-metalli prezzjużi.",
+   "it": "Questo articolo è sostenuto da Minted Connect, l'API unica per i metalli preziosi."
+  }
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "The list at a glance",
+    "mt": "Il-lista f'daqqa t'għajn",
+    "it": "La lista in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Platform",
+       "mt": "Pjattaforma",
+       "it": "Piattaforma"
+      }
+     },
+     {
+      "label": {
+       "en": "Audience",
+       "mt": "Udjenza",
+       "it": "Pubblico"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "Grandayy",
+      "url": "https://www.youtube.com/@Grandayy",
+      "cells": [
+       {
+        "p": "YouTube"
+       },
+       {
+        "p": "2.86M subscribers"
+       }
+      ]
+     },
+     {
+      "name": "Stella Cini",
+      "url": "https://www.youtube.com/@stellacini",
+      "cells": [
+       {
+        "p": "YouTube"
+       },
+       {
+        "p": "974K subscribers"
+       }
+      ]
+     },
+     {
+      "name": "Rob Chapman",
+      "url": "https://www.youtube.com/@robchappers",
+      "cells": [
+       {
+        "p": "YouTube"
+       },
+       {
+        "p": "736K subscribers"
+       }
+      ]
+     },
+     {
+      "name": "Global College Malta",
+      "url": "https://www.youtube.com/@swglobalcollegemalta",
+      "cells": [
+       {
+        "p": "YouTube"
+       },
+       {
+        "p": "348K subscribers"
+       }
+      ]
+     },
+     {
+      "name": "Carl Bugeja",
+      "url": "https://www.youtube.com/@carlbugeja",
+      "cells": [
+       {
+        "p": "YouTube"
+       },
+       {
+        "p": "308K subscribers"
+       }
+      ]
+     },
+     {
+      "name": "Alex in Malta",
+      "url": "https://www.youtube.com/@alexinmalta",
+      "cells": [
+       {
+        "p": "YouTube"
+       },
+       {
+        "p": "148K subscribers"
+       }
+      ]
+     },
+     {
+      "name": "Jon Mallia Podcast",
+      "url": "https://www.youtube.com/@jonmalliapodcast",
+      "cells": [
+       {
+        "p": "Podcast"
+       },
+       {
+        "p": "3.8M YouTube views"
+       }
+      ]
+     },
+     {
+      "name": "Ricky Caruana Podcast",
+      "url": "https://www.youtube.com/results?search_query=Ricky+Caruana+Podcast",
+      "cells": [
+       {
+        "p": "Podcast"
+       },
+       {
+        "p": "71K views in 4 days (one episode)"
+       }
+      ]
+     },
+     {
+      "name": "Bajd u Bejken",
+      "url": "https://www.patreon.com/bajdubejken",
+      "cells": [
+       {
+        "p": "Podcast"
+       },
+       {
+        "p": "8,418 Patreon members"
+       }
+      ]
+     },
+     {
+      "name": "The SHE Word",
+      "url": "https://podcasts.apple.com/mt/podcast/the-she-word/id1567373252",
+      "cells": [
+       {
+        "p": "Podcast"
+       },
+       {
+        "p": "270+ episodes"
+       }
+      ]
+     },
+     {
+      "name": "Times Talk",
+      "url": "https://podcasts.apple.com/podcast/id1508197205",
+      "cells": [
+       {
+        "p": "Podcast"
+       },
+       {
+        "p": "#8 on Apple Podcasts Malta"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "heading": {
+    "en": "The biggest Maltese YouTube channels",
+    "mt": "L-akbar kanali YouTube Maltin",
+    "it": "I più grandi canali YouTube maltesi"
+   },
+   "items": [
+    {
+     "name": "Grandayy",
+     "url": "https://www.youtube.com/@Grandayy",
+     "badge": {
+      "en": "Maltese creator",
+      "mt": "Kreatur Malti",
+      "it": "Creatore maltese"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "2.86M subscribers · comedy and music",
+      "mt": "2.86M abbonat · comedy and music",
+      "it": "2.86M iscritti · comedy and music"
+     },
+     "text": {
+      "en": "Malta's biggest YouTuber by a distance. Grandayy trained as a doctor, then turned memes and Minecraft note block covers into a career, and in August 2018 became the first Maltese creator to pass one million subscribers. His main channel now has about 2.86 million subscribers and close to a billion views, and his older grande1899 channel adds several hundred thousand more.",
+      "mt": "L-akbar YouTuber ta' Malta b'distanza kbira. Grandayy studja biex isir tabib, imbagħad biddel il-memes u l-covers tan-note blocks ta' Minecraft f'karriera, u f'Awwissu 2018 sar l-ewwel kreatur Malti li qabeż il-miljun abbonat. Il-kanal ewlieni tiegħu issa għandu madwar 2.86 miljun abbonat u kważi biljun view, u l-kanal il-qadim tiegħu grande1899 iżid mijiet ta' eluf oħra.",
+      "it": "Il più grande youtuber di Malta, con ampio distacco. Grandayy si è laureato in medicina, poi ha trasformato meme e cover di Minecraft con i note block in una carriera e nell'agosto 2018 è diventato il primo creatore maltese a superare il milione di iscritti. Il canale principale conta circa 2,86 milioni di iscritti e quasi un miliardo di visualizzazioni, e il vecchio canale grande1899 ne aggiunge diverse centinaia di migliaia."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/grandayy.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Grandayy",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/@Grandayy"
+      }
+     ]
+    },
+    {
+     "name": "Stella Cini",
+     "url": "https://www.youtube.com/@stellacini",
+     "badge": {
+      "en": "Maltese creator",
+      "mt": "Kreatur Malti",
+      "it": "Creatore maltese"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "974K subscribers · beauty and lifestyle",
+      "mt": "974K abbonat · beauty and lifestyle",
+      "it": "974K iscritti · beauty and lifestyle"
+     },
+     "text": {
+      "en": "The most-subscribed Maltese woman on YouTube. Stella Cini built her channel on beauty, fashion and lifestyle videos and is close to the one million mark: about 974,000 subscribers, more than 1,100 videos and 283 million views.",
+      "mt": "L-aktar mara Maltija b'abbonati fuq YouTube. Stella Cini bniet il-kanal tagħha fuq vidjows tas-sbuħija, tal-moda u tal-lifestyle u qiegħda qrib il-miljun: madwar 974,000 abbonat, aktar minn 1,100 vidjo u 283 miljun view.",
+      "it": "La donna maltese con più iscritti su YouTube. Stella Cini ha costruito il canale su bellezza, moda e lifestyle ed è vicina al milione: circa 974.000 iscritti, oltre 1.100 video e 283 milioni di visualizzazioni."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/stellacini.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Stella Cini",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/@stellacini"
+      }
+     ]
+    },
+    {
+     "name": "Global College Malta",
+     "url": "https://www.youtube.com/@swglobalcollegemalta",
+     "badge": {
+      "en": "Maltese institution",
+      "mt": "Istituzzjoni Maltija",
+      "it": "Istituzione maltese"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "348K subscribers · higher education",
+      "mt": "348K abbonat · higher education",
+      "it": "348K iscritti · higher education"
+     },
+     "text": {
+      "en": "The surprise of the list. The private higher education college at SmartCity in Kalkara passed 100,000 subscribers within six months of its push on YouTube and now has about 348,000. For scale, the University of Malta's official channel has around 5,000.",
+      "mt": "Is-sorpriża tal-lista. Il-kulleġġ privat tal-edukazzjoni ogħla f'SmartCity, Kalkara, qabeż il-100,000 abbonat fi żmien sitt xhur mill-ispinta tiegħu fuq YouTube u issa għandu madwar 348,000. Biex tqabbel, il-kanal uffiċjali tal-Università ta' Malta għandu madwar 5,000.",
+      "it": "La sorpresa della lista. Il college privato di istruzione superiore a SmartCity, Kalkara, ha superato i 100.000 iscritti in sei mesi dalla sua spinta su YouTube e oggi ne ha circa 348.000. Per confronto, il canale ufficiale dell'Università di Malta ne conta circa 5.000."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/globalcollege.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Global College Malta",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/@swglobalcollegemalta"
+      }
+     ]
+    },
+    {
+     "name": "Carl Bugeja",
+     "url": "https://www.youtube.com/@carlbugeja",
+     "badge": {
+      "en": "Maltese creator",
+      "mt": "Kreatur Malti",
+      "it": "Creatore maltese"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "308K subscribers · electronics engineering",
+      "mt": "308K abbonat · electronics engineering",
+      "it": "308K iscritti · electronics engineering"
+     },
+     "text": {
+      "en": "A Maltese engineer who builds tiny motors and robots directly into printed circuit boards. Only 145 videos, but each one is a project, and the channel has about 308,000 subscribers and 61 million views: proof that a niche done well travels far beyond Malta.",
+      "mt": "Inġinier Malti li jibni muturi u robots żgħar direttament fil-circuit boards. 145 vidjo biss, imma kull wieħed huwa proġett, u l-kanal għandu madwar 308,000 abbonat u 61 miljun view: prova li niċċa magħmula tajjeb tasal ferm lil hinn minn Malta.",
+      "it": "Un ingegnere maltese che costruisce minuscoli motori e robot direttamente nei circuiti stampati. Solo 145 video, ma ognuno è un progetto, e il canale conta circa 308.000 iscritti e 61 milioni di visualizzazioni: la prova che una nicchia fatta bene arriva lontano da Malta."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/carlbugeja.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Carl Bugeja",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/@carlbugeja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Big channels made in Malta",
+    "mt": "Kanali kbar magħmula f'Malta",
+    "it": "Grandi canali fatti a Malta"
+   },
+   "intro": {
+    "en": "Two creators from abroad who live here and film here, and whose audiences now see Malta in almost every video.",
+    "mt": "Żewġ kreaturi barranin li jgħixu hawn u jiffilmjaw hawn, u li l-udjenzi tagħhom issa jaraw lil Malta fi kważi kull vidjo.",
+    "it": "Due creatori stranieri che vivono e girano qui, e il cui pubblico ora vede Malta in quasi ogni video."
+   },
+   "items": [
+    {
+     "name": "Rob Chapman",
+     "url": "https://www.youtube.com/@robchappers",
+     "badge": {
+      "en": "Made in Malta",
+      "mt": "Magħmul f'Malta",
+      "it": "Fatto a Malta"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "736K subscribers · guitar",
+      "mt": "736K abbonat · guitar",
+      "it": "736K iscritti · guitar"
+     },
+     "text": {
+      "en": "The British guitarist, educator and founder of Chapman Guitars lives in St Paul's Bay and makes his videos from Malta, where he also recruited Maltese musicians for his band. About 736,000 subscribers and 337 million views across more than 2,600 videos.",
+      "mt": "Il-kitarrist, għalliem u fundatur Ingliż ta' Chapman Guitars jgħix f'San Pawl il-Baħar u jagħmel il-vidjows tiegħu minn Malta, fejn rekluta wkoll mużiċisti Maltin għall-band tiegħu. Madwar 736,000 abbonat u 337 miljun view f'aktar minn 2,600 vidjo.",
+      "it": "Il chitarrista, insegnante e fondatore britannico di Chapman Guitars vive a St Paul's Bay e gira i suoi video da Malta, dove ha anche reclutato musicisti maltesi per la sua band. Circa 736.000 iscritti e 337 milioni di visualizzazioni in oltre 2.600 video."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/robchapman.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Rob Chapman",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/@robchappers"
+      }
+     ]
+    },
+    {
+     "name": "Alex in Malta",
+     "url": "https://www.youtube.com/@alexinmalta",
+     "badge": {
+      "en": "Made in Malta",
+      "mt": "Magħmul f'Malta",
+      "it": "Fatto a Malta"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "148K subscribers · travel and life in Malta",
+      "mt": "148K abbonat · travel and life in Malta",
+      "it": "148K iscritti · travel and life in Malta"
+     },
+     "text": {
+      "en": "Long walking tours of villages, weather updates and what to expect month by month: the channel newcomers and visitors watch before they arrive. About 148,000 subscribers, and recent videos regularly pass 10,000 views.",
+      "mt": "Mixjiet twal fl-irħula, aġġornamenti tat-temp u x'għandek tistenna xahar b'xahar: il-kanal li jaraw dawk ġodda u l-viżitaturi qabel ma jaslu. Madwar 148,000 abbonat, u l-vidjows riċenti spiss jaqbżu l-10,000 view.",
+      "it": "Lunghe passeggiate nei villaggi, aggiornamenti sul meteo e cosa aspettarsi mese per mese: il canale che nuovi arrivati e turisti guardano prima di partire. Circa 148.000 iscritti, e i video recenti superano spesso le 10.000 visualizzazioni."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/alexinmalta.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Alex in Malta",
+     "actions": [
+      {
+       "label": {
+        "en": "Watch on YouTube",
+        "mt": "Ara fuq YouTube",
+        "it": "Guarda su YouTube"
+       },
+       "url": "https://www.youtube.com/@alexinmalta"
+      }
+     ]
+    },
+    {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "Minted Connect",
+     "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=creators",
+     "badge": {
+      "en": "Gold Supporter",
+      "mt": "Gold Supporter",
+      "it": "Gold Supporter"
+     },
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/07.jpg",
+     "credit": {
+      "site": "mintedconnect.com",
+      "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=creators"
+     },
+     "image_site": "https://mintedconnect.com/en",
+     "image_alt": {
+      "en": "Minted Connect: the unified API for precious metals",
+      "mt": "Minted Connect: API waħda għall-metalli prezzjużi",
+      "it": "Minted Connect: l'API unica per i metalli preziosi"
+     },
+     "text": {
+      "en": "This list is supported by Minted Connect, the API that lets banks, fintechs and e-commerce platforms offer gold, silver, platinum and palladium to their own customers, with custody in insured vaults and optional delivery of bars and coins.",
+      "mt": "Din il-lista hija appoġġjata minn Minted Connect, l-API li tħalli lill-banek, lill-fintechs u lill-pjattaformi tal-kummerċ elettroniku joffru deheb, fidda, platinu u palladju lill-klijenti tagħhom, b'kustodja f'kaxxi forti assigurati u l-għażla li jwasslu vireg u muniti.",
+      "it": "Questa lista è sostenuta da Minted Connect, l'API che permette a banche, fintech e piattaforme di e-commerce di offrire oro, argento, platino e palladio ai propri clienti, con custodia in caveau assicurati e consegna opzionale di lingotti e monete."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Discover Minted Connect",
+        "mt": "Skopri Minted Connect",
+        "it": "Scopri Minted Connect"
+       },
+       "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=creators"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "The podcasts Malta listens to",
+    "mt": "Il-podcasts li tisma' Malta",
+    "it": "I podcast che Malta ascolta"
+   },
+   "intro": {
+    "en": "In Malta most podcasts are watched as much as heard, on YouTube and Facebook, so audiences show up as views, chart places and live-show tickets rather than downloads.",
+    "mt": "F'Malta l-biċċa l-kbira tal-podcasts jintlemħu daqskemm jinstemgħu, fuq YouTube u Facebook, għalhekk l-udjenzi jidhru bħala views, postijiet fiċ-charts u biljetti għal spettakli live aktar milli downloads.",
+    "it": "A Malta la maggior parte dei podcast si guarda quanto si ascolta, su YouTube e Facebook, quindi il pubblico si vede in visualizzazioni, posizioni in classifica e biglietti per gli spettacoli dal vivo più che in download."
+   },
+   "items": [
+    {
+     "name": "Jon Mallia Podcast",
+     "url": "https://www.youtube.com/@jonmalliapodcast",
+     "badge": {
+      "en": "Podcast",
+      "mt": "Podcast",
+      "it": "Podcast"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Jon Mallia · Maltese",
+      "mt": "Jon Mallia · bil-Malti",
+      "it": "Jon Mallia · in maltese"
+     },
+     "text": {
+      "en": "The show that made the podcast format mainstream in Malta, often called the Maltese Joe Rogan. It regularly sits in Apple Podcasts' Malta top 20 next to international giants, and its YouTube channel has about 15,600 subscribers, nearly 1,500 videos and 3.8 million views, with around 150,000 new views a month.",
+      "mt": "Il-programm li għamel il-format tal-podcast mainstream f'Malta, spiss imsejjaħ il-Joe Rogan Malti. Spiss ikun fl-ewwel 20 ta' Apple Podcasts f'Malta ħdejn ġganti internazzjonali, u l-kanal YouTube tiegħu għandu madwar 15,600 abbonat, kważi 1,500 vidjo u 3.8 miljun view, b'madwar 150,000 view ġdid fix-xahar.",
+      "it": "Il programma che ha reso il podcast un formato di massa a Malta, spesso chiamato il Joe Rogan maltese. Compare regolarmente nella top 20 di Apple Podcasts a Malta accanto ai giganti internazionali, e il canale YouTube conta circa 15.600 iscritti, quasi 1.500 video e 3,8 milioni di visualizzazioni, con circa 150.000 nuove visualizzazioni al mese."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/jonmallia.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Jon Mallia Podcast",
+     "actions": [
+      {
+       "label": {
+        "en": "Listen on YouTube",
+        "mt": "Isma' fuq YouTube",
+        "it": "Ascolta su YouTube"
+       },
+       "url": "https://www.youtube.com/@jonmalliapodcast"
+      }
+     ]
+    },
+    {
+     "name": "Ricky Caruana Podcast",
+     "url": "https://www.youtube.com/results?search_query=Ricky+Caruana+Podcast",
+     "badge": {
+      "en": "Podcast",
+      "mt": "Podcast",
+      "it": "Podcast"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Ricky Caruana · Maltese",
+      "mt": "Ricky Caruana · bil-Malti",
+      "it": "Ricky Caruana · in maltese"
+     },
+     "text": {
+      "en": "Long political interviews that make the news: former prime minister Joseph Muscat's episode passed 71,000 YouTube views in four days, and other guests have included Keith Schembri and Lydia Abela. The format has drawn criticism as well as big audiences, and Caruana now also hosts RICKY Debates on TVM on Friday evenings.",
+      "mt": "Intervisti politiċi twal li jsiru aħbar: l-episodju tal-eks prim ministru Joseph Muscat qabeż il-71,000 view fuq YouTube f'erbat ijiem, u mistednin oħra kienu jinkludu lil Keith Schembri u Lydia Abela. Il-format ġibed kritika kif ukoll udjenzi kbar, u Caruana issa jippreżenta wkoll RICKY Debates fuq TVM il-Ġimgħa filgħaxija.",
+      "it": "Lunghe interviste politiche che fanno notizia: l'episodio con l'ex primo ministro Joseph Muscat ha superato le 71.000 visualizzazioni su YouTube in quattro giorni, e tra gli ospiti ci sono stati Keith Schembri e Lydia Abela. Il format ha attirato critiche oltre a un grande pubblico, e Caruana conduce ora anche RICKY Debates su TVM il venerdì sera."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/rickycaruana.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Ricky Caruana Podcast",
+     "actions": [
+      {
+       "label": {
+        "en": "Find it on YouTube",
+        "mt": "Sibu fuq YouTube",
+        "it": "Trovalo su YouTube"
+       },
+       "url": "https://www.youtube.com/results?search_query=Ricky+Caruana+Podcast"
+      }
+     ]
+    },
+    {
+     "name": "Bajd u Bejken",
+     "url": "https://www.patreon.com/bajdubejken",
+     "badge": {
+      "en": "Podcast",
+      "mt": "Podcast",
+      "it": "Podcast"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Max Vassallo, PJ Xerxen · Maltese",
+      "mt": "Max Vassallo, PJ Xerxen · bil-Malti",
+      "it": "Max Vassallo, PJ Xerxen · in maltese"
+     },
+     "text": {
+      "en": "Malta's best-known satirical, dark-humour podcast, and the one with the clearest sign of a paying audience: 8,418 members on Patreon. It survived a controversy in 2025 that cost it a co-host, and its live shows practically sold out.",
+      "mt": "L-aktar podcast satiriku u ta' umoriżmu skur magħruf f'Malta, u dak bl-akbar sinjal ta' udjenza li tħallas: 8,418 membru fuq Patreon. Għadda minn kontroversja fl-2025 li swietlu wieħed mill-preżentaturi, u l-ispettakli live tiegħu kważi nbiegħu kollha.",
+      "it": "Il podcast satirico e di umorismo nero più noto di Malta, e quello con il segnale più chiaro di un pubblico pagante: 8.418 membri su Patreon. È sopravvissuto a una polemica nel 2025 che gli è costata un conduttore, e i suoi spettacoli dal vivo sono andati quasi esauriti."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/bajdubejken.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Bajd u Bejken",
+     "actions": [
+      {
+       "label": {
+        "en": "Bajd u Bejken on Patreon",
+        "mt": "Bajd u Bejken fuq Patreon",
+        "it": "Bajd u Bejken su Patreon"
+       },
+       "url": "https://www.patreon.com/bajdubejken"
+      }
+     ]
+    },
+    {
+     "name": "The SHE Word",
+     "url": "https://podcasts.apple.com/mt/podcast/the-she-word/id1567373252",
+     "badge": {
+      "en": "Podcast",
+      "mt": "Podcast",
+      "it": "Podcast"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Trudy Kerr · English",
+      "mt": "Trudy Kerr · bl-Ingliż",
+      "it": "Trudy Kerr · in inglese"
+     },
+     "text": {
+      "en": "Trudy Kerr's kitchen-table conversations about the topics women rarely discuss in public, now with Young Women's and Mums' editions. More than 270 episodes since 2021; its first season alone reached 131,584 people on Facebook, with listeners in 33 countries.",
+      "mt": "Il-konversazzjonijiet ta' Trudy Kerr madwar mejda tal-kċina dwar suġġetti li n-nisa rarament jiddiskutu fil-pubbliku, issa b'edizzjonijiet għaż-żgħażagħ u għall-ommijiet. Aktar minn 270 episodju mill-2021; l-ewwel staġun waħdu laħaq 131,584 persuna fuq Facebook, b'semmiegħa f'33 pajjiż.",
+      "it": "Le conversazioni attorno al tavolo di cucina di Trudy Kerr sui temi di cui le donne parlano raramente in pubblico, ora con edizioni per giovani donne e per mamme. Oltre 270 episodi dal 2021; la sola prima stagione ha raggiunto 131.584 persone su Facebook, con ascoltatori in 33 paesi."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/sheword.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "The SHE Word",
+     "actions": [
+      {
+       "label": {
+        "en": "Listen on Apple Podcasts",
+        "mt": "Isma' fuq Apple Podcasts",
+        "it": "Ascolta su Apple Podcasts"
+       },
+       "url": "https://podcasts.apple.com/mt/podcast/the-she-word/id1567373252"
+      }
+     ]
+    },
+    {
+     "name": "Times Talk",
+     "url": "https://podcasts.apple.com/podcast/id1508197205",
+     "badge": {
+      "en": "Podcast",
+      "mt": "Podcast",
+      "it": "Podcast"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Times of Malta · English",
+      "mt": "Times of Malta · bl-Ingliż",
+      "it": "Times of Malta · in inglese"
+     },
+     "text": {
+      "en": "The newsroom podcast that made the charts. Times of Malta's assistant editor Mark Laurence Zammit takes a closer look at the stories shaping the country, and the show has reached number 8 on Apple Podcasts' Malta chart, ahead of most international news shows.",
+      "mt": "Il-podcast ta' redazzjoni li daħal fil-charts. L-assistent editur ta' Times of Malta Mark Laurence Zammit jagħti ħarsa aktar mill-qrib lejn l-istejjer li qed isawru l-pajjiż, u l-programm laħaq in-numru 8 fiċ-chart ta' Apple Podcasts f'Malta, qabel ħafna programmi internazzjonali tal-aħbarijiet.",
+      "it": "Il podcast di una redazione arrivato in classifica. Il vicedirettore del Times of Malta Mark Laurence Zammit approfondisce le storie che stanno plasmando il paese, e il programma ha raggiunto il numero 8 nella classifica di Apple Podcasts a Malta, davanti a gran parte dei notiziari internazionali."
+     },
+     "no_map": true,
+     "schema_type": "CreativeWork",
+     "image": "article-img/malta-most-followed-youtube-channels-podcasts/timestalk.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Times Talk",
+     "actions": [
+      {
+       "label": {
+        "en": "Listen on Apple Podcasts",
+        "mt": "Isma' fuq Apple Podcasts",
+        "it": "Ascolta su Apple Podcasts"
+       },
+       "url": "https://podcasts.apple.com/podcast/id1508197205"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Subscriber and view counts are YouTube's public figures as recorded by vidIQ, Social Blade and Wikipedia in October to December 2026, and YouTube rounds them. Chart places move daily. Know a Maltese creator we missed? Tell us and we will update the list.",
+  "mt": "In-numri tal-abbonati u tal-views huma ċ-ċifri pubbliċi ta' YouTube kif irreġistrati minn vidIQ, Social Blade u Wikipedia bejn Ottubru u Diċembru 2026, u YouTube jqarribhom. Il-postijiet fiċ-charts jinbidlu kuljum. Taf kreatur Malti li qbiżna? Għidilna u naġġornaw il-lista.",
+  "it": "Iscritti e visualizzazioni sono i dati pubblici di YouTube registrati da vidIQ, Social Blade e Wikipedia tra ottobre e dicembre 2026, e YouTube li arrotonda. Le posizioni in classifica cambiano ogni giorno. Conosci un creatore maltese che abbiamo dimenticato? Scrivici e aggiorneremo la lista."
+ },
+ "sources": [
+  {
+   "name": "Wikipedia: Grandayy",
+   "url": "https://en.wikipedia.org/wiki/Grandayy"
+  },
+  {
+   "name": "Lovin Malta: first Maltese YouTuber to a million subscribers",
+   "url": "https://lovinmalta.com/lifestyle/geek/it-still-feels-unreal-first-maltese-person-to-reach-1-million-subscribers-opens-up-about-choosing-youtube-over-a-medical-degree"
+  },
+  {
+   "name": "vidIQ: top 100 most subscribed channels in Malta",
+   "url": "https://vidiq.com/youtube-stats/top/country/mt/"
+  },
+  {
+   "name": "vidIQ: Stella Cini",
+   "url": "https://vidiq.com/youtube-stats/channel/@stellacini/"
+  },
+  {
+   "name": "vidIQ: Carl Bugeja",
+   "url": "https://vidiq.com/youtube-stats/channel/@carlbugeja/"
+  },
+  {
+   "name": "vidIQ: Rob Chapman",
+   "url": "https://vidiq.com/youtube-stats/channel/@robchappers/about/"
+  },
+  {
+   "name": "Lovin Malta: Rob Chapman's Maltese band members",
+   "url": "https://lovinmalta.com/lifestyle/music/clockwork-wolf-co-maltese-musicians-join-renowned-international-band-and-all-hell-is-about-to-break-loose"
+  },
+  {
+   "name": "Global College Malta: 100,000 subscribers in six months",
+   "url": "https://gcm.edu.mt/our-incredible-milestone/"
+  },
+  {
+   "name": "uniRank: University of Malta YouTube",
+   "url": "https://www.unirank.org/mt/uni/l-universita-ta--malta/youtube/"
+  },
+  {
+   "name": "Social Blade: Alex in Malta",
+   "url": "https://socialblade.com/youtube/handle/alexinmalta/videos"
+  },
+  {
+   "name": "vidIQ: Alex in Malta recent uploads",
+   "url": "https://vidiq.com/youtube-stats/channel/@alexinmalta/videos/"
+  },
+  {
+   "name": "vidIQ: Jon Mallia Podcast",
+   "url": "https://vidiq.com/youtube-stats/channel/@jonmalliapodcast/"
+  },
+  {
+   "name": "Million Podcasts: Apple Podcasts Malta chart",
+   "url": "https://www.millionpodcasts.com/charts/apple/mt/top%20rel="
+  },
+  {
+   "name": "MaltaToday: Looking back 2025, podcasts and rage bait",
+   "url": "https://www.maltatoday.com.mt/news/national/138873/looking_back_2025__podcasts_and_rage_bait_continued_to_change_maltas_media_landscape"
+  },
+  {
+   "name": "MaltaToday: Joseph Muscat on Ricky",
+   "url": "https://maltatoday.com.mt/news/national/132776/joseph_muscat_on_ricky_labour_will_not_lose_election"
+  },
+  {
+   "name": "Lovin Malta: RICKY Debates on TVM",
+   "url": "https://lovinmalta.com/news/local/owen-bonnici-says-ricky-caruana-shouldnt-be-cancelled-after-backlash-over-comments"
+  },
+  {
+   "name": "Patreon: Bajd u Bejken il-Podcast",
+   "url": "https://www.patreon.com/bajdubejken"
+  },
+  {
+   "name": "Lovin Malta: The She Word season two",
+   "url": "https://lovinmalta.com/malta/trudy-kerrs-all-femme-podcast-the-she-word-makes-its-return-for-season-two"
+  },
+  {
+   "name": "Podstatus: The SHE Word",
+   "url": "https://podstatus.com/podcasts/the-she-word-879868"
+  },
+  {
+   "name": "Apple Podcasts: Times Talk by Times of Malta",
+   "url": "https://podcasts.apple.com/podcast/id1508197205"
+  }
+ ],
+ "_preview": true,
+ "author": "Kevin Falzon",
+ "hero_image": "article-img/malta-most-followed-youtube-channels-podcasts/hero.jpg"
+}
