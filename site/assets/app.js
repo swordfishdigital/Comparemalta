@@ -645,9 +645,9 @@ async function pageHome() {
   const [news, mk, fx, st, arts] = await Promise.all([get("news"), get("markets"), get("fx"), get("status"), get("articles")]);
   const items = news?.items || [];
   const pickTopic = (tp, not) => items.find(n => n.topic === tp && n !== not) || items.find(n => n !== not);
-  // an article can be pinned to the home page with "home_pin_until": "YYYY-MM-DD" in its data file; otherwise the latest of the week shows
-  const today = new Date().toISOString().slice(0, 10);
-  const latestArt = artItems(arts).find(a => a.pin && a.pin >= today) || artItems(arts).find(a => Date.now() - new Date(a.published) < 7 * 864e5);
+  // the newest article always leads on the home page; "home_pin_until": "YYYY-MM-DD" only keeps an older one there when nothing new came out this week
+  const today = new Date().toISOString().slice(0, 10), AI = artItems(arts).sort((a, b) => String(b.published).localeCompare(String(a.published)));
+  const latestArt = AI.find(a => Date.now() - new Date(a.published) < 7 * 864e5) || AI.find(a => a.pin && a.pin >= today);
   const n1 = pickTopic("Business"), n2 = latestArt || pickTopic("Property", n1);
   const r = c => (fx?.rates || []).find(x => x.ccy === c);
   const stoxx = (mk?.global || []).find(x => /stoxx/i.test(x.name));
