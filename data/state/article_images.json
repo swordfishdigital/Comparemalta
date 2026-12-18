@@ -1714,5 +1714,32 @@
   },
   "v": 3,
   "crop": null
+ },
+ "15-books-to-read-this-winter/11": {
+  "query": "https://mintedconnect.com/en",
+  "credit": {
+   "site": "mintedconnect.com",
+   "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=books"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/13": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/9126/9781912681303.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781912681303"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-books-to-read-this-winter/16": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/3043/9780304358441.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780304358441"
+  },
+  "v": 3,
+  "crop": null
  }
 }
