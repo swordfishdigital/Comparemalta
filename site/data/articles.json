@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-18T08:16:48+00:00",
+ "updated": "2026-12-18T09:23:48+00:00",
  "items": [
+  {
+   "slug": "where-to-buy-currency-gold-silver-malta",
+   "date": "2026-12-18T11:00:00+00:00",
+   "topic": {
+    "en": "Money",
+    "mt": "Flus",
+    "it": "Denaro"
+   },
+   "title": {
+    "en": "Where to buy currency, gold and silver in Malta, in person and online",
+    "mt": "Fejn tixtri muniti barranin, deheb u fidda f'Malta, personalment u online",
+    "it": "Dove comprare valuta, oro e argento a Malta, di persona e online"
+   },
+   "summary": {
+    "en": "From Fexserv's exchange counters to the Melita gold coins at Lombard Bank, and from Wise to vaulted gold you buy in an app: where to buy currency, gold and silver in Malta, and how digital gold differs from physical gold.",
+    "mt": "Mill-kontaturi tal-kambju ta' Fexserv sal-muniti tad-deheb Melita f'Lombard Bank, u minn Wise sad-deheb f'kaxxa forti li tixtri f'app: fejn tixtri muniti, deheb u fidda f'Malta, u kif id-deheb diġitali huwa differenti mid-deheb fiżiku.",
+    "it": "Dagli sportelli di cambio Fexserv alle monete d'oro Melita di Lombard Bank, da Wise all'oro custodito in caveau che compri da un'app: dove comprare valuta, oro e argento a Malta e in cosa l'oro digitale è diverso da quello fisico."
+   },
+   "hero_image": "article-img/where-to-buy-currency-gold-silver-malta/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "Minted Connect",
+    "gold": true,
+    "card": false,
+    "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=gold",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Discover Minted Connect",
+     "mt": "Skopri Minted Connect",
+     "it": "Scopri Minted Connect"
+    },
+    "text": {
+     "en": "This article is supported by Minted Connect, the unified API for precious metals.",
+     "mt": "Dan l-artiklu huwa appoġġjat minn Minted Connect, l-API waħda għall-metalli prezzjużi.",
+     "it": "Questo articolo è sostenuto da Minted Connect, l'API unica per i metalli preziosi."
+    }
+   },
+   "author": "Hiero Sanchez"
+  },
   {
    "slug": "malta-property-prices-by-locality-top-agencies",
    "date": "2026-12-18T06:30:00+00:00",

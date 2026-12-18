@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:16:50+00:00",
+ "updated": "2026-12-18T09:23:49+00:00",
  "config": {
   "open-account": {
    "title": "Online Hesap Aç",
@@ -1392,7 +1392,7 @@
    "count": 7,
    "best": "MeDirect",
    "providers": 5,
-   "live": 6
+   "live": 4
   },
   {
    "slug": "personal-loans",
@@ -1476,6 +1476,6 @@
   "products": 111,
   "providers": 36,
   "categories": 16,
-  "live": 109
+  "live": 107
  }
 }
