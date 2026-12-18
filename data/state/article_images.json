@@ -1597,5 +1597,14 @@
   },
   "v": 3,
   "crop": null
+ },
+ "where-to-buy-currency-gold-silver-malta/07": {
+  "query": "https://maltacoins.com/cdn/shop/files/MelitaPresentationbox_1200x.png?v=1790323601",
+  "credit": {
+   "site": "maltacoins.com",
+   "url": "https://maltacoins.com/"
+  },
+  "v": 3,
+  "crop": null
  }
 }
