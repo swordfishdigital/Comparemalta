@@ -235,7 +235,7 @@ def load_all():
         for sec in a.get("sections", []):
             for it in sec.get("items", []):
                 n += 1
-                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, "https://openlibrary.org" if it.get("cover") else it.get("url"), it.get("image_crop"), 280 if it.get("cover") else 600)) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
+                it.update((it.get("image_site") and _site_picture(slug, f"{n:02d}", it["image_site"], cache, it.get("image_credit_url") or ("https://openlibrary.org" if it.get("cover") else it.get("url")), it.get("image_crop"), it.get("image_min_w") or (280 if it.get("cover") else 600))) or _picture(slug, f"{n:02d}", it.get("image_query"), cache))
                 if it.get("image_overlay") and str(it.get("image", "")).startswith("article-img/"):
                     it["image"] = _overlay(it["image"], it["image_overlay"])
         out.append(a)
