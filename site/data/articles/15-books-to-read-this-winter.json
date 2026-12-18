@@ -23,11 +23,11 @@
   "it": "Una libreria che vende libri proibiti, i romanzi più discussi dell'anno, un libro essenziale su IA e potere e cinque libri di autori maltesi o su Malta: la nostra lista di letture per l'inverno."
  },
  "intro": {
-  "en": "Long evenings, a few days off and a stack of books: winter is reading season. We picked 15, in three groups.\nThree big names to start with, seven of the best books of 2026, and five that bring Malta onto the page, from the newest winner of the National Book Prize to the classic English novel about the siege. Most are in Malta's bookshops or a click away, and several are short enough for one weekend.",
-  "mt": "Lejliet twal, ftit jiem liberi u munzell kotba: ix-xitwa hija l-istaġun tal-qari. Għażilna 15, fi tliet gruppi.\nTliet ismijiet kbar biex tibda, seba' mill-aqwa kotba tal-2026, u ħamsa li jġibu lil Malta fuq il-paġna, mill-aħħar rebbieħ tal-Premju Nazzjonali tal-Ktieb sal-klassiku Ingliż dwar l-assedju. Il-biċċa l-kbira jinsabu fil-ħwienet tal-kotba ta' Malta jew klikk 'il bogħod, u diversi huma qosra biżżejjed għal tmiem il-ġimgħa wieħed.",
-  "it": "Serate lunghe, qualche giorno libero e una pila di libri: l'inverno è la stagione della lettura. Ne abbiamo scelti 15, in tre gruppi.\nTre grandi nomi per cominciare, sette dei migliori libri del 2026 e cinque che portano Malta sulla pagina, dall'ultimo vincitore del National Book Prize al classico inglese sull'assedio. Quasi tutti si trovano nelle librerie di Malta o a un clic, e diversi sono abbastanza brevi per un weekend."
+  "en": "Long evenings, a few days off and a stack of books: winter is reading season. We picked 15, in three groups.\nThree books strongly recommended by the Blue to start with, seven of the best books of 2026, and five that bring Malta onto the page, from the newest winner of the National Book Prize to the classic English novel about the siege. Most are in Malta's bookshops or a click away, and several are short enough for one weekend.",
+  "mt": "Lejliet twal, ftit jiem liberi u munzell kotba: ix-xitwa hija l-istaġun tal-qari. Għażilna 15, fi tliet gruppi.\nTliet kotba rakkomandati bis-sħiħ mill-Blue biex tibda, seba' mill-aqwa kotba tal-2026, u ħamsa li jġibu lil Malta fuq il-paġna, mill-aħħar rebbieħ tal-Premju Nazzjonali tal-Ktieb sal-klassiku Ingliż dwar l-assedju. Il-biċċa l-kbira jinsabu fil-ħwienet tal-kotba ta' Malta jew klikk 'il bogħod, u diversi huma qosra biżżejjed għal tmiem il-ġimgħa wieħed.",
+  "it": "Serate lunghe, qualche giorno libero e una pila di libri: l'inverno è la stagione della lettura. Ne abbiamo scelti 15, in tre gruppi.\nTre libri vivamente consigliati dal Blue per cominciare, sette dei migliori libri del 2026 e cinque che portano Malta sulla pagina, dall'ultimo vincitore del National Book Prize al classico inglese sull'assedio. Quasi tutti si trovano nelle librerie di Malta o a un clic, e diversi sono abbastanza brevi per un weekend."
  },
- "hero_photo": "hero-reader2.jpg",
+ "hero_photo": "hero-reader3.jpg",
  "hero_credit": {
   "own": true,
   "author": "CompareMalta.ai"
@@ -97,9 +97,9 @@
        },
        {
         "p": {
-         "en": "Big names",
-         "mt": "Ismijiet kbar",
-         "it": "Grandi nomi"
+         "en": "Strongly recommended",
+         "mt": "Rakkomandati bis-sħiħ",
+         "it": "Vivamente consigliati"
         }
        }
       ]
@@ -116,9 +116,9 @@
        },
        {
         "p": {
-         "en": "Big names",
-         "mt": "Ismijiet kbar",
-         "it": "Grandi nomi"
+         "en": "Strongly recommended",
+         "mt": "Rakkomandati bis-sħiħ",
+         "it": "Vivamente consigliati"
         }
        }
       ]
@@ -135,9 +135,9 @@
        },
        {
         "p": {
-         "en": "Big names",
-         "mt": "Ismijiet kbar",
-         "it": "Grandi nomi"
+         "en": "Strongly recommended",
+         "mt": "Rakkomandati bis-sħiħ",
+         "it": "Vivamente consigliati"
         }
        }
       ]
@@ -375,18 +375,18 @@
   },
   {
    "heading": {
-    "en": "Three big names",
-    "mt": "Tliet ismijiet kbar",
-    "it": "Tre grandi nomi"
+    "en": "Strongly recommended by the Blue",
+    "mt": "Rakkomandati bis-sħiħ mill-Blue",
+    "it": "Vivamente consigliati dal Blue"
    },
    "items": [
     {
      "name": "There Are Rivers in the Sky",
      "url": "https://www.penguin.co.uk/books/316776/there-are-rivers-in-the-sky-by-shafak-elif/9780241988749",
      "badge": {
-      "en": "Big names",
-      "mt": "Ismijiet kbar",
-      "it": "Grandi nomi"
+      "en": "Strongly recommended",
+      "mt": "Rakkomandati bis-sħiħ",
+      "it": "Vivamente consigliati"
      },
      "badge_kind": "best",
      "cuisine": {
@@ -433,9 +433,9 @@
      "name": "The City and Its Uncertain Walls",
      "url": "https://www.penguin.co.uk/books/460097/the-city-and-its-uncertain-walls-by-murakami-haruki/9781529926941",
      "badge": {
-      "en": "Big names",
-      "mt": "Ismijiet kbar",
-      "it": "Grandi nomi"
+      "en": "Strongly recommended",
+      "mt": "Rakkomandati bis-sħiħ",
+      "it": "Vivamente consigliati"
      },
      "badge_kind": "best",
      "cuisine": {
@@ -474,9 +474,9 @@
      "name": "The Bookshop of Forbidden Books",
      "url": "https://www.shakespeareandcompany.com/books/bookshop-of-forbidden-books",
      "badge": {
-      "en": "Big names",
-      "mt": "Ismijiet kbar",
-      "it": "Grandi nomi"
+      "en": "Strongly recommended",
+      "mt": "Rakkomandati bis-sħiħ",
+      "it": "Vivamente consigliati"
      },
      "badge_kind": "best",
      "cuisine": {
@@ -1160,5 +1160,5 @@
  ],
  "_preview": true,
  "author": "Olivia Baron",
- "hero_image": "article-img/15-books-to-read-this-winter/hero-reader2.jpg"
+ "hero_image": "article-img/15-books-to-read-this-winter/hero-reader3.jpg"
 }

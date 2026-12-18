@@ -6,9 +6,9 @@ A bookshop that sells banned books, the year's most talked-about novels, an esse
 
 | | Author | Year | List |
 |---|---|---|---|
-| There Are Rivers in the Sky | Elif Shafak | 2024 | Big names |
-| The City and Its Uncertain Walls | Haruki Murakami | 2024 | Big names |
-| The Bookshop of Forbidden Books | Marc Levy | 2026 | Big names |
+| There Are Rivers in the Sky | Elif Shafak | 2024 | Strongly recommended |
+| The City and Its Uncertain Walls | Haruki Murakami | 2024 | Strongly recommended |
+| The Bookshop of Forbidden Books | Marc Levy | 2026 | Strongly recommended |
 | Cool Machine | Colson Whitehead | 2026 | The best of 2026 |
 | American Hagwon | Min Jin Lee | 2026 | The best of 2026 |
 | John of John | Douglas Stuart | 2026 | The best of 2026 |
@@ -22,16 +22,16 @@ A bookshop that sells banned books, the year's most talked-about novels, an esse
 | Eight Pointed Cross | Marthese Fenech | 2026 | Malta on the page |
 | The Kappillan of Malta | Nicholas Monsarrat | 1973 | Malta on the page |
 
-## Three big names
+## Strongly recommended by the Blue
 
-1. **There Are Rivers in the Sky** (Big names), : One drop of water links three lives across 3,000 years: a gifted boy born by the Thames in Victorian London who ends up at a printing press, and Narin, a Yazidi girl by the Tigris in 2014, with the Epic of Gilgamesh running through both. It was the UK's best-selling literary hardback novel of 2025, with more than 500,000 copies sold. If you have already read it, Shafak's new novel In One Brief Moment All Eternity came out in October: Flaubert's life, told by the women around him.
+1. **There Are Rivers in the Sky** (Strongly recommended), : One drop of water links three lives across 3,000 years: a gifted boy born by the Thames in Victorian London who ends up at a printing press, and Narin, a Yazidi girl by the Tigris in 2014, with the Epic of Gilgamesh running through both. It was the UK's best-selling literary hardback novel of 2025, with more than 500,000 copies sold. If you have already read it, Shafak's new novel In One Brief Moment All Eternity came out in October: Flaubert's life, told by the women around him.
 
    [About the book](https://www.penguin.co.uk/books/316776/there-are-rivers-in-the-sky-by-shafak-elif/9780241988749)
    [Her new novel](https://www.penguin.co.uk/books/460464/in-one-brief-moment-all-eternity-by-shafak-elif/9781405976169)
-2. **The City and Its Uncertain Walls** (Big names), : When his girlfriend vanishes, a young man sets out to find the walled city where her true self lives, a search that leads him to a remote library with mysteries of its own. It is Murakami's latest novel in English, translated by Philip Gabriel, and a love letter to books and libraries. His newest, The Tale of Kaho, came out in Japan in July, his first novel with a woman as the main character; the English edition is due in September 2027.
+2. **The City and Its Uncertain Walls** (Strongly recommended), : When his girlfriend vanishes, a young man sets out to find the walled city where her true self lives, a search that leads him to a remote library with mysteries of its own. It is Murakami's latest novel in English, translated by Philip Gabriel, and a love letter to books and libraries. His newest, The Tale of Kaho, came out in Japan in July, his first novel with a woman as the main character; the English edition is due in September 2027.
 
    [About the book](https://www.penguin.co.uk/books/460097/the-city-and-its-uncertain-walls-by-murakami-haruki/9781529926941)
-3. **The Bookshop of Forbidden Books** (Big names), : Mitch, a bookseller, is arrested one morning for an unthinkable crime: selling books that have been banned. After five years in prison, all he wants is his freedom and his shop back. Levy's love letter to reading at a time of growing censorship has sold more than 350,000 copies in France and came out in English in September, translated by Tina Kover. A warm, funny read with a serious point.
+3. **The Bookshop of Forbidden Books** (Strongly recommended), : Mitch, a bookseller, is arrested one morning for an unthinkable crime: selling books that have been banned. After five years in prison, all he wants is his freedom and his shop back. Levy's love letter to reading at a time of growing censorship has sold more than 350,000 copies in France and came out in English in September, translated by Tina Kover. A warm, funny read with a serious point.
 
    [About the book](https://www.shakespeareandcompany.com/books/bookshop-of-forbidden-books)
 ## The best of 2026

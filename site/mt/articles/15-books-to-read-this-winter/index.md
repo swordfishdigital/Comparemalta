@@ -6,9 +6,9 @@
 
 | | Awtur | Sena | Lista |
 |---|---|---|---|
-| There Are Rivers in the Sky | Elif Shafak | 2024 | Ismijiet kbar |
-| The City and Its Uncertain Walls | Haruki Murakami | 2024 | Ismijiet kbar |
-| The Bookshop of Forbidden Books | Marc Levy | 2026 | Ismijiet kbar |
+| There Are Rivers in the Sky | Elif Shafak | 2024 | Rakkomandati bis-sħiħ |
+| The City and Its Uncertain Walls | Haruki Murakami | 2024 | Rakkomandati bis-sħiħ |
+| The Bookshop of Forbidden Books | Marc Levy | 2026 | Rakkomandati bis-sħiħ |
 | Cool Machine | Colson Whitehead | 2026 | L-aqwa tal-2026 |
 | American Hagwon | Min Jin Lee | 2026 | L-aqwa tal-2026 |
 | John of John | Douglas Stuart | 2026 | L-aqwa tal-2026 |
@@ -22,16 +22,16 @@
 | Eight Pointed Cross | Marthese Fenech | 2026 | Malta fuq il-paġna |
 | The Kappillan of Malta | Nicholas Monsarrat | 1973 | Malta fuq il-paġna |
 
-## Tliet ismijiet kbar
+## Rakkomandati bis-sħiħ mill-Blue
 
-1. **There Are Rivers in the Sky** (Ismijiet kbar), : Qatra ilma waħda torbot tliet ħajjiet fuq 3,000 sena: tifel b'talent kbir imwieled ħdejn it-Thames f'Londra Vittorjana li jispiċċa f'stamperija, u Narin, tifla Jażida ħdejn it-Tigris fl-2014, bl-Epika ta' Gilgamesh għaddejja minnhom it-tnejn. Kien l-aktar rumanz letterarju b'qoxra iebsa mibjugħ fir-Renju Unit fl-2025, b'aktar minn 500,000 kopja. Jekk diġà qrajtu, ir-rumanz il-ġdid ta' Shafak, In One Brief Moment All Eternity, ħareġ f'Ottubru: il-ħajja ta' Flaubert, rakkontata min-nisa ta' madwaru.
+1. **There Are Rivers in the Sky** (Rakkomandati bis-sħiħ), : Qatra ilma waħda torbot tliet ħajjiet fuq 3,000 sena: tifel b'talent kbir imwieled ħdejn it-Thames f'Londra Vittorjana li jispiċċa f'stamperija, u Narin, tifla Jażida ħdejn it-Tigris fl-2014, bl-Epika ta' Gilgamesh għaddejja minnhom it-tnejn. Kien l-aktar rumanz letterarju b'qoxra iebsa mibjugħ fir-Renju Unit fl-2025, b'aktar minn 500,000 kopja. Jekk diġà qrajtu, ir-rumanz il-ġdid ta' Shafak, In One Brief Moment All Eternity, ħareġ f'Ottubru: il-ħajja ta' Flaubert, rakkontata min-nisa ta' madwaru.
 
    [Dwar il-ktieb](https://www.penguin.co.uk/books/316776/there-are-rivers-in-the-sky-by-shafak-elif/9780241988749)
    [Ir-rumanz il-ġdid tagħha](https://www.penguin.co.uk/books/460464/in-one-brief-moment-all-eternity-by-shafak-elif/9781405976169)
-2. **The City and Its Uncertain Walls** (Ismijiet kbar), : Meta t-tfajla tiegħu tisparixxi, żagħżugħ jitlaq ifittex il-belt imdawra bis-swar fejn jgħix il-veru jien tagħha, tfittxija li twasslu f'librerija mbiegħda b'misteri tagħha. Huwa l-aħħar rumanz ta' Murakami bl-Ingliż, tradott minn Philip Gabriel, u ittra ta' mħabba lill-kotba u lil-libreriji. L-aktar wieħed ġdid tiegħu, The Tale of Kaho, ħareġ fil-Ġappun f'Lulju, l-ewwel rumanz tiegħu b'mara bħala l-protagonista; l-edizzjoni Ingliża mistennija f'Settembru 2027.
+2. **The City and Its Uncertain Walls** (Rakkomandati bis-sħiħ), : Meta t-tfajla tiegħu tisparixxi, żagħżugħ jitlaq ifittex il-belt imdawra bis-swar fejn jgħix il-veru jien tagħha, tfittxija li twasslu f'librerija mbiegħda b'misteri tagħha. Huwa l-aħħar rumanz ta' Murakami bl-Ingliż, tradott minn Philip Gabriel, u ittra ta' mħabba lill-kotba u lil-libreriji. L-aktar wieħed ġdid tiegħu, The Tale of Kaho, ħareġ fil-Ġappun f'Lulju, l-ewwel rumanz tiegħu b'mara bħala l-protagonista; l-edizzjoni Ingliża mistennija f'Settembru 2027.
 
    [Dwar il-ktieb](https://www.penguin.co.uk/books/460097/the-city-and-its-uncertain-walls-by-murakami-haruki/9781529926941)
-3. **The Bookshop of Forbidden Books** (Ismijiet kbar), : Mitch, kotbi, jiġi arrestat filgħodu għal reat li ħadd ma jistenna: li jbigħ kotba pprojbiti. Wara ħames snin il-ħabs, kull ma jrid hu l-libertà u l-ħanut tiegħu lura. L-ittra ta' mħabba ta' Levy lill-qari fi żmien ta' aktar ċensura biegħet aktar minn 350,000 kopja fi Franza u ħarġet bl-Ingliż f'Settembru, tradotta minn Tina Kover. Qari sħun u umoristiku b'messaġġ serju.
+3. **The Bookshop of Forbidden Books** (Rakkomandati bis-sħiħ), : Mitch, kotbi, jiġi arrestat filgħodu għal reat li ħadd ma jistenna: li jbigħ kotba pprojbiti. Wara ħames snin il-ħabs, kull ma jrid hu l-libertà u l-ħanut tiegħu lura. L-ittra ta' mħabba ta' Levy lill-qari fi żmien ta' aktar ċensura biegħet aktar minn 350,000 kopja fi Franza u ħarġet bl-Ingliż f'Settembru, tradotta minn Tina Kover. Qari sħun u umoristiku b'messaġġ serju.
 
    [Dwar il-ktieb](https://www.shakespeareandcompany.com/books/bookshop-of-forbidden-books)
 ## L-aqwa tal-2026

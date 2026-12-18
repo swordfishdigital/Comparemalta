@@ -6,9 +6,9 @@ Una libreria che vende libri proibiti, i romanzi più discussi dell'anno, un lib
 
 | | Autore | Anno | Lista |
 |---|---|---|---|
-| There Are Rivers in the Sky | Elif Shafak | 2024 | Grandi nomi |
-| The City and Its Uncertain Walls | Haruki Murakami | 2024 | Grandi nomi |
-| The Bookshop of Forbidden Books | Marc Levy | 2026 | Grandi nomi |
+| There Are Rivers in the Sky | Elif Shafak | 2024 | Vivamente consigliati |
+| The City and Its Uncertain Walls | Haruki Murakami | 2024 | Vivamente consigliati |
+| The Bookshop of Forbidden Books | Marc Levy | 2026 | Vivamente consigliati |
 | Cool Machine | Colson Whitehead | 2026 | Il meglio del 2026 |
 | American Hagwon | Min Jin Lee | 2026 | Il meglio del 2026 |
 | John of John | Douglas Stuart | 2026 | Il meglio del 2026 |
@@ -22,16 +22,16 @@ Una libreria che vende libri proibiti, i romanzi più discussi dell'anno, un lib
 | Eight Pointed Cross | Marthese Fenech | 2026 | Malta sulla pagina |
 | The Kappillan of Malta | Nicholas Monsarrat | 1973 | Malta sulla pagina |
 
-## Tre grandi nomi
+## Vivamente consigliati dal Blue
 
-1. **There Are Rivers in the Sky** (Grandi nomi), : Una sola goccia d'acqua unisce tre vite in 3.000 anni: un bambino dotato nato sul Tamigi nella Londra vittoriana che finisce in una tipografia, e Narin, una bambina yazida sul Tigri nel 2014, con l'Epopea di Gilgamesh che attraversa entrambe. È stato il romanzo letterario rilegato più venduto nel Regno Unito nel 2025, oltre 500.000 copie. Se l'avete già letto, a ottobre è uscito il nuovo romanzo di Shafak, In One Brief Moment All Eternity: la vita di Flaubert raccontata dalle donne che lo circondavano.
+1. **There Are Rivers in the Sky** (Vivamente consigliati), : Una sola goccia d'acqua unisce tre vite in 3.000 anni: un bambino dotato nato sul Tamigi nella Londra vittoriana che finisce in una tipografia, e Narin, una bambina yazida sul Tigri nel 2014, con l'Epopea di Gilgamesh che attraversa entrambe. È stato il romanzo letterario rilegato più venduto nel Regno Unito nel 2025, oltre 500.000 copie. Se l'avete già letto, a ottobre è uscito il nuovo romanzo di Shafak, In One Brief Moment All Eternity: la vita di Flaubert raccontata dalle donne che lo circondavano.
 
    [Il libro](https://www.penguin.co.uk/books/316776/there-are-rivers-in-the-sky-by-shafak-elif/9780241988749)
    [Il nuovo romanzo](https://www.penguin.co.uk/books/460464/in-one-brief-moment-all-eternity-by-shafak-elif/9781405976169)
-2. **The City and Its Uncertain Walls** (Grandi nomi), : Quando la sua ragazza scompare, un giovane parte alla ricerca della città cinta da mura dove vive il suo vero io, una ricerca che lo porta in una biblioteca remota con misteri propri. È l'ultimo romanzo di Murakami in inglese, tradotto da Philip Gabriel, e una lettera d'amore ai libri e alle biblioteche. Il più recente, The Tale of Kaho, è uscito in Giappone a luglio, il primo con una donna protagonista; l'edizione inglese è prevista per settembre 2027.
+2. **The City and Its Uncertain Walls** (Vivamente consigliati), : Quando la sua ragazza scompare, un giovane parte alla ricerca della città cinta da mura dove vive il suo vero io, una ricerca che lo porta in una biblioteca remota con misteri propri. È l'ultimo romanzo di Murakami in inglese, tradotto da Philip Gabriel, e una lettera d'amore ai libri e alle biblioteche. Il più recente, The Tale of Kaho, è uscito in Giappone a luglio, il primo con una donna protagonista; l'edizione inglese è prevista per settembre 2027.
 
    [Il libro](https://www.penguin.co.uk/books/460097/the-city-and-its-uncertain-walls-by-murakami-haruki/9781529926941)
-3. **The Bookshop of Forbidden Books** (Grandi nomi), : Mitch, libraio, viene arrestato una mattina per un crimine impensabile: vendere libri proibiti. Dopo cinque anni di carcere vuole solo riavere la libertà e la sua libreria. La lettera d'amore di Levy alla lettura, in un'epoca di censura crescente, ha venduto oltre 350.000 copie in Francia ed è uscita in inglese a settembre, tradotta da Tina Kover. Una lettura calda e divertente con un messaggio serio.
+3. **The Bookshop of Forbidden Books** (Vivamente consigliati), : Mitch, libraio, viene arrestato una mattina per un crimine impensabile: vendere libri proibiti. Dopo cinque anni di carcere vuole solo riavere la libertà e la sua libreria. La lettera d'amore di Levy alla lettura, in un'epoca di censura crescente, ha venduto oltre 350.000 copie in Francia ed è uscita in inglese a settembre, tradotta da Tina Kover. Una lettura calda e divertente con un messaggio serio.
 
    [Il libro](https://www.shakespeareandcompany.com/books/bookshop-of-forbidden-books)
 ## Il meglio del 2026
