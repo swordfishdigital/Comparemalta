@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-19T15:40:32+00:00",
+ "updated": "2026-12-19T20:00:53+00:00",
  "items": [
+  {
+   "id": "6f56ca38f283",
+   "title": "US believes Russia was behind Serbia explosives factory blast: NY Times",
+   "url": "https://timesofmalta.com/article/us-believes-russia-behind-serbia-explosives-factory-blast-ny-times.1138854",
+   "source": "Times of Malta",
+   "published": "2026-12-19T19:30:00+00:00",
+   "summary": "A woman stands in front of her mother's damaged home in Baric, some 30 kilometres southwest of Belgrade, on December 17, 2026, five days after massive explosions at the nearby explosives factory that caused extensive dam",
+   "image": "news-img/6f56ca38f283.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/4b1562efdf33f6a7ec3ff734899881f0549d896f-1797709266-3d85b01c-1920x1280.jpg"
+  },
+  {
+   "id": "a30ada231420",
+   "title": "Spain's rail operator hit by cyberattack",
+   "url": "https://timesofmalta.com/article/spain-rail-operator-hit-cyberattack.1138853",
+   "source": "Times of Malta",
+   "published": "2026-12-19T17:45:00+00:00",
+   "summary": "Spain's state-owned railway company, Renfe, announced on December 19, 2026, that it had been targeted by a cyberattack that compromised some customer information, amid a recent wave of similar attacks on other organizati",
+   "image": "news-img/a30ada231420.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/30a22ea50e459f22ff3f7b78acee9bc1898a96ee-1797698887-622a3a50-1920x1280.jpg"
+  },
+  {
+   "id": "469cb1756d33",
+   "title": "Girl, 11, hit by bus in Sliema",
+   "url": "https://timesofmalta.com/article/girl-11-hit-bus-sliema.1138851",
+   "source": "Times of Malta",
+   "published": "2026-12-19T17:20:00+00:00",
+   "summary": "File photo: Times of Malta",
+   "image": "news-img/469cb1756d33.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/f82514580a68e9c3de3d45264b549015c1bc45ed-1797701166-92f7120b-1920x1280.jpg"
+  },
+  {
+   "id": "e936794c6d8c",
+   "title": "Parked Ryanair plane hit by smugglers' balloons in Lithuania",
+   "url": "https://timesofmalta.com/article/parked-ryanair-plane-hit-smugglers-balloons-lithuania.1138852",
+   "source": "Times of Malta",
+   "published": "2026-12-19T16:35:00+00:00",
+   "summary": "File photo of Ryanair airplane: Matthew Mirabelli",
+   "image": "news-img/e936794c6d8c.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/5a1bafd73a4027472b6f103714109a81355f73bf-1797698257-2751453b-1920x1280.jpg"
+  },
+  {
+   "id": "c85163b3e8de",
+   "title": "Julian Calabrese Brings Gozo’s Evolving Landscapes To Life In New Naxxar Exhibition",
+   "url": "https://lovinmalta.com/news/local/julian-calabrese-brings-gozos-evolving-landscapes-to-life-in-new-naxxar-exhibition/",
+   "source": "Lovin Malta",
+   "published": "2026-12-19T16:00:29+00:00",
+   "summary": "Art, design and sustainability are coming together in Naxxar through a new exhibition by painter Julian Calabrese in collaboration with GL Reclamations Warehouse. Titled LANDSCAPE / EVOLVING, the exhibition officially op",
+   "image": "news-img/c85163b3e8de.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-46-1-1024x536.jpg"
+  },
+  {
+   "id": "c466c4533d09",
+   "title": "Busy St Paul's Bay carriageway closed to traffic after motorcycles crash",
+   "url": "https://timesofmalta.com/article/busy-st-paul-bay-carriageway-closed-traffic-motorcycles-crash.1138850",
+   "source": "Times of Malta",
+   "published": "2026-12-19T15:50:00+00:00",
+   "summary": "Photos by motorists soon after the accident. Right: Facebook/Jean Paul Mifsud",
+   "image": "news-img/c466c4533d09.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/de7537ee6f10e22666111970a3333d389809112c-1797696164-f9eda680-1920x1280.jpg"
+  },
+  {
+   "id": "15aecd4e3cd1",
+   "title": "Ships headed to Ukraine, Romania hit by drones in Black Sea",
+   "url": "https://newsbook.com.mt/en/ships-headed-to-ukraine-romania-hit-by-drones-in-black-sea/",
+   "source": "Newsbook",
+   "published": "2026-12-19T15:43:39+00:00",
+   "summary": "Three more merchant vessels have been hit by drones while travelling inside Romania’s territorial waters. Two of the vessels were headed to ports in Ukraine while the third was sailing to Romania.\nThe post Ships headed t",
+   "image": "news-img/15aecd4e3cd1.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/19164148/tanker-attacked-romania-.jpg"
+  },
   {
    "id": "f2de55a5815f",
    "title": "Ukrainian sports minister slams IOC for being 'not on side of justice'",
@@ -13,6 +90,17 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/40bde2cb8ddfb269606a9c57e140b6ba9ecb67d6-1797694538-80cf5eac-1920x1280.jpg"
   },
   {
+   "id": "f1ba938faa44",
+   "title": "Pharmacies open on Sunday 20 December",
+   "url": "https://newsbook.com.mt/en/pharmacies-open-on-sunday-20-december/",
+   "source": "Newsbook",
+   "published": "2026-12-19T15:00:00+00:00",
+   "summary": "Pharmacies are open between 9am and 12pm and from 4pm to 7pm\nThe post Pharmacies open on Sunday 20 December appeared first on Newsbook.",
+   "image": "news-img/f1ba938faa44.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/04/07152119/Pharmacy-2-1024x576.jpg"
+  },
+  {
    "id": "f3184173c2df",
    "title": "Are you missing this pigeon?",
    "url": "https://timesofmalta.com/article/missing-pigeonhttpscivilmrcceu.1138843",
@@ -22,6 +110,17 @@
    "image": "news-img/f3184173c2df.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/7bbd0bebf873525463cf46c890fb49d89fa5dcf4-1797691016-7282f115-1920x1280.jpg"
+  },
+  {
+   "id": "13aeb6e58745",
+   "title": "Man jumps off balcony onto parked car, gets tackled and tased by police",
+   "url": "https://newsbook.com.mt/en/man-jumps-off-balcony-onto-parked-car-gets-tackled-and-tased-by-police/",
+   "source": "Newsbook",
+   "published": "2026-12-19T14:15:34+00:00",
+   "summary": "A man who jumped from a hotel balcony onto a shop canopy and then onto a parked car was tackled, tased and arrested by police officers.\nThe post Man jumps off balcony onto parked car, gets tackled and tased by police app",
+   "image": "news-img/13aeb6e58745.jpg",
+   "topic": "Tech",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/19150004/san-pawl-il-bahar-ragel-jaqbez.jpg"
   },
   {
    "id": "0e55de382a88",
@@ -58,7 +157,7 @@
   },
   {
    "id": "72e2e544d972",
-   "title": "Man arrested in St Paul's Bay after jumping from balcony onto parked car",
+   "title": "Tourist who jumped from balcony onto parked car to be arraigned in court",
    "url": "https://timesofmalta.com/article/man-arrested-st-paul-bay-jumping-balcony-onto-parked-car.1138836",
    "source": "Times of Malta",
    "published": "2026-12-19T13:25:00+00:00",
@@ -321,17 +420,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-1-5-1024x536.jpg"
   },
   {
-   "id": "362058d0177a",
-   "title": "Cameras down: 'No phone' concerts catch on",
-   "url": "https://timesofmalta.com/article/cameras-down-no-phone-concerts-catch.1138817",
-   "source": "Times of Malta",
-   "published": "2026-12-19T07:30:00+00:00",
-   "summary": "Will 2027 see more phone-free concerts? Photo: Shutterstock",
-   "image": "news-img/362058d0177a.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn-attachments.timesofmalta.com/0c47e63a030e614effd99ff959aad8ff4eb7fb97-1797665921-643e5678-1920x1280.jpg"
-  },
-  {
    "id": "e5831171c98d",
    "title": "Gozo Channel Resumes Normal Service Following Industrial Action | Lovin Malta",
    "url": "https://lovinmalta.com/news/gozo-channel-resumes-normal-service-following-industrial-action/",
@@ -343,50 +431,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-21-1024x536.jpg"
   },
   {
-   "id": "4de2898017d8",
-   "title": "December 19: The front page of Times of Malta 10, 25 and 50 years ago",
-   "url": "https://timesofmalta.com/article/december-19-front-page-times-malta-10-25-50-years-ago.1138153",
-   "source": "Times of Malta",
-   "published": "2026-12-19T07:03:00+00:00",
-   "summary": "Times of Malta through the years.",
-   "image": "news-img/4de2898017d8.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/68f88e0e38e886feba72d73824aacb057d3de627-1796397732-31cdfe01-1920x1280.jpg"
-  },
-  {
-   "id": "ede203c61d20",
-   "title": "How restoration uncovered the origins of Valletta’s beloved Christmas crib",
-   "url": "https://timesofmalta.com/article/restoration-uncovered-origins-valletta-beloved-christmas-crib.1138810",
-   "source": "Times of Malta",
-   "published": "2026-12-19T06:40:00+00:00",
-   "summary": "The crib was set up on the Granaries in Floriana, opposite the Catholic Institute. Image: DOI",
-   "image": "news-img/ede203c61d20.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/8dce33480a4a7d35302f45a002c1e22eef7716d7-1797612771-e19be130-1920x1280.jpg"
-  },
-  {
-   "id": "116cc5f8e641",
-   "title": "Today's front pages - December 19, 2026",
-   "url": "https://timesofmalta.com/article/today-front-pages-december-19-2026.1138816",
-   "source": "Times of Malta",
-   "published": "2026-12-19T06:26:00+00:00",
-   "summary": "Times of Malta file photo",
-   "image": "news-img/116cc5f8e641.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/459f8bd6a5a3157efafe058687e053c247f9b96a-1797661859-b994859b-1920x1280.jpg"
-  },
-  {
-   "id": "2fb22aac8b82",
-   "title": "The three internets",
-   "url": "https://timesofmalta.com/article/three-internets.1138712",
-   "source": "Times of Malta",
-   "published": "2026-12-19T05:50:00+00:00",
-   "summary": "The Chinese government restricts access to Google, YouTube, Facebook, Instagram, Twitter, WhatsApp, CNN and The New York Times. Photo: Shutterstock.com",
-   "image": "news-img/2fb22aac8b82.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/53277d5ca72968b392f7ad8713011f5876d0eef3-1797503884-0b15e8b8-1920x1280.jpg"
-  },
-  {
    "id": "1e2c01e11fde",
    "title": "Unpaid fine sees repeat unlicensed driver acquitted of recidivism",
    "url": "https://newsbook.com.mt/en/unpaid-fine-sees-repeat-unlicensed-driver-acquitted-of-recidivism/",
@@ -396,39 +440,6 @@
    "image": "news-img/1e2c01e11fde.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/02184337/Court-Qorti.jpeg"
-  },
-  {
-   "id": "9912e500707e",
-   "title": "2-year jail term for man who used stolen credit card details to buy electronics",
-   "url": "https://newsbook.com.mt/en/2-year-jail-term-for-man-who-used-stolen-credit-card-details-to-buy-electronics/",
-   "source": "Newsbook",
-   "published": "2026-12-18T17:39:26+00:00",
-   "summary": "A 25-year-old man was jailed for two years after admitting to using credit card details lifted from others to buy thousands of euros in consumer electronics, whilst his flatmate was remanded in custody after pleading not",
-   "image": "news-img/9912e500707e.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/04/03095804/STOCK-Qorti.jpg"
-  },
-  {
-   "id": "8beaeb52de44",
-   "title": "Suspended sentence for man who fired shotgun to frighten neighbour",
-   "url": "https://newsbook.com.mt/en/suspended-sentence-for-man-who-fired-shotgun-to-frighten-neighbour/",
-   "source": "Newsbook",
-   "published": "2026-12-18T17:06:20+00:00",
-   "summary": "A 50-year-old man was spared jail after admitting to firing a shotgun in an attempt to intimidate his neighbour, with a magistrate opting to hand down a suspended sentence instead.\nThe post Suspended sentence for man who",
-   "image": "news-img/8beaeb52de44.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/08/25152659/Shotgun.jpg"
-  },
-  {
-   "id": "0386762b58b4",
-   "title": "MHRA calls for emergency traffic plan after prolonged Coast Road closure",
-   "url": "https://newsbook.com.mt/en/mhra-calls-for-emergency-traffic-plan-after-prolonged-coast-road-closure/",
-   "source": "Newsbook",
-   "published": "2026-12-18T16:47:35+00:00",
-   "summary": "The Malta Hotels and Restaurants Association highlighted the traffic disruptions caused by a fatal workplace accident on Thursday as it insisted that traffic management must become “an integral component of Malta’s natio",
-   "image": "news-img/0386762b58b4.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/17095500/WhatsApp-Image-2026-12-17-at-09.52.05-218x150.jpeg"
   },
   {
    "id": "ecccd2c6135a",
@@ -473,17 +484,6 @@
    "image": "news-img/9c4bf4f52816.jpg",
    "topic": "Tech",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Ally-Covers-57-1024x601.jpg"
-  },
-  {
-   "id": "00dfb1398c09",
-   "title": "From Aviation To Hospitality: Here Are Seven Job Openings Worth Checking Out This Week",
-   "url": "https://lovinmalta.com/sponsored/from-aviation-to-hospitality-here-are-seven-job-openings-worth-checking-out-this-week/",
-   "source": "Lovin Malta",
-   "published": "2026-12-18T14:55:52+00:00",
-   "summary": "Whether you’re looking to take the next step in your career, explore a different industry or find a role that better suits your experience, this week’s vacancies offer plenty to consider. From technical positions at Malt",
-   "image": "news-img/00dfb1398c09.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-3-1024x577.png"
   },
   {
    "id": "404f6b9e214a",
