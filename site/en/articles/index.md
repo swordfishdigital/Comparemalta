@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [How to get the best personal loan in Malta: today's rates, a calculator and your credit score](https://comparemalta.ai/en/articles/best-personal-loan-malta-rates-credit-score/) (2026-12-21): Unsecured loans start at 4.75%, green ones at 3.25%. Work out your instalment, see what lenders check in the Central Credit Register, and apply with the right papers.
 - [15 books to read this winter, from Elif Shafak and Murakami to Malta's best](https://comparemalta.ai/en/articles/15-books-to-read-this-winter/) (2026-12-20): A bookshop that sells banned books, the year's most talked-about novels, an essential book on AI and power, and five books by Maltese writers or about Malta: our winter reading list.
 - [Malta's most-followed YouTube channels and most-listened podcasts](https://comparemalta.ai/en/articles/malta-most-followed-youtube-channels-podcasts/) (2026-12-19): A Maltese doctor turned meme king with 2.84 million subscribers, a college that beat the University by 70 to one, and the podcasts Malta actually listens to: our list, with the numbers.
 - [Where to buy currency, gold and silver in Malta, in person and online](https://comparemalta.ai/en/articles/where-to-buy-currency-gold-silver-malta/) (2026-12-18): From Fexserv's exchange counters to the Melita gold coins at Lombard Bank, and from Wise to vaulted gold you buy in an app: where to buy currency, gold and silver in Malta, and how digital gold differs from physical gold.
