@@ -4,10 +4,12 @@ Minn Maus, Watchmen u Persepolis sa Heartstopper, flimkien ma' pijunier tal-ġur
 
 ## Il-lista f'daqqa t'għajn
 
+![Il-15-il rumanz grafiku f'din il-lista](https://comparemalta.ai/article-img/15-most-read-graphic-novels-in-the-world/hero.jpg)
+
 | | Awtur | Sena | Lista |
 |---|---|---|---|
 | Oleg | Frederik Peeters | 2021 | Rakkomandati bis-sħiħ mill-Blue |
-| Beklediğim Sen Değildin | Fabien Toulmé | 2014 | Rakkomandati bis-sħiħ mill-Blue |
+| It's Not You I Was Waiting For | Fabien Toulmé | 2014 | Rakkomandati bis-sħiħ mill-Blue |
 | Maus | Art Spiegelman | 1986 | Il-klassiċi li biddlu l-komiks |
 | Watchmen | Alan Moore, Dave Gibbons | 1987 | Il-klassiċi li biddlu l-komiks |
 | The Dark Knight Returns | Frank Miller | 1986 | Il-klassiċi li biddlu l-komiks |
@@ -32,7 +34,7 @@ Minn Maus, Watchmen u Persepolis sa Heartstopper, flimkien ma' pijunier tal-ġur
 
    [Dwar il-ktieb](https://baobabyayinlari.com/kitaplar/oleg?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
    [Ukoll ta' Peeters: Mavi Haplar (Blue Pills)](https://baobabyayinlari.com/kitaplar/mavi-haplar?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
-2. **Beklediğim Sen Değildin** (Rakkomandati bis-sħiħ mill-Blue), : Meta t-tieni bintu, Julia, titwieled fil-Brażil bis-sindromu ta' Down li l-ebda skan ma kien qabad, id-dinja ta' Fabien tinqaleb. Jirrakkonta, b'onestà u b'umoriżmu sorprendenti, kif għadda mir-rabja u ċ-ċaħda biex ħabb lit-tifla li ma kienx jistenna. Ippubblikat bil-Franċiż bħala Ce n'est pas toi que j'attendais (Mhux int li kont qed nistenna), huwa wieħed mill-aktar memorji grafiċi kommoventi tal-aħħar għaxar snin. 256 paġna, bit-Tork minn Baobab, tradott minn Doğan Şima.
+2. **It's Not You I Was Waiting For** (Rakkomandati bis-sħiħ mill-Blue), : Meta t-tieni bintu, Julia, titwieled fil-Brażil bis-sindromu ta' Down li l-ebda skan ma kien qabad, id-dinja ta' Fabien tinqaleb. Jirrakkonta, b'onestà u b'umoriżmu sorprendenti, kif għadda mir-rabja u ċ-ċaħda biex ħabb lit-tifla li ma kienx jistenna. Ippubblikat bil-Franċiż bħala Ce n'est pas toi que j'attendais u bit-Tork bħala Beklediğim Sen Değildin, għad m'għandux edizzjoni Ingliża, u huwa wieħed mill-aktar memorji grafiċi kommoventi tal-aħħar għaxar snin. 256 paġna, bit-Tork minn Baobab, tradott minn Doğan Şima.
 
    [Dwar il-ktieb](https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
 ## Il-klassiċi li biddlu l-komiks

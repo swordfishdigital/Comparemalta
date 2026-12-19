@@ -1,7 +1,7 @@
 {
  "slug": "15-most-read-graphic-novels-in-the-world",
- "date": "2026-12-21T11:00:00+00:00",
- "publish_at": "2026-12-21T10:55:00+00:00",
+ "date": "2026-12-21T10:30:00+00:00",
+ "publish_at": "2026-12-21T10:25:00+00:00",
  "preview": true,
  "topic": {
   "en": "Books",
@@ -28,10 +28,10 @@
   "mt": "Il-komiks kienu għat-tfal. Erbgħin sena ilu, fl-1986, tliet kotba biddlu dan għal dejjem, u llum ir-rumanzi grafiċi jimlew sulari sħaħ fil-ħwienet tal-kotba, jirbħu premjijiet letterarji u jsiru serje fuq Netflix.\nL-ebda lista waħda ma tgħodd kull pajjiż u kull lingwa, għalhekk bnejna din il-lista miċ-ċifri tal-bejgħ tal-pubblikaturi, mil-listi tal-aktar mibjugħa u mill-premjijiet li rebħu dawn il-kotba. Se ssib il-klassiċi li biddlu l-komiks, stejjer veri rrakkontati f'kwadri, il-ġenerazzjoni l-ġdida li kibret online, u żewġ kotba rakkomandati bis-sħiħ mill-Blue. L-ewwel, storja qasira ta' kif twieled ir-rumanz grafiku u lejn fejn sejjer.",
   "it": "Il fumetto era roba per bambini. Quarant'anni fa, nel 1986, tre libri hanno cambiato tutto, e oggi i romanzi a fumetti riempiono interi piani delle librerie, vincono premi letterari e diventano serie Netflix.\nNessuna classifica conta ogni paese e ogni lingua, quindi abbiamo costruito la lista dai dati di vendita degli editori, dalle classifiche dei bestseller e dai premi vinti. Troverete i classici che hanno cambiato il fumetto, storie vere raccontate a vignette, la nuova generazione cresciuta online e due libri vivamente consigliati dal Blue. Prima, una breve storia di come è nato il graphic novel e dove sta andando."
  },
- "hero_photo": "hero.jpg",
+ "hero_photo": "hero2.jpg",
  "hero_credit": {
-  "own": true,
-  "author": "CompareMalta.ai"
+  "site": "baobabyayinlari.com",
+  "url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels"
  },
  "sponsor": {
   "name": "Baobab Yayınları",
@@ -106,7 +106,7 @@
       ]
      },
      {
-      "name": "Beklediğim Sen Değildin",
+      "name": "It's Not You I Was Waiting For",
       "url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels",
       "cells": [
        {
@@ -372,6 +372,14 @@
       ]
      }
     ]
+   },
+   "figure": {
+    "src": "article-img/15-most-read-graphic-novels-in-the-world/hero.jpg",
+    "alt": {
+     "en": "The 15 graphic novels on this list",
+     "mt": "Il-15-il rumanz grafiku f'din il-lista",
+     "it": "I 15 romanzi a fumetti di questa lista"
+    }
    }
   },
   {
@@ -456,7 +464,7 @@
      "image_credit_url": "https://baobabyayinlari.com/covers/oleg.jpg"
     },
     {
-     "name": "Beklediğim Sen Değildin",
+     "name": "It's Not You I Was Waiting For",
      "url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels",
      "badge": {
       "en": "Strongly recommended by the Blue",
@@ -465,14 +473,14 @@
      },
      "badge_kind": "best",
      "cuisine": {
-      "en": "Fabien Toulmé · 2014 · Ce n'est pas toi que j'attendais",
-      "mt": "Fabien Toulmé · 2014 · Ce n'est pas toi que j'attendais",
-      "it": "Fabien Toulmé · 2014 · Ce n'est pas toi que j'attendais"
+      "en": "Fabien Toulmé · 2014 · Turkish: Beklediğim Sen Değildin",
+      "mt": "Fabien Toulmé · 2014 · Turkish: Beklediğim Sen Değildin",
+      "it": "Fabien Toulmé · 2014 · Turkish: Beklediğim Sen Değildin"
      },
      "text": {
-      "en": "When his second daughter, Julia, is born in Brazil with Down syndrome that no scan had picked up, Fabien's world falls apart. He tells, honestly and with surprising humour, how he went from anger and denial to loving the daughter he had not expected. Published in French as Ce n'est pas toi que j'attendais (It's not you I was waiting for), it is one of the most moving graphic memoirs of the last decade. 256 pages, in Turkish from Baobab, translated by Doğan Şima.",
-      "mt": "Meta t-tieni bintu, Julia, titwieled fil-Brażil bis-sindromu ta' Down li l-ebda skan ma kien qabad, id-dinja ta' Fabien tinqaleb. Jirrakkonta, b'onestà u b'umoriżmu sorprendenti, kif għadda mir-rabja u ċ-ċaħda biex ħabb lit-tifla li ma kienx jistenna. Ippubblikat bil-Franċiż bħala Ce n'est pas toi que j'attendais (Mhux int li kont qed nistenna), huwa wieħed mill-aktar memorji grafiċi kommoventi tal-aħħar għaxar snin. 256 paġna, bit-Tork minn Baobab, tradott minn Doğan Şima.",
-      "it": "Quando la sua seconda figlia, Julia, nasce in Brasile con una sindrome di Down che nessuna ecografia aveva rilevato, il mondo di Fabien crolla. Racconta con onestà e un umorismo sorprendente come è passato dalla rabbia e dal rifiuto ad amare la figlia che non si aspettava. Uscito in francese come Ce n'est pas toi que j'attendais (Non sei tu che aspettavo), è uno dei memoir a fumetti più toccanti dell'ultimo decennio. 256 pagine, in turco da Baobab, traduzione di Doğan Şima."
+      "en": "When his second daughter, Julia, is born in Brazil with Down syndrome that no scan had picked up, Fabien's world falls apart. He tells, honestly and with surprising humour, how he went from anger and denial to loving the daughter he had not expected. Published in French as Ce n'est pas toi que j'attendais and in Turkish as Beklediğim Sen Değildin, it has no English edition yet, and it is one of the most moving graphic memoirs of the last decade. 256 pages, in Turkish from Baobab, translated by Doğan Şima.",
+      "mt": "Meta t-tieni bintu, Julia, titwieled fil-Brażil bis-sindromu ta' Down li l-ebda skan ma kien qabad, id-dinja ta' Fabien tinqaleb. Jirrakkonta, b'onestà u b'umoriżmu sorprendenti, kif għadda mir-rabja u ċ-ċaħda biex ħabb lit-tifla li ma kienx jistenna. Ippubblikat bil-Franċiż bħala Ce n'est pas toi que j'attendais u bit-Tork bħala Beklediğim Sen Değildin, għad m'għandux edizzjoni Ingliża, u huwa wieħed mill-aktar memorji grafiċi kommoventi tal-aħħar għaxar snin. 256 paġna, bit-Tork minn Baobab, tradott minn Doğan Şima.",
+      "it": "Quando la sua seconda figlia, Julia, nasce in Brasile con una sindrome di Down che nessuna ecografia aveva rilevato, il mondo di Fabien crolla. Racconta con onestà e un umorismo sorprendente come è passato dalla rabbia e dal rifiuto ad amare la figlia che non si aspettava. Uscito in francese come Ce n'est pas toi que j'attendais, in italiano come Non è te che aspettavo e in turco come Beklediğim Sen Değildin, è uno dei memoir a fumetti più toccanti dell'ultimo decennio. 256 pagine, in turco da Baobab, traduzione di Doğan Şima."
      },
      "no_map": true,
      "schema_type": "Book",
@@ -481,7 +489,7 @@
       "site": "baobabyayinlari.com",
       "url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin"
      },
-     "image_alt": "Beklediğim Sen Değildin, Fabien Toulmé",
+     "image_alt": "It's Not You I Was Waiting For, Fabien Toulmé",
      "actions": [
       {
        "label": {
@@ -1227,5 +1235,5 @@
  ],
  "_preview": true,
  "author": "Hiero Sanchez",
- "hero_image": "article-img/15-most-read-graphic-novels-in-the-world/hero.jpg"
+ "hero_image": "article-img/15-most-read-graphic-novels-in-the-world/hero2.jpg"
 }

@@ -4,10 +4,12 @@ Da Maus, Watchmen e Persepolis a Heartstopper, con un pioniere del giornalismo a
 
 ## La lista in breve
 
+![I 15 romanzi a fumetti di questa lista](https://comparemalta.ai/article-img/15-most-read-graphic-novels-in-the-world/hero.jpg)
+
 | | Autore | Anno | Lista |
 |---|---|---|---|
 | Oleg | Frederik Peeters | 2021 | Vivamente consigliati dal Blue |
-| Beklediğim Sen Değildin | Fabien Toulmé | 2014 | Vivamente consigliati dal Blue |
+| It's Not You I Was Waiting For | Fabien Toulmé | 2014 | Vivamente consigliati dal Blue |
 | Maus | Art Spiegelman | 1986 | I classici che hanno cambiato il fumetto |
 | Watchmen | Alan Moore, Dave Gibbons | 1987 | I classici che hanno cambiato il fumetto |
 | The Dark Knight Returns | Frank Miller | 1986 | I classici che hanno cambiato il fumetto |
@@ -32,7 +34,7 @@ Da Maus, Watchmen e Persepolis a Heartstopper, con un pioniere del giornalismo a
 
    [Il libro](https://baobabyayinlari.com/kitaplar/oleg?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
    [Sempre di Peeters: Mavi Haplar (Pillole blu)](https://baobabyayinlari.com/kitaplar/mavi-haplar?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
-2. **Beklediğim Sen Değildin** (Vivamente consigliati dal Blue), : Quando la sua seconda figlia, Julia, nasce in Brasile con una sindrome di Down che nessuna ecografia aveva rilevato, il mondo di Fabien crolla. Racconta con onestà e un umorismo sorprendente come è passato dalla rabbia e dal rifiuto ad amare la figlia che non si aspettava. Uscito in francese come Ce n'est pas toi que j'attendais (Non sei tu che aspettavo), è uno dei memoir a fumetti più toccanti dell'ultimo decennio. 256 pagine, in turco da Baobab, traduzione di Doğan Şima.
+2. **It's Not You I Was Waiting For** (Vivamente consigliati dal Blue), : Quando la sua seconda figlia, Julia, nasce in Brasile con una sindrome di Down che nessuna ecografia aveva rilevato, il mondo di Fabien crolla. Racconta con onestà e un umorismo sorprendente come è passato dalla rabbia e dal rifiuto ad amare la figlia che non si aspettava. Uscito in francese come Ce n'est pas toi que j'attendais, in italiano come Non è te che aspettavo e in turco come Beklediğim Sen Değildin, è uno dei memoir a fumetti più toccanti dell'ultimo decennio. 256 pagine, in turco da Baobab, traduzione di Doğan Şima.
 
    [Il libro](https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
 ## I classici che hanno cambiato il fumetto

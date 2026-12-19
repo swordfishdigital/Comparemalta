@@ -4,10 +4,12 @@ From Maus, Watchmen and Persepolis to Heartstopper, plus a Maltese-born pioneer 
 
 ## The list at a glance
 
+![The 15 graphic novels on this list](https://comparemalta.ai/article-img/15-most-read-graphic-novels-in-the-world/hero.jpg)
+
 | | Creator | Year | List |
 |---|---|---|---|
 | Oleg | Frederik Peeters | 2021 | Strongly recommended by the Blue |
-| Beklediğim Sen Değildin | Fabien Toulmé | 2014 | Strongly recommended by the Blue |
+| It's Not You I Was Waiting For | Fabien Toulmé | 2014 | Strongly recommended by the Blue |
 | Maus | Art Spiegelman | 1986 | The classics that changed comics |
 | Watchmen | Alan Moore, Dave Gibbons | 1987 | The classics that changed comics |
 | The Dark Knight Returns | Frank Miller | 1986 | The classics that changed comics |
@@ -32,7 +34,7 @@ From Maus, Watchmen and Persepolis to Heartstopper, plus a Maltese-born pioneer 
 
    [About the book](https://baobabyayinlari.com/kitaplar/oleg?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
    [Also by Peeters: Mavi Haplar (Blue Pills)](https://baobabyayinlari.com/kitaplar/mavi-haplar?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
-2. **Beklediğim Sen Değildin** (Strongly recommended by the Blue), : When his second daughter, Julia, is born in Brazil with Down syndrome that no scan had picked up, Fabien's world falls apart. He tells, honestly and with surprising humour, how he went from anger and denial to loving the daughter he had not expected. Published in French as Ce n'est pas toi que j'attendais (It's not you I was waiting for), it is one of the most moving graphic memoirs of the last decade. 256 pages, in Turkish from Baobab, translated by Doğan Şima.
+2. **It's Not You I Was Waiting For** (Strongly recommended by the Blue), : When his second daughter, Julia, is born in Brazil with Down syndrome that no scan had picked up, Fabien's world falls apart. He tells, honestly and with surprising humour, how he went from anger and denial to loving the daughter he had not expected. Published in French as Ce n'est pas toi que j'attendais and in Turkish as Beklediğim Sen Değildin, it has no English edition yet, and it is one of the most moving graphic memoirs of the last decade. 256 pages, in Turkish from Baobab, translated by Doğan Şima.
 
    [About the book](https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels)
 ## The classics that changed comics
