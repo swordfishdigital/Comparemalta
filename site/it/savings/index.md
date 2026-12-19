@@ -1,10 +1,10 @@
 # Risparmio e Depositi Vincolati a Malta: confronto e migliori offerte
 
-_Aggiornato il 18 dicembre 2026 · https://comparemalta.ai/it/savings/_
+_Aggiornato il 19 dicembre 2026 · https://comparemalta.ai/it/savings/_
 
 ## Risposta rapida
 
-Confrontiamo 7 offerte di risparmio e depositi vincolati di 5 fornitori a Malta, verificate il 18 dicembre 2026. Prima scelta per ogni opzione: 12 mesi: MeDirect Fixed Term Deposit 1 Year (2,35%); 24 mesi: MeDirect Fixed Term Deposit 2 Years (2,40%).
+Confrontiamo 7 offerte di risparmio e depositi vincolati di 5 fornitori a Malta, verificate il 19 dicembre 2026. Prima scelta per ogni opzione: 12 mesi: MeDirect Fixed Term Deposit 1 Year (2,35%); 24 mesi: MeDirect Fixed Term Deposit 2 Years (2,40%).
 
 ## Confronto completo
 
@@ -27,7 +27,7 @@ Prima nascondiamo i prodotti non adatti alle tue esigenze (importo, durata, anti
 
 **Qual è la migliore offerta di risparmio e depositi vincolati a Malta in questo momento?**
 
-Prima scelta per ogni opzione: 12 mesi: MeDirect Fixed Term Deposit 1 Year (2,35%); 24 mesi: MeDirect Fixed Term Deposit 2 Years (2,40%). Il 18 dicembre 2026, MeDirect Fixed Term Deposit 2 Years ha il Blue score più alto del nostro confronto (10,0/10), con tasso pari a 2,40%.
+Prima scelta per ogni opzione: 12 mesi: MeDirect Fixed Term Deposit 1 Year (2,35%); 24 mesi: MeDirect Fixed Term Deposit 2 Years (2,40%). Il 19 dicembre 2026, MeDirect Fixed Term Deposit 2 Years ha il Blue score più alto del nostro confronto (10,0/10), con tasso pari a 2,40%.
 
 **Come classifica CompareMalta.ai le offerte di risparmio e depositi vincolati?**
 
@@ -35,7 +35,7 @@ Ogni prodotto riceve un Blue score da 0 a 10 con questi pesi: Tasso 100%. Le cla
 
 **Ogni quanto vengono aggiornati questi dati?**
 
-Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 18 dicembre 2026.
+Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 19 dicembre 2026.
 
 ## Fonti
 

@@ -1,10 +1,10 @@
 # Best Home Loans in Malta
 
-_Updated 18 December 2026 · https://comparemalta.ai/en/mortgages/_
+_Updated 19 December 2026 · https://comparemalta.ai/en/mortgages/_
 
 ## Quick answer
 
-We compare 5 home loans from 4 providers in Malta, checked 18 December 2026. Top pick for each option: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2.10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1.50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2.45%); Variable: BNF Bank Home Loan (variable) (2.70%).
+We compare 5 home loans from 4 providers in Malta, checked 19 December 2026. Top pick for each option: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2.10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1.50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2.45%); Variable: BNF Bank Home Loan (variable) (2.70%).
 
 ## Full comparison
 
@@ -30,7 +30,7 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best home loans in Malta right now?**
 
-Top pick for each option: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2.10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1.50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2.45%); Variable: BNF Bank Home Loan (variable) (2.70%). On 18 December 2026, Bank of Valletta HomeFirst has the highest Blue score in our comparison (10.0/10), with rate of 1.50%.
+Top pick for each option: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2.10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1.50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2.45%); Variable: BNF Bank Home Loan (variable) (2.70%). On 19 December 2026, Bank of Valletta HomeFirst has the highest Blue score in our comparison (10.0/10), with rate of 1.50%.
 
 **How does CompareMalta.ai rank home loans?**
 
@@ -38,7 +38,7 @@ Every product gets a Blue score from 0 to 10 from these weights: Rate 100%. Rank
 
 **How often are these home loans updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 18 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 19 December 2026.
 
 ## Sources
 

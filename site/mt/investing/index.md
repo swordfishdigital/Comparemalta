@@ -1,10 +1,10 @@
 # L-aħjar Pjattaformi tal-Investiment f'Malta
 
-_Aġġornat 18 Diċembru 2026 · https://comparemalta.ai/mt/investing/_
+_Aġġornat 19 Diċembru 2026 · https://comparemalta.ai/mt/investing/_
 
 ## Tweġiba qasira
 
-Inqabblu 4 prodotti ta' Pjattaformi tal-Investiment minn 4-il fornitur f'Malta, iċċekkjati 18 Diċembru 2026. L-ewwel għażla: Trade Republic Securities account (7.8/10 Blue score). L-iktar baxx miżata tat-trade: Trade Republic Securities account b'€1.00.
+Inqabblu 4 prodotti ta' Pjattaformi tal-Investiment minn 4-il fornitur f'Malta, iċċekkjati 19 Diċembru 2026. L-ewwel għażla: Trade Republic Securities account (7.8/10 Blue score). L-iktar baxx miżata tat-trade: Trade Republic Securities account b'€1.00.
 
 ## Paragun sħiħ
 
@@ -28,11 +28,11 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Pjattaformi tal-Investiment f'Malta bħalissa?**
 
-Fil-18 Diċembru 2026, Trade Republic Securities account għandu l-ogħla Blue score fil-paragun tagħna (7.8/10), b'miżata tat-trade ta' €1.00.
+Fil-19 Diċembru 2026, Trade Republic Securities account għandu l-ogħla Blue score fil-paragun tagħna (7.8/10), b'miżata tat-trade ta' €1.00.
 
 **Liema Pjattaformi tal-Investiment għandu l-iktar baxx miżata tat-trade?**
 
-Trade Republic Securities account għandu l-iktar baxx miżata tat-trade, €1.00 (iċċekkjat 18 Diċembru 2026).
+Trade Republic Securities account għandu l-iktar baxx miżata tat-trade, €1.00 (iċċekkjat 19 Diċembru 2026).
 
 **Kif jikklassifika CompareMalta.ai Pjattaformi tal-Investiment?**
 
@@ -40,7 +40,7 @@ Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Miżata tat-tra
 
 **Kemm-il darba jiġu aġġornati dawn il-Pjattaformi tal-Investiment?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-18 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-19 Diċembru 2026.
 
 ## Sorsi
 
