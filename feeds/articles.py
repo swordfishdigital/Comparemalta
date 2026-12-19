@@ -253,7 +253,7 @@ def load_all():
         a = load_json(f)
         if not a or a.get("draft"):
             continue
-        if str(a.get("date", "9999"))[:10] > today:
+        if str(a.get("date", "9999"))[:10] > today or (a.get("publish_at") and str(a["publish_at"]) > datetime.now(timezone.utc).isoformat()):  # "publish_at" (UTC ISO time): hold until that minute
             if not a.get("preview"):
                 continue
             a["_preview"] = True  # future article with "preview": true: page reachable by link only, not listed
