@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-18T20:56:06+00:00",
+ "updated": "2026-12-19T01:53:09+00:00",
  "items": [
+  {
+   "slug": "malta-most-followed-youtube-channels-podcasts",
+   "date": "2026-12-19T07:00:00+00:00",
+   "topic": {
+    "en": "Media",
+    "mt": "Midja",
+    "it": "Media"
+   },
+   "title": {
+    "en": "Malta's most-followed YouTube channels and most-listened podcasts",
+    "mt": "L-aktar kanali YouTube segwiti u l-aktar podcasts mismugħa f'Malta",
+    "it": "I canali YouTube più seguiti e i podcast più ascoltati di Malta"
+   },
+   "summary": {
+    "en": "A Maltese doctor turned meme king with 2.84 million subscribers, a college that beat the University by 70 to one, and the podcasts Malta actually listens to: our list, with the numbers.",
+    "mt": "Tabib Malti li sar sultan tal-memes b'2.84 miljun abbonat, kulleġġ li għeleb lill-Università 70 għal wieħed, u l-podcasts li Malta verament tisma': il-lista tagħna, bin-numri.",
+    "it": "Un medico maltese diventato re dei meme con 2,86 milioni di iscritti, un college che batte l'Università 70 a uno e i podcast che Malta ascolta davvero: la nostra lista, con i numeri."
+   },
+   "hero_image": "article-img/malta-most-followed-youtube-channels-podcasts/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "Minted Connect",
+    "gold": true,
+    "card": false,
+    "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=creators",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Discover Minted Connect",
+     "mt": "Skopri Minted Connect",
+     "it": "Scopri Minted Connect"
+    },
+    "text": {
+     "en": "This article is supported by Minted Connect, the unified API for precious metals.",
+     "mt": "Dan l-artiklu huwa appoġġjat minn Minted Connect, l-API waħda għall-metalli prezzjużi.",
+     "it": "Questo articolo è sostenuto da Minted Connect, l'API unica per i metalli preziosi."
+    }
+   },
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "where-to-buy-currency-gold-silver-malta",
    "date": "2026-12-18T11:00:00+00:00",
