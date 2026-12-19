@@ -476,10 +476,10 @@
      },
      "no_map": true,
      "schema_type": "Book",
-     "image": "article-img/15-most-read-graphic-novels-in-the-world/bekledigim.jpg",
+     "image": "article-img/15-most-read-graphic-novels-in-the-world/02.jpg",
      "credit": {
-      "own": true,
-      "author": "CompareMalta.ai"
+      "site": "baobabyayinlari.com",
+      "url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin"
      },
      "image_alt": "Beklediğim Sen Değildin, Fabien Toulmé",
      "actions": [
@@ -492,9 +492,9 @@
        "url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels"
       }
      ],
-     "image_site": "https://baobabyayinlari.com/images/content/bekledigim-sen-degildin-KAPAK-BASKI1.jpg",
+     "image_site": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin",
      "image_min_w": 250,
-     "image_credit_url": "https://baobabyayinlari.com/images/content/bekledigim-sen-degildin-KAPAK-BASKI1.jpg"
+     "image_credit_url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin"
     }
    ]
   },
@@ -567,10 +567,10 @@
      },
      "no_map": true,
      "schema_type": "Book",
-     "image": "article-img/15-most-read-graphic-novels-in-the-world/watchmen.jpg",
+     "image": "article-img/15-most-read-graphic-novels-in-the-world/04.jpg",
      "credit": {
-      "own": true,
-      "author": "CompareMalta.ai"
+      "site": "dc.com",
+      "url": "https://www.dc.com/graphic-novels/watchmen-1986/watchmen-dc-compact-comics-edition"
      },
      "image_alt": "Watchmen, Alan Moore, Dave Gibbons",
      "actions": [
@@ -583,9 +583,9 @@
        "url": "https://www.dc.com/graphic-novels/watchmen-1986/watchmen-dc-compact-comics-edition"
       }
      ],
-     "image_site": "https://cdn.foyles.co.uk/bookjackets/large/9781/7795/9781779501127.jpg",
+     "image_site": "https://www.dc.com/graphic-novels/watchmen-1986/watchmen-dc-compact-comics-edition",
      "image_min_w": 250,
-     "image_credit_url": "https://www.foyles.co.uk/book/9781779501127"
+     "image_credit_url": "https://www.dc.com/graphic-novels/watchmen-1986/watchmen-dc-compact-comics-edition"
     },
     {
      "name": "The Dark Knight Returns",
@@ -823,10 +823,10 @@
      },
      "no_map": true,
      "schema_type": "Book",
-     "image": "article-img/15-most-read-graphic-novels-in-the-world/funhome.jpg",
+     "image": "article-img/15-most-read-graphic-novels-in-the-world/10.jpg",
      "credit": {
-      "own": true,
-      "author": "CompareMalta.ai"
+      "site": "foyles.co.uk",
+      "url": "https://www.foyles.co.uk/book/9780618871711"
      },
      "image_alt": "Fun Home, Alison Bechdel",
      "actions": [
@@ -839,9 +839,9 @@
        "url": "https://en.wikipedia.org/wiki/Fun_Home"
       }
      ],
-     "image_site": "https://cdn.foyles.co.uk/bookjackets/large/9780/0994/9780099494829.jpg",
+     "image_site": "https://cdn.foyles.co.uk/bookjackets/large/9780/6188/9780618871711.jpg",
      "image_min_w": 250,
-     "image_credit_url": "https://www.foyles.co.uk/book/9780099494829"
+     "image_credit_url": "https://www.foyles.co.uk/book/9780618871711"
     },
     {
      "name": "Anne Frank's Diary: The Graphic Adaptation",
@@ -864,10 +864,10 @@
      },
      "no_map": true,
      "schema_type": "Book",
-     "image": "article-img/15-most-read-graphic-novels-in-the-world/annefrank.jpg",
+     "image": "article-img/15-most-read-graphic-novels-in-the-world/11.jpg",
      "credit": {
-      "own": true,
-      "author": "CompareMalta.ai"
+      "site": "penguin.co.uk",
+      "url": "https://www.penguin.co.uk/books/298644/the-graphic-diary/9780241282977/"
      },
      "image_alt": "Anne Frank's Diary: The Graphic Adaptation, Ari Folman, David Polonsky",
      "actions": [
@@ -880,9 +880,9 @@
        "url": "https://www.penguin.co.uk/books/298644/the-graphic-diary/9780241282977/"
       }
      ],
-     "image_site": "https://cdn.foyles.co.uk/bookjackets/large/9780/2412/9780241282977.jpg",
+     "image_site": "https://www.penguin.co.uk/books/298644/the-graphic-diary/9780241282977/",
      "image_min_w": 250,
-     "image_credit_url": "https://www.foyles.co.uk/book/9780241282977"
+     "image_credit_url": "https://www.penguin.co.uk/books/298644/the-graphic-diary/9780241282977/"
     },
     {
      "name": "The Arab of the Future",
@@ -968,10 +968,10 @@
      },
      "no_map": true,
      "schema_type": "Book",
-     "image": "article-img/15-most-read-graphic-novels-in-the-world/blankets.jpg",
+     "image": "article-img/15-most-read-graphic-novels-in-the-world/13.jpg",
      "credit": {
-      "own": true,
-      "author": "CompareMalta.ai"
+      "site": "baobabyayinlari.com",
+      "url": "https://baobabyayinlari.com/kitaplar/blankets"
      },
      "image_alt": "Blankets, Craig Thompson",
      "actions": [
@@ -992,9 +992,9 @@
        "url": "https://baobabyayinlari.com/kitaplar/blankets?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels"
       }
      ],
-     "image_site": "https://baobabyayinlari.com/images/content/blankets-kapak-sablon-148x210-yeni.jpg",
+     "image_site": "https://baobabyayinlari.com/kitaplar/blankets",
      "image_min_w": 250,
-     "image_credit_url": "https://baobabyayinlari.com/images/content/blankets-kapak-sablon-148x210-yeni.jpg"
+     "image_credit_url": "https://baobabyayinlari.com/kitaplar/blankets"
     },
     {
      "name": "Smile",

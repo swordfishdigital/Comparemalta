@@ -1840,5 +1840,50 @@
   },
   "v": 3,
   "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/02": {
+  "query": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin",
+  "credit": {
+   "site": "baobabyayinlari.com",
+   "url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/04": {
+  "query": "https://www.dc.com/graphic-novels/watchmen-1986/watchmen-dc-compact-comics-edition",
+  "credit": {
+   "site": "dc.com",
+   "url": "https://www.dc.com/graphic-novels/watchmen-1986/watchmen-dc-compact-comics-edition"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/10": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/6188/9780618871711.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780618871711"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/11": {
+  "query": "https://www.penguin.co.uk/books/298644/the-graphic-diary/9780241282977/",
+  "credit": {
+   "site": "penguin.co.uk",
+   "url": "https://www.penguin.co.uk/books/298644/the-graphic-diary/9780241282977/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/13": {
+  "query": "https://baobabyayinlari.com/kitaplar/blankets",
+  "credit": {
+   "site": "baobabyayinlari.com",
+   "url": "https://baobabyayinlari.com/kitaplar/blankets"
+  },
+  "v": 3,
+  "crop": null
  }
 }
