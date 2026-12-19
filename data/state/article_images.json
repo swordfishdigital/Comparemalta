@@ -1750,5 +1750,95 @@
   },
   "v": 3,
   "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/01": {
+  "query": "https://baobabyayinlari.com/covers/oleg.jpg",
+  "credit": {
+   "site": "baobabyayinlari.com",
+   "url": "https://baobabyayinlari.com/covers/oleg.jpg"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/03": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/1410/9780141014081.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780141014081"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/05": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/4012/9781401263119.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781401263119"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/06": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/9354/9781935429005.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781935429005"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/08": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/0995/9780099523994.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780099523994"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/09": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/5609/9781560974321.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781560974321"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/12": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/6277/9781627793445.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781627793445"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/14": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9780/5451/9780545132060.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9780545132060"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/15": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/5515/9781551525143.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781551525143"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "15-most-read-graphic-novels-in-the-world/16": {
+  "query": "https://cdn.foyles.co.uk/bookjackets/large/9781/4449/9781444951387.jpg",
+  "credit": {
+   "site": "foyles.co.uk",
+   "url": "https://www.foyles.co.uk/book/9781444951387"
+  },
+  "v": 3,
+  "crop": null
  }
 }
