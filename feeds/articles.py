@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import json
 import io
 import re
 from datetime import datetime, timezone
@@ -363,7 +364,7 @@ def static_pages(seo):
                 ico = f'<img class="sec-ico" src="../../../{html.escape(sec["icon"])}" alt="" width="40" height="40">' if sec.get("icon") else ""
                 body.append(f'<section class="art-sec"><h2>{ico}{html.escape(h)}</h2>')
                 if sec.get("intro"):
-                    body.append(f'<p class="art-body">{html.escape(_txt(sec["intro"], lang))}</p>')
+                    body.append(f'<p class="art-body" style="white-space:pre-line">{html.escape(_txt(sec["intro"], lang))}</p>')
                 md += [f"## {h}", ""]
                 if sec.get("links"):
                     body.append('<p class="art-acts">' + " ".join((f'<a class="btn blue" href="{html.escape(x["url"].replace("/en/", f"/{lang}/"))}">{html.escape(_txt(x["label"], lang))} →</a>' if x.get("href") else f'<a class="btn" href="{html.escape(x["url"])}" target="_blank" rel="noopener">{html.escape(_txt(x["label"], lang))} ↗</a>') for x in sec["links"]) + "</p>")
@@ -394,6 +395,19 @@ def static_pages(seo):
                     md += ["| | " + " | ".join(_txt(c["label"], lang) for c in tb["columns"]) + (" | " + _txt(tb["total"], lang) if tb.get("total") else "") + " |", "|---" * (len(tb["columns"]) + 1 + bool(tb.get("total"))) + "|"]
                     md += [f"| {_txt(r['name'], lang)} | " + " | ".join(_cell(c)[0] for c in r["cells"]) + ((" | n/a" if r.get("sum") is None else " | €%.2f" % r["sum"]) if tb.get("total") else "") + " |" for r in tb["rows"]]
                     md.append("")
+                if sec.get("calc") == "loan":  # the app's loan calculator, inline so shared links work without the app
+                    d = sec.get("calc_defaults") or {}
+                    lb = {"en": ("Amount (€)", "Interest rate (% p.a.)", "Term (years)", "Upfront fees (€)", "Monthly instalment", "Total repaid", "Total interest", "APRC"),
+                          "mt": ("Ammont (€)", "Rata tal-imgħax (% fis-sena)", "Terminu (snin)", "Miżati bil-quddiem (€)", "Pagament fix-xahar", "Total imħallas", "Imgħax totali", "APRC"),
+                          "it": ("Importo (€)", "Tasso d'interesse (% annuo)", "Durata (anni)", "Spese iniziali (€)", "Rata mensile", "Totale rimborsato", "Interessi totali", "TAEG")}[lang]
+                    fl = "".join(f'<label style="display:block;margin:8px 0 2px;font-size:14px">{lb[i]}</label><input id="lc{i}" type="number" step="any" value="{v}" style="width:100%;padding:8px;border:1px solid #ccd;border-radius:8px">'
+                                 for i, v in enumerate((d.get("amount", 15000), d.get("rate", 6.5), d.get("years", 5), d.get("fee", 0))))
+                    body.append(f'<div class="art-calc" style="max-width:520px;border:1px solid #dde;border-radius:16px;padding:18px 20px;margin:14px 0;background:#fff">{fl}<div id="lco" style="margin-top:14px;font-size:15px"></div></div>'
+                                + '<script>(function(){var g=function(i){return parseFloat(document.getElementById("lc"+i).value)||0},L=' + json.dumps(lb[4:]) + ',f=function(x){return x.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2})};'
+                                + 'function c(){var P=g(0),R=g(1),Y=g(2),F=g(3),n=Math.round(Y*12),r=R/1200,o=document.getElementById("lco");if(!(P>0)||!(n>0)||R<0||R>25){o.textContent="";return}'
+                                + 'var m=r?P*r/(1-Math.pow(1+r,-n)):P/n,lo=0,hi=.05;for(var k=0;k<60;k++){var mid=(lo+hi)/2,pv=0;for(var j=1;j<=n;j++)pv+=m/Math.pow(1+mid,j);pv>P-F?lo=mid:hi=mid}'
+                                + 'o.innerHTML="<div style=\\"font-size:13px;color:#667\\">"+L[0]+"</div><div style=\\"font:700 34px/1.1 sans-serif;color:#14337a\\">€"+f(m)+"</div><div>"+L[1]+": <b>€"+f(m*n+F)+"</b></div><div>"+L[2]+": <b>€"+f(m*n-P)+"</b></div><div>"+L[3]+": <b>"+f((Math.pow(1+lo,12)-1)*100)+"%</b></div>"}'
+                                + 'for(var i=0;i<4;i++)document.getElementById("lc"+i).oninput=c;c()})()</script>')
                 mx = sec.get("matrix")
                 if mx:
                     cols, top = mx["columns"], mx.get("max", 5)
@@ -432,7 +446,7 @@ def static_pages(seo):
                           else "" if it.get("no_photo") else f'<div class="ph">{img}<span class="rk">{rank}</span></div>')
                     body.append(f'''<article class="art-item{" nophoto" if it.get("no_photo") and not vid else ""}">{ph}<div>
 <h3>{_named(it["name"], it.get("url"))}</h3><div class="meta"><span class="{bcls}">{html.escape(badge)}</span>{" · ".join(html.escape(x) for x in [it.get("locality", ""), _txt(it.get("cuisine"), lang), it.get("price", "")] if x)}</div>
-<p class="art-body" style="margin:0 0 8px">{html.escape(_txt(it.get("text"), lang))}</p>{acts}<div class="seo-muted">{links}</div>
+<p class="art-body" style="margin:0 0 8px">{html.escape(_txt(it.get("text"), lang))}</p>{"<ul>" + "".join(f"<li>{html.escape(_txt(x, lang))}</li>" for x in it.get("points", [])) + "</ul>" if it.get("points") else ""}{acts}<div class="seo-muted">{links}</div>
 <div class="art-credit">{_credit_txt(it.get("credit"), lang)}</div></div></article>''')
                     md += [f"{rank}. **{it['name']}** ({badge}), {it.get('locality', '')}: {_txt(it.get('text'), lang)}", ""]
                     md += [f"   [{_txt(x['label'], lang)}]({x['url']})" for x in it.get("actions", [])]
