@@ -1,0 +1,563 @@
+{
+ "slug": "best-personal-loan-malta-rates-credit-score",
+ "date": "2026-12-21T06:00:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Loans",
+  "mt": "Self",
+  "it": "Prestiti"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "How to get the best personal loan in Malta: today's rates, a calculator and your credit score",
+  "mt": "Kif tieħu l-aħjar self personali f'Malta: ir-rati tal-lum, kalkulatur u l-punteġġ tal-kreditu tiegħek",
+  "it": "Come ottenere il miglior prestito personale a Malta: i tassi di oggi, un calcolatore e il tuo punteggio di credito"
+ },
+ "summary": {
+  "en": "Unsecured loans start at 4.75%, green ones at 3.25%. Work out your instalment, see what lenders check in the Central Credit Register, and apply with the right papers.",
+  "mt": "Is-self mingħajr garanzija jibda minn 4.75%, dak aħdar minn 3.25%. Ikkalkula l-pagament tiegħek, ara x'jiċċekkjaw il-banek fir-Reġistru Ċentrali tal-Kreditu, u applika bil-karti t-tajba.",
+  "it": "I prestiti senza garanzie partono dal 4,75%, quelli green dal 3,25%. Calcola la rata, scopri cosa controllano le banche nel Registro Centrale dei Crediti e fai domanda con i documenti giusti."
+ },
+ "intro": {
+  "en": "A personal loan in Malta costs less than most people think, but the gap between the cheapest and dearest option is real: on €15,000 over seven years it is more than €1,000 in interest. Here are today's rates from the main banks, a calculator to test your own numbers, and what you can do so the bank says yes.",
+  "mt": "Self personali f'Malta jiswa inqas milli jaħsbu ħafna nies, imma d-differenza bejn l-irħas u l-għola għażla hija reali: fuq €15,000 fuq seba' snin hija aktar minn €1,000 f'imgħax. Hawn ir-rati tal-lum mill-banek ewlenin, kalkulatur biex tittestja n-numri tiegħek, u x'tista' tagħmel biex il-bank jgħidlek iva.",
+  "it": "Un prestito personale a Malta costa meno di quanto molti pensino, ma la differenza tra l'opzione più economica e la più cara è reale: su 15.000 euro in sette anni supera i 1.000 euro di interessi. Ecco i tassi di oggi delle principali banche, un calcolatore per provare i tuoi numeri e cosa fare perché la banca dica sì."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "Today's rates at a glance",
+    "mt": "Ir-rati tal-lum f'daqqa t'għajn",
+    "it": "I tassi di oggi in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Rate",
+       "mt": "Rata",
+       "it": "Tasso"
+      }
+     },
+     {
+      "label": {
+       "en": "APRC",
+       "mt": "APRC",
+       "it": "TAEG"
+      }
+     },
+     {
+      "label": {
+       "en": "Type",
+       "mt": "Tip",
+       "it": "Tipo"
+      }
+     },
+     {
+      "label": {
+       "en": "€15,000 over 7 years",
+       "mt": "€15,000 fuq 7 snin",
+       "it": "15.000 euro in 7 anni"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "BOV Green / APS Eco Loan",
+      "url": "https://www.bov.com/bov-green-personal-loan",
+      "best": [
+       0,
+       1,
+       3
+      ],
+      "cells": [
+       {
+        "p": "3.25%"
+       },
+       {
+        "p": "from 3.30%"
+       },
+       {
+        "p": {
+         "en": "Variable",
+         "mt": "Varjabbli",
+         "it": "Variabile"
+        }
+       },
+       {
+        "p": "€200 a month"
+       }
+      ]
+     },
+     {
+      "name": "HSBC Energy Efficiency Loan",
+      "url": "https://www.hsbc.com.mt/loans/products/green/",
+      "cells": [
+       {
+        "p": "4.59%"
+       },
+       {
+        "p": "4.70%"
+       },
+       {
+        "p": {
+         "en": "Fixed",
+         "mt": "Fiss",
+         "it": "Fisso"
+        }
+       },
+       {
+        "p": "€209 a month"
+       }
+      ]
+     },
+     {
+      "name": "Bank of Valletta Personal Loan",
+      "url": "https://www.bov.com/personal-loan-product-detail",
+      "cells": [
+       {
+        "p": "4.75%"
+       },
+       {
+        "p": "4.90%"
+       },
+       {
+        "p": {
+         "en": "Variable",
+         "mt": "Varjabbli",
+         "it": "Variabile"
+        }
+       },
+       {
+        "p": "€210 a month"
+       }
+      ]
+     },
+     {
+      "name": "APS Bank Personal Loan",
+      "url": "https://www.apsbank.com.mt/personal-loans/",
+      "cells": [
+       {
+        "p": "4.75%"
+       },
+       {
+        "p": "4.91%"
+       },
+       {
+        "p": {
+         "en": "Variable",
+         "mt": "Varjabbli",
+         "it": "Variabile"
+        }
+       },
+       {
+        "p": "€210 a month"
+       }
+      ]
+     },
+     {
+      "name": "HSBC Malta Personal Loan",
+      "url": "https://www.hsbc.com.mt/loans/products/personal/",
+      "cells": [
+       {
+        "p": "6.50%"
+       },
+       {
+        "p": "6.7% to 6.8%"
+       },
+       {
+        "p": {
+         "en": "Fixed",
+         "mt": "Fiss",
+         "it": "Fisso"
+        }
+       },
+       {
+        "p": "€223 a month"
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Instalments are our calculation at each rate, before fees, rounded to the euro. Green loans only finance energy-saving purchases. APRCs are the banks' own representative examples and depend on amount and term.",
+     "mt": "Il-pagamenti huma l-kalkolu tagħna b'kull rata, qabel il-miżati, imqarrba għall-ewro. Is-self aħdar jiffinanzja biss xiri li jiffranka l-enerġija. L-APRCs huma l-eżempji rappreżentattivi tal-banek stess u jiddependu fuq l-ammont u t-terminu.",
+     "it": "Le rate sono un nostro calcolo a ciascun tasso, al netto delle spese, arrotondate all'euro. I prestiti green finanziano solo acquisti per il risparmio energetico. I TAEG sono gli esempi rappresentativi delle banche e dipendono da importo e durata."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Work out your instalment",
+    "mt": "Ikkalkula l-pagament tiegħek",
+    "it": "Calcola la tua rata"
+   },
+   "intro": {
+    "en": "Change the amount, rate, term and any fees. The calculator shows your monthly instalment, the total you repay and the APRC.",
+    "mt": "Ibdel l-ammont, ir-rata, it-terminu u kull miżata. Il-kalkulatur juri l-pagament fix-xahar, it-total li tħallas lura u l-APRC.",
+    "it": "Modifica importo, tasso, durata ed eventuali spese. Il calcolatore mostra la rata mensile, il totale da rimborsare e il TAEG."
+   },
+   "calc": "loan",
+   "calc_defaults": {
+    "amount": 15000,
+    "rate": 4.75,
+    "years": 7,
+    "fee": 0
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Compare all personal loans",
+      "mt": "Qabbel is-self personali kollu",
+      "it": "Confronta tutti i prestiti personali"
+     },
+     "href": "/en/personal-loans/"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "The best personal loans right now",
+    "mt": "L-aħjar self personali bħalissa",
+    "it": "I migliori prestiti personali ora"
+   },
+   "items": [
+    {
+     "name": "Bank of Valletta Personal Loan",
+     "url": "https://www.bov.com/personal-loan-product-detail",
+     "badge": {
+      "en": "Lowest unsecured rate",
+      "mt": "L-inqas rata mingħajr garanzija",
+      "it": "Tasso più basso senza garanzie"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "4.75% variable · APRC 4.90%",
+      "mt": "4.75% varjabbli · APRC 4.90%",
+      "it": "4,75% variabile · TAEG 4,90%"
+     },
+     "text": {
+      "en": "Malta's biggest bank prices its unsecured personal loan at 4.75% a year: a 2.30% margin on top of its consumer lending base rate of 2.45%. On BOV's own example of €25,000 over 12 years the APRC is 4.90% and the instalment about €228 a month. Terms run up to 15 years, and unsecured loans up to €25,000 come with free life cover.",
+      "mt": "L-akbar bank f'Malta jipprezza s-self personali mingħajr garanzija tiegħu għal 4.75% fis-sena: marġni ta' 2.30% fuq ir-rata bażi tas-self lill-konsumaturi ta' 2.45%. Fuq l-eżempju ta' BOV stess ta' €25,000 fuq 12-il sena l-APRC hija 4.90% u l-pagament madwar €228 fix-xahar. It-termini jaslu sa 15-il sena, u s-self mingħajr garanzija sa €25,000 jiġi b'life cover b'xejn.",
+      "it": "La più grande banca di Malta applica al prestito personale senza garanzie un tasso del 4,75% annuo: un margine del 2,30% sopra il suo tasso base per il credito al consumo del 2,45%. Nell'esempio di BOV di 25.000 euro in 12 anni il TAEG è del 4,90% e la rata di circa 228 euro al mese. La durata arriva a 15 anni e i prestiti senza garanzie fino a 25.000 euro includono un'assicurazione vita gratuita."
+     },
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image": "article-img/best-personal-loan-malta-rates-credit-score/bov.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Bank of Valletta Personal Loan",
+     "points": [
+      {
+       "en": "Variable rate: it moves with BOV's base rate",
+       "mt": "Rata varjabbli: timxi mar-rata bażi ta' BOV",
+       "it": "Tasso variabile: segue il tasso base di BOV"
+      },
+      {
+       "en": "Loans under €10,000 have a 10-year maximum term",
+       "mt": "Self taħt l-€10,000 għandu terminu massimu ta' 10 snin",
+       "it": "Sotto i 10.000 euro la durata massima è 10 anni"
+      }
+     ],
+     "actions": [
+      {
+       "label": {
+        "en": "See rates and apply",
+        "mt": "Ara r-rati u applika",
+        "it": "Vedi i tassi e richiedi"
+       },
+       "url": "https://www.bov.com/personal-loan-product-detail"
+      },
+      {
+       "label": {
+        "en": "Document checklist (PDF)",
+        "mt": "Lista tad-dokumenti (PDF)",
+        "it": "Elenco documenti (PDF)"
+       },
+       "url": "https://www.bov.com/api/v1/download/bov-personal-lending-document-checklist"
+      }
+     ]
+    },
+    {
+     "name": "APS Bank Personal Loan",
+     "url": "https://www.apsbank.com.mt/personal-loans/",
+     "badge": {
+      "en": "Same rate, long terms",
+      "mt": "L-istess rata, termini twal",
+      "it": "Stesso tasso, durate lunghe"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "4.75% variable · APRC 4.91%",
+      "mt": "4.75% varjabbli · APRC 4.91%",
+      "it": "4,75% variabile · TAEG 4,91%"
+     },
+     "text": {
+      "en": "APS matches BOV at 4.75% variable. Its representative example, €20,000 over ten years, comes to an APRC of about 4.9%, and the term can stretch to 15 years depending on what you are financing. Start by telling the bank what you want to buy and it works out with you what you can afford.",
+      "mt": "APS jaqbel ma' BOV b'4.75% varjabbli. L-eżempju rappreżentattiv tiegħu, €20,000 fuq għaxar snin, jiġi APRC ta' madwar 4.9%, u t-terminu jista' jasal sa 15-il sena skont x'qed tiffinanzja. Ibda billi tgħid lill-bank x'trid tixtri u huwa jaħdem miegħek kemm tista' taffordja.",
+      "it": "APS si allinea a BOV con il 4,75% variabile. Nell'esempio rappresentativo, 20.000 euro in dieci anni, il TAEG è di circa il 4,9% e la durata può arrivare a 15 anni a seconda di cosa finanzi. Si parte spiegando alla banca cosa vuoi acquistare e insieme si calcola quanto puoi permetterti."
+     },
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image": "article-img/best-personal-loan-malta-rates-credit-score/aps.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "APS Bank Personal Loan",
+     "points": [
+      {
+       "en": "Full financing available",
+       "mt": "Finanzjament sħiħ disponibbli",
+       "it": "Finanziamento totale disponibile"
+      },
+      {
+       "en": "Final approval sits with your APS branch",
+       "mt": "L-approvazzjoni finali hija tal-fergħa tiegħek ta' APS",
+       "it": "L'approvazione finale spetta alla tua filiale APS"
+      }
+     ],
+     "actions": [
+      {
+       "label": {
+        "en": "See rates and apply",
+        "mt": "Ara r-rati u applika",
+        "it": "Vedi i tassi e richiedi"
+       },
+       "url": "https://www.apsbank.com.mt/personal-loans/"
+      }
+     ]
+    },
+    {
+     "name": "HSBC Malta Personal Loan",
+     "url": "https://www.hsbc.com.mt/loans/products/personal/",
+     "badge": {
+      "en": "Best fixed rate",
+      "mt": "L-aħjar rata fissa",
+      "it": "Miglior tasso fisso"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "6.50% fixed · APRC 6.7% to 6.8%",
+      "mt": "6.50% fissa · APRC 6.7% sa 6.8%",
+      "it": "6,50% fisso · TAEG dal 6,7% al 6,8%"
+     },
+     "text": {
+      "en": "Dearer on paper, but the rate is fixed for the whole loan, so your instalment never changes, and there are no processing fees. On €15,000 over seven years that is about €223 a month. Premier customers get 6.00% and can borrow up to €70,000; everyone else up to €50,000, over up to seven years. You need to be an HSBC customer and book a branch appointment.",
+      "mt": "Iktar għoli fuq il-karta, imma r-rata hija fissa għas-self kollu, allura l-pagament tiegħek qatt ma jinbidel, u m'hemmx miżati tal-ipproċessar. Fuq €15,000 fuq seba' snin dan huwa madwar €223 fix-xahar. Il-klijenti Premier jieħdu 6.00% u jistgħu jissellfu sa €70,000; l-oħrajn sa €50,000, fuq sa seba' snin. Trid tkun klijent ta' HSBC u tibbukkja appuntament fil-fergħa.",
+      "it": "Più caro sulla carta, ma il tasso è fisso per tutto il prestito, quindi la rata non cambia mai, e non ci sono spese di istruttoria. Su 15.000 euro in sette anni sono circa 223 euro al mese. I clienti Premier ottengono il 6,00% e possono chiedere fino a 70.000 euro; gli altri fino a 50.000, per un massimo di sette anni. Serve essere clienti HSBC e prenotare un appuntamento in filiale."
+     },
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image": "article-img/best-personal-loan-malta-rates-credit-score/hsbc.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "HSBC Malta Personal Loan",
+     "points": [
+      {
+       "en": "No fees to repay early",
+       "mt": "L-ebda miżata biex tħallas qabel",
+       "it": "Nessuna penale per estinzione anticipata"
+      },
+      {
+       "en": "Malta residents aged 18 and over",
+       "mt": "Residenti f'Malta ta' 18-il sena 'l fuq",
+       "it": "Residenti a Malta dai 18 anni in su"
+      }
+     ],
+     "actions": [
+      {
+       "label": {
+        "en": "See rates and apply",
+        "mt": "Ara r-rati u applika",
+        "it": "Vedi i tassi e richiedi"
+       },
+       "url": "https://www.hsbc.com.mt/loans/products/personal/"
+      }
+     ]
+    },
+    {
+     "name": "Green loans: BOV, APS and HSBC",
+     "url": "https://www.bov.com/bov-green-personal-loan",
+     "badge": {
+      "en": "Cheapest if it qualifies",
+      "mt": "L-irħas jekk tikkwalifika",
+      "it": "Il più economico se ammesso"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "from 3.25% · APRC from 3.30%",
+      "mt": "minn 3.25% · APRC minn 3.30%",
+      "it": "dal 3,25% · TAEG dal 3,30%"
+     },
+     "text": {
+      "en": "If the money is for solar panels, a heat pump, insulation or an electric or hybrid car, ask for the green version first. BOV's Green Personal Loan and APS's Eco Loan both charge 3.25% variable, with no processing fees; APS's example of €25,000 over 15 years has an APRC of 3.30% and lends up to €50,000. HSBC's Energy Efficiency Loan is fixed at 4.59% (APRC 4.70%).",
+      "mt": "Jekk il-flus huma għal pannelli solari, heat pump, insulazzjoni jew karozza elettrika jew ibrida, staqsi għall-verżjoni ħadra l-ewwel. Il-Green Personal Loan ta' BOV u l-Eco Loan ta' APS it-tnejn jiċċarġjaw 3.25% varjabbli, mingħajr miżati tal-ipproċessar; l-eżempju ta' APS ta' €25,000 fuq 15-il sena għandu APRC ta' 3.30% u jsellef sa €50,000. L-Energy Efficiency Loan ta' HSBC huwa fiss b'4.59% (APRC 4.70%).",
+      "it": "Se i soldi servono per pannelli solari, una pompa di calore, l'isolamento o un'auto elettrica o ibrida, chiedi prima la versione green. Il Green Personal Loan di BOV e l'Eco Loan di APS applicano entrambi il 3,25% variabile, senza spese di istruttoria; l'esempio di APS di 25.000 euro in 15 anni ha un TAEG del 3,30% e il prestito arriva a 50.000 euro. L'Energy Efficiency Loan di HSBC è fisso al 4,59% (TAEG 4,70%)."
+     },
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image": "article-img/best-personal-loan-malta-rates-credit-score/green.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Green loans: BOV, APS and HSBC",
+     "points": [
+      {
+       "en": "APS Eco: salary must be paid into an APS account",
+       "mt": "APS Eco: is-salarju jrid jidħol f'kont tal-APS",
+       "it": "APS Eco: lo stipendio va accreditato su un conto APS"
+      }
+     ],
+     "actions": [
+      {
+       "label": {
+        "en": "BOV Green Personal Loan",
+        "mt": "BOV Green Personal Loan",
+        "it": "BOV Green Personal Loan"
+       },
+       "url": "https://www.bov.com/bov-green-personal-loan"
+      },
+      {
+       "label": {
+        "en": "APS Eco Loans",
+        "mt": "APS Eco Loans",
+        "it": "APS Eco Loans"
+       },
+       "url": "https://www.apsbank.com.mt/eco-loans/"
+      },
+      {
+       "label": {
+        "en": "HSBC Energy Efficiency Loan",
+        "mt": "HSBC Energy Efficiency Loan",
+        "it": "HSBC Energy Efficiency Loan"
+       },
+       "url": "https://www.hsbc.com.mt/loans/products/green/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "How to get approved, step by step",
+    "mt": "Kif tiġi approvat, pass pass",
+    "it": "Come ottenere l'approvazione, passo dopo passo"
+   },
+   "intro": {
+    "en": "1. Know your number. Work out a monthly instalment you can carry comfortably with the calculator above, then compare loans by APRC, the full yearly cost including fees, not by the headline rate.\n2. Check your credit record first. Ask the Central Bank of Malta for a free extract of what the Central Credit Register holds on you, using its online form, and get any mistake corrected before a bank sees it.\n3. Gather your papers. Banks typically ask for your ID card or passport, recent payslips or your FS3, and your tax returns if you are self-employed, plus a pro forma invoice for what you are buying. You also sign a form letting the bank look you up in the Register.\n4. Ask about security. Pledging savings or investments, or a hypothec on property, gets you a lower rate than an unsecured loan, because the bank takes less risk.\n5. Read the representative example. Every lender has to show one, and since Malta transposed the EU's new Consumer Credit Directive no bank or financial institution here may charge an APRC above 16%.",
+    "mt": "1. Kun af in-numru tiegħek. Ikkalkula pagament fix-xahar li tista' ġġorr bil-kumdità bil-kalkulatur hawn fuq, imbagħad qabbel is-self skont l-APRC, l-ispiża sħiħa fis-sena inklużi l-miżati, mhux skont ir-rata ewlenija.\n2. Iċċekkja r-rekord tal-kreditu tiegħek l-ewwel. Itlob lill-Bank Ċentrali ta' Malta estratt b'xejn ta' dak li għandu fuqek ir-Reġistru Ċentrali tal-Kreditu, bil-formola online tiegħu, u kun żgur li kull żball jiġi kkoreġut qabel ma jarah bank.\n3. Iġbor il-karti. Il-banek ġeneralment jitolbu l-karta tal-identità jew il-passaport, payslips riċenti jew l-FS3, u r-returns tat-taxxa jekk taħdem għal rasek, flimkien ma' pro forma invoice ta' dak li qed tixtri. Tiffirma wkoll formola li tħalli lill-bank jarak fir-Reġistru.\n4. Staqsi dwar garanzija. Jekk tirrahan tfaddil jew investimenti, jew ipoteka fuq propjetà, tieħu rata aktar baxxa minn self mingħajr garanzija, għax il-bank jieħu inqas riskju.\n5. Aqra l-eżempju rappreżentattiv. Kull min isellef irid juri wieħed, u minn meta Malta ttrasponiet id-Direttiva l-ġdida tal-UE dwar il-Kreditu għall-Konsumatur ebda bank jew istituzzjoni finanzjarja hawn ma tista' titlob APRC ogħla minn 16%.",
+    "it": "1. Conosci il tuo numero. Con il calcolatore qui sopra trova una rata mensile che puoi sostenere senza fatica, poi confronta i prestiti per TAEG, il costo annuo completo comprese le spese, e non per il tasso di facciata.\n2. Controlla prima la tua posizione creditizia. Chiedi alla Banca Centrale di Malta un estratto gratuito di ciò che il Registro Centrale dei Crediti contiene su di te, con il modulo online, e fai correggere eventuali errori prima che li veda una banca.\n3. Prepara i documenti. Di solito servono carta d'identità o passaporto, buste paga recenti o il modello FS3, e le dichiarazioni dei redditi se sei autonomo, più una fattura proforma di ciò che acquisti. Firmi anche un modulo che autorizza la banca a consultare il Registro.\n4. Chiedi delle garanzie. Dare in pegno risparmi o investimenti, o un'ipoteca su un immobile, ti fa ottenere un tasso più basso di un prestito senza garanzie, perché la banca rischia meno.\n5. Leggi l'esempio rappresentativo. Ogni finanziatore deve mostrarlo e, da quando Malta ha recepito la nuova Direttiva UE sul credito ai consumatori, nessuna banca o istituto finanziario qui può applicare un TAEG superiore al 16%."
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Request your Central Credit Register extract",
+      "mt": "Itlob l-estratt tar-Reġistru Ċentrali tal-Kreditu",
+      "it": "Richiedi l'estratto del Registro Centrale dei Crediti"
+     },
+     "url": "https://www.centralbankmalta.org/ccrform"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "How to build a good credit profile in Malta",
+    "mt": "Kif tibni profil tal-kreditu tajjeb f'Malta",
+    "it": "Come costruire un buon profilo creditizio a Malta"
+   },
+   "intro": {
+    "en": "Malta has no single national credit score that everyone carries around. What banks look at is the Central Bank of Malta's Central Credit Register, running since April 2016, where lenders report every month each loan, overdraft and credit card above €5,000. By law a credit score in Malta must include data from that Register, and only licensed credit reference agencies, currently Creditinfo Malta and Malta Credit Bureau, may issue one. Five habits make your record look good:\n• Pay every instalment and card bill on time; arrears stay visible to every bank.\n• Keep credit card and overdraft balances well below their limits, and close limits you never use.\n• Apply to one or two lenders, not five at once.\n• Pay down small, expensive debts before asking for a new loan.\n• Keep a steady income flowing into the bank you borrow from; some green loans require it.",
+    "mt": "Malta m'għandhiex punteġġ nazzjonali tal-kreditu wieħed li kulħadd iġorr miegħu. Dak li jħarsu lejh il-banek huwa r-Reġistru Ċentrali tal-Kreditu tal-Bank Ċentrali ta' Malta, li ilu jaħdem minn April 2016, fejn min isellef jirrapporta kull xahar kull self, overdraft u karta tal-kreditu 'l fuq minn €5,000. Bil-liġi punteġġ tal-kreditu f'Malta jrid jinkludi data minn dak ir-Reġistru, u huma biss aġenziji ta' referenza tal-kreditu liċenzjati, bħalissa Creditinfo Malta u Malta Credit Bureau, li jistgħu joħorġu wieħed. Ħames drawwiet jagħmlu r-rekord tiegħek jidher tajjeb:\n• Ħallas kull pagament u kont tal-karta fil-ħin; l-arretrati jibqgħu jidhru lil kull bank.\n• Żomm il-bilanċi tal-karta tal-kreditu u tal-overdraft ferm taħt il-limiti, u agħlaq il-limiti li qatt ma tuża.\n• Applika ma' bank jew tnejn, mhux ma' ħamsa f'daqqa.\n• Ħallas id-djun żgħar u għaljin qabel ma titlob self ġdid.\n• Żomm dħul stabbli dieħel fil-bank li qed tissellef minnu; xi self aħdar jitolbu.",
+    "it": "Malta non ha un unico punteggio di credito nazionale. Le banche guardano il Registro Centrale dei Crediti della Banca Centrale di Malta, attivo da aprile 2016, dove i finanziatori segnalano ogni mese ogni prestito, scoperto e carta di credito sopra i 5.000 euro. Per legge un punteggio di credito a Malta deve includere i dati di quel Registro, e solo le agenzie di informazioni creditizie autorizzate, oggi Creditinfo Malta e Malta Credit Bureau, possono emetterlo. Cinque abitudini rendono buono il tuo profilo:\n• Paga ogni rata e ogni estratto conto della carta in tempo; i ritardi restano visibili a tutte le banche.\n• Tieni i saldi di carte e scoperti ben sotto i limiti, e chiudi i limiti che non usi mai.\n• Fai domanda a una o due banche, non a cinque insieme.\n• Estingui i debiti piccoli e costosi prima di chiedere un nuovo prestito.\n• Fai arrivare un reddito stabile sul conto della banca a cui chiedi il prestito; alcuni prestiti green lo richiedono."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Rates as published by the banks in December 2026; variable rates follow each bank's base rate and can change. This is information, not financial advice: the rate you are offered depends on your income, your record and the bank's own assessment.",
+  "mt": "Rati kif ippubblikati mill-banek f'Diċembru 2026; ir-rati varjabbli jsegwu r-rata bażi ta' kull bank u jistgħu jinbidlu. Din hija informazzjoni, mhux parir finanzjarju: ir-rata li tiġi offruta tiddependi fuq id-dħul tiegħek, ir-rekord tiegħek u l-valutazzjoni tal-bank.",
+  "it": "Tassi pubblicati dalle banche a dicembre 2026; i tassi variabili seguono il tasso base di ciascuna banca e possono cambiare. Queste sono informazioni, non consulenza finanziaria: il tasso offerto dipende dal tuo reddito, dalla tua storia creditizia e dalla valutazione della banca."
+ },
+ "sources": [
+  {
+   "name": "Bank of Valletta: Personal Loan",
+   "url": "https://www.bov.com/personal-loan-product-detail"
+  },
+  {
+   "name": "Bank of Valletta: Green Personal Loan",
+   "url": "https://www.bov.com/bov-green-personal-loan"
+  },
+  {
+   "name": "Bank of Valletta: personal lending document checklist",
+   "url": "https://www.bov.com/api/v1/download/bov-personal-lending-document-checklist"
+  },
+  {
+   "name": "APS Bank: Personal Loans",
+   "url": "https://www.apsbank.com.mt/personal-loans/"
+  },
+  {
+   "name": "APS Bank: Eco Loans",
+   "url": "https://www.apsbank.com.mt/eco-loans/"
+  },
+  {
+   "name": "HSBC Malta: Personal Loan",
+   "url": "https://www.hsbc.com.mt/loans/products/personal/"
+  },
+  {
+   "name": "HSBC Malta: personal loan rates by customer type",
+   "url": "https://www.hsbc.com.mt/configuration/modals/hsbc-personal-loans-rates/"
+  },
+  {
+   "name": "HSBC Malta: Energy Efficiency Loan",
+   "url": "https://www.hsbc.com.mt/loans/products/green/"
+  },
+  {
+   "name": "Central Bank of Malta: Central Credit Register",
+   "url": "https://www.centralbankmalta.org/CCR"
+  },
+  {
+   "name": "Central Bank of Malta: CCR extract request form",
+   "url": "https://www.centralbankmalta.org/ccrform"
+  },
+  {
+   "name": "Central Bank of Malta: CCR version 2 (€5,000 reporting threshold)",
+   "url": "https://www.centralbankmalta.org/ccr-v2"
+  },
+  {
+   "name": "Central Bank of Malta: credit reference agencies",
+   "url": "https://www.centralbankmalta.org/credit-reference-agencies"
+  },
+  {
+   "name": "Central Bank of Malta: Creditinfo Malta licence",
+   "url": "https://www.centralbankmalta.org/creditinfo-malta-ltd"
+  },
+  {
+   "name": "Central Bank of Malta: Malta Credit Bureau licence",
+   "url": "https://www.centralbankmalta.org/malta-credit-bureau-ltd"
+  },
+  {
+   "name": "MFSA: Loans",
+   "url": "https://mfsa.mt/consumers/banking/loans"
+  },
+  {
+   "name": "Chambers: Malta transposes the Consumer Credit Directive II (16% APRC cap)",
+   "url": "https://chambers.com/articles/malta-s-transposition-of-the-consumer-credit-directive-ii-mfsa-revises-rulebook-for-banks"
+  }
+ ],
+ "_preview": true,
+ "author": "Hiero Sanchez",
+ "hero_image": "article-img/best-personal-loan-malta-rates-credit-score/hero.jpg"
+}
