@@ -685,3 +685,5 @@ tr.best td{background:rgba(43,76,196,.04)}
 .mk-panel .spark.up polyline{stroke:#5fd39a}.mk-panel .spark.down polyline{stroke:#ff8a7a}
 
 .art-fig{margin:14px 0 18px}.art-fig img{width:100%;height:auto;border-radius:16px;display:block;box-shadow:0 10px 30px rgba(13,42,74,.12)}.art-fig figcaption{margin-top:6px}
+.art-calc{max-width:520px;margin:14px 0 6px}.art-calc .calc{box-shadow:0 6px 24px rgba(12,32,70,.08)}
+.art-sec>.art-p{white-space:pre-line}
