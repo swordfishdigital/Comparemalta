@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T15:56:37+00:00",
+ "updated": "2026-12-20T20:26:45+00:00",
  "items": [
+  {
+   "id": "f9119b91a24b",
+   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "url": "https://timesofmalta.com/article/hezbollah-supporters-protest-beirut-amid-standoff-lebanese-government.1138881",
+   "source": "Times of Malta",
+   "published": "2026-12-20T18:00:00+00:00",
+   "summary": "Supporters of Lebanese Shia movement Hezbollah climb with flags on the Martyrs' Monument. Photo: AFP",
+   "image": "news-img/f9119b91a24b.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/46738b7bed2f700965d257b8fa025867ff346638-1797789787-075f306c-1920x1280.jpg"
+  },
+  {
+   "id": "fe2503baf5c1",
+   "title": "Baby dies of cold in Gaza, fourth since November",
+   "url": "https://timesofmalta.com/article/baby-dies-cold-gaza-fourth-since-november.1138875",
+   "source": "Times of Malta",
+   "published": "2026-12-20T16:30:00+00:00",
+   "summary": "Displaced Palestinian children carry a hot meal distributed by a charity kitchen at the Nuseirat refugee camp in the central Gaza Strip on December 17. Photo: AFP",
+   "image": "news-img/fe2503baf5c1.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/1a2260f8fb0569324c2d239c5dd075f48c6c735f-1797784447-a70b5376-1920x1280.jpg"
+  },
   {
    "id": "08c5e0cfa44f",
    "title": "KM Malta Airlines Ranked 19th Best Airline In The World In 2026",
@@ -46,17 +68,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/8845ee5152d44ef915153dd0a395ab43f3aab032-1797777159-3304908a-1920x1280.jpg"
   },
   {
-   "id": "1ff1d147630c",
-   "title": "Pope urges lasting peace as he welcomes Ukraine-Russia Christmas truces",
-   "url": "https://newsbook.com.mt/en/pope-urges-lasting-peace-as-he-welcomes-ukraine-russia-christmas-truces/",
-   "source": "Newsbook",
-   "published": "2026-12-20T14:12:08+00:00",
-   "summary": "Pope Leo XIV welcomed the agreement reached by Ukraine and Russia to cease hostilities during Christmas and the New Year on Sunday, and expressed his hope that it would lead to a “just and lasting peace.”\nThe post Pope u",
-   "image": "news-img/1ff1d147630c.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20142326/Papa-Ljun-Pope-Leo-balcony.jpeg"
-  },
-  {
    "id": "f4ca28b4ec5c",
    "title": "Ambulance service handles 150 calls a day; PM appeals against drink-driving",
    "url": "https://timesofmalta.com/article/ambulance-service-handles-150-calls-day-pm-appeals-drinkdriving.1138867",
@@ -66,17 +77,6 @@
    "image": "news-img/f4ca28b4ec5c.jpg",
    "topic": "Politics",
    "image_src": "https://cdn-attachments.timesofmalta.com/9f584905fb4fc4a5f1edfec505cbd097d184ccbd-1797774666-adc29e41-1920x1280.jpg"
-  },
-  {
-   "id": "9df22281637e",
-   "title": "TCNs gather to donate blood for Christmas",
-   "url": "https://newsbook.com.mt/en/tcns-gather-to-donate-blood-for-christmas/",
-   "source": "Newsbook",
-   "published": "2026-12-20T13:16:54+00:00",
-   "summary": "Dozens of third-country nationals – people from outside the EU – living in Malta gathered at the Blood Donation Centre on Sunday to donate blood, in an event organised by members of Malta’s Indian community for Christmas",
-   "image": "news-img/9df22281637e.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20125127/TCNs-blood-donation-13-1024x682.jpeg"
   },
   {
    "id": "1a672f0bf568",
@@ -112,17 +112,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/97c686c13b94505458ae3e1a868e664b86a96ccb-1797771569-da8483b0-1920x1280.jpg"
   },
   {
-   "id": "b9f27b97eba3",
-   "title": "Do not treat Christmas as a ‘fairytale’ – Archbishop Scicluna",
-   "url": "https://newsbook.com.mt/en/do-not-treat-christmas-as-a-fairytale-archbishop-scicluna/",
-   "source": "Newsbook",
-   "published": "2026-12-20T12:35:40+00:00",
-   "summary": "On the Fourth Sunday of Advent, Archbishop Charles Scicluna urged the faithful not to treat Christmas as a “fairytale,” urging them to see the celebration as an opportunity to live life as is and embrace the difficulties",
-   "image": "news-img/b9f27b97eba3.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20123500/WhatsApp-Image-2026-12-20-at-12.26.26-630x420.jpeg"
-  },
-  {
    "id": "1a16be8a180e",
    "title": "French cities stage new clean-up after protest clashes",
    "url": "https://timesofmalta.com/article/french-cities-stage-new-cleanup-protest-clashes.1138862",
@@ -132,17 +121,6 @@
    "image": "news-img/1a16be8a180e.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/d536d43f066037cd057d709f6475ca58118691af-1797765210-29a43f60-1920x1280.jpg"
-  },
-  {
-   "id": "2f8ce3637355",
-   "title": "Rangers file police report as offroaders plough through qabru habitat",
-   "url": "https://newsbook.com.mt/en/rangers-file-police-report-as-offroaders-plough-through-qabru-habitat/",
-   "source": "Newsbook",
-   "published": "2026-12-20T11:33:47+00:00",
-   "summary": "The Malta Ranger Unit filed a police report after it spotted three offroad vehicles passing through Wied il-Baħrija, one of the few habitats of the endemic – and rare – qabru (Maltese freshwater crab).\nThe post Rangers f",
-   "image": "news-img/2f8ce3637355.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/12/12091038/Maltese-Freshwater-Crab_il-qabru-scaled.jpg"
   },
   {
    "id": "cbfef729f412",
@@ -200,17 +178,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-16T162002.253-1024x536.jpg"
   },
   {
-   "id": "995335fb9ed8",
-   "title": "Momentum backs court challenge against Montekristo zoo licence",
-   "url": "https://newsbook.com.mt/en/momentum-backs-court-challenge-against-montekristo-zoo-licence/",
-   "source": "Newsbook",
-   "published": "2026-12-20T10:09:59+00:00",
-   "summary": "Momentum has expressed its full support to Vuċi għall-Annimali’s court challenge against the authorities decision to issue a zoo licence to Montekristo Estates, in light of its operator’s prior conviction for the mistrea",
-   "image": "news-img/995335fb9ed8.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/17103733/Montekristo-zoo.jpg"
-  },
-  {
    "id": "fb88315dce7f",
    "title": "Paris airport imposes passenger tax to help pay for express train",
    "url": "https://timesofmalta.com/article/paris-airport-imposes-passenger-tax-help-pay-express-train.1138860",
@@ -231,17 +198,6 @@
    "image": "news-img/7ada34765ee0.jpg",
    "topic": "Property",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-20T100925.461-1024x536.jpg"
-  },
-  {
-   "id": "366522047cd3",
-   "title": "Mother and daughter rescued from Msida apartment fire",
-   "url": "https://newsbook.com.mt/en/two-evacuated-after-msida-apartment-fire/",
-   "source": "Newsbook",
-   "published": "2026-12-20T09:16:54+00:00",
-   "summary": "Two residents had to be evacuated after a fire broke out in a first-floor apartment in Msida in the middle of the night, but neither required hospitalisation.\nThe post Mother and daughter rescued from Msida apartment fir",
-   "image": "news-img/366522047cd3.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20101445/cpd-20261220-01-747x420.jpg"
   },
   {
    "id": "1b6cb9451dba",
@@ -343,17 +299,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/577f38718d252ab726b646c0f1cf2def450c2b33-1797688197-454b0040-1920x1280.jpeg"
   },
   {
-   "id": "40cce9fc4f77",
-   "title": "Sunday Mass",
-   "url": "https://newsbook.com.mt/en/join-daily-online-prayer-here-mass-rosary/",
-   "source": "Newsbook",
-   "published": "2026-12-20T07:00:00+00:00",
-   "summary": "On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am. \nThe post Sunday Mass appeared first on Newsbook.",
-   "image": "news-img/40cce9fc4f77.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
-  },
-  {
    "id": "c890efe9e7de",
    "title": "Prying open the wallet of the translucent consumer",
    "url": "https://timesofmalta.com/article/prying-open-wallet-translucent-consumer.1138613",
@@ -398,39 +343,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/781681b5a74e220bb8283d28563fb1bbba1139e3-1797514415-0abfaa2c-1920x1280.jpg"
   },
   {
-   "id": "3a8d3bd8fffb",
-   "title": "Celebrating a would-be TCN’s birth",
-   "url": "https://timesofmalta.com/article/celebrating-wouldbe-tcn-birth.1138738",
-   "source": "Times of Malta",
-   "published": "2026-12-20T06:00:00+00:00",
-   "summary": "The infant Jesus and the Holy Family also sought refuge in an uncertain time. Photo: Ian Noel Pace/Archdiocese of Malta",
-   "image": "news-img/3a8d3bd8fffb.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/5155a63f2de62ee449cbaf77003c7a637bb5aca0-1797514451-b2ccaec3-1920x1280.jpg"
-  },
-  {
-   "id": "75852bbf1caf",
-   "title": "Religious quotes and news - December 20 2026",
-   "url": "https://timesofmalta.com/article/religious-quotes-news.1138735",
-   "source": "Times of Malta",
-   "published": "2026-12-20T06:00:00+00:00",
-   "summary": "Pope Leo. Photo: Filippo Monteforte/AFP",
-   "image": "news-img/75852bbf1caf.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/468ec86c671c29b91b02e3a7bb1480638030db50-1797513741-2e31abf8-1920x1280.jpg"
-  },
-  {
-   "id": "12db05b8c401",
-   "title": "The cocaine crisis we can no longer ignore",
-   "url": "https://newsbook.com.mt/en/1385258/",
-   "source": "Newsbook",
-   "published": "2026-12-20T05:30:00+00:00",
-   "summary": "Malta has a cocaine problem, and it is growing. Now that the facts are on the table, indifference is no longer an option.\nThe post The cocaine crisis we can no longer ignore appeared first on Newsbook.",
-   "image": "news-img/12db05b8c401.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/18154352/800-x-533-px-1.jpg"
-  },
-  {
    "id": "c85163b3e8de",
    "title": "Julian Calabrese Brings Gozo’s Evolving Landscapes To Life In New Naxxar Exhibition",
    "url": "https://lovinmalta.com/news/local/julian-calabrese-brings-gozos-evolving-landscapes-to-life-in-new-naxxar-exhibition/",
@@ -440,28 +352,6 @@
    "image": "news-img/c85163b3e8de.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-46-1-1024x536.jpg"
-  },
-  {
-   "id": "15aecd4e3cd1",
-   "title": "Ships headed to Ukraine, Romania hit by drones in Black Sea",
-   "url": "https://newsbook.com.mt/en/ships-headed-to-ukraine-romania-hit-by-drones-in-black-sea/",
-   "source": "Newsbook",
-   "published": "2026-12-19T15:43:39+00:00",
-   "summary": "Three more merchant vessels have been hit by drones while travelling inside Romania’s territorial waters. Two of the vessels were headed to ports in Ukraine while the third was sailing to Romania.\nThe post Ships headed t",
-   "image": "news-img/15aecd4e3cd1.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/19164148/tanker-attacked-romania-.jpg"
-  },
-  {
-   "id": "f1ba938faa44",
-   "title": "Pharmacies open on Sunday 20 December",
-   "url": "https://newsbook.com.mt/en/pharmacies-open-on-sunday-20-december/",
-   "source": "Newsbook",
-   "published": "2026-12-19T15:00:00+00:00",
-   "summary": "Pharmacies are open between 9am and 12pm and from 4pm to 7pm\nThe post Pharmacies open on Sunday 20 December appeared first on Newsbook.",
-   "image": "news-img/f1ba938faa44.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/04/07152119/Pharmacy-2-1024x576.jpg"
   },
   {
    "id": "ecccd2c6135a",
@@ -572,116 +462,6 @@
    "image": "news-img/7eda08d2e0be.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/1gmmartilc.jpg"
-  },
-  {
-   "id": "262494262789",
-   "title": "L-Istrina bov piggy bank campaign enters its final stage",
-   "url": "https://newsbook.com.mt/en/l-istrina-bov-piggy-bank-campaign-enters-its-final-stage/",
-   "source": "Newsbook Business",
-   "published": "2026-12-16T11:35:57+00:00",
-   "summary": "President of Malta visits BOV Centre as employees volunteer to count donations\nThe post L-Istrina bov piggy bank campaign enters its final stage appeared first on Newsbook.",
-   "image": "news-img/262494262789.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/16122052/BOV-IMG-3-603x420.jpg"
-  },
-  {
-   "id": "8a9afc63e561",
-   "title": "BOV puts customer dignity at the heart of dementia support",
-   "url": "https://newsbook.com.mt/en/bov-puts-customer-dignity-at-the-heart-of-dementia-support/",
-   "source": "Newsbook Business",
-   "published": "2026-12-14T17:32:09+00:00",
-   "summary": "Forty-two Bank of Valletta (BOV) employees took part in two dementia awareness sessions delivered in partnership with the Malta Dementia Society.\nThe post BOV puts customer dignity at the heart of dementia support appear",
-   "image": "news-img/8a9afc63e561.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14182241/PR-Image-04-1-747x420.jpg"
-  },
-  {
-   "id": "fc87b5158292",
-   "title": "Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headquarters",
-   "url": "https://newsbook.com.mt/en/atlas-insurance-supports-refurbishment-of-din-l-art-helwas-valletta-headquarters/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T14:18:35+00:00",
-   "summary": "Atlas Insurance directors recently joined Din l-Art Ħelwa in marking the completion of refurbishment works at its premises in Valletta.\nThe post Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headqu",
-   "image": "news-img/fc87b5158292.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09151249/PR-Atlas-Insurance.jpg"
-  },
-  {
-   "id": "e87284d8a84e",
-   "title": "APS highlights strength of relationship banking for Maltese businesses",
-   "url": "https://newsbook.com.mt/en/aps-highlights-strength-of-relationship-banking-for-maltese-businesses/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T10:03:16+00:00",
-   "summary": "APS Bank has reported significant growth across its commercial banking business, with business lending and business deposits\nThe post APS highlights strength of relationship banking for Maltese businesses appeared first ",
-   "image": "news-img/e87284d8a84e.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09110212/20260616-MAR-PR-69-APS-highlights-strength-of-relationship-banking-for-Maltese-businesses.jpg"
-  },
-  {
-   "id": "16ef2d029993",
-   "title": "Fenech & Fenech and Fenlex launch the Innovation Lab to build the future of Maltese legal and professional services",
-   "url": "https://newsbook.com.mt/en/fenech-fenech-and-fenlex-launch-the-innovation-lab-to-build-the-future-of-maltese-legal-and-professional-services/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T08:55:31+00:00",
-   "summary": "Fenech & Fenech Advocates and Fenlex have launched the Innovation Lab, a dedicated team of lawyers, professionals, software engineers and technologists that manages, designs and builds operational and legal technology de",
-   "image": "news-img/16ef2d029993.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09095444/sasun-bughdaryan-zbQ5UaREHx4-unsplash-scaled.jpg"
-  },
-  {
-   "id": "d6a7a929c736",
-   "title": "SiGMA Group lays off around 200 employees worldwide, including in Malta",
-   "url": "https://newsbook.com.mt/en/sigma-group-lays-off-around-200-employees-worldwide-including-in-malta/",
-   "source": "Newsbook Business",
-   "published": "2026-12-07T16:06:06+00:00",
-   "summary": "SiGMA Group has laid off around 200 employees worldwide, including a number of staff in Malta, in a global restructuring announced just weeks before Christmas, Newsbook Malta is informed. \nThe post SiGMA Group lays off a",
-   "image": "news-img/d6a7a929c736.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/01123008/SiGMA-Euro-Med-MMH-6-scaled.jpg"
-  },
-  {
-   "id": "45febfb470f5",
-   "title": "BOV named The Banker’s Bank of the Year 2026 for Malta",
-   "url": "https://newsbook.com.mt/en/bov-named-the-bankers-bank-of-the-year-2026-for-malta/",
-   "source": "Newsbook Business",
-   "published": "2026-12-04T15:51:54+00:00",
-   "summary": "Bank of Valletta has been named Bank of The Year 2026 for Malta by The Banker, the international banking publication of the Financial Times Group.\nThe post BOV named The Banker’s Bank of the Year 2026 for Malta appeared ",
-   "image": "news-img/45febfb470f5.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04164348/Pr-BOV-Bank-of-the-year-awards.jpg"
-  },
-  {
-   "id": "ab2cbc59bb38",
-   "title": "Farsons announces Chairman’s planned retirement and succession",
-   "url": "https://newsbook.com.mt/en/farsons-announces-chairmans-planned-retirement-and-succession/",
-   "source": "Newsbook Business",
-   "published": "2026-12-03T07:02:35+00:00",
-   "summary": "The Board has appointed Mr David Valenzia as Chairman-designate. \nThe post Farsons announces Chairman’s planned retirement and succession appeared first on Newsbook.",
-   "image": "news-img/ab2cbc59bb38.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/03075955/Simonds-Farsons-Chairman.jpg"
-  },
-  {
-   "id": "6f20567905d8",
-   "title": "IOM Malta trains 141 fleet operators, couriers and drivers",
-   "url": "https://newsbook.com.mt/en/iom-malta-trains-141-fleet-operators-couriers-and-drivers/",
-   "source": "Newsbook Business",
-   "published": "2026-12-02T09:23:29+00:00",
-   "summary": "The International Organisation for Migration (IOM), the UN Migration Agency, has completed a year-long programme supported by the Bolt Urban Fund to improve the integration of migrant workers in Malta’s ride-hailing and ",
-   "image": "news-img/6f20567905d8.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02102045/20261116_105512.jpg"
-  },
-  {
-   "id": "9d5608c60ae7",
-   "title": "Silvio Debono receives Lifetime Achievement Award for contribution to Malta’s tourism industry",
-   "url": "https://newsbook.com.mt/en/silvio-debono-receives-lifetime-achievement-award-for-contribution-to-maltas-tourism-industry/",
-   "source": "Newsbook Business",
-   "published": "2026-11-27T09:19:21+00:00",
-   "summary": "db Group Founder and Chairman Silvio Debono has received the MARE NOSTRUM Lifetime Achievement Award at the Mediterranean Tourism Awards 2026, in recognition of more than four decades of entrepreneurship and investment i",
-   "image": "news-img/9d5608c60ae7.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/27095040/Silvio-Debono-award.jpeg"
   }
  ]
 }
