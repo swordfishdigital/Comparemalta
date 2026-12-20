@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-19T20:01:09+00:00",
+ "updated": "2026-12-20T01:40:10+00:00",
  "items": [
+  {
+   "slug": "15-books-to-read-this-winter",
+   "date": "2026-12-20T07:00:00+00:00",
+   "topic": {
+    "en": "Books",
+    "mt": "Kotba",
+    "it": "Libri"
+   },
+   "title": {
+    "en": "15 books to read this winter, from Elif Shafak and Murakami to Malta's best",
+    "mt": "15-il ktieb x'taqra din ix-xitwa, minn Elif Shafak u Murakami sal-aqwa ta' Malta",
+    "it": "15 libri da leggere quest'inverno, da Elif Shafak e Murakami al meglio di Malta"
+   },
+   "summary": {
+    "en": "A bookshop that sells banned books, the year's most talked-about novels, an essential book on AI and power, and five books by Maltese writers or about Malta: our winter reading list.",
+    "mt": "Ħanut tal-kotba li jbigħ kotba pprojbiti, l-aktar rumanzi li ssemmew din is-sena, ktieb essenzjali dwar l-AI u l-poter, u ħames kotba minn kittieba Maltin jew dwar Malta: il-lista tagħna tal-qari għax-xitwa.",
+    "it": "Una libreria che vende libri proibiti, i romanzi più discussi dell'anno, un libro essenziale su IA e potere e cinque libri di autori maltesi o su Malta: la nostra lista di letture per l'inverno."
+   },
+   "hero_image": "article-img/15-books-to-read-this-winter/hero-reader3.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "Minted Connect",
+    "gold": true,
+    "card": false,
+    "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=books",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Discover Minted Connect",
+     "mt": "Skopri Minted Connect",
+     "it": "Scopri Minted Connect"
+    },
+    "text": {
+     "en": "This article is supported by Minted Connect, the unified API for precious metals.",
+     "mt": "Dan l-artiklu huwa appoġġjat minn Minted Connect, l-API waħda għall-metalli prezzjużi.",
+     "it": "Questo articolo è sostenuto da Minted Connect, l'API unica per i metalli preziosi."
+    }
+   },
+   "author": "Olivia Baron"
+  },
   {
    "slug": "malta-most-followed-youtube-channels-podcasts",
    "date": "2026-12-19T07:00:00+00:00",

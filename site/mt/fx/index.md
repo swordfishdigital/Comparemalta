@@ -1,16 +1,16 @@
 # L-aħjar Kambju u Trasferimenti f'Malta
 
-_Aġġornat 19 Diċembru 2026 · https://comparemalta.ai/mt/fx/_
+_Aġġornat 20 Diċembru 2026 · https://comparemalta.ai/mt/fx/_
 
 ## Tweġiba qasira
 
-Inqabblu 61 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċċekkjati 19 Diċembru 2026. L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: MoneyGram EUR → INR (0.34%); EUR → NPR: Remitly EUR → NPR (0.65%); EUR → PHP: MoneyGram EUR → PHP (0.38%); EUR → TRY: Wise EUR → TRY (0.68%); EUR → USD: Wise EUR → USD (0.62%).
+Inqabblu 61 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċċekkjati 20 Diċembru 2026. L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: MoneyGram EUR → INR (0.34%); EUR → NPR: Remitly EUR → NPR (0.62%); EUR → PHP: MoneyGram EUR → PHP (0.38%); EUR → TRY: Wise EUR → TRY (0.68%); EUR → USD: Wise EUR → USD (0.62%).
 
 ## Paragun sħiħ
 
 | Fornitur | Prodott | Tirċievi għal €1,000 | Spiża totali | Miżata | Rata tal-kambju | Marġni tal-kambju | Ħeffa | Blue score |
 |---|---|---|---|---|---|---|---|---|
-| Wise | EUR → USD | 1,060.08 | 0.62% | €6.21 | 1.0667 | 0.00% | Within 2 days | 9.6 |
+| Wise | EUR → USD | 1,060.08 | 0.62% | €6.21 | 1.0667 | 0.00% | Within 1 day | 9.6 |
 | Remitly | EUR → USD | 1,056.83 | 0.93% | €2.99 | 1.0600 | 0.63% | - | 9.2 |
 | WorldRemit | EUR → USD | 1,053.96 | 1.19% | €0.99 | 1.0550 | 1.10% | - | 8.8 |
 | Western Union | EUR → USD | 1,052.75 | 1.31% | €2.99 | 1.0559 | 1.01% | - | 8.6 |
@@ -29,7 +29,7 @@ Inqabblu 61 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċ
 | PayPal | EUR → GBP | 799.13 | 4.32% | €1.99 | 0.8007 | 4.13% | - | 4.4 |
 | Skrill | EUR → GBP | 795.50 | 4.76% | €0 | 0.7955 | 4.76% | - | 3.8 |
 | Xoom | EUR → GBP | 773.26 | 7.42% | €1.99 | 0.7748 | 7.24% | - | 0.0 |
-| Wise | EUR → CHF | 921.71 | 0.60% | €5.97 | 0.9273 | 0.00% | Within 2 days | 9.6 |
+| Wise | EUR → CHF | 921.71 | 0.60% | €5.97 | 0.9273 | 0.00% | Within 1 day | 9.6 |
 | wamo | EUR → CHF (business) | 909.30 | 1.94% | €0 | 0.9093 | 1.94% | Instant (convert) | 7.7 |
 | Xoom | EUR → CHF | 905.48 | 2.35% | €2.99 | 0.9082 | 2.05% | - | 7.2 |
 | OFX | EUR → CHF | 894.78 | 3.50% | €10.00 | 0.9038 | 2.53% | - | 5.5 |
@@ -43,7 +43,7 @@ Inqabblu 61 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċ
 | wamo | EUR → TRY (business) | 51,624.80 | 5.83% | €0 | 51.6248 | 5.83% | Instant (convert) | 2.2 |
 | MoneyGram | EUR → PHP | 68,160.00 | 0.38% | €0 | 68.1600 | 0.38% | - | 9.9 |
 | WorldRemit | EUR → PHP | 68,073.06 | 0.51% | €1.99 | 68.2088 | 0.31% | - | 9.8 |
-| Wise | EUR → PHP | 67,919.46 | 0.73% | €7.32 | 68.4203 | 0.00% | Within 2 days | 9.4 |
+| Wise | EUR → PHP | 67,919.46 | 0.73% | €7.32 | 68.4203 | 0.00% | Within 1 day | 9.4 |
 | Remitly | EUR → PHP | 67,385.64 | 1.51% | €1.99 | 67.5200 | 1.32% | - | 8.3 |
 | Western Union | EUR → PHP | 67,266.70 | 1.69% | €0.99 | 67.3334 | 1.59% | - | 8.1 |
 | Xoom | EUR → PHP | 66,433.07 | 2.90% | €2.99 | 66.6323 | 2.61% | - | 6.4 |
@@ -57,14 +57,14 @@ Inqabblu 61 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċ
 | Xoom | EUR → INR | 97,255.20 | 1.34% | €0 | 97.2552 | 1.34% | - | 8.6 |
 | Western Union | EUR → INR | 94,764.41 | 3.87% | €2.99 | 95.0486 | 3.58% | - | 5.0 |
 | OFX | EUR → INR | 94,457.02 | 4.18% | €10.00 | 95.4111 | 3.21% | - | 4.6 |
-| Remitly | EUR → NPR | 156,520.60 | 0.65% | €2.99 | 156.9900 | 0.35% | - | 9.6 |
+| Remitly | EUR → NPR | 156,570.45 | 0.62% | €2.99 | 157.0400 | 0.32% | - | 9.6 |
 | Wise | EUR → NPR | 155,394.00 | 1.37% | €13.66 | 157.5460 | 0.00% | Minutes | 8.5 |
 | Skrill | EUR → NPR | 154,438.20 | 1.97% | €0 | 154.4382 | 1.97% | - | 7.7 |
 | Western Union | EUR → NPR | 154,186.76 | 2.13% | €2.99 | 154.6492 | 1.84% | - | 7.5 |
 | Xoom | EUR → NPR | 154,066.90 | 2.21% | €0 | 154.0669 | 2.21% | - | 7.4 |
 | Wise | EUR → AUD | 1,642.26 | 0.54% | €5.36 | 1.6511 | 0.00% | Minutes | 9.7 |
 | MoneyGram | EUR → AUD | 1,623.90 | 1.65% | €0 | 1.6239 | 1.65% | - | 8.1 |
-| Remitly | EUR → AUD | 1,623.23 | 1.69% | €2.99 | 1.6281 | 1.39% | - | 8.1 |
+| Remitly | EUR → AUD | 1,623.53 | 1.67% | €2.99 | 1.6284 | 1.38% | - | 8.1 |
 | wamo | EUR → AUD (business) | 1,620.50 | 1.85% | €0 | 1.6205 | 1.85% | Instant (convert) | 7.9 |
 | Xoom | EUR → AUD | 1,620.07 | 1.88% | €1.99 | 1.6233 | 1.68% | - | 7.8 |
 | Skrill | EUR → AUD | 1,619.00 | 1.94% | €0 | 1.6190 | 1.94% | - | 7.7 |
@@ -86,7 +86,7 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Kambju u Trasferimenti f'Malta bħalissa?**
 
-L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: MoneyGram EUR → INR (0.34%); EUR → NPR: Remitly EUR → NPR (0.65%); EUR → PHP: MoneyGram EUR → PHP (0.38%); EUR → TRY: Wise EUR → TRY (0.68%); EUR → USD: Wise EUR → USD (0.62%). Fil-19 Diċembru 2026, Wise EUR → USD għandu l-ogħla Blue score fil-paragun tagħna (9.6/10), b'spiża totali ta' 0.62%.
+L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: MoneyGram EUR → INR (0.34%); EUR → NPR: Remitly EUR → NPR (0.62%); EUR → PHP: MoneyGram EUR → PHP (0.38%); EUR → TRY: Wise EUR → TRY (0.68%); EUR → USD: Wise EUR → USD (0.62%). Fil-20 Diċembru 2026, Wise EUR → USD għandu l-ogħla Blue score fil-paragun tagħna (9.6/10), b'spiża totali ta' 0.62%.
 
 **Kif jikklassifika CompareMalta.ai Kambju u Trasferimenti?**
 
@@ -94,7 +94,7 @@ Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Spiża totali 1
 
 **Kemm-il darba jiġu aġġornati dawn il-Kambju u Trasferimenti?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-19 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-20 Diċembru 2026.
 
 ## Sorsi
 
