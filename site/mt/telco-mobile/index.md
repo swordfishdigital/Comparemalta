@@ -1,10 +1,10 @@
 # L-aħjar Pjanijiet Mobbli f'Malta
 
-_Aġġornat 19 Diċembru 2026 · https://comparemalta.ai/mt/telco-mobile/_
+_Aġġornat 20 Diċembru 2026 · https://comparemalta.ai/mt/telco-mobile/_
 
 ## Tweġiba qasira
 
-Inqabblu 9 prodotti ta' Pjanijiet Mobbli minn 3-il fornitur f'Malta, iċċekkjati 19 Diċembru 2026. L-ewwel għażla: GO Freedom Data (data only) (8.0/10 Blue score). L-iktar baxx fix-xahar: Melita Endless Data (data only) b'€14.95.
+Inqabblu 9 prodotti ta' Pjanijiet Mobbli minn 3-il fornitur f'Malta, iċċekkjati 20 Diċembru 2026. L-ewwel għażla: GO Freedom Data (data only) (8.0/10 Blue score). L-iktar baxx fix-xahar: Melita Endless Data (data only) b'€14.95.
 
 ## Paragun sħiħ
 
@@ -38,11 +38,11 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Pjanijiet Mobbli f'Malta bħalissa?**
 
-Fil-19 Diċembru 2026, GO Freedom Data (data only) għandu l-ogħla Blue score fil-paragun tagħna (8.0/10), b'fix-xahar ta' €15.99.
+Fil-20 Diċembru 2026, GO Freedom Data (data only) għandu l-ogħla Blue score fil-paragun tagħna (8.0/10), b'fix-xahar ta' €15.99.
 
 **Liema Pjanijiet Mobbli għandu l-iktar baxx fix-xahar?**
 
-Melita Endless Data (data only) għandu l-iktar baxx fix-xahar, €14.95 (iċċekkjat 19 Diċembru 2026).
+Melita Endless Data (data only) għandu l-iktar baxx fix-xahar, €14.95 (iċċekkjat 20 Diċembru 2026).
 
 **Kif jikklassifika CompareMalta.ai Pjanijiet Mobbli?**
 
@@ -50,7 +50,7 @@ Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Fix-xahar 50%, 
 
 **Kemm-il darba jiġu aġġornati dawn il-Pjanijiet Mobbli?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-19 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-20 Diċembru 2026.
 
 ## Sorsi
 

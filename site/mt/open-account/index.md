@@ -1,10 +1,10 @@
 # Iftaħ Kont Bankarju Online f'Malta: Personali u tan-Negozju
 
-_Aġġornat 19 Diċembru 2026 · https://comparemalta.ai/mt/open-account/_
+_Aġġornat 20 Diċembru 2026 · https://comparemalta.ai/mt/open-account/_
 
 ## Tweġiba qasira
 
-Inqabblu 11 prodotti ta' Iftaħ Kont Online minn 9-il fornitur f'Malta, iċċekkjati 19 Diċembru 2026. L-inqas prezz tal-bidu skont it-tip: Business: HSBC Malta HSBC Fusion (✕); Personal: BNF Bank Personal account (✓). Kull applikazzjoni hija soġġetta għall-kontrolli tal-fornitur, u d-deċiżjoni finali hija tiegħu. Nuru kif kull fornitur jgħid li taħdem l-applikazzjoni online tiegħu, iċċekkjat fil-15 ta' Diċembru 2026. Żomm lesti l-ID, prova tal-indirizz u n-numru tat-taxxa; in-negozji għandhom bżonn ukoll id-dokumenti tal-kumpanija.
+Inqabblu 11 prodotti ta' Iftaħ Kont Online minn 9-il fornitur f'Malta, iċċekkjati 20 Diċembru 2026. L-inqas prezz tal-bidu skont it-tip: Business: HSBC Malta HSBC Fusion (✕); Personal: BNF Bank Personal account (✓). Kull applikazzjoni hija soġġetta għall-kontrolli tal-fornitur, u d-deċiżjoni finali hija tiegħu. Nuru kif kull fornitur jgħid li taħdem l-applikazzjoni online tiegħu, iċċekkjat fil-15 ta' Diċembru 2026. Żomm lesti l-ID, prova tal-indirizz u n-numru tat-taxxa; in-negozji għandhom bżonn ukoll id-dokumenti tal-kumpanija.
 
 ## Paragun sħiħ
 
@@ -35,7 +35,7 @@ Kull applikazzjoni hija soġġetta għall-kontrolli tal-fornitur, u d-deċiżjon
 
 **Kemm-il darba jiġu aġġornati dawn il-Iftaħ Kont Online?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-19 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-20 Diċembru 2026.
 
 ## Sorsi
 

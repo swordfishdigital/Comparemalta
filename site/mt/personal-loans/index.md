@@ -1,10 +1,10 @@
 # L-aħjar Self Personali f'Malta
 
-_Aġġornat 19 Diċembru 2026 · https://comparemalta.ai/mt/personal-loans/_
+_Aġġornat 20 Diċembru 2026 · https://comparemalta.ai/mt/personal-loans/_
 
 ## Tweġiba qasira
 
-Inqabblu 4 prodotti ta' Self Personali minn 3-il fornitur f'Malta, iċċekkjati 19 Diċembru 2026. L-ewwel għażla: Bank of Valletta Personal Loan (10.0/10 Blue score). L-iktar baxx APRC: Bank of Valletta Personal Loan b'4.90%.
+Inqabblu 4 prodotti ta' Self Personali minn 3-il fornitur f'Malta, iċċekkjati 20 Diċembru 2026. L-ewwel għażla: Bank of Valletta Personal Loan (10.0/10 Blue score). L-iktar baxx APRC: Bank of Valletta Personal Loan b'4.90%.
 
 ## Paragun sħiħ
 
@@ -27,11 +27,11 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Self Personali f'Malta bħalissa?**
 
-Fil-19 Diċembru 2026, Bank of Valletta Personal Loan għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'APRC ta' 4.90%.
+Fil-20 Diċembru 2026, Bank of Valletta Personal Loan għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'APRC ta' 4.90%.
 
 **Liema Self Personali għandu l-iktar baxx APRC?**
 
-Bank of Valletta Personal Loan għandu l-iktar baxx APRC, 4.90% (iċċekkjat 19 Diċembru 2026).
+Bank of Valletta Personal Loan għandu l-iktar baxx APRC, 4.90% (iċċekkjat 20 Diċembru 2026).
 
 **Kif jikklassifika CompareMalta.ai Self Personali?**
 
@@ -39,7 +39,7 @@ Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: APRC 100%. Il-k
 
 **Kemm-il darba jiġu aġġornati dawn il-Self Personali?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-19 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-20 Diċembru 2026.
 
 ## Sorsi
 
