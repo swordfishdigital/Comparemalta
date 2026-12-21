@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:27:04+00:00",
+ "generated": "2026-12-21T01:49:00+00:00",
  "ok": 31,
  "total": 35,
  "feeds": {
@@ -36,46 +36,46 @@
   "news.Times of Malta": {
    "status": "ok",
    "count": 20,
-   "at": "2026-12-20T20:26:45+00:00",
+   "at": "2026-12-21T01:48:46+00:00",
    "note": ""
   },
   "news.Malta Today": {
    "status": "stale",
-   "at": "2026-12-20T20:26:45+00:00",
+   "at": "2026-12-21T01:48:46+00:00",
    "note": "403 Client Error: Forbidden for url: https://www.maltatoday.com.mt/rss/news"
   },
   "news.Newsbook": {
    "status": "stale",
-   "at": "2026-12-20T20:26:45+00:00",
-   "note": "HTTPSConnectionPool(host='newsbook.com.mt', port=443): Max retries exceeded with url: /en/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='newsbook.com.mt', port=443) at 0x7ff6d5dbf320>, 'C"
+   "at": "2026-12-21T01:48:46+00:00",
+   "note": "HTTPSConnectionPool(host='newsbook.com.mt', port=443): Max retries exceeded with url: /en/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='newsbook.com.mt', port=443) at 0x7fcc53cc7080>, 'C"
   },
   "news.Lovin Malta": {
    "status": "ok",
    "count": 12,
-   "at": "2026-12-20T20:26:45+00:00",
+   "at": "2026-12-21T01:48:47+00:00",
    "note": ""
   },
   "news.Business Now": {
    "status": "ok",
    "count": 10,
-   "at": "2026-12-20T20:26:45+00:00",
+   "at": "2026-12-21T01:48:47+00:00",
    "note": ""
   },
   "news.Newsbook Business": {
    "status": "stale",
-   "at": "2026-12-20T20:26:45+00:00",
+   "at": "2026-12-21T01:48:47+00:00",
    "note": "HTTPSConnectionPool(host='newsbook.com.mt', port=443): Max retries exceeded with url: /en/category/business/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='newsbook.com.mt', port=443) at 0"
   },
   "news.images": {
    "status": "ok",
    "count": 42,
-   "at": "2026-12-20T20:26:45+00:00",
+   "at": "2026-12-21T01:48:47+00:00",
    "note": ""
   },
   "articles": {
    "status": "ok",
    "count": 29,
-   "at": "2026-12-20T20:27:01+00:00",
+   "at": "2026-12-21T01:48:57+00:00",
    "note": "29 articles, 214 pictures"
   },
   "restaurants": {
@@ -194,7 +194,7 @@
   "fxcompare": {
    "status": "ok",
    "count": 61,
-   "at": "2026-12-20T20:27:04+00:00",
+   "at": "2026-12-21T01:49:00+00:00",
    "note": "8/8 currencies live"
   },
   "newsletter": {
@@ -206,7 +206,7 @@
   "seo": {
    "status": "ok",
    "count": 51,
-   "at": "2026-12-20T20:27:04+00:00",
+   "at": "2026-12-21T01:49:00+00:00",
    "note": "51 static pages in 3 languages, sitemap, robots, llms.txt"
   }
  }
