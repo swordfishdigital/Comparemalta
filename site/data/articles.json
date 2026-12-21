@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-21T09:29:40+00:00",
+ "updated": "2026-12-21T10:33:42+00:00",
  "items": [
+  {
+   "slug": "15-most-read-graphic-novels-in-the-world",
+   "date": "2026-12-21T10:30:00+00:00",
+   "topic": {
+    "en": "Books",
+    "mt": "Kotba",
+    "it": "Libri"
+   },
+   "title": {
+    "en": "The 15 most-read graphic novels in the world, and how comics grew up",
+    "mt": "L-aktar 15-il rumanz grafiku moqri fid-dinja, u kif il-komiks kibru",
+    "it": "I 15 romanzi a fumetti più letti al mondo, e come il fumetto è diventato adulto"
+   },
+   "summary": {
+    "en": "From Maus, Watchmen and Persepolis to Heartstopper, plus a Maltese-born pioneer of comics journalism and two books strongly recommended by the Blue: the graphic novels the world reads, and how the form was born.",
+    "mt": "Minn Maus, Watchmen u Persepolis sa Heartstopper, flimkien ma' pijunier tal-ġurnaliżmu bil-komiks imwieled Malta u żewġ kotba rakkomandati bis-sħiħ mill-Blue: ir-rumanzi grafiċi li taqra d-dinja, u kif twieldet il-forma.",
+    "it": "Da Maus, Watchmen e Persepolis a Heartstopper, con un pioniere del giornalismo a fumetti nato a Malta e due libri vivamente consigliati dal Blue: i romanzi a fumetti che legge il mondo, e come è nata la forma."
+   },
+   "hero_image": "article-img/15-most-read-graphic-novels-in-the-world/hero2.jpg",
+   "hero_credit": {
+    "site": "baobabyayinlari.com",
+    "url": "https://baobabyayinlari.com/kitaplar/bekledigim-sen-degildin?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "Baobab Yayınları",
+    "gold": true,
+    "card": false,
+    "url": "https://baobabyayinlari.com/?utm_source=comparemalta&utm_medium=article&utm_campaign=graphic-novels",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Discover Baobab",
+     "mt": "Skopri Baobab",
+     "it": "Scopri Baobab"
+    },
+    "text": {
+     "en": "This article is supported by Baobab Yayınları, independent publisher of comics and graphic novels.",
+     "mt": "Dan l-artiklu huwa appoġġjat minn Baobab Yayınları, pubblikatur indipendenti ta' komiks u rumanzi grafiċi.",
+     "it": "Questo articolo è sostenuto da Baobab Yayınları, editore indipendente di fumetti e romanzi grafici."
+    }
+   },
+   "author": "Hiero Sanchez"
+  },
   {
    "slug": "best-personal-loan-malta-rates-credit-score",
    "date": "2026-12-21T06:30:00+00:00",
