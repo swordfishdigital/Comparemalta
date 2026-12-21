@@ -1,0 +1,656 @@
+{
+ "slug": "10-beautiful-cafes-in-malta",
+ "date": "2026-12-22T06:30:00+00:00",
+ "publish_at": "2026-12-22T06:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Food & drink",
+  "mt": "Ikel u xorb",
+  "it": "Cibo e bevande"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "10 beautiful cafés in Malta and Gozo",
+  "mt": "10 kafejiet sbieħ f'Malta u Għawdex",
+  "it": "10 bei caffè a Malta e Gozo"
+ },
+ "summary": {
+  "en": "A painted ceiling in Valletta, afternoon tea in a palace garden, a terrace on the walls of Mdina and a 1920s bar in Gozo: the cafés worth a detour this winter.",
+  "mt": "Saqaf impinġi fil-Belt, te ta' waranofsinhar f'ġnien ta' palazz, terrazzin fuq is-swar tal-Imdina u bar tas-snin 20 f'Għawdex: il-kafejiet li jixirqilhom deviżjoni din ix-xitwa.",
+  "it": "Un soffitto dipinto alla Valletta, il tè in un giardino di palazzo, una terrazza sulle mura di Mdina e un bar anni Venti a Gozo: i caffè per cui vale la deviazione quest'inverno."
+ },
+ "intro": {
+  "en": "Valletta has loved its coffee for a long time: in the 1660s the small capital already had a third as many coffee houses as London. Today the islands have everything from 19th-century salons to specialty roasters, and some of the most beautiful seats are on bastions and hilltops.\nWe picked ten cafés for how they look and feel, not only for what is in the cup: four grand old rooms, four cafés with a view and two for serious coffee. The map shows where they are.",
+  "mt": "Il-Belt ilha tħobb il-kafè għal żmien twil: fis-snin 1660 il-belt kapitali ż-żgħira diġà kellha terz tal-kafejiet li kellha Londra. Illum il-gżejjer għandhom minn salotti tas-seklu 19 sa roasters speċjalizzati, u wħud mill-isbaħ postijiet fejn toqgħod huma fuq is-swar u fuq l-għoljiet.\nGħażilna għaxar kafejiet għal kif jidhru u kif tħossok fihom, mhux biss għal x'hemm fil-kikkra: erba' kmamar antiki u grandjużi, erba' kafejiet b'veduta u tnejn għal kafè serju. Il-mappa turik fejn jinsabu.",
+  "it": "La Valletta ama il caffè da molto tempo: negli anni 1660 la piccola capitale aveva già un terzo dei caffè di Londra. Oggi le isole hanno di tutto, dai salotti ottocenteschi alle torrefazioni specialty, e alcuni dei posti più belli sono su bastioni e colline.\nAbbiamo scelto dieci caffè per come appaiono e come ci si sta, non solo per ciò che c'è nella tazza: quattro sale storiche, quattro caffè con vista e due per il caffè serio. La mappa mostra dove si trovano."
+ },
+ "hero_query": "File:Valletta Cafe Cordina.jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "The ten at a glance",
+    "mt": "L-għaxra f'daqqa t'għajn",
+    "it": "I dieci in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Where",
+       "mt": "Fejn",
+       "it": "Dove"
+      }
+     },
+     {
+      "label": {
+       "en": "Known for",
+       "mt": "Magħruf għal",
+       "it": "Famoso per"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "1. Caffe Cordina",
+      "url": "https://caffecordina.com/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Calì ceiling, 1837"
+       }
+      ]
+     },
+     {
+      "name": "2. Palm Court Lounge, The Phoenicia",
+      "url": "https://www.phoeniciamalta.com/palm-court-lounge/",
+      "cells": [
+       {
+        "p": "Floriana"
+       },
+       {
+        "p": "Afternoon tea"
+       }
+      ]
+     },
+     {
+      "name": "3. Palazzo Parisio",
+      "url": "https://www.palazzoparisio.com/",
+      "cells": [
+       {
+        "p": "Naxxar"
+       },
+       {
+        "p": "Baroque gardens"
+       }
+      ]
+     },
+     {
+      "name": "4. Café Jubilee",
+      "cells": [
+       {
+        "p": "Victoria, Gozo"
+       },
+       {
+        "p": "1920s bar, Gozo"
+       }
+      ]
+     },
+     {
+      "name": "5. Upper Barrakka kiosk",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Grand Harbour view"
+       }
+      ]
+     },
+     {
+      "name": "6. Fontanella Tea Garden",
+      "cells": [
+       {
+        "p": "Mdina"
+       },
+       {
+        "p": "View, chocolate cake"
+       }
+      ]
+     },
+     {
+      "name": "7. Sea View Café",
+      "cells": [
+       {
+        "p": "Mellieħa"
+       },
+       {
+        "p": "Sunset over the bay"
+       }
+      ]
+     },
+     {
+      "name": "8. Busy Bee",
+      "cells": [
+       {
+        "p": "Msida"
+       },
+       {
+        "p": "Kannoli since 1933"
+       }
+      ]
+     },
+     {
+      "name": "9. Lot Sixty One Coffee Roasters",
+      "url": "https://www.lotsixtyonecoffeemalta.com/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Own roastery"
+       }
+      ]
+     },
+     {
+      "name": "10. Caffè Berry",
+      "cells": [
+       {
+        "p": "Sliema"
+       },
+       {
+        "p": "Pistachio cappuccino"
+       }
+      ]
+     }
+    ]
+   },
+   "figure": {
+    "src": "article-img/10-beautiful-cafes-in-malta/map.jpg",
+    "alt": {
+     "en": "Map of the 10 cafés in Malta and Gozo",
+     "mt": "Mappa tal-10 kafejiet f'Malta u Għawdex",
+     "it": "Mappa dei 10 caffè a Malta e Gozo"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Grand old rooms",
+    "mt": "Kmamar antiki u grandjużi",
+    "it": "Sale storiche"
+   },
+   "intro": {
+    "en": "Painted ceilings, palace gardens and polished brass: cafés where the room is half the reason to go.",
+    "mt": "Soqfa mpinġija, ġonna ta' palazzi u ram jleqq: kafejiet fejn il-post innifsu huwa nofs ir-raġuni biex tmur.",
+    "it": "Soffitti dipinti, giardini di palazzo e ottoni lucidi: caffè dove la sala è metà del motivo per andarci."
+   },
+   "items": [
+    {
+     "name": "Caffe Cordina",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Grand old rooms",
+      "mt": "Kmamar antiki u grandjużi",
+      "it": "Sale storiche"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Valletta · since 1837",
+      "mt": "Il-Belt · mill-1837",
+      "it": "La Valletta · dal 1837"
+     },
+     "text": {
+      "en": "The grand dame of Valletta cafés. The Cordina family, originally from San Gimignano, opened their first shop in Cospicua in 1837 and moved to this palazzo on Republic Street in 1944. Look up: the vaulted ceiling inside is painted by Giuseppe Calì, one of Malta's best-known 19th-century artists, while outside the tables spill onto the square in front of the National Library.",
+      "mt": "Il-kafè l-aktar storiku tal-Belt. Il-familja Cordina, oriġinarjament minn San Gimignano, fetħet l-ewwel ħanut tagħha f'Bormla fl-1837 u marret f'dan il-palazz fi Triq ir-Repubblika fl-1944. Ħares 'il fuq: is-saqaf bil-volta ġewwa huwa mpinġi minn Giuseppe Calì, wieħed mill-aktar artisti magħrufa ta' Malta tas-seklu 19, filwaqt li barra l-imwejjed joħorġu fil-pjazza quddiem il-Librerija Nazzjonali.",
+      "it": "La grande signora dei caffè della Valletta. La famiglia Cordina, originaria di San Gimignano, aprì la prima bottega a Cospicua nel 1837 e si trasferì in questo palazzo di Republic Street nel 1944. Alzate lo sguardo: la volta all'interno è dipinta da Giuseppe Calì, tra i più noti pittori maltesi dell'Ottocento, mentre fuori i tavolini occupano la piazza davanti alla Biblioteca Nazionale."
+     },
+     "points": [
+      {
+       "en": "Sit inside at least once to see the Calì ceiling",
+       "mt": "Oqgħod ġewwa għall-inqas darba biex tara s-saqaf ta' Calì",
+       "it": "Sedetevi dentro almeno una volta per vedere la volta di Calì"
+      },
+      {
+       "en": "Order a pastizz and a cappuccino and watch Valletta go by",
+       "mt": "Ordna pastizz u cappuccino u ara l-Belt għaddejja",
+       "it": "Ordinate un pastizz e un cappuccino e guardate passare la Valletta"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Caffe Cordina, Valletta",
+     "url": "https://caffecordina.com/",
+     "image_query": "File:Valletta, Piazza St. Paul.jpg"
+    },
+    {
+     "name": "Palm Court Lounge, The Phoenicia",
+     "locality": "Floriana",
+     "badge": {
+      "en": "Grand old rooms",
+      "mt": "Kmamar antiki u grandjużi",
+      "it": "Sale storiche"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Floriana · afternoon tea",
+      "mt": "Floriana · te ta' waranofsinhar",
+      "it": "Floriana · tè del pomeriggio"
+     },
+     "text": {
+      "en": "Malta's original grand hotel opened just outside Valletta's gates in 1947, and its Palm Court is the hotel's calm heart. Afternoon tea is served every day from 2pm to 6pm under a soaring arched ceiling: handmade patisserie, sandwiches and a choice of JING loose-leaf teas, with gluten-free and vegan versions. The lounge itself is open from 8am to 10pm, so it works for a quiet coffee too.",
+      "mt": "L-ewwel lukanda grandjuża ta' Malta fetħet eżatt barra l-bibien tal-Belt fl-1947, u l-Palm Court huwa l-qalb kwieta tagħha. It-te ta' waranofsinhar jiġi servut kuljum mis-2 sas-6 ta' filgħaxija taħt saqaf bl-arkati għoljin: ħelu magħmul bl-idejn, sandwiches u għażla ta' te JING, b'verżjonijiet mingħajr glutina u vegani. Il-lounge innifsu jiftaħ mit-8 ta' filgħodu sal-10 ta' filgħaxija, allura tajjeb ukoll għal kafè kwiet.",
+      "it": "Il primo grand hotel di Malta aprì appena fuori le porte della Valletta nel 1947, e il Palm Court ne è il cuore tranquillo. Il tè del pomeriggio si serve ogni giorno dalle 14 alle 18 sotto un alto soffitto ad archi: pasticceria fatta a mano, tramezzini e una scelta di tè in foglia JING, anche in versione senza glutine e vegana. La lounge è aperta dalle 8 alle 22, quindi va bene anche per un caffè tranquillo."
+     },
+     "points": [
+      {
+       "en": "Book afternoon tea for a birthday or a visiting parent",
+       "mt": "Ibbukkja te ta' waranofsinhar għal birthday jew għal ġenitur li jkun ġej iżurek",
+       "it": "Prenotate il tè per un compleanno o per i genitori in visita"
+      },
+      {
+       "en": "Walk through the gardens to the bastion terrace after",
+       "mt": "Wara, imxi mill-ġonna sat-terrazzin fuq is-sur",
+       "it": "Dopo, passeggiate nei giardini fino alla terrazza sul bastione"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Palm Court Lounge, The Phoenicia, Floriana",
+     "url": "https://www.phoeniciamalta.com/palm-court-lounge/",
+     "image_site": "https://phoeniciamalta.com/media/1rjlzws0/palm-court-lounge.jpeg?width=2000&height=1500&quality=80&v=1dc134d596764b0",
+     "image_min_w": 800,
+     "image_credit_url": "https://www.phoeniciamalta.com/palm-court-lounge/",
+     "image_query": "File:Triton Fountain By Night 2.jpg"
+    },
+    {
+     "name": "Palazzo Parisio",
+     "locality": "Naxxar",
+     "badge": {
+      "en": "Grand old rooms",
+      "mt": "Kmamar antiki u grandjużi",
+      "it": "Sale storiche"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Naxxar · baroque gardens",
+      "mt": "In-Naxxar · ġonna barokki",
+      "it": "Naxxar · giardini barocchi"
+     },
+     "text": {
+      "en": "Behind a busy square in Naxxar sits one of Malta's finest private palaces, still in the same family since the Marquis Giuseppe Scicluna bought it in 1898. Lonely Planet compares the house and its walled baroque gardens to a miniature Versailles, and the Garden Restaurant serves breakfast, lunch and the palazzo's well-known afternoon tea among the flowerbeds. Come on a sunny winter morning, when the gardens are quiet.",
+      "mt": "Wara pjazza mimlija nies fin-Naxxar hemm wieħed mill-isbaħ palazzi privati ta' Malta, għadu tal-istess familja minn mindu l-Markiż Giuseppe Scicluna xtrah fl-1898. Lonely Planet iqabbel id-dar u l-ġonna barokki tagħha ma' Versailles żgħir, u l-Garden Restaurant iservi kolazzjon, ikla u t-te ta' waranofsinhar magħruf tal-palazz fost il-fjuri. Ejja f'filgħodu xemxi tax-xitwa, meta l-ġonna jkunu kwieti.",
+      "it": "Dietro una piazza affollata di Naxxar si trova uno dei più bei palazzi privati di Malta, della stessa famiglia da quando il marchese Giuseppe Scicluna lo acquistò nel 1898. Lonely Planet paragona la casa e i suoi giardini barocchi cintati a una piccola Versailles, e il Garden Restaurant serve colazione, pranzo e il celebre tè del pomeriggio tra le aiuole. Venite in una mattina di sole d'inverno, quando i giardini sono tranquilli."
+     },
+     "points": [
+      {
+       "en": "Combine coffee with a tour of the house and gardens",
+       "mt": "Għaqqad il-kafè ma' żjara tad-dar u tal-ġonna",
+       "it": "Abbinate il caffè alla visita della casa e dei giardini"
+      },
+      {
+       "en": "Afternoon tea is popular, so book ahead",
+       "mt": "It-te ta' waranofsinhar jimtela, allura bbukkja minn qabel",
+       "it": "Il tè del pomeriggio è richiesto: prenotate"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Palazzo Parisio, Naxxar",
+     "url": "https://www.palazzoparisio.com/",
+     "image_query": "File:Palazzo Parisio in July 2025 01.jpg"
+    },
+    {
+     "name": "Café Jubilee",
+     "locality": "Victoria, Gozo",
+     "badge": {
+      "en": "Grand old rooms",
+      "mt": "Kmamar antiki u grandjużi",
+      "it": "Sale storiche"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Victoria · 1920s style",
+      "mt": "Ir-Rabat, Għawdex · stil tas-snin 20",
+      "it": "Victoria · stile anni Venti"
+     },
+     "text": {
+      "en": "On It-Tokk, the main square of Gozo's capital, Café Jubilee is styled on the 1920s and 30s: a marble counter, brass rails, dark wood and vintage posters on the walls. It is a café by morning and a wine bar by night, and the kitchen is known for Nanna's home-made ravioli filled with Gozo cheeselets. Sit at the tables on the square before or after a walk up to the Citadel.",
+      "mt": "Fuq It-Tokk, il-pjazza ewlenija tal-belt kapitali ta' Għawdex, Café Jubilee huwa fl-istil tas-snin 20 u 30: kontatur tal-irħam, poġġamani tar-ram isfar, injam skur u posters antiki mal-ħitan. Filgħodu huwa kafè u filgħaxija wine bar, u l-kċina hija magħrufa għar-ravjul tan-Nanna mimli bil-ġbejniet t'Għawdex. Oqgħod fuq l-imwejjed fil-pjazza qabel jew wara mixja sa fuq iċ-Ċittadella.",
+      "it": "Su It-Tokk, la piazza principale della capitale di Gozo, il Café Jubilee è in stile anni Venti e Trenta: bancone in marmo, corrimano in ottone, legno scuro e manifesti d'epoca alle pareti. Di mattina è un caffè, di sera un wine bar, e la cucina è nota per i ravioli della nonna ripieni di formaggini di Gozo. Sedetevi ai tavoli in piazza prima o dopo la salita alla Cittadella."
+     },
+     "points": [
+      {
+       "en": "Try the Gozo cheeselet ravioli",
+       "mt": "Ipprova r-ravjul bil-ġbejniet",
+       "it": "Provate i ravioli ai formaggini di Gozo"
+      },
+      {
+       "en": "Pair it with a walk up to the Citadel",
+       "mt": "Għaqqdu ma' mixja sa ċ-Ċittadella",
+       "it": "Abbinatelo a una passeggiata alla Cittadella"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Café Jubilee, Victoria, Gozo",
+     "image_query": "File:Decoration Independence square Victoria Gozo Malta 2014 1.jpg"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Cafés with a view",
+    "mt": "Kafejiet b'veduta",
+    "it": "Caffè con vista"
+   },
+   "intro": {
+    "en": "Harbours, bastions and bays: four places where you will forget to look at your phone.",
+    "mt": "Portijiet, swar u bajjiet: erba' postijiet fejn tinsa tħares lejn il-mowbajl.",
+    "it": "Porti, bastioni e baie: quattro posti dove vi dimenticherete del telefono."
+   },
+   "items": [
+    {
+     "name": "Upper Barrakka kiosk",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Cafés with a view",
+      "mt": "Kafejiet b'veduta",
+      "it": "Caffè con vista"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Valletta · Grand Harbour",
+      "mt": "Il-Belt · il-Port il-Kbir",
+      "it": "La Valletta · Grand Harbour"
+     },
+     "text": {
+      "en": "The simplest café on this list has the best view in the capital. The Upper Barrakka Gardens were laid out by the Knights in 1661 on top of the bastions, and the small café inside looks straight across the Grand Harbour to the Three Cities. The gardens are free and open from 7am to 10pm, and the Saluting Battery below fires its cannon at noon and at 4pm.",
+      "mt": "L-iktar kafè sempliċi f'din il-lista għandu l-isbaħ veduta fil-Belt. Il-Barrakka ta' Fuq tqiegħdet mill-Kavallieri fl-1661 fuq is-sur, u l-kafè ż-żgħir ġewwa jħares dritt fuq il-Port il-Kbir lejn it-Tlett Ibliet. Id-dħul fil-ġonna huwa b'xejn u huma miftuħa mis-7 ta' filgħodu sal-10 ta' filgħaxija, u s-Saluting Battery taħthom tispara l-kanun f'nofsinhar u fl-4 ta' waranofsinhar.",
+      "it": "Il caffè più semplice della lista ha la vista più bella della capitale. I Giardini della Barracca Superiore furono creati dai Cavalieri nel 1661 sopra i bastioni, e il piccolo caffè all'interno guarda dritto sul Grand Harbour verso le Tre Città. L'ingresso è gratuito, apertura dalle 7 alle 22, e la Saluting Battery sottostante spara il cannone a mezzogiorno e alle 16."
+     },
+     "points": [
+      {
+       "en": "Time your coffee for the noon gun",
+       "mt": "Ħu l-kafè fil-ħin tal-kanun ta' nofsinhar",
+       "it": "Prendete il caffè all'ora del cannone di mezzogiorno"
+      },
+      {
+       "en": "Take the lift down to the waterfront after",
+       "mt": "Wara, inżel bil-lift sal-waterfront",
+       "it": "Poi scendete con l'ascensore fino al lungomare"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Upper Barrakka kiosk, Valletta",
+     "image_query": "File:Malta - Valletta - Upper Barrakka Gardens 29 Terraced Arches 1661.jpg"
+    },
+    {
+     "name": "Fontanella Tea Garden",
+     "locality": "Mdina",
+     "badge": {
+      "en": "Cafés with a view",
+      "mt": "Kafejiet b'veduta",
+      "it": "Caffè con vista"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Mdina · on the bastions",
+      "mt": "L-Imdina · fuq is-sur",
+      "it": "Mdina · sui bastioni"
+     },
+     "text": {
+      "en": "Perched on the walls of the Silent City, Fontanella's terrace looks out over half the island, from the countryside to the coast. It has been a meeting place for cake and coffee for decades, and its chocolate cake is the one everybody talks about, alongside Maltese ftira and home-made specials. Mdina is car-free, so it is an easy stop with children after a walk through the old streets.",
+      "mt": "Mal-ħitan tal-Belt Siekta, it-terrazzin ta' Fontanella jħares fuq nofs il-gżira, mill-kampanja sal-kosta. Ilu għexieren ta' snin post fejn in-nies jiltaqgħu għal kejk u kafè, u l-kejk taċ-ċikkulata tiegħu huwa dak li jitkellem fuqu kulħadd, flimkien mal-ftira Maltija u speċjalitajiet tad-dar. L-Imdina hija mingħajr karozzi, allura waqfa faċli mat-tfal wara mixja fit-toroq il-qodma.",
+      "it": "Arroccata sulle mura della Città Silenziosa, la terrazza del Fontanella guarda su mezza isola, dalla campagna fino alla costa. Da decenni è il ritrovo per torta e caffè, e la sua torta al cioccolato è quella di cui parlano tutti, insieme alla ftira maltese e ai piatti fatti in casa. Mdina è senza auto, quindi è una sosta facile con i bambini dopo una passeggiata tra le vie antiche."
+     },
+     "points": [
+      {
+       "en": "Ask for a table on the upper terrace",
+       "mt": "Itlob mejda fuq it-terrazzin ta' fuq",
+       "it": "Chiedete un tavolo sulla terrazza superiore"
+      },
+      {
+       "en": "Order the chocolate cake to share",
+       "mt": "Ordna l-kejk taċ-ċikkulata u aqsmu",
+       "it": "Ordinate la torta al cioccolato da dividere"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Fontanella Tea Garden, Mdina",
+     "image_query": "File:Fontanella Tea Garden Mdina Malta (3).jpg"
+    },
+    {
+     "name": "Sea View Café",
+     "locality": "Mellieħa",
+     "badge": {
+      "en": "Cafés with a view",
+      "mt": "Kafejiet b'veduta",
+      "it": "Caffè con vista"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Mellieħa · over the bay",
+      "mt": "Il-Mellieħa · fuq il-bajja",
+      "it": "Mellieħa · sulla baia"
+     },
+     "text": {
+      "en": "Hidden behind Mellieħa's parish church, this little café has sat on top of the hill for about 65 years, with a view down over Għadira, Mellieħa Bay and across to Gozo. Locals come for a ftira, a slice of cake or a milkshake, and at sunset the terrace is hard to beat. A playground right next door makes it an easy pick for families.",
+      "mt": "Moħbi wara l-knisja parrokkjali tal-Mellieħa, dan il-kafè żgħir ilu fuq l-għolja għal madwar 65 sena, b'veduta 'l isfel fuq l-Għadira, il-Bajja tal-Mellieħa u lejn Għawdex. In-nies tal-post jiġu għal ftira, biċċa kejk jew milkshake, u fil-għabex it-terrazzin ma tantx jista' jingħeleb. Ġnien tat-tfal eżatt ħdejh jagħmlu għażla faċli għall-familji.",
+      "it": "Nascosto dietro la chiesa parrocchiale di Mellieħa, questo piccolo caffè sta in cima alla collina da circa 65 anni, con vista su Għadira, la baia di Mellieħa e fino a Gozo. La gente del posto viene per una ftira, una fetta di torta o un frappè, e al tramonto la terrazza è imbattibile. Un parco giochi proprio accanto lo rende una scelta facile per le famiglie."
+     },
+     "points": [
+      {
+       "en": "Go at sunset",
+       "mt": "Mur fil-għabex",
+       "it": "Andateci al tramonto"
+      },
+      {
+       "en": "Try a ftira with a view of Gozo",
+       "mt": "Ipprova ftira b'veduta ta' Għawdex",
+       "it": "Provate una ftira con vista su Gozo"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Sea View Café, Mellieħa",
+     "image_query": "File:Mellieha Bay from Mellieha 3.jpg"
+    },
+    {
+     "name": "Busy Bee",
+     "locality": "Msida",
+     "badge": {
+      "en": "Cafés with a view",
+      "mt": "Kafejiet b'veduta",
+      "it": "Caffè con vista"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Msida · since 1933",
+      "mt": "L-Imsida · mill-1933",
+      "it": "Msida · dal 1933"
+     },
+     "text": {
+      "en": "A Maltese institution: Ċensu Friggieri opened a small confectionery on the Msida seafront in 1933, and the family's third and fourth generations still run it. The café faces the boats of Msida Marina, with the gelateria a few steps away, and the counter is all about Maltese and Sicilian sweets, from kannoli filled with ricotta to kassata and seasonal specials. Busy Bee now also has cafés in Sliema, Mriehel and Fgura.",
+      "mt": "Istituzzjoni Maltija: Ċensu Friggieri fetaħ ħanut żgħir tal-ħelu fuq ix-xatt tal-Imsida fl-1933, u t-tielet u r-raba' ġenerazzjoni tal-familja għadhom imexxuh. Il-kafè jħares lejn id-dgħajjes tal-Marina tal-Imsida, bil-ġelaterija ftit passi bogħod, u l-kontatur huwa kollu ħelu Malti u Sqalli, mill-kannoli mimlija bl-irkotta sal-kassata u speċjalitajiet tal-istaġun. Busy Bee issa għandha wkoll kafejiet tas-Sliema, Ħal Mriehel u Raħal Ġdid.",
+      "it": "Un'istituzione maltese: Ċensu Friggieri aprì una piccola pasticceria sul lungomare di Msida nel 1933, e la terza e quarta generazione della famiglia la gestiscono ancora. Il caffè guarda le barche del porto turistico di Msida, con la gelateria a pochi passi, e il bancone è tutto dolci maltesi e siciliani, dai cannoli alla ricotta alla cassata e alle specialità di stagione. Busy Bee ha ora anche caffè a Sliema, Mriehel e Fgura."
+     },
+     "points": [
+      {
+       "en": "Order kannoli filled in front of you",
+       "mt": "Ordna kannoli li jimlewhom quddiemek",
+       "it": "Ordinate i cannoli riempiti al momento"
+      },
+      {
+       "en": "Finish with a gelato across the road",
+       "mt": "Agħlaq b'ġelat in-naħa l-oħra tat-triq",
+       "it": "Chiudete con un gelato dall'altra parte della strada"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Busy Bee, Msida",
+     "image_query": "File:Sunset in the Msida Marina Bay.jpg"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "For serious coffee",
+    "mt": "Għal kafè serju",
+    "it": "Per il caffè serio"
+   },
+   "intro": {
+    "en": "Small rooms, big flavour: for when the coffee itself is the point.",
+    "mt": "Postijiet żgħar, togħma kbira: għal meta l-kafè nnifsu huwa l-iskop.",
+    "it": "Locali piccoli, gusto grande: per quando il caffè è il punto."
+   },
+   "items": [
+    {
+     "name": "Lot Sixty One Coffee Roasters",
+     "locality": "Valletta",
+     "badge": {
+      "en": "For serious coffee",
+      "mt": "Għal kafè serju",
+      "it": "Per il caffè serio"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Valletta and St Julian's · roastery",
+      "mt": "Il-Belt u San Ġiljan · roastery",
+      "it": "La Valletta e St Julian's · torrefazione"
+     },
+     "text": {
+      "en": "If you care about the coffee first, start here. Lot Sixty One roasts its own beans and supplies many of the island's better cafés, and Big 7 Travel has named its Valletta shop among the 50 best coffee shops in Europe. There are two cafés: a small one on Old Theatre Street in Valletta and a busier one by Spinola Bay in St Julian's, both known for their filter coffee.",
+      "mt": "Jekk l-ewwel ħaġa li jimpurtak hija l-kafè, ibda minn hawn. Lot Sixty One jixwi l-kafè tiegħu stess u jforni ħafna mill-aqwa kafejiet tal-gżira, u Big 7 Travel semma l-ħanut tiegħu tal-Belt fost l-aqwa 50 coffee shop fl-Ewropa. Hemm żewġ kafejiet: wieħed żgħir fi Triq it-Teatru l-Antik fil-Belt u ieħor aktar mimli ħdejn il-Bajja ta' Spinola f'San Ġiljan, it-tnejn magħrufa għall-filter coffee tagħhom.",
+      "it": "Se vi interessa prima di tutto il caffè, cominciate da qui. Lot Sixty One tosta i propri chicchi e rifornisce molti dei migliori caffè dell'isola, e Big 7 Travel ha inserito il locale della Valletta tra i 50 migliori coffee shop d'Europa. I caffè sono due: uno piccolo in Old Theatre Street alla Valletta e uno più vivace sulla baia di Spinola a St Julian's, entrambi noti per il caffè filtro."
+     },
+     "points": [
+      {
+       "en": "Try a filter coffee of the day",
+       "mt": "Ipprova l-filter coffee tal-ġurnata",
+       "it": "Provate il filtro del giorno"
+      },
+      {
+       "en": "Take a bag of beans home",
+       "mt": "Ħu borża kafè miegħek id-dar",
+       "it": "Portate a casa un sacchetto di chicchi"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Lot Sixty One Coffee Roasters, Valletta",
+     "url": "https://www.lotsixtyonecoffeemalta.com/",
+     "image_site": "https://www.lotsixtyonecoffeemalta.com/",
+     "image_min_w": 800,
+     "image_credit_url": "https://www.lotsixtyonecoffeemalta.com/",
+     "image_query": "File:Lovely Costa Rican Lot Sixty One V60 pourover at Velasquez and Van Wezel (35966488055).jpg"
+    },
+    {
+     "name": "Caffè Berry",
+     "locality": "Sliema",
+     "badge": {
+      "en": "For serious coffee",
+      "mt": "Għal kafè serju",
+      "it": "Per il caffè serio"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Sliema · tiny and blue",
+      "mt": "Tas-Sliema · żgħir u blu",
+      "it": "Sliema · piccolo e blu"
+     },
+     "text": {
+      "en": "A tiny café painted in deep blue on the corner of St Dominic Street, a few steps from the Sliema ferries. There is room for only a handful of people, but it has a loyal following for its Italian coffee, homemade cakes and the pistachio cappuccino that visitors keep writing about. It also sells coffee beans, teas, jams and Sicilian chocolate to take home.",
+      "mt": "Kafè ċkejken miżbugħ blu skur fil-kantuniera ta' Triq San Duminku, ftit passi mill-vapuri tas-Sliema. Fih jidħlu ftit nies biss, iżda għandu segwaċi leali għall-kafè Taljan, il-kejkijiet magħmula d-dar u l-cappuccino bil-pistaċċi li l-viżitaturi ma jieqfux jiktbu dwaru. Ibigħ ukoll kafè, te, ġamm u ċikkulata Sqallija biex teħodhom id-dar.",
+      "it": "Un caffè minuscolo dipinto di blu scuro all'angolo di St Dominic Street, a pochi passi dai traghetti di Sliema. C'è posto per poche persone, ma ha clienti fedeli per il caffè italiano, le torte fatte in casa e il cappuccino al pistacchio di cui i visitatori continuano a scrivere. Vende anche caffè in grani, tè, marmellate e cioccolato siciliano da portare a casa."
+     },
+     "points": [
+      {
+       "en": "Order the pistachio cappuccino",
+       "mt": "Ordna l-cappuccino bil-pistaċċi",
+       "it": "Ordinate il cappuccino al pistacchio"
+      },
+      {
+       "en": "Go early: it fills up fast",
+       "mt": "Mur kmieni: jimtela malajr",
+       "it": "Andateci presto: si riempie in fretta"
+      }
+     ],
+     "schema_type": "CafeOrCoffeeShop",
+     "image_alt": "Caffè Berry, Sliema",
+     "image_query": "Sliema seafront Malta"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Photos come from the cafés' own websites where they publish them, and otherwise from Wikimedia Commons under free licences, credited on each picture. Opening hours change with the seasons, so check before a long drive, especially in Gozo.",
+  "mt": "Ir-ritratti ġejjin mis-siti tal-kafejiet stess fejn jippubblikawhom, u inkella minn Wikimedia Commons b'liċenzji ħielsa, bil-kreditu fuq kull ritratt. Il-ħinijiet tal-ftuħ jinbidlu mal-istaġuni, allura iċċekkja qabel vjaġġ twil, speċjalment f'Għawdex.",
+  "it": "Le foto provengono dai siti dei caffè dove le pubblicano, altrimenti da Wikimedia Commons con licenze libere, con il credito su ogni immagine. Gli orari cambiano con le stagioni: controllate prima di un lungo viaggio, soprattutto a Gozo."
+ },
+ "sources": [
+  {
+   "name": "Caffe Cordina: the family's history",
+   "url": "https://caffecordina.com/?p=461"
+  },
+  {
+   "name": "BusinessNow: Caffe Cordina and the Calì ceiling",
+   "url": "https://businessnow.mt/the-story-behind-one-of-the-oldest-cafes-in-europe-maltas-caffe-cordina/"
+  },
+  {
+   "name": "The Phoenicia Malta: Palm Court Lounge",
+   "url": "https://www.phoeniciamalta.com/palm-court-lounge/"
+  },
+  {
+   "name": "easyJet holidays: The Phoenicia's history",
+   "url": "https://www.easyjet.com/en/holidays/malta/malta/valletta/the-phoenicia-malta"
+  },
+  {
+   "name": "Palazzo Parisio: about the palazzo",
+   "url": "https://www.palazzoparisio.com/about-us"
+  },
+  {
+   "name": "Lonely Planet: Palazzo Parisio",
+   "url": "https://www.lonelyplanet.com/malta/naxxar/attractions/palazzo-parisio/a/poi-sig/1136476/1316063"
+  },
+  {
+   "name": "Lonely Planet: Café Jubilee",
+   "url": "https://www.lonelyplanet.com/pois/1067897"
+  },
+  {
+   "name": "My Guide Malta: Café Jubilee",
+   "url": "https://myguidemalta.com/restaurants/cafe-jubilee"
+  },
+  {
+   "name": "Nomads Travel Guide: Upper Barrakka Gardens",
+   "url": "https://www.nomads-travel-guide.com/places/upper-barrakka-gardens/"
+  },
+  {
+   "name": "Malta Info Guide: Upper Barrakka opening hours and gun salutes",
+   "url": "https://www.maltainfoguide.com/upper-barakka-gardens.html"
+  },
+  {
+   "name": "Arrival Guides: Fontanella Tea Garden",
+   "url": "https://www.arrivalguides.com/en/Travelguide/MALTA/cafes/fontanella-tea-garden-12913"
+  },
+  {
+   "name": "TripAligner: Sea View Café, Mellieħa",
+   "url": "https://tripaligner.com/countries/malta-1/destinations/birkirkara-13195/places/sea-view-bar-8009802"
+  },
+  {
+   "name": "Business Today: Busy Bee interview",
+   "url": "https://www.businesstoday.com.mt/people/people/113/interview__geoffrey_and_brian_friggieri_busy_bees_growth_its_kannoli_and_ottijiet"
+  },
+  {
+   "name": "Guide Me Malta: Lot Sixty One among Europe's 50 best coffee shops",
+   "url": "https://www.guidememalta.com/en/well-done-valletta-s-lot-61-named-as-one-of-the-50-best-coffee-shops-in-europe"
+  },
+  {
+   "name": "Culture Trip: Caffè Berry",
+   "url": "https://theculturetrip.com/europe/malta/articles/the-5-best-coffee-shops-in-malta"
+  },
+  {
+   "name": "Career Gappers: Valletta's coffee history",
+   "url": "https://careergappers.com/coffee-shops-in-valletta-malta/"
+  }
+ ]
+}
