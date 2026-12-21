@@ -4,6 +4,8 @@ Mill-monti tar-rahan tal-Kavallieri tal-1598 sal-ewwel bank tal-1809, il-ġirja 
 
 ## Erba' sekli f'daqqa t'għajn
 
+[Video](https://comparemalta.ai/article-img/history-of-banking-and-money-in-malta/money-comic.mp4)
+
 ![Kronoloġija tal-banek u tal-flus f'Malta mill-1598 sal-2008](https://comparemalta.ai/article-img/history-of-banking-and-money-in-malta/timeline.jpg)
 
 ## Qabel il-banek: it-teżor u l-monti tal-Kavallieri
