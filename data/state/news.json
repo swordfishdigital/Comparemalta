@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-21T10:54:12+00:00",
+ "updated": "2026-12-21T11:45:15+00:00",
  "items": [
+  {
+   "id": "f169f37d882c",
+   "title": "Malta International Airport Welcomes Its 11 Millionth Passenger Of 2026",
+   "url": "https://lovinmalta.com/news/malta-international-airport-welcomes-its-11-millionth-passenger-of-2026/",
+   "source": "Lovin Malta",
+   "published": "2026-12-21T11:31:10+00:00",
+   "summary": "Malta International Airport has reached another historic milestone, welcoming its 11 millionth passenger of the year on Monday 21st December. A festive three-day break in Malta got off to an extra special start for Mr El",
+   "image": "news-img/f169f37d882c.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-2-6-1024x536.jpg"
+  },
+  {
+   "id": "2ff4bd1fe109",
+   "title": "Watch: Young Maltese Karting Driver Stranded In Naples After Passports And Belongings Stolen Days Before Christmas",
+   "url": "https://lovinmalta.com/news/local/watch-young-maltese-karting-driver-stranded-in-naples-after-passports-and-belongings-stolen-days-before-christmas/",
+   "source": "Lovin Malta",
+   "published": "2026-12-21T11:16:56+00:00",
+   "summary": "A trip to Naples took an unfortunate turn for young Maltese karting driver JJ Micallef after thieves broke into the vehicle he was travelling in, stealing passports, racing equipment and personal belongings just days bef",
+   "image": "news-img/2ff4bd1fe109.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-21T120750.776-1024x536.jpg"
+  },
+  {
+   "id": "6f1e4e74e1bf",
+   "title": "Tourist who jumped off balcony onto car previously convicted of domestic abuse",
+   "url": "https://timesofmalta.com/article/tourist-jumped-off-balcony-onto-car-previously-convicted.1138894",
+   "source": "Times of Malta",
+   "published": "2026-12-21T11:10:00+00:00",
+   "summary": "Screenshots of footage sent to Times of Malta by a reader.",
+   "image": "news-img/6f1e4e74e1bf.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/658d7c4792dc5fdf824de692cd5937241273739d-1797851553-1c034e9f-1920x1280.jpg"
+  },
+  {
+   "id": "5896d9188373",
+   "title": "Police Appeal For  Information As 29-Year-Old  Omar Emara Is Reported Missing",
+   "url": "https://lovinmalta.com/news/local/police-appeal-for-information-as-29-year-old-omar-emara-is-reported-missing/",
+   "source": "Lovin Malta",
+   "published": "2026-12-21T11:03:02+00:00",
+   "summary": "Police have issued an appeal for information after 29-year-old Omar Emara was reported missing. Anyone with information regarding Emara’s whereabouts is urged to contact the police, even confidentially, by calling 212240",
+   "image": "news-img/5896d9188373.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-21T120253.360-1024x536.jpg"
+  },
+  {
+   "id": "0e461a9228c2",
+   "title": "Man, 29, reported missing",
+   "url": "https://timesofmalta.com/article/man-29-reported-missing.1138893",
+   "source": "Times of Malta",
+   "published": "2026-12-21T10:55:00+00:00",
+   "summary": "Photo: Malta Police Force",
+   "image": "news-img/0e461a9228c2.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/223abb1643f3470ea5ff49fc45712df1f9e6ca13-1797850741-7c066906-1920x1280.png"
+  },
   {
    "id": "b5b77dc14ff2",
    "title": "Repubblika Raises Concerns Over Proposed Media Reforms And Calls For Independent Review",
@@ -11,17 +66,6 @@
    "image": "news-img/b5b77dc14ff2.jpg",
    "topic": "Politics",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-1-6-1024x536.jpg"
-  },
-  {
-   "id": "63686a53b679",
-   "title": "Archbishop Scicluna says he will continue to serve as Archbishop of Malta",
-   "url": "https://newsbook.com.mt/en/archbishop-scicluna-says-he-will-continue-to-serve-as-archbishop-of-malta/",
-   "source": "Newsbook",
-   "published": "2026-12-21T10:30:35+00:00",
-   "summary": "Archbishop Charles Scicluna has reassured those who expressed concern about his future as Archbishop of Malta after Pope Leo XIV appointed him a member of the Dicastery for Legislative Texts on Saturday.\nThe post Archbis",
-   "image": "news-img/63686a53b679.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/08113134/WhatsApp-Image-2026-11-08-at-11.14.29.jpeg"
   },
   {
    "id": "9acdd3cb931b",
@@ -88,17 +132,6 @@
    "image": "news-img/adbe35129289.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/MSC-World-Asia-Lovin-Malta-1024x577.jpg"
-  },
-  {
-   "id": "71824eb0d7b1",
-   "title": "Project Green defends finances as NAO flags procurement and overtime irregularities",
-   "url": "https://newsbook.com.mt/en/project-green-defends-finances-as-nao-flags-procurement-and-overtime-irregularities/",
-   "source": "Newsbook",
-   "published": "2026-12-21T09:13:14+00:00",
-   "summary": "Project Green has issued a detailed response to media coverage of the National Audit Office’s Public Accounts Annual Report for 2025, stating that several headlines and interpretations of the audit are factually incorrec",
-   "image": "news-img/71824eb0d7b1.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/21101216/miriam-dalli-project-green.png_.jpeg"
   },
   {
    "id": "d94140d878cf",
@@ -222,39 +255,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/idea-consulting-2.jpg"
   },
   {
-   "id": "1afe49b0115f",
-   "title": "Two Ponies Found In Gozo Bathroom Reclaimed Following Animal Welfare Appeal",
-   "url": "https://lovinmalta.com/news/local/two-ponies-found-in-gozo-bathroom-reclaimed-following-animal-welfare-appeal/",
-   "source": "Lovin Malta",
-   "published": "2026-12-21T08:09:47+00:00",
-   "summary": "In a rather unusual turn of events, two ponies pictured inside what appears to be a public bathroom in Gozo have since been reclaimed by their owner. Animal Welfare Gozo took to Facebook to issue an urgent appeal to iden",
-   "image": "news-img/1afe49b0115f.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-21T090822.346-1024x536.jpg"
-  },
-  {
-   "id": "2bb3f074a4df",
-   "title": "Repubblika gives government media protection bill 3.6 out of 10",
-   "url": "https://newsbook.com.mt/en/repubblika-gives-government-media-protection-bill-3-6-out-of-10/",
-   "source": "Newsbook",
-   "published": "2026-12-21T08:06:31+00:00",
-   "summary": "Government's media protection bill received a score of 3.6 out of 10 by rule of law NGO Repubblika which warned that Parliament risks treating a partial reform as the closing of a chapter that the State has barely begun ",
-   "image": "news-img/2bb3f074a4df.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02114632/Robert-Abela-Castille-Journalism-reform-press-conference-2.jpeg"
-  },
-  {
-   "id": "5f2837e3c202",
-   "title": "Urgent appeal: All blood groups needed this Christmas!",
-   "url": "https://newsbook.com.mt/en/urgent-appeal-all-blood-groups-needed-this-christmas/",
-   "source": "Newsbook",
-   "published": "2026-12-21T07:53:37+00:00",
-   "summary": "Operations and cancer treatments may have to be postponed unless blood stocks are urgently replenished.\nThe post Urgent appeal: All blood groups needed this Christmas! appeared first on Newsbook.",
-   "image": "news-img/5f2837e3c202.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/04/17131856/Blood-donation-3-1024x576.jpg"
-  },
-  {
    "id": "23aae17209f6",
    "title": "In pictures: Four-wheeled carts and carriages",
    "url": "https://timesofmalta.com/article/pictures-fourwheeled-carts-carriages.1138823",
@@ -365,116 +365,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/85106b514ef43a1e69df7aba80c683809020a276-1797695329-4d2f8a51-1920x1280.jpeg"
   },
   {
-   "id": "918628d21ac9",
-   "title": "Letters to the editor - December 21, 2026",
-   "url": "https://timesofmalta.com/article/letters-editor-december-21-2026.1138848",
-   "source": "Times of Malta",
-   "published": "2026-12-21T05:30:00+00:00",
-   "summary": "Image: Times of Malta",
-   "image": "news-img/918628d21ac9.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/926d91851d9ef1f69f5e6d8b64093376b8ddacaf-1797694873-288c8b0f-1920x1280.jpg"
-  },
-  {
-   "id": "ce6307ee26b0",
-   "title": "Qormi’s St Sebastian parish church to hold annual Christmas concert",
-   "url": "https://timesofmalta.com/article/qormi-st-sebastian-parish-church-hold-annual-christmas-concert.1138802",
-   "source": "Times of Malta",
-   "published": "2026-12-21T05:30:00+00:00",
-   "summary": "The concert's poster.",
-   "image": "news-img/ce6307ee26b0.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn-attachments.timesofmalta.com/de68b0b419ea3f376964e9fa7bf702781407dd12-1797604335-2b209a5e-1920x1280.jpg"
-  },
-  {
-   "id": "11facf79aef1",
-   "title": "Permit refused for Ta’ Kandja ODZ home, as illegal neighbour built in 1989 stays put",
-   "url": "https://newsbook.com.mt/en/permit-refused-for-ta-kandja-odz-home-as-illegal-neighbour-built-in-1989-remains/",
-   "source": "Newsbook",
-   "published": "2026-12-21T05:30:00+00:00",
-   "summary": "The owner of a rural property in Ta’ Kandja may feel aggrieved to have been refused a permit to turn his rural rooms into a residence last week: a home illegally built right next door 37 years ago remains standing.\nThe p",
-   "image": "news-img/11facf79aef1.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/03161436/pa-5675-25-entrance-218x150.jpg"
-  },
-  {
-   "id": "08c5e0cfa44f",
-   "title": "KM Malta Airlines Ranked 19th Best Airline In The World In 2026",
-   "url": "https://lovinmalta.com/news/local/km-malta-airlines-ranked-19th-best-airline-in-the-world-in-2026/",
-   "source": "Lovin Malta",
-   "published": "2026-12-20T15:49:38+00:00",
-   "summary": "Malta’s national airline has secured a spot among the world’s top 20 airlines, ranking 19th out of 118 carriers in the AirHelp Score 2026. KM Malta Airlines Executive Chairman David Curmi shared the achievement on Linked",
-   "image": "news-img/08c5e0cfa44f.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-20T164933.017-1024x536.jpg"
-  },
-  {
-   "id": "4ae28ec17cff",
-   "title": "Abela Visits Children  At Oncology Centre And Thanks Those Working Throughout Christmas",
-   "url": "https://lovinmalta.com/news/local/abela-visits-children-at-oncology-centre-and-thanks-those-working-throughout-christmas/",
-   "source": "Lovin Malta",
-   "published": "2026-12-20T14:29:51+00:00",
-   "summary": "Prime Minister Robert Abela visited emergency ambulance workers at Mater Dei Hospital and children receiving treatment at the Sir Anthony Mamo Oncology Centre ahead of Christmas. During his visit, Abela thanked healthcar",
-   "image": "news-img/4ae28ec17cff.jpg",
-   "topic": "Politics",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-20T152923.996-1024x536.jpg"
-  },
-  {
-   "id": "1ff1d147630c",
-   "title": "Pope urges lasting peace as he welcomes Ukraine-Russia Christmas truces",
-   "url": "https://newsbook.com.mt/en/pope-urges-lasting-peace-as-he-welcomes-ukraine-russia-christmas-truces/",
-   "source": "Newsbook",
-   "published": "2026-12-20T14:12:08+00:00",
-   "summary": "Pope Leo XIV welcomed the agreement reached by Ukraine and Russia to cease hostilities during Christmas and the New Year on Sunday, and expressed his hope that it would lead to a “just and lasting peace.”\nThe post Pope u",
-   "image": "news-img/1ff1d147630c.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20142326/Papa-Ljun-Pope-Leo-balcony.jpeg"
-  },
-  {
-   "id": "9df22281637e",
-   "title": "TCNs gather to donate blood for Christmas",
-   "url": "https://newsbook.com.mt/en/tcns-gather-to-donate-blood-for-christmas/",
-   "source": "Newsbook",
-   "published": "2026-12-20T13:16:54+00:00",
-   "summary": "Dozens of third-country nationals – people from outside the EU – living in Malta gathered at the Blood Donation Centre on Sunday to donate blood, in an event organised by members of Malta’s Indian community for Christmas",
-   "image": "news-img/9df22281637e.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20125127/TCNs-blood-donation-13-1024x682.jpeg"
-  },
-  {
-   "id": "b9f27b97eba3",
-   "title": "Do not treat Christmas as a ‘fairytale’ – Archbishop Scicluna",
-   "url": "https://newsbook.com.mt/en/do-not-treat-christmas-as-a-fairytale-archbishop-scicluna/",
-   "source": "Newsbook",
-   "published": "2026-12-20T12:35:40+00:00",
-   "summary": "On the Fourth Sunday of Advent, Archbishop Charles Scicluna urged the faithful not to treat Christmas as a “fairytale,” urging them to see the celebration as an opportunity to live life as is and embrace the difficulties",
-   "image": "news-img/b9f27b97eba3.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20123500/WhatsApp-Image-2026-12-20-at-12.26.26-630x420.jpeg"
-  },
-  {
-   "id": "2f8ce3637355",
-   "title": "Rangers file police report as offroaders plough through qabru habitat",
-   "url": "https://newsbook.com.mt/en/rangers-file-police-report-as-offroaders-plough-through-qabru-habitat/",
-   "source": "Newsbook",
-   "published": "2026-12-20T11:33:47+00:00",
-   "summary": "The Malta Ranger Unit filed a police report after it spotted three offroad vehicles passing through Wied il-Baħrija, one of the few habitats of the endemic – and rare – qabru (Maltese freshwater crab).\nThe post Rangers f",
-   "image": "news-img/2f8ce3637355.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/12/12091038/Maltese-Freshwater-Crab_il-qabru-scaled.jpg"
-  },
-  {
-   "id": "995335fb9ed8",
-   "title": "Momentum backs court challenge against Montekristo zoo licence",
-   "url": "https://newsbook.com.mt/en/momentum-backs-court-challenge-against-montekristo-zoo-licence/",
-   "source": "Newsbook",
-   "published": "2026-12-20T10:09:59+00:00",
-   "summary": "Momentum has expressed its full support to Vuċi għall-Annimali’s court challenge against the authorities decision to issue a zoo licence to Montekristo Estates, in light of its operator’s prior conviction for the mistrea",
-   "image": "news-img/995335fb9ed8.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/17103733/Montekristo-zoo.jpg"
-  },
-  {
    "id": "ecccd2c6135a",
    "title": "Aeroitalia touches down at Malta International Airport for the very first time",
    "url": "https://businessnow.mt/aeroitalia-touches-down-at-malta-international-airport-for-the-very-first-time/",
@@ -572,116 +462,6 @@
    "image": "news-img/3bb812543bb3.jpg",
    "topic": "Malta",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/unseen-studio-s9CC2SKySJM-unsplash-scaled.jpg"
-  },
-  {
-   "id": "262494262789",
-   "title": "L-Istrina bov piggy bank campaign enters its final stage",
-   "url": "https://newsbook.com.mt/en/l-istrina-bov-piggy-bank-campaign-enters-its-final-stage/",
-   "source": "Newsbook Business",
-   "published": "2026-12-16T11:35:57+00:00",
-   "summary": "President of Malta visits BOV Centre as employees volunteer to count donations\nThe post L-Istrina bov piggy bank campaign enters its final stage appeared first on Newsbook.",
-   "image": "news-img/262494262789.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/16122052/BOV-IMG-3-603x420.jpg"
-  },
-  {
-   "id": "8a9afc63e561",
-   "title": "BOV puts customer dignity at the heart of dementia support",
-   "url": "https://newsbook.com.mt/en/bov-puts-customer-dignity-at-the-heart-of-dementia-support/",
-   "source": "Newsbook Business",
-   "published": "2026-12-14T17:32:09+00:00",
-   "summary": "Forty-two Bank of Valletta (BOV) employees took part in two dementia awareness sessions delivered in partnership with the Malta Dementia Society.\nThe post BOV puts customer dignity at the heart of dementia support appear",
-   "image": "news-img/8a9afc63e561.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14182241/PR-Image-04-1-747x420.jpg"
-  },
-  {
-   "id": "fc87b5158292",
-   "title": "Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headquarters",
-   "url": "https://newsbook.com.mt/en/atlas-insurance-supports-refurbishment-of-din-l-art-helwas-valletta-headquarters/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T14:18:35+00:00",
-   "summary": "Atlas Insurance directors recently joined Din l-Art Ħelwa in marking the completion of refurbishment works at its premises in Valletta.\nThe post Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headqu",
-   "image": "news-img/fc87b5158292.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09151249/PR-Atlas-Insurance.jpg"
-  },
-  {
-   "id": "e87284d8a84e",
-   "title": "APS highlights strength of relationship banking for Maltese businesses",
-   "url": "https://newsbook.com.mt/en/aps-highlights-strength-of-relationship-banking-for-maltese-businesses/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T10:03:16+00:00",
-   "summary": "APS Bank has reported significant growth across its commercial banking business, with business lending and business deposits\nThe post APS highlights strength of relationship banking for Maltese businesses appeared first ",
-   "image": "news-img/e87284d8a84e.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09110212/20260616-MAR-PR-69-APS-highlights-strength-of-relationship-banking-for-Maltese-businesses.jpg"
-  },
-  {
-   "id": "16ef2d029993",
-   "title": "Fenech & Fenech and Fenlex launch the Innovation Lab to build the future of Maltese legal and professional services",
-   "url": "https://newsbook.com.mt/en/fenech-fenech-and-fenlex-launch-the-innovation-lab-to-build-the-future-of-maltese-legal-and-professional-services/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T08:55:31+00:00",
-   "summary": "Fenech & Fenech Advocates and Fenlex have launched the Innovation Lab, a dedicated team of lawyers, professionals, software engineers and technologists that manages, designs and builds operational and legal technology de",
-   "image": "news-img/16ef2d029993.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09095444/sasun-bughdaryan-zbQ5UaREHx4-unsplash-scaled.jpg"
-  },
-  {
-   "id": "d6a7a929c736",
-   "title": "SiGMA Group lays off around 200 employees worldwide, including in Malta",
-   "url": "https://newsbook.com.mt/en/sigma-group-lays-off-around-200-employees-worldwide-including-in-malta/",
-   "source": "Newsbook Business",
-   "published": "2026-12-07T16:06:06+00:00",
-   "summary": "SiGMA Group has laid off around 200 employees worldwide, including a number of staff in Malta, in a global restructuring announced just weeks before Christmas, Newsbook Malta is informed. \nThe post SiGMA Group lays off a",
-   "image": "news-img/d6a7a929c736.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/01123008/SiGMA-Euro-Med-MMH-6-scaled.jpg"
-  },
-  {
-   "id": "45febfb470f5",
-   "title": "BOV named The Banker’s Bank of the Year 2026 for Malta",
-   "url": "https://newsbook.com.mt/en/bov-named-the-bankers-bank-of-the-year-2026-for-malta/",
-   "source": "Newsbook Business",
-   "published": "2026-12-04T15:51:54+00:00",
-   "summary": "Bank of Valletta has been named Bank of The Year 2026 for Malta by The Banker, the international banking publication of the Financial Times Group.\nThe post BOV named The Banker’s Bank of the Year 2026 for Malta appeared ",
-   "image": "news-img/45febfb470f5.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04164348/Pr-BOV-Bank-of-the-year-awards.jpg"
-  },
-  {
-   "id": "ab2cbc59bb38",
-   "title": "Farsons announces Chairman’s planned retirement and succession",
-   "url": "https://newsbook.com.mt/en/farsons-announces-chairmans-planned-retirement-and-succession/",
-   "source": "Newsbook Business",
-   "published": "2026-12-03T07:02:35+00:00",
-   "summary": "The Board has appointed Mr David Valenzia as Chairman-designate. \nThe post Farsons announces Chairman’s planned retirement and succession appeared first on Newsbook.",
-   "image": "news-img/ab2cbc59bb38.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/03075955/Simonds-Farsons-Chairman.jpg"
-  },
-  {
-   "id": "6f20567905d8",
-   "title": "IOM Malta trains 141 fleet operators, couriers and drivers",
-   "url": "https://newsbook.com.mt/en/iom-malta-trains-141-fleet-operators-couriers-and-drivers/",
-   "source": "Newsbook Business",
-   "published": "2026-12-02T09:23:29+00:00",
-   "summary": "The International Organisation for Migration (IOM), the UN Migration Agency, has completed a year-long programme supported by the Bolt Urban Fund to improve the integration of migrant workers in Malta’s ride-hailing and ",
-   "image": "news-img/6f20567905d8.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02102045/20261116_105512.jpg"
-  },
-  {
-   "id": "9d5608c60ae7",
-   "title": "Silvio Debono receives Lifetime Achievement Award for contribution to Malta’s tourism industry",
-   "url": "https://newsbook.com.mt/en/silvio-debono-receives-lifetime-achievement-award-for-contribution-to-maltas-tourism-industry/",
-   "source": "Newsbook Business",
-   "published": "2026-11-27T09:19:21+00:00",
-   "summary": "db Group Founder and Chairman Silvio Debono has received the MARE NOSTRUM Lifetime Achievement Award at the Mediterranean Tourism Awards 2026, in recognition of more than four decades of entrepreneurship and investment i",
-   "image": "news-img/9d5608c60ae7.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/27095040/Silvio-Debono-award.jpeg"
   }
  ]
 }
