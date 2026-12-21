@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T12:07:13+00:00",
+ "updated": "2026-12-21T12:15:44+00:00",
  "items": [
+  {
+   "id": "864f51b7d43a",
+   "title": "Israeli president meets Eisenkot, Netanyahu to condemn protest violence",
+   "url": "https://timesofmalta.com/article/israeli-president-meets-eisenkot-netanyahu-condemn-protest-violence.1138898",
+   "source": "Times of Malta",
+   "published": "2026-12-21T12:10:00+00:00",
+   "summary": "Demonstrators face police during a protest by right-wing activists against Israel's newly-formed government in Tel Aviv on December 19. Photo: AFP",
+   "image": "news-img/864f51b7d43a.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c0e5d449c4c89b79495fa9dace91da0e2c9bc97e-1797855017-a7fb86bf-1920x1280.jpg"
+  },
   {
    "id": "0aa79c96ed26",
    "title": "St Paul’s Bay Balcony Jumper Back In Court A Week After Receiving Suspended Sentence For Domestic Abuse",
@@ -22,6 +33,17 @@
    "image": "news-img/8c287c089770.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/b322f23e988f99b6b44d4c85e3c81cccd54528d4-1797854320-098d0c66-1920x1280.jpg"
+  },
+  {
+   "id": "3073b441d6d7",
+   "title": "Malta airport reaches 11 million passenger movements",
+   "url": "https://newsbook.com.mt/en/malta-airport-reaches-11-million-passenger-movements/",
+   "source": "Newsbook",
+   "published": "2026-12-21T11:50:45+00:00",
+   "summary": "Malta International Airport recorded its 11 millionth passenger movement of 2026 on Monday morning, as a Ryanair flight from Rome Fiumicino arrived shortly before 9.40am. The passenger, identified by the airport as 'Mr E",
+   "image": "news-img/3073b441d6d7.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/21124820/11-Millionth-Passenger-1-e1797853766714.jpg"
   },
   {
    "id": "171cea4a9634",
@@ -409,17 +431,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/e687362dcf6810d34b301c49cbbca25e4b122d1b-1797694081-c27bcfab-1920x1280.jpeg"
   },
   {
-   "id": "6236050b8b3e",
-   "title": "Defunct bank must compensate firm that lost key client after freeze",
-   "url": "https://timesofmalta.com/article/defunct-bank-compensate-firm-lost-key-client-freeze.1138880",
-   "source": "Times of Malta",
-   "published": "2026-12-21T05:35:00+00:00",
-   "summary": "Satabank had its operations frozen by the MFSA in 2018. File photo",
-   "image": "news-img/6236050b8b3e.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/7dc4fc93057c02b2bd488cf611f1322b398d6141-1797788084-8a6395a1-1920x1280.jpg"
-  },
-  {
    "id": "11facf79aef1",
    "title": "Permit refused for Ta’ Kandja ODZ home, as illegal neighbour built in 1989 stays put",
    "url": "https://newsbook.com.mt/en/permit-refused-for-ta-kandja-odz-home-as-illegal-neighbour-built-in-1989-remains/",
@@ -462,17 +473,6 @@
    "image": "news-img/b9f27b97eba3.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20123500/WhatsApp-Image-2026-12-20-at-12.26.26-630x420.jpeg"
-  },
-  {
-   "id": "2f8ce3637355",
-   "title": "Rangers file police report as offroaders plough through qabru habitat",
-   "url": "https://newsbook.com.mt/en/rangers-file-police-report-as-offroaders-plough-through-qabru-habitat/",
-   "source": "Newsbook",
-   "published": "2026-12-20T11:33:47+00:00",
-   "summary": "The Malta Ranger Unit filed a police report after it spotted three offroad vehicles passing through Wied il-Baħrija, one of the few habitats of the endemic – and rare – qabru (Maltese freshwater crab).\nThe post Rangers f",
-   "image": "news-img/2f8ce3637355.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/12/12091038/Maltese-Freshwater-Crab_il-qabru-scaled.jpg"
   },
   {
    "id": "ecccd2c6135a",

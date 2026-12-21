@@ -1,7 +1,7 @@
 {
  "slug": "history-of-banking-and-money-in-malta",
- "date": "2026-12-22T10:30:00+00:00",
- "publish_at": "2026-12-22T10:25:00+00:00",
+ "date": "2026-12-22T06:30:00+00:00",
+ "publish_at": "2026-12-22T06:20:00+00:00",
  "preview": true,
  "topic": {
   "en": "Banking",
@@ -27,6 +27,27 @@
   "en": "Malta opened its first bank in June 1809, but the story of money on the islands starts much earlier, with a pawn house the Knights opened in 1598 that is still lending today. In between came private family banks, notes printed in scudi, a run on the banks that changed Maltese banking for good, and three currencies in under 200 years.\nHere is the whole story, with the Valletta buildings where it happened, a family tree of who became whom, and a short history of Maltese money from the scudo to the euro.",
   "mt": "Malta fetħet l-ewwel bank tagħha f'Ġunju 1809, imma l-istorja tal-flus fil-gżejjer tibda ħafna qabel, b'monti tar-rahan li l-Kavallieri fetħu fl-1598 u li għadu jsellef sal-lum. Bejniethom ġew banek privati tal-familja, karti stampati fi skudi, ġirja fuq il-banek li biddlet il-banek Maltin għal dejjem, u tliet muniti f'inqas minn 200 sena.\nHawn l-istorja kollha, bil-bini tal-Belt fejn ġrat, siġra tal-familja ta' min sar min, u storja qasira tal-flus Maltin mill-iskud sal-euro.",
   "it": "Malta aprì la sua prima banca nel giugno 1809, ma la storia del denaro sulle isole comincia molto prima, con un monte dei pegni aperto dai Cavalieri nel 1598 che presta ancora oggi. In mezzo ci sono banche private di famiglia, banconote stampate in scudi, una corsa agli sportelli che ha cambiato per sempre la banca maltese e tre monete in meno di 200 anni.\nEcco tutta la storia, con i palazzi della Valletta dove è successa, un albero genealogico di chi è diventato chi e una breve storia della moneta maltese dallo scudo all'euro."
+ },
+ "sponsor": {
+  "name": "wamo",
+  "gold": true,
+  "card": false,
+  "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=banking-history",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "Discover wamo",
+   "mt": "Skopri wamo",
+   "it": "Scopri wamo"
+  },
+  "text": {
+   "en": "This article is supported by wamo, the business account for SMEs across Europe.",
+   "mt": "Dan l-artiklu huwa appoġġjat minn wamo, il-kont tan-negozju għall-SMEs madwar l-Ewropa.",
+   "it": "Questo articolo è sostenuto da wamo, il conto business per le PMI in Europa."
+  }
  },
  "hero_video": "article-img/history-of-banking-and-money-in-malta/money-comic.mp4",
  "hero_photo": "money-comic.jpg",
@@ -531,6 +552,43 @@
       "url": "https://commons.wikimedia.org/wiki/File:Palazzo_Spinola,_Valletta.jpeg",
       "file": "File:Palazzo Spinola, Valletta.jpeg"
      }
+    },
+    {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "wamo",
+     "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=banking-history",
+     "badge": {
+      "en": "Gold Supporter",
+      "mt": "Gold Supporter",
+      "it": "Gold Supporter"
+     },
+     "image": "article-img/where-to-buy-currency-gold-silver-malta/06-brand.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "wamo, the business account for SMEs",
+      "mt": "wamo, il-kont tan-negozju għall-SMEs",
+      "it": "wamo, il conto business per le PMI"
+     },
+     "text": {
+      "en": "This story is supported by wamo, a new chapter of the same story: a business account for small and medium-sized companies across Europe, opened online in minutes, with multi-currency balances, cards, payments and currency exchange at live rates. wamo is an e-money institution licensed by the Finnish Financial Supervisory Authority.",
+      "mt": "Din l-istorja hija appoġġjata minn wamo, kapitlu ġdid tal-istess storja: kont tan-negozju għall-kumpaniji żgħar u medji madwar l-Ewropa, miftuħ online f'minuti, b'bilanċi f'diversi muniti, karti, pagamenti u kambju tal-flus b'rati live. wamo hija istituzzjoni tal-flus elettroniċi liċenzjata mill-Awtorità Finlandiża tas-Superviżjoni Finanzjarja.",
+      "it": "Questa storia è sostenuta da wamo, un nuovo capitolo della stessa storia: un conto business per le piccole e medie imprese in tutta Europa, aperto online in pochi minuti, con saldi in più valute, carte, pagamenti e cambio valuta a tassi in tempo reale. wamo è un istituto di moneta elettronica autorizzato dall'Autorità di vigilanza finanziaria finlandese."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Discover wamo",
+        "mt": "Skopri wamo",
+        "it": "Scopri wamo"
+       },
+       "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=banking-history"
+      }
+     ]
     }
    ]
   },
@@ -778,7 +836,7 @@
        "url": "https://www.centralbankmalta.org/"
       }
      ],
-     "image": "article-img/history-of-banking-and-money-in-malta/10.jpg",
+     "image": "article-img/history-of-banking-and-money-in-malta/11.jpg",
      "credit": {
       "author": "Frank Vincentz",
       "license": "CC BY-SA 3.0",
