@@ -1,0 +1,939 @@
+{
+ "slug": "history-of-banking-and-money-in-malta",
+ "date": "2026-12-22T10:30:00+00:00",
+ "publish_at": "2026-12-22T10:25:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Banking",
+  "mt": "Banek",
+  "it": "Banche"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "When did banking start in Malta? The first bank, its buildings and the story of Maltese money",
+  "mt": "Meta bdew il-banek f'Malta? L-ewwel bank, il-bini tiegħu u l-istorja tal-flus Maltin",
+  "it": "Quando è nata la banca a Malta? La prima banca, i suoi palazzi e la storia della moneta maltese"
+ },
+ "summary": {
+  "en": "From the Knights' pawn house of 1598 to the first bank of 1809, the run of 1973 and the euro: four centuries of Maltese banking, the buildings you can still visit and how scudi became euros.",
+  "mt": "Mill-monti tar-rahan tal-Kavallieri tal-1598 sal-ewwel bank tal-1809, il-ġirja fuq il-bank tal-1973 u l-euro: erba' sekli ta' banek Maltin, il-bini li għadek tista' żżur u kif l-iskudi saru ewro.",
+  "it": "Dal monte dei pegni dei Cavalieri del 1598 alla prima banca del 1809, alla corsa agli sportelli del 1973 e all'euro: quattro secoli di banca a Malta, i palazzi ancora visitabili e come gli scudi sono diventati euro."
+ },
+ "intro": {
+  "en": "Malta opened its first bank in June 1809, but the story of money on the islands starts much earlier, with a pawn house the Knights opened in 1598 that is still lending today. In between came private family banks, notes printed in scudi, a run on the banks that changed Maltese banking for good, and three currencies in under 200 years.\nHere is the whole story, with the Valletta buildings where it happened, a family tree of who became whom, and a short history of Maltese money from the scudo to the euro.",
+  "mt": "Malta fetħet l-ewwel bank tagħha f'Ġunju 1809, imma l-istorja tal-flus fil-gżejjer tibda ħafna qabel, b'monti tar-rahan li l-Kavallieri fetħu fl-1598 u li għadu jsellef sal-lum. Bejniethom ġew banek privati tal-familja, karti stampati fi skudi, ġirja fuq il-banek li biddlet il-banek Maltin għal dejjem, u tliet muniti f'inqas minn 200 sena.\nHawn l-istorja kollha, bil-bini tal-Belt fejn ġrat, siġra tal-familja ta' min sar min, u storja qasira tal-flus Maltin mill-iskud sal-euro.",
+  "it": "Malta aprì la sua prima banca nel giugno 1809, ma la storia del denaro sulle isole comincia molto prima, con un monte dei pegni aperto dai Cavalieri nel 1598 che presta ancora oggi. In mezzo ci sono banche private di famiglia, banconote stampate in scudi, una corsa agli sportelli che ha cambiato per sempre la banca maltese e tre monete in meno di 200 anni.\nEcco tutta la storia, con i palazzi della Valletta dove è successa, un albero genealogico di chi è diventato chi e una breve storia della moneta maltese dallo scudo all'euro."
+ },
+ "hero_query": "File:Monte di Sant' Anna with later joined houses.jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "Four centuries at a glance",
+    "mt": "Erba' sekli f'daqqa t'għajn",
+    "it": "Quattro secoli in breve"
+   },
+   "figure": {
+    "src": "article-img/history-of-banking-and-money-in-malta/timeline.jpg",
+    "alt": {
+     "en": "Timeline of banking and money in Malta from 1598 to 2008",
+     "mt": "Kronoloġija tal-banek u tal-flus f'Malta mill-1598 sal-2008",
+     "it": "Cronologia della banca e della moneta a Malta dal 1598 al 2008"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Before the banks: the Knights' treasury and pawn house",
+    "mt": "Qabel il-banek: it-teżor u l-monti tal-Kavallieri",
+    "it": "Prima delle banche: il tesoro e il monte dei pegni dei Cavalieri"
+   },
+   "intro": {
+    "en": "Under the Order of St John there was no bank as we know it. Merchants, wealthy families and religious orders lent money privately, and two public institutions, the Monte di Pietà and the Massa Frumentaria, the grain fund, did some of a bank's work.",
+    "mt": "Taħt l-Ordni ta' San Ġwann ma kienx hemm bank kif nafuh aħna. Negozjanti, familji sinjuri u ordnijiet reliġjużi kienu jsellfu l-flus privatament, u żewġ istituzzjonijiet pubbliċi, il-Monte di Pietà u l-Massa Frumentaria, il-fond tal-qamħ, kienu jagħmlu parti mix-xogħol ta' bank.",
+    "it": "Sotto l'Ordine di San Giovanni non c'era una banca come la intendiamo noi. Mercanti, famiglie ricche e ordini religiosi prestavano denaro privatamente, e due istituzioni pubbliche, il Monte di Pietà e la Massa Frumentaria, il fondo del grano, svolgevano parte del lavoro di una banca."
+   },
+   "items": [
+    {
+     "name": "Monte di Pietà",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1598",
+      "mt": "1598",
+      "it": "1598"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Merchants Street · the oldest lender still open",
+      "mt": "Triq il-Merkanti · l-eqdem min isellef li għadu miftuħ",
+      "it": "Merchants Street · il più antico prestatore ancora aperto"
+     },
+     "text": {
+      "en": "Two centuries before Malta had a bank, it had a pawn house. On 15 January 1598 the Portuguese knight Fra Manuel de Couros got the Grand Master's permission to open the Monte di Sant'Anna, which lent money at modest interest against gold, silver and other valuables, to keep poor families away from usurers. In 1787 it merged with the Monte della Redenzione degli Schiavi, a fund set up in 1607 to ransom Maltese captives, and became the Monte di Pietà e Redenzione. Since 1773 it has worked from this 16th-century building on Merchants Street, and it is still open today as part of the Inland Revenue Department.",
+      "mt": "Żewġ sekli qabel ma Malta kellha bank, kellha monti tar-rahan. Fil-15 ta' Jannar 1598 il-kavallier Portugiż Fra Manuel de Couros kiseb il-permess tal-Gran Mastru biex jiftaħ il-Monte di Sant'Anna, li kien isellef il-flus b'imgħax modest kontra deheb, fidda u oġġetti oħra ta' valur, biex il-familji foqra ma jaqgħux f'idejn l-użurarji. Fl-1787 ingħaqad mal-Monte della Redenzione degli Schiavi, fond imwaqqaf fl-1607 biex jifdi l-ilsiera Maltin, u sar il-Monte di Pietà e Redenzione. Mill-1773 jaħdem minn dan il-bini tas-seklu 16 fi Triq il-Merkanti, u għadu miftuħ sal-lum bħala parti mid-Dipartiment tat-Taxxi Interni.",
+      "it": "Due secoli prima di avere una banca, Malta aveva un monte dei pegni. Il 15 gennaio 1598 il cavaliere portoghese Fra Manuel de Couros ottenne dal Gran Maestro il permesso di aprire il Monte di Sant'Anna, che prestava denaro a interesse modesto in cambio di oro, argento e altri oggetti di valore, per tenere le famiglie povere lontane dagli usurai. Nel 1787 si fuse con il Monte della Redenzione degli Schiavi, un fondo creato nel 1607 per riscattare i prigionieri maltesi, diventando il Monte di Pietà e Redenzione. Dal 1773 lavora in questo edificio cinquecentesco di Merchants Street ed è ancora aperto oggi come parte del Dipartimento delle Entrate."
+     },
+     "points": [
+      {
+       "en": "Look for the façade at 46 Merchants Street",
+       "mt": "Fittex il-faċċata f'46, Triq il-Merkanti",
+       "it": "Cercate la facciata al 46 di Merchants Street"
+      },
+      {
+       "en": "It still lends against jewellery today",
+       "mt": "Għadu jsellef kontra ġojjelli sal-lum",
+       "it": "Presta ancora oggi su gioielli"
+      }
+     ],
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Monte di Pietà, Valletta, Malta.png",
+     "image_alt": "Monte di Pietà, Valletta",
+     "image": "article-img/history-of-banking-and-money-in-malta/01.jpg",
+     "credit": {
+      "author": "Continentaleurope",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monte_di_Piet%C3%A0,_Valletta,_Malta.png",
+      "file": "File:Monte di Pietà, Valletta, Malta.png"
+     }
+    },
+    {
+     "name": "Casa del Commun Tesoro",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1600s",
+      "mt": "1600s",
+      "it": "1600s"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Republic Square · the Knights' treasury",
+      "mt": "Pjazza Repubblika · it-teżor tal-Kavallieri",
+      "it": "Piazza della Repubblica · il tesoro dei Cavalieri"
+     },
+     "text": {
+      "en": "The House of the Common Treasury, facing the National Library, is where the Order of St John kept its accounts. The British went on using it for the Government Treasury and other public offices in the early 19th century, before it became home to the Casino Maltese, a gentlemen's club, in the early 20th century. Look for the large sundial and calendar on the façade facing Republic Street, the only one of its kind in Malta.",
+      "mt": "Id-Dar tat-Teżor Komuni, quddiem il-Librerija Nazzjonali, hija fejn l-Ordni ta' San Ġwann kien iżomm il-kontijiet tiegħu. L-Ingliżi baqgħu jużawha għat-Teżor tal-Gvern u għal uffiċini pubbliċi oħra fil-bidu tas-seklu 19, qabel ma saret is-sede tal-Casino Maltese, klabb tal-gentlemen, fil-bidu tas-seklu 20. Fittex l-arloġġ tax-xemx u l-kalendarju kbar fuq il-faċċata li tħares lejn Triq ir-Repubblika, l-uniku wieħed ta' dan it-tip f'Malta.",
+      "it": "La Casa del Commun Tesoro, di fronte alla Biblioteca Nazionale, è dove l'Ordine di San Giovanni teneva i suoi conti. Gli inglesi la usarono ancora per il Tesoro del governo e altri uffici pubblici all'inizio dell'Ottocento, prima che diventasse la sede del Casino Maltese, un circolo, all'inizio del Novecento. Cercate la grande meridiana con calendario sulla facciata verso Republic Street, l'unica del suo genere a Malta."
+     },
+     "points": [
+      {
+       "en": "Sit at Caffe Cordina next door and look up",
+       "mt": "Oqgħod f'Caffe Cordina ħdejha u ħares 'il fuq",
+       "it": "Sedetevi al Caffe Cordina accanto e alzate lo sguardo"
+      },
+      {
+       "en": "The building is a private club today",
+       "mt": "Illum il-bini huwa klabb privat",
+       "it": "Oggi l'edificio è un circolo privato"
+      }
+     ],
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Casa del Commun Tesoro, Valletta.jpeg",
+     "image_alt": "Casa del Commun Tesoro, Valletta",
+     "image": "article-img/history-of-banking-and-money-in-malta/02.jpg",
+     "credit": {
+      "author": "Continentaleurope",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Casa_del_Commun_Tesoro,_Valletta.jpeg",
+      "file": "File:Casa del Commun Tesoro, Valletta.jpeg"
+     }
+    },
+    {
+     "name": "The Knights' coins",
+     "locality": "Malta",
+     "badge": {
+      "en": "1530 to 1825",
+      "mt": "1530 to 1825",
+      "it": "1530 to 1825"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Scudo, tarì and grano",
+      "mt": "Skud, tarì u grano",
+      "it": "Scudo, tarì e grano"
+     },
+     "text": {
+      "en": "Under the Order of St John, Malta paid in scudi, tarì and grani: one scudo was worth 20 tarì or 240 grani. The coins carried the Order's cross and the Grand Master's arms, and Spanish, Sicilian and French money circulated alongside them. They outlived the Knights by a generation: only in 1825 did an imperial order in council bring in sterling, at £1 to 12 scudi. The scudo lives on as the ceremonial currency of the Sovereign Military Order of Malta.",
+      "mt": "Taħt l-Ordni ta' San Ġwann, Malta kienet tħallas bi skudi, tarì u grani: skud wieħed kien jiswa 20 tarì jew 240 grano. Il-muniti kellhom is-salib tal-Ordni u l-arma tal-Gran Mastru, u flus Spanjoli, Sqallin u Franċiżi kienu jiċċirkolaw magħhom. Damu għal ġenerazzjoni wara l-Kavallieri: biss fl-1825 ordni imperjali fil-kunsill daħħal l-isterlina, bil-£1 għal 12-il skud. L-iskud għadu jgħix bħala l-munita ċerimonjali tal-Ordni Militari Sovran ta' Malta.",
+      "it": "Sotto l'Ordine di San Giovanni, a Malta si pagava in scudi, tarì e grani: uno scudo valeva 20 tarì o 240 grani. Le monete portavano la croce dell'Ordine e lo stemma del Gran Maestro, e accanto a loro circolavano monete spagnole, siciliane e francesi. Sopravvissero ai Cavalieri per una generazione: solo nel 1825 un ordine imperiale in consiglio introdusse la sterlina, a 1 sterlina per 12 scudi. Lo scudo vive ancora come moneta cerimoniale del Sovrano Militare Ordine di Malta."
+     },
+     "points": [
+      {
+       "en": "See the real coins at the Central Bank's collection",
+       "mt": "Ara l-muniti veri fil-kollezzjoni tal-Bank Ċentrali",
+       "it": "Vedete le monete vere nella collezione della Banca Centrale"
+      },
+      {
+       "en": "1 scudo = 20 tarì = 240 grani",
+       "mt": "Skud = 20 tarì = 240 grano",
+       "it": "1 scudo = 20 tarì = 240 grani"
+      }
+     ],
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:2 Scudi di Ramon Despuig.jpg",
+     "image_alt": "Two scudi coin of Grand Master Ramon Despuig",
+     "image": "article-img/history-of-banking-and-money-in-malta/03.jpg",
+     "credit": {
+      "author": "Black91",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2_Scudi_di_Ramon_Despuig.jpg",
+      "file": "File:2 Scudi di Ramon Despuig.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "1809: Malta's first bank",
+    "mt": "1809: l-ewwel bank ta' Malta",
+    "it": "1809: la prima banca di Malta"
+   },
+   "intro": {
+    "en": "British rule and a trade boom brought institutional banking to the islands. Within 21 years Valletta had four banks, all within a few streets of each other.",
+    "mt": "Il-ħakma Ingliża u l-boom fil-kummerċ ġabu l-banek istituzzjonali fil-gżejjer. F'21 sena l-Belt kellha erba' banek, kollha ftit toroq 'il bogħod minn xulxin.",
+    "it": "Il governo britannico e il boom dei commerci portarono la banca istituzionale sulle isole. In 21 anni La Valletta aveva quattro banche, tutte a poche strade di distanza."
+   },
+   "items": [
+    {
+     "name": "Anglo-Maltese Bank",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1809",
+      "mt": "1809",
+      "it": "1809"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Malta's first bank",
+      "mt": "L-ewwel bank ta' Malta",
+      "it": "La prima banca di Malta"
+     },
+     "text": {
+      "en": "In June 1809, nine years after the Maltese asked to come under British protection, a group of British and Maltese merchants opened the Anglo-Maltese Bank under the governorship of Sir Alexander Ball. Napoleon's blockade of Europe had turned Malta into a busy trading hub, and the merchants needed a bank to match. The first one was housed on the ground floor of the Università, the islands' old civic council, whose seat on Merchants Street is the building we know as the Banca Giuratale. Over 80 founding shareholders signed its statute, most of them with British names, and the bank soon issued its own notes, first in scudi and later in sterling.",
+      "mt": "F'Ġunju 1809, disa' snin wara li l-Maltin talbu li jgħaddu taħt il-protezzjoni Ingliża, grupp ta' negozjanti Ingliżi u Maltin fetħu l-Anglo-Maltese Bank taħt il-gvernatur Sir Alexander Ball. L-imblokk ta' Napuljun fuq l-Ewropa kien biddel lil Malta f'ċentru kummerċjali mimli ħajja, u n-negozjanti kellhom bżonn bank adattat. L-ewwel bank kien fil-pjan terran tal-Università, il-kunsill ċiviku l-antik tal-gżejjer, li s-sede tiegħu fi Triq il-Merkanti hija l-bini li nafuh bħala l-Banca Giuratale. Aktar minn 80 azzjonist fundatur iffirmaw l-istatut tiegħu, il-biċċa l-kbira b'ismijiet Ingliżi, u l-bank malajr beda joħroġ il-karti tal-flus tiegħu, l-ewwel fi skudi u wara fi sterlina.",
+      "it": "Nel giugno 1809, nove anni dopo che i maltesi avevano chiesto la protezione britannica, un gruppo di mercanti inglesi e maltesi aprì la Anglo-Maltese Bank sotto il governatore Sir Alexander Ball. Il blocco napoleonico dell'Europa aveva fatto di Malta un vivace centro commerciale, e ai mercanti serviva una banca all'altezza. La prima sede fu il pianterreno dell'Università, l'antico consiglio civico delle isole, il cui palazzo in Merchants Street è l'edificio che conosciamo come Banca Giuratale. Oltre 80 soci fondatori firmarono lo statuto, per lo più con nomi inglesi, e la banca emise presto banconote proprie, prima in scudi e poi in sterline."
+     },
+     "points": [
+      {
+       "en": "Pictured: the Banca Giuratale, seat of the Università",
+       "mt": "Fir-ritratt: il-Banca Giuratale, sede tal-Università",
+       "it": "Nella foto: la Banca Giuratale, sede dell'Università"
+      },
+      {
+       "en": "It merged into the National Bank in 1946",
+       "mt": "Ingħaqad fin-National Bank fl-1946",
+       "it": "Confluì nella National Bank nel 1946"
+      }
+     ],
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Banca Giuratale, Valletta 001.jpg",
+     "image_alt": "The Banca Giuratale on Merchants Street, Valletta",
+     "image": "article-img/history-of-banking-and-money-in-malta/04.jpg",
+     "credit": {
+      "author": "Matthew Axiak",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Banca_Giuratale,_Valletta_001.jpg",
+      "file": "File:Banca Giuratale, Valletta 001.jpg"
+     }
+    },
+    {
+     "name": "Banco di Malta, Tagliaferro and Scicluna",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1812 to 1830",
+      "mt": "1812 to 1830",
+      "it": "1812 to 1830"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "The next three banks",
+      "mt": "It-tliet banek ta' wara",
+      "it": "Le tre banche successive"
+     },
+     "text": {
+      "en": "Three years later, on 1 May 1812, the Banco di Malta opened, with Maltese names such as the historian Onorato Bres and Vincenzo Borg, who led Maltese fighters against the French, among its shareholders. The same year the Genoese merchant Biagio Tagliaferro founded B. Tagliaferro e Figli, a private family bank. In 1830 came Josef Scicluna et Fils, set up on Old Theatre Street in Valletta and known as Sciclunas Bank from 1926. In 1833 the government added a savings bank, working closely with the Monte di Pietà. Four private banks, one small island: all four would later merge, in stages, into what became Bank of Valletta.",
+      "mt": "Tliet snin wara, fl-1 ta' Mejju 1812, fetaħ il-Banco di Malta, b'ismijiet Maltin bħall-istoriku Onorato Bres u Vincenzo Borg, li mexxa l-ġellieda Maltin kontra l-Franċiżi, fost l-azzjonisti tiegħu. L-istess sena n-negozjant Ġenoviż Biagio Tagliaferro waqqaf B. Tagliaferro e Figli, bank privat tal-familja. Fl-1830 ġie Josef Scicluna et Fils, imwaqqaf fi Triq it-Teatru l-Antik fil-Belt u magħruf bħala Sciclunas Bank mill-1926. Fl-1833 il-gvern żied bank tat-tfaddil, li kien jaħdem mill-qrib mal-Monte di Pietà. Erba' banek privati, gżira waħda żgħira: l-erbgħa li huma aktar tard ingħaqdu, f'fażijiet, f'dak li sar il-Bank of Valletta.",
+      "it": "Tre anni dopo, il 1° maggio 1812, aprì il Banco di Malta, con tra i soci nomi maltesi come lo storico Onorato Bres e Vincenzo Borg, che guidò i combattenti maltesi contro i francesi. Lo stesso anno il mercante genovese Biagio Tagliaferro fondò B. Tagliaferro e Figli, banca privata di famiglia. Nel 1830 arrivò Josef Scicluna et Fils, aperta in Old Theatre Street alla Valletta e nota come Sciclunas Bank dal 1926. Nel 1833 il governo aggiunse una cassa di risparmio, legata al Monte di Pietà. Quattro banche private, una piccola isola: tutte e quattro sarebbero poi confluite, per tappe, in quella che divenne Bank of Valletta."
+     },
+     "points": [
+      {
+       "en": "Pictured: Old Theatre Street, home of Scicluna's bank",
+       "mt": "Fir-ritratt: Triq it-Teatru l-Antik, fejn kien il-bank ta' Scicluna",
+       "it": "Nella foto: Old Theatre Street, sede della banca Scicluna"
+      },
+      {
+       "en": "Both Anglo-Maltese and Banco di Malta printed their own notes",
+       "mt": "Kemm l-Anglo-Maltese kif ukoll il-Banco di Malta stampaw il-karti tagħhom",
+       "it": "Sia l'Anglo-Maltese sia il Banco di Malta stampavano banconote proprie"
+      }
+     ],
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Malta - Valletta - Old Bakery Street - At Old Theatre Street - View South-East.jpg",
+     "image_alt": "Old Theatre Street, Valletta",
+     "image": "article-img/history-of-banking-and-money-in-malta/05.jpg",
+     "credit": {
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Old_Bakery_Street_-_At_Old_Theatre_Street_-_View_South-East.jpg",
+      "file": "File:Malta - Valletta - Old Bakery Street - At Old Theatre Street - View South-East.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Who became whom",
+    "mt": "Min sar min",
+    "it": "Chi è diventato chi"
+   },
+   "intro": {
+    "en": "Almost every bank on the high street today grew out of a handful of 19th and 20th-century names.",
+    "mt": "Kważi kull bank fit-toroq illum kiber minn ftit ismijiet tas-sekli 19 u 20.",
+    "it": "Quasi ogni banca di oggi è nata da una manciata di nomi dell'Ottocento e del Novecento."
+   },
+   "figure": {
+    "src": "article-img/history-of-banking-and-money-in-malta/family.jpg",
+    "alt": {
+     "en": "Family tree of Malta's banks",
+     "mt": "Siġra tal-familja tal-banek ta' Malta",
+     "it": "Albero genealogico delle banche maltesi"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "The 20th century: savings, mergers and a run on the bank",
+    "mt": "Is-seklu 20: tfaddil, għaqdiet u ġirja fuq il-bank",
+    "it": "Il Novecento: risparmio, fusioni e una corsa agli sportelli"
+   },
+   "intro": {
+    "en": "A Jesuit's savings bank, a merger after the war, a dramatic winter in 1973 and two nationalisations shaped the banks Malta uses today.",
+    "mt": "Bank tat-tfaddil ta' Ġiżwita, għaqda wara l-gwerra, xitwa drammatika fl-1973 u żewġ nazzjonalizzazzjonijiet sawru l-banek li Malta tuża llum.",
+    "it": "La cassa di risparmio di un gesuita, una fusione nel dopoguerra, un inverno drammatico nel 1973 e due nazionalizzazioni hanno plasmato le banche che Malta usa oggi."
+   },
+   "items": [
+    {
+     "name": "APS Bank",
+     "locality": "Valletta and Birkirkara",
+     "badge": {
+      "en": "1910",
+      "mt": "1910",
+      "it": "1910"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "A Jesuit's savings bank",
+      "mt": "Bank tat-tfaddil ta' Ġiżwita",
+      "it": "La cassa di risparmio di un gesuita"
+     },
+     "text": {
+      "en": "The Jesuit priest Fr Michael Vella founded the Apostleship of Prayer Savings Bank to teach working families to save, and it took its first deposits on 7 December 1910; its initials became the name APS. In 1914 it moved into APS House on St Paul Street in Valletta, its home until the early 21st century, and in 1948 its ownership passed to the Archdiocese of Malta. Today APS has its head office in Swatar, Birkirkara, branches across Malta and Gozo, and shares listed on the Malta Stock Exchange since 2022.",
+      "mt": "Il-qassis Ġiżwita Fr Michael Vella waqqaf l-Apostleship of Prayer Savings Bank biex jgħallem lill-familji tal-ħaddiema jfaddlu, u ħa l-ewwel depożiti tiegħu fis-7 ta' Diċembru 1910; l-inizjali tiegħu saru l-isem APS. Fl-1914 mar fl-APS House fi Triq San Pawl fil-Belt, fejn baqa' sal-bidu tas-seklu 21, u fl-1948 is-sjieda tiegħu għaddiet għand l-Arċidjoċesi ta' Malta. Illum APS għandu l-uffiċċju ewlieni fis-Swatar, Birkirkara, fergħat madwar Malta u Għawdex, u ishma fil-Borża ta' Malta mill-2022.",
+      "it": "Il gesuita padre Michael Vella fondò l'Apostleship of Prayer Savings Bank per insegnare alle famiglie operaie a risparmiare, e raccolse i primi depositi il 7 dicembre 1910; dalle sue iniziali nacque il nome APS. Nel 1914 si trasferì nella APS House di St Paul Street alla Valletta, sua sede fino all'inizio del XXI secolo, e nel 1948 la proprietà passò all'Arcidiocesi di Malta. Oggi APS ha la sede centrale a Swatar, Birkirkara, filiali a Malta e Gozo e azioni quotate alla Borsa di Malta dal 2022."
+     },
+     "points": [
+      {
+       "en": "Pictured: APS on Republic Street, Valletta",
+       "mt": "Fir-ritratt: APS fi Triq ir-Repubblika, il-Belt",
+       "it": "Nella foto: APS in Republic Street, La Valletta"
+      },
+      {
+       "en": "APS House is now home to Fondazzjoni Patrimonju Malti",
+       "mt": "L-APS House illum hija d-dar ta' Fondazzjoni Patrimonju Malti",
+       "it": "La APS House ospita oggi la Fondazzjoni Patrimonju Malti"
+      }
+     ],
+     "schema_type": "BankOrCreditUnion",
+     "image_query": "File:Malta - Valletta - Triq ir-Repubblika 19 ies.jpg",
+     "image_alt": "APS Bank branch on Republic Street, Valletta",
+     "url": "https://www.apsbank.com.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit the website",
+        "mt": "Żur is-sit",
+        "it": "Visita il sito"
+       },
+       "url": "https://www.apsbank.com.mt/"
+      }
+     ],
+     "image": "article-img/history-of-banking-and-money-in-malta/06.jpg",
+     "credit": {
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Triq_ir-Repubblika_19_ies.jpg",
+      "file": "File:Malta - Valletta - Triq ir-Repubblika 19 ies.jpg"
+     }
+    },
+    {
+     "name": "From National Bank to Bank of Valletta",
+     "locality": "Valletta and Santa Venera",
+     "badge": {
+      "en": "1946 to 1974",
+      "mt": "1946 to 1974",
+      "it": "1946 to 1974"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "A merger, a run and a new bank",
+      "mt": "Għaqda, ġirja fuq il-bank u bank ġdid",
+      "it": "Una fusione, una corsa agli sportelli e una nuova banca"
+     },
+     "text": {
+      "en": "In January 1946 the two oldest banks, Anglo-Maltese and Banco di Malta, merged into the National Bank of Malta, and Sciclunas Bank joined in 1949. In December 1973, after a televised address by Prime Minister Dom Mintoff on the state of the banks, depositors queued to withdraw their money from the National Bank and its subsidiary Tagliaferro. Parliament passed an emergency act and put the banks under a government council. On 22 March 1974 Mintoff announced the Bank of Valletta, which took over the National Bank's business on 25 March with 27 branches. Whether the run was real or engineered is still argued over, and former shareholders fought for compensation in the courts for decades; in 2024 the Times of Malta reported they were to be awarded over €111 million. BOV, now headquartered in Santa Venera, is Malta's largest bank.",
+      "mt": "F'Jannar 1946 l-eqdem żewġ banek, l-Anglo-Maltese u l-Banco di Malta, ingħaqdu fin-National Bank of Malta, u Sciclunas Bank ingħaqad fl-1949. F'Diċembru 1973, wara diskors fuq it-televiżjoni tal-Prim Ministru Duminku Mintoff dwar l-istat tal-banek, id-depożitanti għamlu kju biex jiġbdu flushom min-National Bank u mis-sussidjarja tiegħu Tagliaferro. Il-Parlament għadda liġi ta' emerġenza u poġġa l-banek taħt kunsill tal-gvern. Fit-22 ta' Marzu 1974 Mintoff ħabbar il-Bank of Valletta, li ħa f'idejh in-negozju tan-National Bank fil-25 ta' Marzu b'27 fergħa. Jekk il-ġirja kinitx vera jew orkestrata għadu argument, u l-azzjonisti ta' qabel ġġieldu għal kumpens fil-qrati għal għexieren ta' snin; fl-2024 it-Times of Malta rrappurtat li kienu se jingħataw aktar minn €111-il miljun. Il-BOV, illum b'kwartieri ġenerali f'Santa Venera, huwa l-akbar bank ta' Malta.",
+      "it": "Nel gennaio 1946 le due banche più antiche, Anglo-Maltese e Banco di Malta, si fusero nella National Bank of Malta, e Sciclunas Bank si unì nel 1949. Nel dicembre 1973, dopo un discorso televisivo del primo ministro Dom Mintoff sullo stato delle banche, i depositanti fecero la fila per ritirare i propri soldi dalla National Bank e dalla sua controllata Tagliaferro. Il Parlamento approvò una legge d'emergenza e affidò le banche a un consiglio governativo. Il 22 marzo 1974 Mintoff annunciò la Bank of Valletta, che il 25 marzo rilevò l'attività della National Bank con 27 filiali. Se la corsa agli sportelli fosse reale o pilotata è ancora oggetto di dibattito, e gli ex azionisti hanno lottato per decenni in tribunale per un indennizzo; nel 2024 il Times of Malta ha riferito che avrebbero ricevuto oltre 111 milioni di euro. BOV, oggi con sede a Santa Venera, è la più grande banca di Malta."
+     },
+     "points": [
+      {
+       "en": "BOV's flagship branch stands on Republic Street at St John Street",
+       "mt": "Il-fergħa ewlenija tal-BOV tinsab fi Triq ir-Repubblika ma' Triq San Ġwann",
+       "it": "La filiale storica di BOV è in Republic Street, all'angolo con St John Street"
+      },
+      {
+       "en": "BOV sold 20% to Banco di Sicilia in 1975",
+       "mt": "Il-BOV biegħ 20% lil Banco di Sicilia fl-1975",
+       "it": "Nel 1975 BOV cedette il 20% al Banco di Sicilia"
+      }
+     ],
+     "schema_type": "BankOrCreditUnion",
+     "image_query": "File:Valletta Republic Square.jpeg",
+     "image_alt": "Republic Square, Valletta",
+     "url": "https://www.bov.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit the website",
+        "mt": "Żur is-sit",
+        "it": "Visita il sito"
+       },
+       "url": "https://www.bov.com/"
+      }
+     ],
+     "image": "article-img/history-of-banking-and-money-in-malta/07.jpg",
+     "credit": {
+      "author": "User:illuminatusds",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Valletta_Republic_Square.jpeg",
+      "file": "File:Valletta Republic Square.jpeg"
+     }
+    },
+    {
+     "name": "From Barclays to Mid-Med to HSBC",
+     "locality": "Valletta and Qormi",
+     "badge": {
+      "en": "1925 to 1999",
+      "mt": "1925 to 1999",
+      "it": "1925 to 1999"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "The other big bank",
+      "mt": "Il-bank il-kbir l-ieħor",
+      "it": "L-altra grande banca"
+     },
+     "text": {
+      "en": "The second branch of Malta's banking family tree started with foreign banks. The Anglo-Egyptian Bank opened in Malta in the 19th century and in 1925 became part of Barclays Bank Dominion, Colonial and Overseas, later Barclays Bank International. In 1975 the government nationalised Barclays' Maltese business as Mid-Med Bank, buying out Barclays' remaining stake in 1979. In June 1999 HSBC, through Midland Bank, bought 70.03% of Mid-Med, then Malta's largest commercial bank, and renamed it HSBC Bank Malta. The circle is turning again: in 2025 HSBC agreed to sell that 70% stake to Greece's CrediaBank for €200 million, a deal its CEO expects to close in 2027, subject to regulatory approval.",
+      "mt": "It-tieni fergħa tas-siġra tal-familja tal-banek Maltin bdiet b'banek barranin. L-Anglo-Egyptian Bank fetaħ f'Malta fis-seklu 19 u fl-1925 sar parti minn Barclays Bank Dominion, Colonial and Overseas, aktar tard Barclays Bank International. Fl-1975 il-gvern nazzjonalizza n-negozju Malti ta' Barclays bħala Mid-Med Bank, u xtara s-sehem li kien fadal ta' Barclays fl-1979. F'Ġunju 1999 HSBC, permezz ta' Midland Bank, xtara 70.03% ta' Mid-Med, dak iż-żmien l-akbar bank kummerċjali ta' Malta, u semmieh HSBC Bank Malta. Iċ-ċirku qed idur mill-ġdid: fl-2025 HSBC qabel li jbigħ dak is-sehem ta' 70% lill-bank Grieg CrediaBank għal €200 miljun, ftehim li l-CEO tiegħu jistenna jingħalaq fl-2027, soġġett għall-approvazzjoni tar-regolaturi.",
+      "it": "Il secondo ramo dell'albero genealogico delle banche maltesi nacque con banche estere. La Anglo-Egyptian Bank aprì a Malta nell'Ottocento e nel 1925 entrò a far parte di Barclays Bank Dominion, Colonial and Overseas, poi Barclays Bank International. Nel 1975 il governo nazionalizzò l'attività maltese di Barclays come Mid-Med Bank, rilevando nel 1979 la quota residua di Barclays. Nel giugno 1999 HSBC, tramite Midland Bank, acquistò il 70,03% di Mid-Med, allora la più grande banca commerciale di Malta, ribattezzandola HSBC Bank Malta. Il cerchio gira di nuovo: nel 2025 HSBC ha accettato di vendere quel 70% alla greca CrediaBank per 200 milioni di euro, operazione che il suo CEO prevede di chiudere nel 2027, previa approvazione delle autorità."
+     },
+     "points": [
+      {
+       "en": "Its registered office is on Archbishop Street, Valletta",
+       "mt": "L-uffiċċju reġistrat tiegħu jinsab fi Triq l-Arċisqof, il-Belt",
+       "it": "La sede legale è in Archbishop Street, La Valletta"
+      },
+      {
+       "en": "Minority shareholders were offered €1.44 a share",
+       "mt": "L-azzjonisti minoritarji ġew offruti €1.44 għal kull sehem",
+       "it": "Agli azionisti di minoranza sono stati offerti 1,44 euro per azione"
+      }
+     ],
+     "schema_type": "BankOrCreditUnion",
+     "image_query": "File:Malta - Valletta - Triq l-Arcisqof+Misrah San Gorg 01 ies.jpg",
+     "image_alt": "Archbishop Street and St George's Square, Valletta",
+     "url": "https://www.hsbc.com.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit the website",
+        "mt": "Żur is-sit",
+        "it": "Visita il sito"
+       },
+       "url": "https://www.hsbc.com.mt/"
+      }
+     ],
+     "image": "article-img/history-of-banking-and-money-in-malta/08.jpg",
+     "credit": {
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Triq_l-Arcisqof%2BMisrah_San_Gorg_01_ies.jpg",
+      "file": "File:Malta - Valletta - Triq l-Arcisqof+Misrah San Gorg 01 ies.jpg"
+     }
+    },
+    {
+     "name": "Lombard Bank",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1955 / 1969",
+      "mt": "1955 / 1969",
+      "it": "1955 / 1969"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "A bank in a baroque palazzo",
+      "mt": "Bank f'palazz barokk",
+      "it": "Una banca in un palazzo barocco"
+     },
+     "text": {
+      "en": "Lombard started in 1955, when the UK's Lombard North Central took deposits in Malta through local agents, and became Lombard Bank (Malta) in 1969. The Maltese government bought into it in 1975 and 1981 and still holds a large stake. Its head office is one of the finest bank buildings on the islands: the Republic Street wing of Palazzo Spinola, which Lombard bought in the 1970s and later reunited with the St Frederick Street wing, restoring the stonework, balustrades and barrel-vaulted ceilings.",
+      "mt": "Lombard beda fl-1955, meta Lombard North Central tar-Renju Unit beda jieħu depożiti f'Malta permezz ta' aġenti lokali, u sar Lombard Bank (Malta) fl-1969. Il-gvern Malti xtara ishma fih fl-1975 u fl-1981 u għadu jżomm sehem kbir. L-uffiċċju ewlieni tiegħu huwa wieħed mill-isbaħ bini ta' banek fil-gżejjer: il-ġwienaħ ta' Triq ir-Repubblika tal-Palazzo Spinola, li Lombard xtara fis-snin 70 u aktar tard għaqqad mal-ġwienaħ ta' Triq San Federiku, u rrestawra l-ġebla, il-gallariji u s-soqfa bil-volta.",
+      "it": "Lombard nacque nel 1955, quando la britannica Lombard North Central iniziò a raccogliere depositi a Malta tramite agenti locali, e divenne Lombard Bank (Malta) nel 1969. Il governo maltese entrò nel capitale nel 1975 e nel 1981 e ne detiene ancora una quota importante. La sede centrale è uno dei più begli edifici bancari delle isole: l'ala di Republic Street di Palazzo Spinola, acquistata da Lombard negli anni Settanta e poi riunita all'ala di St Frederick Street, con pietra, balaustre e volte a botte restaurate."
+     },
+     "points": [
+      {
+       "en": "Palazzo Spinola is at 67 Republic Street",
+       "mt": "Il-Palazzo Spinola jinsab f'67, Triq ir-Repubblika",
+       "it": "Palazzo Spinola è al 67 di Republic Street"
+      },
+      {
+       "en": "Listed on the Malta Stock Exchange",
+       "mt": "Elenkat fil-Borża ta' Malta",
+       "it": "Quotata alla Borsa di Malta"
+      }
+     ],
+     "schema_type": "BankOrCreditUnion",
+     "image_query": "File:Palazzo Spinola, Valletta.jpeg",
+     "image_alt": "Palazzo Spinola, Lombard Bank's head office in Valletta",
+     "url": "https://www.lombardmalta.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit the website",
+        "mt": "Żur is-sit",
+        "it": "Visita il sito"
+       },
+       "url": "https://www.lombardmalta.com/"
+      }
+     ],
+     "image": "article-img/history-of-banking-and-money-in-malta/09.jpg",
+     "credit": {
+      "author": "Continentaleurope",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Palazzo_Spinola,_Valletta.jpeg",
+      "file": "File:Palazzo Spinola, Valletta.jpeg"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "From scudo to euro: the story of Maltese money",
+    "mt": "Mill-iskud sal-euro: l-istorja tal-flus Maltin",
+    "it": "Dallo scudo all'euro: la storia della moneta maltese"
+   },
+   "intro": {
+    "en": "Malta has changed its money four times in 200 years. For most of the British period the islands simply used sterling, and it was only in 1914, when war broke out and people began hoarding coins, that the government printed the first Maltese notes.",
+    "mt": "Malta biddlet il-flus tagħha erba' darbiet f'200 sena. Għall-biċċa l-kbira taż-żmien Ingliż il-gżejjer sempliċement użaw l-isterlina, u kien biss fl-1914, meta faqqgħet il-gwerra u n-nies bdew jaħbu l-muniti, li l-gvern stampa l-ewwel karti Maltin.",
+    "it": "Malta ha cambiato moneta quattro volte in 200 anni. Per gran parte del periodo britannico le isole usarono semplicemente la sterlina, e solo nel 1914, quando scoppiò la guerra e la gente cominciò a tesaurizzare le monete, il governo stampò le prime banconote maltesi."
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Money",
+       "mt": "Flus",
+       "it": "Moneta"
+      }
+     },
+     {
+      "label": {
+       "en": "What it was worth",
+       "mt": "Kemm kienet tiswa",
+       "it": "Quanto valeva"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": {
+       "en": "Until 1825",
+       "mt": "Sal-1825",
+       "it": "Fino al 1825"
+      },
+      "cells": [
+       {
+        "p": {
+         "en": "Scudo, tarì, grano (the Knights)",
+         "mt": "Skud, tarì, grano (il-Kavallieri)",
+         "it": "Scudo, tarì, grano (i Cavalieri)"
+        }
+       },
+       {
+        "p": "1 scudo = 20 tarì = 240 grani"
+       }
+      ]
+     },
+     {
+      "name": "1825",
+      "cells": [
+       {
+        "p": {
+         "en": "Sterling replaces the old coins",
+         "mt": "L-isterlina tieħu post il-muniti l-qodma",
+         "it": "La sterlina sostituisce le vecchie monete"
+        }
+       },
+       {
+        "p": "£1 = 12 scudi"
+       }
+      ]
+     },
+     {
+      "name": "1914",
+      "cells": [
+       {
+        "p": {
+         "en": "First Government of Malta notes, a wartime emergency issue",
+         "mt": "L-ewwel karti tal-Gvern ta' Malta, ħruġ ta' emerġenza fil-gwerra",
+         "it": "Prime banconote del Governo di Malta, emissione d'emergenza di guerra"
+        }
+       },
+       {
+        "p": {
+         "en": "5 shillings to £10",
+         "mt": "5 xelini sa £10",
+         "it": "Da 5 scellini a 10 sterline"
+        }
+       }
+      ]
+     },
+     {
+      "name": "1949",
+      "cells": [
+       {
+        "p": {
+         "en": "Malta's own pound notes under a currency board",
+         "mt": "Karti tal-lira Maltija taħt currency board",
+         "it": "Banconote maltesi in sterline con un currency board"
+        }
+       },
+       {
+        "p": {
+         "en": "At par with sterling",
+         "mt": "Daqs l-isterlina",
+         "it": "Alla pari con la sterlina"
+        }
+       }
+      ]
+     },
+     {
+      "name": "1968",
+      "cells": [
+       {
+        "p": {
+         "en": "Central Bank of Malta takes over note issue",
+         "mt": "Il-Bank Ċentrali ta' Malta jieħu f'idejh il-ħruġ tal-karti",
+         "it": "La Banca Centrale di Malta assume l'emissione"
+        }
+       },
+       {
+        "p": {
+         "en": "Still 20 shillings to the pound",
+         "mt": "Għadhom 20 xelin għal lira",
+         "it": "Ancora 20 scellini per sterlina"
+        }
+       }
+      ]
+     },
+     {
+      "name": "1972",
+      "cells": [
+       {
+        "p": {
+         "en": "Decimal Maltese pound; the sterling peg ends in July",
+         "mt": "Lira Maltija deċimali; l-irbit mal-isterlina jintemm f'Lulju",
+         "it": "Lira maltese decimale; a luglio finisce l'aggancio alla sterlina"
+        }
+       },
+       {
+        "p": {
+         "en": "100 cents, 1,000 mils",
+         "mt": "100 ċenteżmu, 1,000 mil",
+         "it": "100 centesimi, 1.000 mils"
+        }
+       }
+      ]
+     },
+     {
+      "name": "1986",
+      "cells": [
+       {
+        "p": {
+         "en": "'Lira' becomes the official name in English too",
+         "mt": "'Lira' issir l-isem uffiċjali bl-Ingliż ukoll",
+         "it": "'Lira' diventa il nome ufficiale anche in inglese"
+        }
+       },
+       {
+        "p": "Lm"
+       }
+      ]
+     },
+     {
+      "name": "2005",
+      "cells": [
+       {
+        "p": {
+         "en": "The lira joins ERM II on 2 May",
+         "mt": "Il-lira tidħol fl-ERM II fit-2 ta' Mejju",
+         "it": "La lira entra nell'ERM II il 2 maggio"
+        }
+       },
+       {
+        "p": {
+         "en": "Pegged to the euro",
+         "mt": "Marbuta mal-euro",
+         "it": "Agganciata all'euro"
+        }
+       }
+      ]
+     },
+     {
+      "name": "2008",
+      "best": [
+       1
+      ],
+      "cells": [
+       {
+        "p": {
+         "en": "The euro, from 1 January",
+         "mt": "L-euro, mill-1 ta' Jannar",
+         "it": "L'euro, dal 1° gennaio"
+        }
+       },
+       {
+        "p": "€1 = Lm0.4293 (Lm1 ≈ €2.33)"
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "The Maltese name 'lira' and the English 'pound' were used side by side until 1986. Lira coins could be exchanged at the Central Bank until 1 February 2010 and notes until 31 January 2018.",
+     "mt": "L-isem Malti 'lira' u l-Ingliż 'pound' intużaw flimkien sal-1986. Il-muniti tal-liri setgħu jinbidlu fil-Bank Ċentrali sal-1 ta' Frar 2010 u l-karti sal-31 ta' Jannar 2018.",
+     "it": "Il nome maltese 'lira' e quello inglese 'pound' convissero fino al 1986. Le monete in lire si potevano cambiare alla Banca Centrale fino al 1° febbraio 2010, le banconote fino al 31 gennaio 2018."
+    }
+   },
+   "items": [
+    {
+     "name": "Central Bank of Malta",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1968",
+      "mt": "1968",
+      "it": "1968"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "St James's Bastion · Castille Place",
+      "mt": "Is-Sur ta' San Ġakbu · Pjazza Kastilja",
+      "it": "Bastione di San Giacomo · Piazza Castiglia"
+     },
+     "text": {
+      "en": "Malta's central bank opened on 17 April 1968, four years after independence, and took over the issue of banknotes that June. It moved into the former Vernon United Services Club, a building completed in 1924 on St James's Bastion, one of the highest points of Valletta, and bought it from the government in 2004. From here it managed the Maltese currency: when the peg to sterling ended in July 1972 the Bank began setting the rate against a basket of currencies, and in 2008 it handed monetary policy to the Eurosystem, of which it is now a member.",
+      "mt": "Il-bank ċentrali ta' Malta fetaħ fis-17 ta' April 1968, erba' snin wara l-indipendenza, u ħa f'idejh il-ħruġ tal-karti tal-flus f'Ġunju ta' dik is-sena. Mar fil-bini tal-ex Vernon United Services Club, mitmum fl-1924 fuq is-Sur ta' San Ġakbu, wieħed mill-ogħla postijiet tal-Belt, u xtrah mingħand il-gvern fl-2004. Minn hawn immaniġġja l-munita Maltija: meta l-irbit mal-isterlina ntemm f'Lulju 1972 il-Bank beda jiffissa r-rata kontra basket ta' muniti, u fl-2008 għadda l-politika monetarja lill-Eurosistema, li llum huwa membru tagħha.",
+      "it": "La banca centrale di Malta aprì il 17 aprile 1968, quattro anni dopo l'indipendenza, e da giugno assunse l'emissione delle banconote. Si insediò nell'ex Vernon United Services Club, edificio completato nel 1924 sul Bastione di San Giacomo, uno dei punti più alti della Valletta, che acquistò dal governo nel 2004. Da qui gestì la moneta maltese: quando nel luglio 1972 finì l'aggancio alla sterlina, la Banca iniziò a fissare il cambio su un paniere di valute, e nel 2008 passò la politica monetaria all'Eurosistema, di cui oggi fa parte."
+     },
+     "points": [
+      {
+       "en": "Next door: the Malta Stock Exchange in the old Garrison Chapel",
+       "mt": "Ħdejh: il-Borża ta' Malta fil-Kappella l-antika tal-Garrison",
+       "it": "Accanto: la Borsa di Malta nell'antica Garrison Chapel"
+      },
+      {
+       "en": "Lira notes could be exchanged here until 31 January 2018",
+       "mt": "Il-karti tal-liri setgħu jinbidlu hawn sal-31 ta' Jannar 2018",
+       "it": "Le banconote in lire si potevano cambiare qui fino al 31 gennaio 2018"
+      }
+     ],
+     "schema_type": "BankOrCreditUnion",
+     "image_query": "File:Malta - Valletta - Triq il-Papa Piju V - Central Bank of Malta 03 ies.jpg",
+     "image_alt": "Central Bank of Malta, Valletta",
+     "url": "https://www.centralbankmalta.org/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit the website",
+        "mt": "Żur is-sit",
+        "it": "Visita il sito"
+       },
+       "url": "https://www.centralbankmalta.org/"
+      }
+     ],
+     "image": "article-img/history-of-banking-and-money-in-malta/10.jpg",
+     "credit": {
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Triq_il-Papa_Piju_V_-_Central_Bank_of_Malta_03_ies.jpg",
+      "file": "File:Malta - Valletta - Triq il-Papa Piju V - Central Bank of Malta 03 ies.jpg"
+     }
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "en": "Read: the new euro banknotes and the story of the first ones",
+      "mt": "Aqra: il-karti l-ġodda tal-euro u l-istorja tal-ewwel wħud",
+      "it": "Leggi: le nuove banconote in euro e la storia delle prime"
+     },
+     "href": "#article/new-euro-banknotes-rivers-and-birds",
+     "url": "https://comparemalta.ai/en/articles/new-euro-banknotes-rivers-and-birds/"
+    },
+    {
+     "label": {
+      "en": "See: what if the new euro were Maltese?",
+      "mt": "Ara: x'kieku l-euro l-ġdid kien Malti?",
+      "it": "Guarda: e se il nuovo euro fosse maltese?"
+     },
+     "href": "#article/malta-euro-banknotes-concept",
+     "url": "https://comparemalta.ai/en/articles/malta-euro-banknotes-concept/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Photos of buildings and coins come from Wikimedia Commons under free licences and are credited on each picture; the timeline and family tree are our own. Dates follow the Central Bank of Malta, the banks' own histories and University of Malta research. The National Bank of Malta case remains politically sensitive, and we have reported it as the courts and the press have recorded it.",
+  "mt": "Ir-ritratti tal-bini u tal-muniti ġejjin minn Wikimedia Commons b'liċenzji ħielsa u għandhom il-kreditu fuq kull stampa; il-kronoloġija u s-siġra tal-familja huma tagħna. Id-dati jsegwu lill-Bank Ċentrali ta' Malta, l-istorja tal-banek stess u r-riċerka tal-Università ta' Malta. Il-każ tan-National Bank of Malta jibqa' politikament sensittiv, u rrappurtajnieh kif irreġistrawh il-qrati u l-istampa.",
+  "it": "Le foto di edifici e monete provengono da Wikimedia Commons con licenze libere e sono accreditate su ogni immagine; la cronologia e l'albero genealogico sono nostri. Le date seguono la Banca Centrale di Malta, le storie delle banche e le ricerche dell'Università di Malta. Il caso della National Bank of Malta resta politicamente sensibile e lo abbiamo riportato come lo hanno registrato i tribunali e la stampa."
+ },
+ "outro_links": [
+  {
+   "label": {
+    "en": "Read: the new euro banknotes and the story of the first ones",
+    "mt": "Aqra: il-karti l-ġodda tal-euro u l-istorja tal-ewwel wħud",
+    "it": "Leggi: le nuove banconote in euro e la storia delle prime"
+   },
+   "href": "#article/new-euro-banknotes-rivers-and-birds",
+   "url": "https://comparemalta.ai/en/articles/new-euro-banknotes-rivers-and-birds/"
+  },
+  {
+   "label": {
+    "en": "See: what if the new euro were Maltese?",
+    "mt": "Ara: x'kieku l-euro l-ġdid kien Malti?",
+    "it": "Guarda: e se il nuovo euro fosse maltese?"
+   },
+   "href": "#article/malta-euro-banknotes-concept",
+   "url": "https://comparemalta.ai/en/articles/malta-euro-banknotes-concept/"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Central Bank of Malta: our history",
+   "url": "https://www.centralbankmalta.org/our-history"
+  },
+  {
+   "name": "Central Bank of Malta: history of premises",
+   "url": "https://www.centralbankmalta.org/history-of-premises"
+  },
+  {
+   "name": "Central Bank of Malta: final withdrawal of the Maltese lira",
+   "url": "https://www.centralbankmalta.org/final-withdrawal-maltese-lira"
+  },
+  {
+   "name": "ECB: Malta's euro changeover",
+   "url": "https://www.ecb.europa.eu/euro/changeover/malta/html/index.en.html"
+  },
+  {
+   "name": "University of Malta: Malta's first bank (J. F. Grima, 2019)",
+   "url": "https://www.um.edu.mt/library/oar/handle/123456789/52539"
+  },
+  {
+   "name": "University of Malta: the first joint stock banks in Malta",
+   "url": "https://www.um.edu.mt/library/oar/handle/123456789/24837"
+  },
+  {
+   "name": "Wikipedia: Monte di Pietà (Malta)",
+   "url": "https://en.wikipedia.org/wiki/Monte_di_Piet%C3%A0_(Malta)"
+  },
+  {
+   "name": "Wikipedia: Monte della Redenzione degli Schiavi",
+   "url": "https://en.wikipedia.org/wiki/Monte_della_Redenzione_degli_Schiavi"
+  },
+  {
+   "name": "Wikipedia: Casa del Commun Tesoro",
+   "url": "https://en.wikipedia.org/wiki/Casa_del_Commun_Tesoro"
+  },
+  {
+   "name": "Wikipedia: Banca Giuratale (Valletta)",
+   "url": "https://en.wikipedia.org/wiki/Banca_Giuratale_(Valletta)"
+  },
+  {
+   "name": "Wikipedia: Maltese scudo",
+   "url": "https://en.wikipedia.org/wiki/Maltese_scudo"
+  },
+  {
+   "name": "Wikipedia: Maltese lira",
+   "url": "https://en.wikipedia.org/wiki/Maltese_lira"
+  },
+  {
+   "name": "Wikipedia: Bank of Valletta",
+   "url": "https://en.wikipedia.org/wiki/Bank_of_Valletta"
+  },
+  {
+   "name": "MaltaToday: When the Central Bank played a central role (2012)",
+   "url": "https://maltatoday.com.mt/news/national/18355/national-bank-of-malta-when-the-central-bank-played-a-central-role-20120521"
+  },
+  {
+   "name": "MaltaToday: BOV history timeline (2009)",
+   "url": "https://archive.maltatoday.com.mt/2009/03/29/t9.html"
+  },
+  {
+   "name": "Times of Malta: National Bank saga, shareholders to be awarded over €111 million (2024)",
+   "url": "https://www.pressreader.com/malta/times-of-malta-1409/20240327/281487871351706"
+  },
+  {
+   "name": "HSBC Malta: our history in Malta",
+   "url": "https://about.hsbc.com.mt/"
+  },
+  {
+   "name": "Malta Business Weekly: CrediaBank takeover expected in Q2 2027",
+   "url": "https://maltabusinessweekly.com/hsbc-malta-posts-resilient-first-half-results-as-ceo-expects-crediabank-takeover-to-close-in-q2-2027/30737/"
+  },
+  {
+   "name": "MaltaToday: CrediaBank to acquire HSBC Malta for €200 million",
+   "url": "https://www.maltatoday.com.mt/news/national/137066/crediabank_to_acquire_hsbc_malta_for_200_million"
+  },
+  {
+   "name": "Wikipedia: APS Bank",
+   "url": "https://en.wikipedia.org/wiki/APS_Bank"
+  },
+  {
+   "name": "Fondazzjoni Patrimonju Malti: APS House",
+   "url": "https://www.patrimonju.org/fpm-visit-fondazzjoni-patrimonju-malti"
+  },
+  {
+   "name": "Wikipedia: Lombard Bank",
+   "url": "https://en.wikipedia.org/wiki/Lombard_Bank"
+  },
+  {
+   "name": "Lombard Bank: our heritage, Palazzo Spinola",
+   "url": "https://www.lombardmalta.com/en/our-heritage"
+  },
+  {
+   "name": "Banknote World: Malta's banknotes",
+   "url": "https://www.banknoteworld.com/blog/malta-a-hidden-gem-in-the-mediterranean/"
+  }
+ ],
+ "_preview": true,
+ "author": "Kevin Falzon",
+ "hero_image": "article-img/history-of-banking-and-money-in-malta/hero.jpg?v=cd33e41e",
+ "hero_credit": {
+  "author": "Continentaleurope",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Monte_di_Sant%27_Anna_with_later_joined_houses.jpg",
+  "file": "File:Monte di Sant' Anna with later joined houses.jpg"
+ }
+}

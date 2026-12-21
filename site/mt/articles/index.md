@@ -2,6 +2,7 @@
 
 Gwidi, klassifiki u analiżi minn CompareMalta.ai biex tgħix, tiekol u tibbankja aħjar f'Malta.
 
+- [Meta bdew il-banek f'Malta? L-ewwel bank, il-bini tiegħu u l-istorja tal-flus Maltin](https://comparemalta.ai/mt/articles/history-of-banking-and-money-in-malta/) (2026-12-22): Mill-monti tar-rahan tal-Kavallieri tal-1598 sal-ewwel bank tal-1809, il-ġirja fuq il-bank tal-1973 u l-euro: erba' sekli ta' banek Maltin, il-bini li għadek tista' żżur u kif l-iskudi saru ewro.
 - [10 kafejiet sbieħ f'Malta u Għawdex](https://comparemalta.ai/mt/articles/10-beautiful-cafes-in-malta/) (2026-12-22): Saqaf impinġi fil-Belt, te ta' waranofsinhar f'ġnien ta' palazz, terrazzin fuq is-swar tal-Imdina u bar tas-snin 20 f'Għawdex: il-kafejiet li jixirqilhom deviżjoni din ix-xitwa.
 - [L-aktar 15-il rumanz grafiku moqri fid-dinja, u kif il-komiks kibru](https://comparemalta.ai/mt/articles/15-most-read-graphic-novels-in-the-world/) (2026-12-21): Minn Maus, Watchmen u Persepolis sa Heartstopper, flimkien ma' pijunier tal-ġurnaliżmu bil-komiks imwieled Malta u żewġ kotba rakkomandati bis-sħiħ mill-Blue: ir-rumanzi grafiċi li taqra d-dinja, u kif twieldet il-forma.
 - [Kif tieħu l-aħjar self personali f'Malta: ir-rati tal-lum, kalkulatur u l-punteġġ tal-kreditu tiegħek](https://comparemalta.ai/mt/articles/best-personal-loan-malta-rates-credit-score/) (2026-12-21): Is-self mingħajr garanzija jibda minn 4.75%, dak aħdar minn 3.25%. Ikkalkula l-pagament tiegħek, ara x'jiċċekkjaw il-banek fir-Reġistru Ċentrali tal-Kreditu, u applika bil-karti t-tajba.
