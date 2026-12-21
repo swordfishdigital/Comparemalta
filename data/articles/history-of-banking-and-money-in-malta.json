@@ -39,14 +39,14 @@
    "it": "Gold Supporter"
   },
   "cta": {
-   "en": "Discover wamo",
-   "mt": "Skopri wamo",
-   "it": "Scopri wamo"
+   "en": "Get a wamo POS",
+   "mt": "Ikseb POS ta' wamo",
+   "it": "Richiedi un POS wamo"
   },
   "text": {
-   "en": "This article is supported by wamo, the business account for SMEs across Europe.",
-   "mt": "Dan l-artiklu huwa appoġġjat minn wamo, il-kont tan-negozju għall-SMEs madwar l-Ewropa.",
-   "it": "Questo articolo è sostenuto da wamo, il conto business per le PMI in Europa."
+   "en": "This article is supported by wamo: the business account and POS that let Maltese cafés, restaurants and shops get paid by card and phone.",
+   "mt": "Dan l-artiklu huwa appoġġjat minn wamo: il-kont tan-negozju u l-POS li jħallu lill-kafejiet, ristoranti u ħwienet Maltin jitħallsu bil-karta u bil-mowbajl.",
+   "it": "Questo articolo è sostenuto da wamo: il conto business e il POS con cui caffè, ristoranti e negozi maltesi incassano con carta e telefono."
   }
  },
  "hero_video": "money-comic.mp4",
@@ -494,34 +494,34 @@
      "promo": true,
      "gold": true,
      "no_map": true,
-     "name": "wamo",
+     "name": "wamo POS",
      "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=banking-history",
      "badge": {
       "en": "Gold Supporter",
       "mt": "Gold Supporter",
       "it": "Gold Supporter"
      },
-     "image": "article-img/where-to-buy-currency-gold-silver-malta/06-brand.jpg",
+     "image": "article-img/history-of-banking-and-money-in-malta/wamo-pos.jpg",
      "credit": {
       "own": true,
       "author": "CompareMalta.ai"
      },
      "image_alt": {
-      "en": "wamo, the business account for SMEs",
-      "mt": "wamo, il-kont tan-negozju għall-SMEs",
-      "it": "wamo, il conto business per le PMI"
+      "en": "Paying by phone on a wamo POS terminal at a café counter in Valletta",
+      "mt": "Ħlas bil-mowbajl fuq terminal POS ta' wamo f'kafè fil-Belt",
+      "it": "Pagamento con il telefono su un terminale POS wamo al banco di un caffè alla Valletta"
      },
      "text": {
-      "en": "This story is supported by wamo, a new chapter of the same story: a business account for small and medium-sized companies across Europe, opened online in minutes, with multi-currency balances, cards, payments and currency exchange at live rates. wamo is an e-money institution licensed by the Finnish Financial Supervisory Authority.",
-      "mt": "Din l-istorja hija appoġġjata minn wamo, kapitlu ġdid tal-istess storja: kont tan-negozju għall-kumpaniji żgħar u medji madwar l-Ewropa, miftuħ online f'minuti, b'bilanċi f'diversi muniti, karti, pagamenti u kambju tal-flus b'rati live. wamo hija istituzzjoni tal-flus elettroniċi liċenzjata mill-Awtorità Finlandiża tas-Superviżjoni Finanzjarja.",
-      "it": "Questa storia è sostenuta da wamo, un nuovo capitolo della stessa storia: un conto business per le piccole e medie imprese in tutta Europa, aperto online in pochi minuti, con saldi in più valute, carte, pagamenti e cambio valuta a tassi in tempo reale. wamo è un istituto di moneta elettronica autorizzato dall'Autorità di vigilanza finanziaria finlandese."
+      "en": "This story is supported by wamo, and its next chapter is being written at the counter. From cafés in Valletta to restaurants in Gozo, Maltese businesses take card and phone payments on a wamo POS. The POS Pro prints receipts at the till, the pocket-sized POS Lite goes to the table, the terrace or the delivery van, and the day's takings usually land in the wamo business account by the next business morning, with every sale visible in the app as it happens. Terminals are ordered straight from the wamo app, with support in Maltese and English.",
+      "mt": "Din l-istorja hija appoġġjata minn wamo, u l-kapitlu li jmiss tagħha qed jinkiteb fuq il-kontatur. Minn kafejiet fil-Belt sa ristoranti f'Għawdex, in-negozji Maltin jaċċettaw ħlasijiet bil-karta u bil-mowbajl fuq POS ta' wamo. Il-POS Pro jistampa l-irċevuti fil-kaxxa, il-POS Lite żgħir imur sal-mejda, it-terrazzin jew il-vann tal-konsenja, u d-dħul tal-ġurnata normalment jasal fil-kont tan-negozju ta' wamo sal-għodwa tal-jum tax-xogħol ta' wara, b'kull bejgħ jidher fl-app hekk kif isir. It-terminals jiġu ordnati direttament mill-app ta' wamo, b'appoġġ bil-Malti u bl-Ingliż.",
+      "it": "Questa storia è sostenuta da wamo, e il suo prossimo capitolo si scrive al bancone. Dai caffè della Valletta ai ristoranti di Gozo, le attività maltesi accettano pagamenti con carta e telefono su un POS wamo. Il POS Pro stampa gli scontrini alla cassa, il tascabile POS Lite arriva al tavolo, in terrazza o sul furgone delle consegne, e l'incasso della giornata arriva di solito sul conto business wamo entro la mattina del giorno lavorativo successivo, con ogni vendita visibile nell'app in tempo reale. I terminali si ordinano direttamente dall'app wamo, con assistenza in maltese e inglese."
      },
      "actions": [
       {
        "label": {
-        "en": "Discover wamo",
-        "mt": "Skopri wamo",
-        "it": "Scopri wamo"
+        "en": "Get a wamo POS",
+        "mt": "Ikseb POS ta' wamo",
+        "it": "Richiedi un POS wamo"
        },
        "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=banking-history"
       }
