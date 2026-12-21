@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:47:45+00:00",
+ "generated": "2026-12-21T15:52:11+00:00",
  "ok": 33,
  "total": 35,
  "feeds": {
@@ -36,48 +36,48 @@
   "news.Times of Malta": {
    "status": "ok",
    "count": 20,
-   "at": "2026-12-21T12:47:22+00:00",
+   "at": "2026-12-21T15:51:49+00:00",
    "note": ""
   },
   "news.Malta Today": {
    "status": "stale",
-   "at": "2026-12-21T12:47:22+00:00",
+   "at": "2026-12-21T15:51:49+00:00",
    "note": "403 Client Error: Forbidden for url: https://www.maltatoday.com.mt/rss/news"
   },
   "news.Newsbook": {
    "status": "ok",
    "count": 10,
-   "at": "2026-12-21T12:47:22+00:00",
+   "at": "2026-12-21T15:51:49+00:00",
    "note": ""
   },
   "news.Lovin Malta": {
    "status": "ok",
    "count": 12,
-   "at": "2026-12-21T12:47:22+00:00",
+   "at": "2026-12-21T15:51:49+00:00",
    "note": ""
   },
   "news.Business Now": {
    "status": "ok",
    "count": 10,
-   "at": "2026-12-21T12:47:22+00:00",
+   "at": "2026-12-21T15:51:49+00:00",
    "note": ""
   },
   "news.Newsbook Business": {
    "status": "ok",
    "count": 10,
-   "at": "2026-12-21T12:47:22+00:00",
+   "at": "2026-12-21T15:51:49+00:00",
    "note": ""
   },
   "news.images": {
    "status": "ok",
    "count": 62,
-   "at": "2026-12-21T12:47:22+00:00",
+   "at": "2026-12-21T15:51:51+00:00",
    "note": ""
   },
   "articles": {
    "status": "ok",
    "count": 31,
-   "at": "2026-12-21T12:47:40+00:00",
+   "at": "2026-12-21T15:52:09+00:00",
    "note": "31 articles, 235 pictures"
   },
   "restaurants": {
@@ -196,7 +196,7 @@
   "fxcompare": {
    "status": "ok",
    "count": 61,
-   "at": "2026-12-21T12:47:45+00:00",
+   "at": "2026-12-21T15:52:11+00:00",
    "note": "8/8 currencies live"
   },
   "newsletter": {
@@ -208,7 +208,7 @@
   "seo": {
    "status": "ok",
    "count": 51,
-   "at": "2026-12-21T12:47:45+00:00",
+   "at": "2026-12-21T15:52:11+00:00",
    "note": "51 static pages in 3 languages, sitemap, robots, llms.txt"
   }
  }
