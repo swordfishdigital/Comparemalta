@@ -28,7 +28,12 @@
   "mt": "Malta fetħet l-ewwel bank tagħha f'Ġunju 1809, imma l-istorja tal-flus fil-gżejjer tibda ħafna qabel, b'monti tar-rahan li l-Kavallieri fetħu fl-1598 u li għadu jsellef sal-lum. Bejniethom ġew banek privati tal-familja, karti stampati fi skudi, ġirja fuq il-banek li biddlet il-banek Maltin għal dejjem, u tliet muniti f'inqas minn 200 sena.\nHawn l-istorja kollha, bil-bini tal-Belt fejn ġrat, siġra tal-familja ta' min sar min, u storja qasira tal-flus Maltin mill-iskud sal-euro.",
   "it": "Malta aprì la sua prima banca nel giugno 1809, ma la storia del denaro sulle isole comincia molto prima, con un monte dei pegni aperto dai Cavalieri nel 1598 che presta ancora oggi. In mezzo ci sono banche private di famiglia, banconote stampate in scudi, una corsa agli sportelli che ha cambiato per sempre la banca maltese e tre monete in meno di 200 anni.\nEcco tutta la storia, con i palazzi della Valletta dove è successa, un albero genealogico di chi è diventato chi e una breve storia della moneta maltese dallo scudo all'euro."
  },
- "hero_query": "File:Monte di Sant' Anna with later joined houses.jpg",
+ "hero_video": "article-img/history-of-banking-and-money-in-malta/money-comic.mp4",
+ "hero_photo": "money-comic.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
  "sections": [
   {
    "heading": {
@@ -42,15 +47,6 @@
      "en": "Timeline of banking and money in Malta from 1598 to 2008",
      "mt": "Kronoloġija tal-banek u tal-flus f'Malta mill-1598 sal-2008",
      "it": "Cronologia della banca e della moneta a Malta dal 1598 al 2008"
-    }
-   },
-   "video": {
-    "src": "article-img/history-of-banking-and-money-in-malta/money-comic.mp4",
-    "poster": "article-img/history-of-banking-and-money-in-malta/money-comic.jpg",
-    "caption": {
-     "en": "Watch: the money of Malta in one minute, as a comic",
-     "mt": "Ara: il-flus ta' Malta f'minuta, bħala komiks",
-     "it": "Guarda: la moneta di Malta in un minuto, a fumetti"
     }
    }
   },
@@ -938,11 +934,5 @@
  ],
  "_preview": true,
  "author": "Kevin Falzon",
- "hero_image": "article-img/history-of-banking-and-money-in-malta/hero.jpg?v=cd33e41e",
- "hero_credit": {
-  "author": "Continentaleurope",
-  "license": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Monte_di_Sant%27_Anna_with_later_joined_houses.jpg",
-  "file": "File:Monte di Sant' Anna with later joined houses.jpg"
- }
+ "hero_image": "article-img/history-of-banking-and-money-in-malta/money-comic.jpg"
 }

@@ -4,8 +4,6 @@ Dal monte dei pegni dei Cavalieri del 1598 alla prima banca del 1809, alla corsa
 
 ## Quattro secoli in breve
 
-[Video](https://comparemalta.ai/article-img/history-of-banking-and-money-in-malta/money-comic.mp4)
-
 ![Cronologia della banca e della moneta a Malta dal 1598 al 2008](https://comparemalta.ai/article-img/history-of-banking-and-money-in-malta/timeline.jpg)
 
 ## Prima delle banche: il tesoro e il monte dei pegni dei Cavalieri

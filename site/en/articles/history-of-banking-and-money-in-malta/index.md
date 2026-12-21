@@ -4,8 +4,6 @@ From the Knights' pawn house of 1598 to the first bank of 1809, the run of 1973 
 
 ## Four centuries at a glance
 
-[Video](https://comparemalta.ai/article-img/history-of-banking-and-money-in-malta/money-comic.mp4)
-
 ![Timeline of banking and money in Malta from 1598 to 2008](https://comparemalta.ai/article-img/history-of-banking-and-money-in-malta/timeline.jpg)
 
 ## Before the banks: the Knights' treasury and pawn house
