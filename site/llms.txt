@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-20T10:06:23+00:00
+Last updated: 2026-12-21T06:35:35+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [How to get the best personal loan in Malta: today's rates, a calculator and your credit score](https://comparemalta.ai/en/articles/best-personal-loan-malta-rates-credit-score/) (2026-12-21)
 - [15 books to read this winter, from Elif Shafak and Murakami to Malta's best](https://comparemalta.ai/en/articles/15-books-to-read-this-winter/) (2026-12-20)
 - [Malta's most-followed YouTube channels and most-listened podcasts](https://comparemalta.ai/en/articles/malta-most-followed-youtube-channels-podcasts/) (2026-12-19)
 - [Where to buy currency, gold and silver in Malta, in person and online](https://comparemalta.ai/en/articles/where-to-buy-currency-gold-silver-malta/) (2026-12-18)

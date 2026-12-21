@@ -1,10 +1,10 @@
 # Best Business Accounts in Malta
 
-_Updated 20 December 2026 · https://comparemalta.ai/en/business-accounts/_
+_Updated 21 December 2026 · https://comparemalta.ai/en/business-accounts/_
 
 ## Quick answer
 
-We compare 5 business accounts from 2 providers in Malta, checked 20 December 2026. Top pick: Revolut Business Basic (8.8/10 Blue score). Lowest monthly fee: wamo Freemium at €0.
+We compare 5 business accounts from 2 providers in Malta, checked 21 December 2026. Top pick: Revolut Business Basic (8.8/10 Blue score). Lowest monthly fee: wamo Freemium at €0.
 
 ## Full comparison
 
@@ -29,11 +29,11 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best business accounts in Malta right now?**
 
-On 20 December 2026, Revolut Business Basic has the highest Blue score in our comparison (8.8/10), with monthly fee of €10.00.
+On 21 December 2026, Revolut Business Basic has the highest Blue score in our comparison (8.8/10), with monthly fee of €10.00.
 
 **Which business accounts has the lowest monthly fee?**
 
-wamo Freemium has the lowest monthly fee at €0 (checked 20 December 2026).
+wamo Freemium has the lowest monthly fee at €0 (checked 21 December 2026).
 
 **How does CompareMalta.ai rank business accounts?**
 
@@ -41,7 +41,7 @@ Every product gets a Blue score from 0 to 10 from these weights: Monthly fee 70%
 
 **How often are these business accounts updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 20 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 21 December 2026.
 
 ## Sources
 

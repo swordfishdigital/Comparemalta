@@ -1,10 +1,10 @@
 # Mutui Casa a Malta: confronto e migliori offerte
 
-_Aggiornato il 20 dicembre 2026 · https://comparemalta.ai/it/mortgages/_
+_Aggiornato il 21 dicembre 2026 · https://comparemalta.ai/it/mortgages/_
 
 ## Risposta rapida
 
-Confrontiamo 5 offerte di mutui casa di 4 fornitori a Malta, verificate il 20 dicembre 2026. Prima scelta per ogni opzione: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2,10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1,50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2,45%); Variable: BNF Bank Home Loan (variable) (2,70%).
+Confrontiamo 5 offerte di mutui casa di 4 fornitori a Malta, verificate il 21 dicembre 2026. Prima scelta per ogni opzione: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2,10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1,50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2,45%); Variable: BNF Bank Home Loan (variable) (2,70%).
 
 ## Confronto completo
 
@@ -30,7 +30,7 @@ Prima nascondiamo i prodotti non adatti alle tue esigenze (importo, durata, anti
 
 **Qual è la migliore offerta di mutui casa a Malta in questo momento?**
 
-Prima scelta per ogni opzione: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2,10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1,50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2,45%); Variable: BNF Bank Home Loan (variable) (2,70%). Il 20 dicembre 2026, Bank of Valletta HomeFirst ha il Blue score più alto del nostro confronto (10,0/10), con tasso pari a 1,50%.
+Prima scelta per ogni opzione: Fixed 2Y: BNF Bank Home Loan (2-year fixed) (2,10%); Fixed 3Y, then variable: Bank of Valletta HomeFirst (1,50%); Fixed 5Y, then variable: APS Bank Fixed Interest Rate Home Loan (2,45%); Variable: BNF Bank Home Loan (variable) (2,70%). Il 21 dicembre 2026, Bank of Valletta HomeFirst ha il Blue score più alto del nostro confronto (10,0/10), con tasso pari a 1,50%.
 
 **Come classifica CompareMalta.ai le offerte di mutui casa?**
 
@@ -38,7 +38,7 @@ Ogni prodotto riceve un Blue score da 0 a 10 con questi pesi: Tasso 100%. Le cla
 
 **Ogni quanto vengono aggiornati questi dati?**
 
-Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 20 dicembre 2026.
+Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 21 dicembre 2026.
 
 ## Fonti
 

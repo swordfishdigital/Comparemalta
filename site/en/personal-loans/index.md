@@ -1,10 +1,10 @@
 # Best Personal Loans in Malta
 
-_Updated 20 December 2026 · https://comparemalta.ai/en/personal-loans/_
+_Updated 21 December 2026 · https://comparemalta.ai/en/personal-loans/_
 
 ## Quick answer
 
-We compare 4 personal loans from 3 providers in Malta, checked 20 December 2026. Top pick: Bank of Valletta Personal Loan (10.0/10 Blue score). Lowest APRC: Bank of Valletta Personal Loan at 4.90%.
+We compare 4 personal loans from 3 providers in Malta, checked 21 December 2026. Top pick: Bank of Valletta Personal Loan (10.0/10 Blue score). Lowest APRC: Bank of Valletta Personal Loan at 4.90%.
 
 ## Full comparison
 
@@ -27,11 +27,11 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best personal loans in Malta right now?**
 
-On 20 December 2026, Bank of Valletta Personal Loan has the highest Blue score in our comparison (10.0/10), with APRC of 4.90%.
+On 21 December 2026, Bank of Valletta Personal Loan has the highest Blue score in our comparison (10.0/10), with APRC of 4.90%.
 
 **Which personal loans has the lowest APRC?**
 
-Bank of Valletta Personal Loan has the lowest APRC at 4.90% (checked 20 December 2026).
+Bank of Valletta Personal Loan has the lowest APRC at 4.90% (checked 21 December 2026).
 
 **How does CompareMalta.ai rank personal loans?**
 
@@ -39,7 +39,7 @@ Every product gets a Blue score from 0 to 10 from these weights: APRC 100%. Rank
 
 **How often are these personal loans updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 20 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 21 December 2026.
 
 ## Sources
 

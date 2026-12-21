@@ -1,10 +1,10 @@
 # Ristoranti a Malta: confronto e migliori offerte
 
-_Aggiornato il 20 dicembre 2026 · https://comparemalta.ai/it/restaurants/_
+_Aggiornato il 21 dicembre 2026 · https://comparemalta.ai/it/restaurants/_
 
 ## Risposta rapida
 
-Confrontiamo 13 offerte di ristoranti di 13 fornitori a Malta, verificate il 20 dicembre 2026. Le assicurazioni non hanno un punteggio complessivo: coperture, franchigie ed esclusioni cambiano, quindi confronta le condizioni di polizza e non solo il prezzo di partenza.
+Confrontiamo 13 offerte di ristoranti di 13 fornitori a Malta, verificate il 21 dicembre 2026. Le assicurazioni non hanno un punteggio complessivo: coperture, franchigie ed esclusioni cambiano, quindi confronta le condizioni di polizza e non solo il prezzo di partenza.
 
 ## Confronto completo
 
@@ -37,7 +37,7 @@ Le assicurazioni non hanno un punteggio complessivo: coperture, franchigie ed es
 
 **Ogni quanto vengono aggiornati questi dati?**
 
-Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 20 dicembre 2026.
+Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 21 dicembre 2026.
 
 ## Fonti
 

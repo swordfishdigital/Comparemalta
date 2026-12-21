@@ -1,10 +1,10 @@
 # L-aħjar Tfaddil u Depożiti Fissi f'Malta
 
-_Aġġornat 20 Diċembru 2026 · https://comparemalta.ai/mt/savings/_
+_Aġġornat 21 Diċembru 2026 · https://comparemalta.ai/mt/savings/_
 
 ## Tweġiba qasira
 
-Inqabblu 7 prodotti ta' Tfaddil u Depożiti Fissi minn 5-il fornitur f'Malta, iċċekkjati 20 Diċembru 2026. L-ewwel għażla għal kull għażla: 12 xhur: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 xhur: MeDirect Fixed Term Deposit 2 Years (2.40%).
+Inqabblu 7 prodotti ta' Tfaddil u Depożiti Fissi minn 5-il fornitur f'Malta, iċċekkjati 21 Diċembru 2026. L-ewwel għażla għal kull għażla: 12 xhur: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 xhur: MeDirect Fixed Term Deposit 2 Years (2.40%).
 
 ## Paragun sħiħ
 
@@ -27,7 +27,7 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Tfaddil u Depożiti Fissi f'Malta bħalissa?**
 
-L-ewwel għażla għal kull għażla: 12 xhur: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 xhur: MeDirect Fixed Term Deposit 2 Years (2.40%). Fil-20 Diċembru 2026, MeDirect Fixed Term Deposit 2 Years għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'rata ta' 2.40%.
+L-ewwel għażla għal kull għażla: 12 xhur: MeDirect Fixed Term Deposit 1 Year (2.35%); 24 xhur: MeDirect Fixed Term Deposit 2 Years (2.40%). Fil-21 Diċembru 2026, MeDirect Fixed Term Deposit 2 Years għandu l-ogħla Blue score fil-paragun tagħna (10.0/10), b'rata ta' 2.40%.
 
 **Kif jikklassifika CompareMalta.ai Tfaddil u Depożiti Fissi?**
 
@@ -35,7 +35,7 @@ Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Rata 100%. Il-k
 
 **Kemm-il darba jiġu aġġornati dawn il-Tfaddil u Depożiti Fissi?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-20 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-21 Diċembru 2026.
 
 ## Sorsi
 
