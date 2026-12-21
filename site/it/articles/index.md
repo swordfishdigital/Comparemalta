@@ -2,6 +2,7 @@
 
 Guide, classifiche e approfondimenti di CompareMalta.ai per vivere, mangiare e gestire i soldi meglio a Malta.
 
+- [10 bei caffè a Malta e Gozo](https://comparemalta.ai/it/articles/10-beautiful-cafes-in-malta/) (2026-12-22): Un soffitto dipinto alla Valletta, il tè in un giardino di palazzo, una terrazza sulle mura di Mdina e un bar anni Venti a Gozo: i caffè per cui vale la deviazione quest'inverno.
 - [I 15 romanzi a fumetti più letti al mondo, e come il fumetto è diventato adulto](https://comparemalta.ai/it/articles/15-most-read-graphic-novels-in-the-world/) (2026-12-21): Da Maus, Watchmen e Persepolis a Heartstopper, con un pioniere del giornalismo a fumetti nato a Malta e due libri vivamente consigliati dal Blue: i romanzi a fumetti che legge il mondo, e come è nata la forma.
 - [Come ottenere il miglior prestito personale a Malta: i tassi di oggi, un calcolatore e il tuo punteggio di credito](https://comparemalta.ai/it/articles/best-personal-loan-malta-rates-credit-score/) (2026-12-21): I prestiti senza garanzie partono dal 4,75%, quelli green dal 3,25%. Calcola la rata, scopri cosa controllano le banche nel Registro Centrale dei Crediti e fai domanda con i documenti giusti.
 - [15 libri da leggere quest'inverno, da Elif Shafak e Murakami al meglio di Malta](https://comparemalta.ai/it/articles/15-books-to-read-this-winter/) (2026-12-20): Una libreria che vende libri proibiti, i romanzi più discussi dell'anno, un libro essenziale su IA e potere e cinque libri di autori maltesi o su Malta: la nostra lista di letture per l'inverno.

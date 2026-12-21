@@ -1885,5 +1885,114 @@
   },
   "v": 3,
   "crop": null
+ },
+ "10-beautiful-cafes-in-malta/hero": {
+  "query": "File:Valletta Cafe Cordina.jpg",
+  "credit": {
+   "author": "Andrzej Otrębski",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Valletta_Cafe_Cordina.jpg",
+   "file": "File:Valletta Cafe Cordina.jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/01": {
+  "query": "File:Valletta, Piazza St. Paul.jpg",
+  "credit": {
+   "author": "Cosal",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Valletta,_Piazza_St._Paul.jpg",
+   "file": "File:Valletta, Piazza St. Paul.jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/02": {
+  "query": "https://phoeniciamalta.com/media/1rjlzws0/palm-court-lounge.jpeg?width=2000&height=1500&quality=80&v=1dc134d596764b0",
+  "credit": {
+   "site": "phoeniciamalta.com",
+   "url": "https://www.phoeniciamalta.com/palm-court-lounge/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-beautiful-cafes-in-malta/03": {
+  "query": "File:Palazzo Parisio in July 2025 01.jpg",
+  "credit": {
+   "author": "Continentaleurope",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Palazzo_Parisio_in_July_2025_01.jpg",
+   "file": "File:Palazzo Parisio in July 2025 01.jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/04": {
+  "query": "File:Decoration Independence square Victoria Gozo Malta 2014 1.jpg",
+  "credit": {
+   "author": "Karelj",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Decoration_Independence_square_Victoria_Gozo_Malta_2014_1.jpg",
+   "file": "File:Decoration Independence square Victoria Gozo Malta 2014 1.jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/05": {
+  "query": "File:Malta - Valletta - Upper Barrakka Gardens 29 Terraced Arches 1661.jpg",
+  "credit": {
+   "author": "Txllxt TxllxT",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Upper_Barrakka_Gardens_29_Terraced_Arches_1661.jpg",
+   "file": "File:Malta - Valletta - Upper Barrakka Gardens 29 Terraced Arches 1661.jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/06": {
+  "query": "File:Fontanella Tea Garden Mdina Malta (3).jpg",
+  "credit": {
+   "author": "Benreis",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fontanella_Tea_Garden_Mdina_Malta_(3).jpg",
+   "file": "File:Fontanella Tea Garden Mdina Malta (3).jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/07": {
+  "query": "File:Mellieha Bay from Mellieha 3.jpg",
+  "credit": {
+   "author": "John Cummings",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mellieha_Bay_from_Mellieha_3.jpg",
+   "file": "File:Mellieha Bay from Mellieha 3.jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/08": {
+  "query": "File:Sunset in the Msida Marina Bay.jpg",
+  "credit": {
+   "author": "Status Post",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sunset_in_the_Msida_Marina_Bay.jpg",
+   "file": "File:Sunset in the Msida Marina Bay.jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/09": {
+  "query": "File:Lovely Costa Rican Lot Sixty One V60 pourover at Velasquez and Van Wezel (35966488055).jpg",
+  "credit": {
+   "author": "Bex Walton",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lovely_Costa_Rican_Lot_Sixty_One_V60_pourover_at_Velasquez_and_Van_Wezel_(35966488055).jpg",
+   "file": "File:Lovely Costa Rican Lot Sixty One V60 pourover at Velasquez and Van Wezel (35966488055).jpg"
+  },
+  "v": 2
+ },
+ "10-beautiful-cafes-in-malta/10": {
+  "query": "Sliema seafront Malta",
+  "credit": {
+   "author": "Alan C",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tign%C3%A9_Seafront,_Tas-Sliema,_Malta_-_panoramio_(4).jpg",
+   "file": "File:Tigné Seafront, Tas-Sliema, Malta - panoramio (4).jpg"
+  },
+  "v": 2
  }
 }

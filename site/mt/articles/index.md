@@ -2,6 +2,7 @@
 
 Gwidi, klassifiki u analiżi minn CompareMalta.ai biex tgħix, tiekol u tibbankja aħjar f'Malta.
 
+- [10 kafejiet sbieħ f'Malta u Għawdex](https://comparemalta.ai/mt/articles/10-beautiful-cafes-in-malta/) (2026-12-22): Saqaf impinġi fil-Belt, te ta' waranofsinhar f'ġnien ta' palazz, terrazzin fuq is-swar tal-Imdina u bar tas-snin 20 f'Għawdex: il-kafejiet li jixirqilhom deviżjoni din ix-xitwa.
 - [L-aktar 15-il rumanz grafiku moqri fid-dinja, u kif il-komiks kibru](https://comparemalta.ai/mt/articles/15-most-read-graphic-novels-in-the-world/) (2026-12-21): Minn Maus, Watchmen u Persepolis sa Heartstopper, flimkien ma' pijunier tal-ġurnaliżmu bil-komiks imwieled Malta u żewġ kotba rakkomandati bis-sħiħ mill-Blue: ir-rumanzi grafiċi li taqra d-dinja, u kif twieldet il-forma.
 - [Kif tieħu l-aħjar self personali f'Malta: ir-rati tal-lum, kalkulatur u l-punteġġ tal-kreditu tiegħek](https://comparemalta.ai/mt/articles/best-personal-loan-malta-rates-credit-score/) (2026-12-21): Is-self mingħajr garanzija jibda minn 4.75%, dak aħdar minn 3.25%. Ikkalkula l-pagament tiegħek, ara x'jiċċekkjaw il-banek fir-Reġistru Ċentrali tal-Kreditu, u applika bil-karti t-tajba.
 - [15-il ktieb x'taqra din ix-xitwa, minn Elif Shafak u Murakami sal-aqwa ta' Malta](https://comparemalta.ai/mt/articles/15-books-to-read-this-winter/) (2026-12-20): Ħanut tal-kotba li jbigħ kotba pprojbiti, l-aktar rumanzi li ssemmew din is-sena, ktieb essenzjali dwar l-AI u l-poter, u ħames kotba minn kittieba Maltin jew dwar Malta: il-lista tagħna tal-qari għax-xitwa.

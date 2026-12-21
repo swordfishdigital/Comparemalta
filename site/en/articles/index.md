@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [10 beautiful cafés in Malta and Gozo](https://comparemalta.ai/en/articles/10-beautiful-cafes-in-malta/) (2026-12-22): A painted ceiling in Valletta, afternoon tea in a palace garden, a terrace on the walls of Mdina and a 1920s bar in Gozo: the cafés worth a detour this winter.
 - [The 15 most-read graphic novels in the world, and how comics grew up](https://comparemalta.ai/en/articles/15-most-read-graphic-novels-in-the-world/) (2026-12-21): From Maus, Watchmen and Persepolis to Heartstopper, plus a Maltese-born pioneer of comics journalism and two books strongly recommended by the Blue: the graphic novels the world reads, and how the form was born.
 - [How to get the best personal loan in Malta: today's rates, a calculator and your credit score](https://comparemalta.ai/en/articles/best-personal-loan-malta-rates-credit-score/) (2026-12-21): Unsecured loans start at 4.75%, green ones at 3.25%. Work out your instalment, see what lenders check in the Central Credit Register, and apply with the right papers.
 - [15 books to read this winter, from Elif Shafak and Murakami to Malta's best](https://comparemalta.ai/en/articles/15-books-to-read-this-winter/) (2026-12-20): A bookshop that sells banned books, the year's most talked-about novels, an essential book on AI and power, and five books by Maltese writers or about Malta: our winter reading list.
