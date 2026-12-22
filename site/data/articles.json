@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-21T23:26:45+00:00",
+ "updated": "2026-12-22T06:26:09+00:00",
  "items": [
+  {
+   "slug": "history-of-banking-and-money-in-malta",
+   "date": "2026-12-22T06:30:00+00:00",
+   "topic": {
+    "en": "Banking",
+    "mt": "Banek",
+    "it": "Banche"
+   },
+   "title": {
+    "en": "When did banking start in Malta? The first bank, its buildings and the story of Maltese money",
+    "mt": "Meta bdew il-banek f'Malta? L-ewwel bank, il-bini tiegħu u l-istorja tal-flus Maltin",
+    "it": "Quando è nata la banca a Malta? La prima banca, i suoi palazzi e la storia della moneta maltese"
+   },
+   "summary": {
+    "en": "From the Knights' pawn house of 1598 to the first bank of 1809, the run of 1973 and the euro: four centuries of Maltese banking, the buildings you can still visit and how scudi became euros.",
+    "mt": "Mill-monti tar-rahan tal-Kavallieri tal-1598 sal-ewwel bank tal-1809, il-ġirja fuq il-bank tal-1973 u l-euro: erba' sekli ta' banek Maltin, il-bini li għadek tista' żżur u kif l-iskudi saru ewro.",
+    "it": "Dal monte dei pegni dei Cavalieri del 1598 alla prima banca del 1809, alla corsa agli sportelli del 1973 e all'euro: quattro secoli di banca a Malta, i palazzi ancora visitabili e come gli scudi sono diventati euro."
+   },
+   "hero_image": "article-img/history-of-banking-and-money-in-malta/money-comic.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "wamo",
+    "gold": true,
+    "card": false,
+    "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=banking-history",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Get a wamo POS",
+     "mt": "Ikseb POS ta' wamo",
+     "it": "Richiedi un POS wamo"
+    },
+    "text": {
+     "en": "This article is supported by wamo: the business account and POS that let Maltese cafés, restaurants and shops get paid by card and phone.",
+     "mt": "Dan l-artiklu huwa appoġġjat minn wamo: il-kont tan-negozju u l-POS li jħallu lill-kafejiet, ristoranti u ħwienet Maltin jitħallsu bil-karta u bil-mowbajl.",
+     "it": "Questo articolo è sostenuto da wamo: il conto business e il POS con cui caffè, ristoranti e negozi maltesi incassano con carta e telefono."
+    }
+   },
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "15-most-read-graphic-novels-in-the-world",
    "date": "2026-12-21T10:30:00+00:00",

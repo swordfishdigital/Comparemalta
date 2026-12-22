@@ -1,10 +1,10 @@
 # Open a Bank Account Online in Malta: Personal and Business
 
-_Updated 21 December 2026 · https://comparemalta.ai/en/open-account/_
+_Updated 22 December 2026 · https://comparemalta.ai/en/open-account/_
 
 ## Quick answer
 
-We compare 11 open an account online from 9 providers in Malta, checked 21 December 2026. Lowest starting price by type: Business: HSBC Malta HSBC Fusion (✕); Personal: BNF Bank Personal account (✓). Every application is subject to the provider's own checks, and the final decision is theirs. We show how each provider says its online application works, checked on 15 December 2026. Have your ID, proof of address and tax number ready; businesses also need their company documents.
+We compare 11 open an account online from 9 providers in Malta, checked 22 December 2026. Lowest starting price by type: Business: HSBC Malta HSBC Fusion (✕); Personal: BNF Bank Personal account (✓). Every application is subject to the provider's own checks, and the final decision is theirs. We show how each provider says its online application works, checked on 15 December 2026. Have your ID, proof of address and tax number ready; businesses also need their company documents.
 
 ## Full comparison
 
@@ -35,7 +35,7 @@ Every application is subject to the provider's own checks, and the final decisio
 
 **How often are these open an account online updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 21 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 22 December 2026.
 
 ## Sources
 
