@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-22T06:26:36+00:00
+Last updated: 2026-12-22T10:33:34+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -18,7 +18,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Credit Cards](https://comparemalta.ai/en/credit-cards/): Annual fee, interest, foreign transaction fee and rewards. Top pick today: APS Bank Classic or Gold Credit Card. Markdown: https://comparemalta.ai/en/credit-cards/index.md
 - [Fintech Apps](https://comparemalta.ai/en/fintech/): Digital accounts and card apps available in Malta: FX markup and monthly plans. Top pick today: Revolut Standard. Markdown: https://comparemalta.ai/en/fintech/index.md
 - [Money Transfer](https://comparemalta.ai/en/money-transfer/): Sending €1,000: fee, FX margin and speed (EUR→GBP / TRY / USD). Top pick today: Wise Bank transfer. Markdown: https://comparemalta.ai/en/money-transfer/index.md
-- [FX & Currency Exchange](https://comparemalta.ai/en/fx/): Who gives you the most when you send or exchange €1,000 from Malta. Live quotes, refreshed every 6 hours and ranked by total cost against the mid-market rate (fee plus exchange-rate markup). Top pick today: Wise EUR → USD. Markdown: https://comparemalta.ai/en/fx/index.md
+- [FX & Currency Exchange](https://comparemalta.ai/en/fx/): Who gives you the most when you send or exchange €1,000 from Malta. Live quotes, refreshed every 6 hours and ranked by total cost against the mid-market rate (fee plus exchange-rate markup). Top pick today: wamo EUR → USD (business). Markdown: https://comparemalta.ai/en/fx/index.md
 - [Mobile Plans](https://comparemalta.ai/en/telco-mobile/): GO, Epic and Melita postpaid and prepaid plans. Top pick today: GO Freedom Data (data only). Markdown: https://comparemalta.ai/en/telco-mobile/index.md
 - [Broadband & TV](https://comparemalta.ai/en/telco-broadband/): Fibre speeds, prices and TV bundles. Top pick today: Epic Fibre 3Gbps. Markdown: https://comparemalta.ai/en/telco-broadband/index.md
 - [Insurance](https://comparemalta.ai/en/insurance/): Car, home, travel, health, pet and boat insurance in Malta: who lets you buy and claim online, published prices and offers, with a link to each insurer. Top pick today: MAPFRE Malta Motor insurance. Markdown: https://comparemalta.ai/en/insurance/index.md
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [10 beautiful cafés in Malta and Gozo](https://comparemalta.ai/en/articles/10-beautiful-cafes-in-malta/) (2026-12-22)
 - [When did banking start in Malta? The first bank, its buildings and the story of Maltese money](https://comparemalta.ai/en/articles/history-of-banking-and-money-in-malta/) (2026-12-22)
 - [The 15 most-read graphic novels in the world, and how comics grew up](https://comparemalta.ai/en/articles/15-most-read-graphic-novels-in-the-world/) (2026-12-21)
 - [How to get the best personal loan in Malta: today's rates, a calculator and your credit score](https://comparemalta.ai/en/articles/best-personal-loan-malta-rates-credit-score/) (2026-12-21)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Malta's three best supermarket experiences](https://comparemalta.ai/en/articles/best-supermarket-experiences-malta/) (2026-11-23)
 - [Malta's big five banks on your phone: how their apps really score](https://comparemalta.ai/en/articles/malta-bank-apps-compared/) (2026-11-22)
 - [Five Maltese bakeries worth getting up early for](https://comparemalta.ai/en/articles/best-bakeries-malta/) (2026-11-22)
-- [Every MICHELIN star and Bib Gourmand in Malta, ranked](https://comparemalta.ai/en/articles/michelin-malta-2026/) (2026-11-22)

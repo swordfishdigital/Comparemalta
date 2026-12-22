@@ -1,6 +1,6 @@
 {
  "slug": "groceries",
- "updated": "2026-12-22T06:26:36+00:00",
+ "updated": "2026-12-22T10:33:34+00:00",
  "items": [
   {
    "provider": "Lidl",
@@ -20,6 +20,7 @@
    "note": "10 stores: 9 in Malta, 1 in Gozo. Malta's most popular supermarket in MaltaToday surveys. No online catalogue, so it is not in the basket comparison.",
    "checked": "2026-11-22T09:40:00+00:00",
    "demo": false,
+   "stale": true,
    "logo": "logos/lidl.com.mt.png",
    "logo_light": false
   },
@@ -41,6 +42,7 @@
    "note": "Cheapest of the stores in an independent 10-item basket comparison (€34.16). Loyalty points are shared between PAVI and PAMA.",
    "checked": "2026-11-22T09:40:00+00:00",
    "demo": false,
+   "stale": true,
    "logo": "logos/pavipama.com.mt.png",
    "logo_light": false
   },
@@ -62,6 +64,7 @@
    "note": "€5.35 (15.7%) more than PAVI/PAMA on the same 10-item basket. Spending €50 to €99.99 earns €3 cashback or 400 app points (welbees.mt).",
    "checked": "2026-11-22T09:40:00+00:00",
    "demo": false,
+   "stale": true,
    "logo": "logos/welbees.mt.png",
    "logo_light": false
   },
@@ -83,6 +86,7 @@
    "note": "Stores in Swieqi, Mriehel, Qormi and Gozo, plus Little Greens in Sliema. Calm Hours on selected afternoons.",
    "checked": "2026-11-22T09:40:00+00:00",
    "demo": false,
+   "stale": true,
    "logo": "logos/greens.com.mt.png",
    "logo_light": false
   },
@@ -104,6 +108,7 @@
    "note": "€7.95 (23.3%) more than PAVI/PAMA on the same 10-item basket.",
    "checked": "2026-11-22T09:40:00+00:00",
    "demo": false,
+   "stale": true,
    "logo": null,
    "logo_light": false,
    "url_ok": false
@@ -126,6 +131,7 @@
    "note": "Delivery times and fees depend on your address and the time of day.",
    "checked": "2026-11-22T09:40:00+00:00",
    "demo": false,
+   "stale": true,
    "logo": "logos/wolt.com.png",
    "logo_light": false
   }

@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-22T06:26:09+00:00",
+ "updated": "2026-12-22T10:33:15+00:00",
  "items": [
+  {
+   "slug": "10-beautiful-cafes-in-malta",
+   "date": "2026-12-22T10:30:00+00:00",
+   "topic": {
+    "en": "Food & drink",
+    "mt": "Ikel u xorb",
+    "it": "Cibo e bevande"
+   },
+   "title": {
+    "en": "10 beautiful cafés in Malta and Gozo",
+    "mt": "10 kafejiet sbieħ f'Malta u Għawdex",
+    "it": "10 bei caffè a Malta e Gozo"
+   },
+   "summary": {
+    "en": "A painted ceiling in Valletta, afternoon tea in a palace garden, a terrace on the walls of Mdina and a 1920s bar in Gozo: the cafés worth a detour this winter.",
+    "mt": "Saqaf impinġi fil-Belt, te ta' waranofsinhar f'ġnien ta' palazz, terrazzin fuq is-swar tal-Imdina u bar tas-snin 20 f'Għawdex: il-kafejiet li jixirqilhom deviżjoni din ix-xitwa.",
+    "it": "Un soffitto dipinto alla Valletta, il tè in un giardino di palazzo, una terrazza sulle mura di Mdina e un bar anni Venti a Gozo: i caffè per cui vale la deviazione quest'inverno."
+   },
+   "hero_image": "article-img/10-beautiful-cafes-in-malta/hero.jpg?v=0d8b2bb3",
+   "hero_credit": {
+    "author": "Andrzej Otrębski",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Valletta_Cafe_Cordina.jpg",
+    "file": "File:Valletta Cafe Cordina.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Olivia Baron"
+  },
   {
    "slug": "history-of-banking-and-money-in-malta",
    "date": "2026-12-22T06:30:00+00:00",
