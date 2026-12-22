@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-22T10:32:57+00:00",
+ "updated": "2026-12-22T11:30:03+00:00",
  "items": [
+  {
+   "id": "0e247decb57c",
+   "title": "Farmers to benefit from €1.1 million in fertiliser aid as AI technology cuts water consumption",
+   "url": "https://businessnow.mt/farmers-to-benefit-from-e1-1-million-in-fertiliser-aid-as-ai-technology-cuts-water-consumption/",
+   "source": "Business Now",
+   "published": "2026-12-22T11:26:58+00:00",
+   "summary": "More than 30 farmers across Malta and Gozo are already using locally developed AI technology to optimise irrigation\nThe post Farmers to benefit from €1.1 million in fertiliser aid as AI technology cuts water consumption ",
+   "image": "news-img/0e247decb57c.jpg",
+   "topic": "Tech",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/pexels-ddoneo-11710137.jpg"
+  },
+  {
+   "id": "99c3faac93a5",
+   "title": "Rome Fiumicino Crowned Malta International Airport’s Busiest Route Of 2026",
+   "url": "https://lovinmalta.com/news/local/rome-fiumicino-crowned-malta-international-airports-busiest-route-of-2026/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T11:26:33+00:00",
+   "summary": "It seems Malta’s love affair with Italy isn’t going anywhere anytime soon! Rome Fiumicino has emerged as Malta International Airport’s busiest route of 2026, as the airport celebrates yet another record-breaking year for",
+   "image": "news-img/99c3faac93a5.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-75-1-1024x536.jpg"
+  },
+  {
+   "id": "6b1a29bbecbd",
+   "title": "Francesca Curmi Makes History As She Secures Spot In Australian Open Qualifiers",
+   "url": "https://lovinmalta.com/news/local/francesca-curmi-makes-history-as-she-secures-spot-in-australian-open-qualifiers/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T11:23:12+00:00",
+   "summary": "Malta’s very own Francesca Curmi is officially heading to the 2027 Australian Open, marking a historic moment for Maltese tennis. The 24-year-old has been named on the women’s qualifying entry list published on 22nd Dece",
+   "image": "news-img/6b1a29bbecbd.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T120215.448-1024x536.jpg"
+  },
+  {
+   "id": "89f3b5d0eaed",
+   "title": "Man Accused Of Threatening Partner With Knife  Granted Bail After Claiming  She Also Attacked Him",
+   "url": "https://lovinmalta.com/court/man-accused-of-threatening-partner-with-knife-granted-bail-after-claiming-she-also-attacked-him/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T11:15:52+00:00",
+   "summary": "A 39-year-old man accused of threatening his partner with a 30cm knife during a domestic dispute in Siġġiewi was granted bail on Monday after his defence argued that he was also a victim of domestic violence. According t",
+   "image": "news-img/89f3b5d0eaed.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T110647.320-1024x536.jpg"
+  },
+  {
+   "id": "6b0ee713d29c",
+   "title": "UK man who raped, drugged wife in Pelicot-like case jailed for at least 24 years",
+   "url": "https://timesofmalta.com/article/uk-man-raped-drugged-wife-pelicotlike-case-jailed-least-24-years.1138940",
+   "source": "Times of Malta",
+   "published": "2026-12-22T11:14:00+00:00",
+   "summary": "A person holds a placard near Winchester Crown Court in Winchester, southern England, on December 21, 2026, following the sentencing of Philip Young. Photo: AFP",
+   "image": "news-img/6b0ee713d29c.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/6f308132dfd556e2b7cd638760e8c96a73cab328-1797938169-a350bf1c-1920x1280.jpg"
+  },
+  {
+   "id": "9d893d20cb44",
+   "title": "When Money Becomes A Tool For Control: Understanding Economic Violence",
+   "url": "https://lovinmalta.com/news/when-money-becomes-a-tool-for-control-understanding-economic-violence/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T10:55:47+00:00",
+   "summary": "Money is an essential part of our life. It enables us to meet basic needs, pursue education and employment, it facilitates accessing services and it can determine future decisions that shape our life. Managing household ",
+   "image": "news-img/9d893d20cb44.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-75-1024x577.jpg"
+  },
+  {
+   "id": "046b9cf1797e",
+   "title": "Baby booklet flaws risk leaving health problems undetected",
+   "url": "https://timesofmalta.com/article/baby-booklet-flaws-risk-leaving-health-problems-undetected.1138876",
+   "source": "Times of Malta",
+   "published": "2026-12-22T10:35:00+00:00",
+   "summary": "Documentation of head circumference was both recorded and plotted in only a third of cases. Photo: Shutterstock.com",
+   "image": "news-img/046b9cf1797e.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/ee4d812034eb97fe8fc099c7e7af9d84099b9e6f-1797785632-b51e9077-1920x1280.jpg"
+  },
   {
    "id": "e8dac89b9f03",
    "title": "Local council, Għawdix object to planned hotel on Xagħra’s main square",
@@ -11,6 +88,17 @@
    "image": "news-img/e8dac89b9f03.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/22112308/pa-8235-26-3-747x420.jpg"
+  },
+  {
+   "id": "561fa71a23a6",
+   "title": "IM says it recovered €60k from contractor who failed to deliver services",
+   "url": "https://timesofmalta.com/article/infrastructure-malta-recovers-60000-contractor-failed-carry-wo.1138933",
+   "source": "Times of Malta",
+   "published": "2026-12-22T10:17:00+00:00",
+   "summary": "File photo: Times of Malta",
+   "image": "news-img/561fa71a23a6.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/21fce9d835e225f1d8705d677c0b9150baf4fffd-1797936145-90d41f70-1920x1280.jpg"
   },
   {
    "id": "e33279fa43ec",
@@ -211,39 +299,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/aca3ff88411317cc12ed5d19804b2ee4a0f59aa0-1797692272-a9a721de-1920x1280.png"
   },
   {
-   "id": "9c7dfb7e2cc7",
-   "title": "European Central Bank Urges People To Keep Emergency Cash At Home As Cyberattacks Double",
-   "url": "https://lovinmalta.com/news/local/european-central-bank-urges-people-to-keep-emergency-cash-at-home-as-cyberattacks-double/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T08:30:16+00:00",
-   "summary": "The European Central Bank (ECB) has urged people to keep emergency cash at home following a surge in AI-powered cyberattacks targeting European financial institutions. ECB supervisory board member Anneli Tuominen warned ",
-   "image": "news-img/9c7dfb7e2cc7.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T091944.620-1024x536.jpg"
-  },
-  {
-   "id": "892802cdfeca",
-   "title": "‘Would We Welcome Baby Jesus Today?’ Lorella Castillo Reimagines Holy Family As Migrants Arriving In Malta",
-   "url": "https://lovinmalta.com/news/local/would-we-welcome-baby-jesus-today-lorella-castillo-reimagines-holy-family-as-migrants-arriving-in-malta/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T08:15:29+00:00",
-   "summary": "Maltese photographer Lorella Castillo has put a powerful twist on the traditional Nativity scene this Christmas, reimagining Mary, Joseph and Baby Jesus as a migrant family arriving on Malta’s shores. Known for reimagini",
-   "image": "news-img/892802cdfeca.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-4-1-1024x536.png"
-  },
-  {
-   "id": "945c3192e3c6",
-   "title": "Driver Arrested After Qormi Car Crash Uncovers Suspected Cocaine And Over €2,500",
-   "url": "https://lovinmalta.com/news/local/driver-arrested-after-qormi-car-crash-uncovers-suspected-cocaine-and-over-e2500/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T08:09:56+00:00",
-   "summary": "A 32-year-old man from Birżebbuġa was arrested after suspected cocaine and more than €2,500 in cash were discovered inside his vehicle following a traffic accident in Qormi. The accident occurred at around 8.45pm on Sund",
-   "image": "news-img/945c3192e3c6.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T090516.084-1024x536.jpg"
-  },
-  {
    "id": "f71b83979003",
    "title": "University of Malta and Government collaborate on offshore floating solar pilot project",
    "url": "https://businessnow.mt/university-of-malta-and-government-collaborate-on-offshore-floating-solar-pilot-project/",
@@ -431,39 +486,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/728bdab9107c63e4f01c35f99e32d463c2b9e9f1-1797872848-57671014-1920x1280.jpg"
   },
   {
-   "id": "5fb3c6b8bd1b",
-   "title": "Letters to the editor - December 22, 2026",
-   "url": "https://timesofmalta.com/article/letters-editor-december-22-2026.1138903",
-   "source": "Times of Malta",
-   "published": "2026-12-22T05:30:00+00:00",
-   "summary": "Image: Times of Malta",
-   "image": "news-img/5fb3c6b8bd1b.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/926d91851d9ef1f69f5e6d8b64093376b8ddacaf-1797858735-7d1c513d-1920x1280.jpg"
-  },
-  {
-   "id": "da3c1d275a66",
-   "title": "Editorial: Damaged firewall ahead of Metsola vote",
-   "url": "https://timesofmalta.com/article/editorial-damaged-firewall-ahead-metsola-vote.1138901",
-   "source": "Times of Malta",
-   "published": "2026-12-22T05:30:00+00:00",
-   "summary": "Roberta Metsola. Photo: AFP",
-   "image": "news-img/da3c1d275a66.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/215fba39bb680dcc32ee092877d689c9fcef379c-1797858207-768429a4-1920x1280.jpg"
-  },
-  {
-   "id": "d7f8c7f204d7",
-   "title": "When conservation exists only on paper",
-   "url": "https://timesofmalta.com/article/conservation-exists-paper.1138891",
-   "source": "Times of Malta",
-   "published": "2026-12-22T05:30:00+00:00",
-   "summary": "The site of the proposed clinic in Attard. File photo: FAA",
-   "image": "news-img/d7f8c7f204d7.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a6ae5f59c97a6778644fc2ca23717e6099839a5a-1797847159-5f137929-1920x1280.jpg"
-  },
-  {
    "id": "39c23e335db2",
    "title": "KM Malta Airlines drops Maltese language requirement in cabin crew call",
    "url": "https://newsbook.com.mt/en/km-malta-airlines-drops-maltese-language-requirement-in-cabin-crew-call/",
@@ -473,17 +495,6 @@
    "image": "news-img/39c23e335db2.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/03/31173842/KM-Malta-Airlines1-218x150.jpg"
-  },
-  {
-   "id": "a0b59602f7e4",
-   "title": "Malta Takes On Leading Role In Western Mediterranean Research And Innovation",
-   "url": "https://lovinmalta.com/news/malta-takes-on-leading-role-in-western-mediterranean-research-and-innovation/",
-   "source": "Lovin Malta",
-   "published": "2026-12-21T15:40:03+00:00",
-   "summary": "Malta has been entrusted with the Presidency of the 5+5 Dialogue on Research, Innovation and Higher Education, marking an important milestone for the country’s role in regional cooperation. The announcement came at the s",
-   "image": "news-img/a0b59602f7e4.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/esbo-2-1024x577.png"
   },
   {
    "id": "ecccd2c6135a",
@@ -561,17 +572,6 @@
    "image": "news-img/0f9532f24efc.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/05/MFSA.mt1_-scaled-1.jpg"
-  },
-  {
-   "id": "eecd6b1ed40c",
-   "title": "ECB raises 3 key interest rates due to energy shocks",
-   "url": "https://businessnow.mt/ecb-raises-3-key-interest-rates-due-to-energy-shocks/",
-   "source": "Business Now",
-   "published": "2026-12-18T09:12:16+00:00",
-   "summary": "The energy shock that started in March has proved more persistent over recent months, ECB says\nThe post ECB raises 3 key interest rates due to energy shocks appeared first on BusinessNow.mt.",
-   "image": "news-img/eecd6b1ed40c.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/masood-aslami-tNW_p9KZmjA-unsplash-scaled.jpg"
   },
   {
    "id": "262494262789",
