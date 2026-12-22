@@ -1,6 +1,270 @@
 {
- "updated": "2026-12-22T14:25:49+00:00",
+ "updated": "2026-12-22T20:57:13+00:00",
  "items": [
+  {
+   "id": "b7a5c208dddf",
+   "title": "Watch: SpaceX lands Starship upper stage and booster in major advance",
+   "url": "https://timesofmalta.com/article/spacex-lands-starship-upper-stage-booster-major-advance.1138966",
+   "source": "Times of Malta",
+   "published": "2026-12-22T20:39:00+00:00",
+   "summary": "The upper-stage spacecraft of SpaceX's Starship descends toward the launch tower during its 16th test flight at Starbase in Boca Chica, Texas.",
+   "image": "news-img/b7a5c208dddf.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/791b83abed46865ca22b667f4bf71fd435de189c-1797971985-7108a3a9-1920x1280.jpg"
+  },
+  {
+   "id": "e91cb61dfafc",
+   "title": "Fluttering wings: butterflies, battery and 3D printing",
+   "url": "https://timesofmalta.com/article/butterflies-battery-3d-printing.1138764",
+   "source": "Times of Malta",
+   "published": "2026-12-22T18:00:00+00:00",
+   "summary": "Close-up of a butterfly wing. Photo: Danita Delimont/Shutterstock.com",
+   "image": "news-img/e91cb61dfafc.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/b525f0b116733280b89766d25ad09d5458bea971-1797603590-95c584ea-1920x1280.jpg"
+  },
+  {
+   "id": "40af7b78b854",
+   "title": "MFHEA issues new guidelines for AI use in higher education",
+   "url": "https://newsbook.com.mt/en/mfhea-issues-new-guidelines-for-ai-use-in-higher-education/",
+   "source": "Newsbook",
+   "published": "2026-12-22T17:21:18+00:00",
+   "summary": "New national guidelines issued by the Malta Further and Higher Education Authority (MFHEA) – the authority that accredits higher education institutions in Malta – allow such institutions to incorporate AI in their teachi",
+   "image": "news-img/40af7b78b854.jpg",
+   "topic": "Tech",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26153031/budget-2027-Artificial-Intelligence-AI.jpg"
+  },
+  {
+   "id": "d5845d8b0273",
+   "title": "Christmas Dinner Sorted: Welbee’s Full Festive Feast For Just €25 Per Person With €16 Cashback",
+   "url": "https://lovinmalta.com/sponsored/christmas-dinner-sorted-welbees-full-festive-feast-for-just-e25-per-person-with-e16-cashback/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T16:55:37+00:00",
+   "summary": "Hosting Christmas lunch or dinner this year but already stressing about the endless shopping lists, food preparation and hours spent in the kitchen? Welbee’s Supermarkets might just have the perfect solution. This festiv",
+   "image": "news-img/d5845d8b0273.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/1-14-1024x577.jpg"
+  },
+  {
+   "id": "9f7b695a8aed",
+   "title": "Orange weather warning issued as heavy rains expected",
+   "url": "https://newsbook.com.mt/en/orange-weather-warning-issued-as-heavy-rains-expected/",
+   "source": "Newsbook",
+   "published": "2026-12-22T16:54:58+00:00",
+   "summary": "The Civil Protection Department has issued an orange weather warning for Tuesday evening as moderate to heavy showers, locally accompanied by thunder and hail, are expected to hit the Maltese islands.\nThe post Orange wea",
+   "image": "news-img/9f7b695a8aed.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/22083928/xita.jpg"
+  },
+  {
+   "id": "7d8a7ebba694",
+   "title": "Orange Weather Warning Issued As Heavy Rain, Thunder And Hail Set To Hit Malta | Lovin Malta",
+   "url": "https://lovinmalta.com/news/weather/orange-weather-warning-issued-as-heavy-rain-thunder-and-hail-set-to-hit-malta/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T16:42:37+00:00",
+   "summary": "Malta and Gozo are bracing for another bout of stormy weather this evening, with an orange weather warning issued by the Meteorological Office at Malta International Airport. Moderate to heavy showers, locally accompanie",
+   "image": "news-img/7d8a7ebba694.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-81-1024x536.jpg"
+  },
+  {
+   "id": "7372c11ba26b",
+   "title": "Yet another mobile phone found in prison",
+   "url": "https://newsbook.com.mt/en/yet-another-mobile-phone-found-in-prison/",
+   "source": "Newsbook",
+   "published": "2026-12-22T16:30:54+00:00",
+   "summary": "The Corradino Correctional Facility has yet another security breach to answer for as yet another mobile phone has been found in one of its cells.\nThe post Yet another mobile phone found in prison appeared first on Newsbo",
+   "image": "news-img/7372c11ba26b.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/17095202/mowbal-mobile-habs-prison.jpg"
+  },
+  {
+   "id": "c6a282d14d1f",
+   "title": "People urged to take precautions as Met Office issues Orange warning",
+   "url": "https://timesofmalta.com/article/people-urged-take-precautions-met-office-issues-orange-warning.1138963",
+   "source": "Times of Malta",
+   "published": "2026-12-22T16:26:00+00:00",
+   "summary": "The CPD urged people to take precautions on Tuesday evening after the Met Office issued an Orange weather warning. (File photo)",
+   "image": "news-img/c6a282d14d1f.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c537612272ade75b08d4e4f5d313a817c1f5df29-1797957166-892026ff-1920x1280.jpg"
+  },
+  {
+   "id": "06d57bb1b679",
+   "title": "Another Mobile Phone Discovered Inside Inmate’s Cell At Corradino Prison",
+   "url": "https://lovinmalta.com/news/local/another-mobile-phone-discovered-inside-inmates-cell-at-corradino-prison/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T16:23:02+00:00",
+   "summary": "Police have launched an investigation after yet another mobile phone was discovered inside an inmate’s cell at the Corradino Correctional Facility. Home Affairs Minister Glenn Bedingfield took to Facebook on Tuesday to r",
+   "image": "news-img/06d57bb1b679.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-80-1024x536.jpg"
+  },
+  {
+   "id": "f44e77083bfd",
+   "title": "The eye surgeon who got burned by politics is back in cabinet",
+   "url": "https://timesofmalta.com/article/new-tourism-minister-franco-mercieca.1138954",
+   "source": "Times of Malta",
+   "published": "2026-12-22T16:22:00+00:00",
+   "summary": "Franco Mercieca announced a comeback to politics in April this year. He was elected on the 12th district. Photo: Facebook / Franco Mercieca",
+   "image": "news-img/f44e77083bfd.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/205276d6b664e9f9ed2eaef977957858963156c3-1797955936-aac746c5-1920x1280.png"
+  },
+  {
+   "id": "12a061500f35",
+   "title": "Malta’s Imqaret Ranked 60th Best Pastry In The World By TasteAtlas",
+   "url": "https://lovinmalta.com/news/maltas-imqaret-ranked-60th-best-pastry-in-the-world-by-tasteatlas/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T16:15:58+00:00",
+   "summary": "Malta’s beloved imqaret have earned some international recognition, ranking as the 60th best pastry in the world according to TasteAtlas! The traditional Maltese sweet has secured a spot among the world’s top pastries on",
+   "image": "news-img/12a061500f35.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-RIANA-2-3-1024x536.jpg"
+  },
+  {
+   "id": "9f33c37e0329",
+   "title": "Maradona's doctors given prison terms of up to 10 years over his death",
+   "url": "https://timesofmalta.com/article/maradona-doctors-given-prison-terms-10-years-death.1138962",
+   "source": "Times of Malta",
+   "published": "2026-12-22T16:14:00+00:00",
+   "summary": "A chalk drawing depicting Argentine football legend Diego Maradona  on a street outside the San Isidro courthouse, where judges ruled on the responsibility of doctors, nurses and a psychologist in the footballer's death.",
+   "image": "news-img/9f33c37e0329.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/9331296a8e5cd56fd7b712d586b92196fdc9a398-1797956267-c92d2210-1920x1280.jpg"
+  },
+  {
+   "id": "4d0b0ca68e87",
+   "title": "Archbishop urges government to review measure ending free childcare for TCNs",
+   "url": "https://newsbook.com.mt/en/archbishop-urges-government-to-reconsider-end-of-free-childcare-for-tcns/",
+   "source": "Newsbook",
+   "published": "2026-12-22T16:08:29+00:00",
+   "summary": "Archbishop Charles Scicluna urged the government to revise the controversial budget measures imposing significant fiscal burdens on third-country nationals (TCNs) as he and prime minister Robert Abela exchanged Christmas",
+   "image": "news-img/4d0b0ca68e87.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/22164321/L%E2%80%91Arcisqof-Charles-Scicluna-u-l%E2%80%91Isqof-Awziljarju-Joseph-Galea%E2%80%91Curmi-jilqghu-lill%E2%80%91awtoritajiet-tal%E2%80%91Istat-u-lill%E2%80%91korpi-kostitwiti-ghall%E2%80%91bdil-tal%E2%80%91awguri-tal%E2%80%91Milied-u-l%E2%80%91bidu-tas%E2%80%91Sena-l%E2%80%91Gdida-9-630x420.jpg"
+  },
+  {
+   "id": "5be4e85e12a4",
+   "title": "New Msida bridge improves traffic flow between Birkirkara and Valletta",
+   "url": "https://timesofmalta.com/article/new-msida-bridge-improves-traffic-flow-birkirkara-valletta.1138960",
+   "source": "Times of Malta",
+   "published": "2026-12-22T15:59:00+00:00",
+   "summary": "Infrastructure Minister Jonathan Attard (right) and Infrastructure Malta CEO Steve Ellul  see the new bridge in Msida. (DOI)",
+   "image": "news-img/5be4e85e12a4.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/e7585d262ef5377d665737c0df34b56cb481223e-1797955600-35e9a06a-1920x1280.jpeg"
+  },
+  {
+   "id": "4191f6229e91",
+   "title": "Watch: New Msida Creek Bridge Opens Connecting Birkirkara And Valletta",
+   "url": "https://lovinmalta.com/news/local/watch-new-msida-creek-bridge-opens-connecting-birkirkara-and-valletta/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T15:52:52+00:00",
+   "summary": "A new bridge forming part of the Msida Creek project officially opened to traffic today, providing an additional route for motorists travelling between Birkirkara and Valletta. Infrastructure Minister Jonathan Attard and",
+   "image": "news-img/4191f6229e91.jpg",
+   "topic": "Politics",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-79-1024x536.jpg"
+  },
+  {
+   "id": "468715592308",
+   "title": "Gozo’s GDP surpasses €1 billion",
+   "url": "https://businessnow.mt/gozos-gdp-surpasses-e1-billion/",
+   "source": "Business Now",
+   "published": "2026-12-22T15:51:01+00:00",
+   "summary": "GDP at market prices in the region of Malta was estimated at €23.6 billion\nThe post Gozo’s GDP surpasses €1 billion appeared first on BusinessNow.mt.",
+   "image": "news-img/468715592308.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2025/11/gozo-property-house-pexels-pho-tomass-883344227-31585906.jpg"
+  },
+  {
+   "id": "914b51eca70f",
+   "title": "Yet another mobile phone is found in a prison cell",
+   "url": "https://timesofmalta.com/article/another-mobile-phone-found-prison-cell.1138959",
+   "source": "Times of Malta",
+   "published": "2026-12-22T15:39:00+00:00",
+   "summary": "Another mobile phone has been found during searches by prison officials. File photo: Times of Malta",
+   "image": "news-img/914b51eca70f.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/f13253e21817140118033aeda895575669caf191-1797955147-196fa849-1920x1280.jpg"
+  },
+  {
+   "id": "e1130675730a",
+   "title": "Car overturns near Spinola Bay, causing long tailbacks",
+   "url": "https://timesofmalta.com/article/car-overturns-near-spinola-bay-st-julian.1138957",
+   "source": "Times of Malta",
+   "published": "2026-12-22T15:18:00+00:00",
+   "summary": "A person was inside the vehicle when it overturned on the road leading down to Spinola Bay",
+   "image": "news-img/e1130675730a.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a6aa513c0bfcfe1d570984a8d6fa8a9fb91e6d50-1797953319-2740cb31-1920x1280.png"
+  },
+  {
+   "id": "a9f571f83cf1",
+   "title": "Manoel Theatre artistic director surprised by call to fill his post",
+   "url": "https://timesofmalta.com/article/manoel-theatre-artistic-director-surprised-call-fill-post.1138956",
+   "source": "Times of Malta",
+   "published": "2026-12-22T15:13:00+00:00",
+   "summary": "Adrian Mamo has been involved in the arts for more than four decades.",
+   "image": "news-img/a9f571f83cf1.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/b1a0ceb4dfa1f6bbe7161fd287c4d6ee71b12e5c-1797951982-0ac9cc14-1920x1280.png"
+  },
+  {
+   "id": "fc4bcf5b8a6a",
+   "title": "Students flagged by AI detectors could be asked to prove their learning orally",
+   "url": "https://timesofmalta.com/article/guidelines-issued-use-au-education.1138955",
+   "source": "Times of Malta",
+   "published": "2026-12-22T14:51:00+00:00",
+   "summary": "Guidelines have been issued on the use of AI in higher education. (Shutterstock)",
+   "image": "news-img/fc4bcf5b8a6a.jpg",
+   "topic": "Tech",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a11d13e9abaecc13718a8a47b7faf6c7fe802da8-1797952427-d952fbae-1920x1280.jpg"
+  },
+  {
+   "id": "3ac5051f9b10",
+   "title": "Pharmacies open on Sunday 27 December",
+   "url": "https://newsbook.com.mt/en/pharmacies-open-on-sunday-27-december/",
+   "source": "Newsbook",
+   "published": "2026-12-22T14:43:58+00:00",
+   "summary": "On Sunday 27 December 2026, the mobile blood donation unit will be located at Qrendi near Saint Mary Musical Society Club and at Gozo Xewkija Health Centre from 8:30am till 1:00pm. \nThe post Pharmacies open on Sunday 27 ",
+   "image": "news-img/3ac5051f9b10.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2023/12/22140819/Spizeriji-Pharmacy-1024x683.jpg"
+  },
+  {
+   "id": "f788849ca40d",
+   "title": "Robert Abela Thanks Jo Etienne Abela For Four Years Of Service",
+   "url": "https://lovinmalta.com/news/local/robert-abela-thanks-jo-etienne-abela-for-four-years-of-service/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T14:41:59+00:00",
+   "summary": "Prime Minister Robert Abela has paid tribute to outgoing Tourism Minister Jo Etienne Abela after accepting his resignation earlier today. Taking to social media, the Prime Minister revealed that the minister had stepped ",
+   "image": "news-img/f788849ca40d.jpg",
+   "topic": "Politics",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-78-1024x536.jpg"
+  },
+  {
+   "id": "f886065932ab",
+   "title": "Over 450 students across 37 programmes graduate from IDEA College in 2026",
+   "url": "https://timesofmalta.com/article/450-students-across-37-programmes-graduate-idea-college-2026-a2.1138953",
+   "source": "Times of Malta",
+   "published": "2026-12-22T14:35:00+00:00",
+   "summary": "IDEA College’s December 2026 Graduation Ceremony.",
+   "image": "news-img/f886065932ab.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0a7feb26113db472f0bea5c6a136da8faf551873-1797950549-5278fb5a-1920x1280.png"
+  },
+  {
+   "id": "dc63678258ae",
+   "title": "Watch: Car Overturns On Hill In Spinola",
+   "url": "https://lovinmalta.com/news/local/watch-car-overturns-on-hill-in-spinola/",
+   "source": "Lovin Malta",
+   "published": "2026-12-22T14:26:51+00:00",
+   "summary": "A car has overturned in St Julian’s this afternoon following a traffic accident in Spinola.   View this post on Instagram   A post shared by Lovin Malta (@lovinmalta) Footage sent to Lovin Malta from the scene shows the ",
+   "image": "news-img/dc63678258ae.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T150613.160-1024x536.jpg"
+  },
   {
    "id": "4f155ae87363",
    "title": "Franco Mercieca Appointed Tourism Minister As Jo Etienne Abela Resigns",
@@ -14,7 +278,7 @@
   },
   {
    "id": "538975623421",
-   "title": "Jo Etienne Abela resigns, Franco Mercieca is new tourism minister",
+   "title": "Jo Etienne Abela quits, Franco Mercieca takes over as tourism minister",
    "url": "https://timesofmalta.com/article/tourism-minister-jo-etienne-abela-hands-resignation.1138948",
    "source": "Times of Malta",
    "published": "2026-12-22T14:16:00+00:00",
@@ -145,6 +409,17 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/02184313/Court-Qorti-.jpeg"
   },
   {
+   "id": "f75da7c6c9ba",
+   "title": "Photographer casts migrants as Mary and Joseph in striking Nativity images",
+   "url": "https://timesofmalta.com/article/recognise-holy-family-arrived-malta-today.1138944",
+   "source": "Times of Malta",
+   "published": "2026-12-22T12:59:00+00:00",
+   "summary": "Still from one of Castillo's Nativity photographs which pose the question, \"What if the Holy Family arrived on our shores in Malta today?\" Photo: Lorella Castillo",
+   "image": "news-img/f75da7c6c9ba.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a83c42e5971238ac0d8bffd06c683967a7d660ae-1797945365-c3ef61e6-1920x1280.jpg"
+  },
+  {
    "id": "bc23b709922c",
    "title": "Two Cinderellas to go to the ball in Malta next Christmas",
    "url": "https://timesofmalta.com/article/two-cinderellas-go-ball-malta-next-christmas.1138943",
@@ -178,17 +453,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/7b00ee5cb09a5e011950be531e8db9f677462d37-1797948213-c403c2e8-1920x1280.jpg"
   },
   {
-   "id": "ab9dff1e0c2f",
-   "title": "Chef denied bail over Sports Direct theft",
-   "url": "https://timesofmalta.com/article/chef-denied-bail-sports-direct-theft.1138941",
-   "source": "Times of Malta",
-   "published": "2026-12-22T12:00:00+00:00",
-   "summary": "Sean Farrugia admitted to aggravated theft at Sports Direct in Qormi. Photo: Hudson",
-   "image": "news-img/ab9dff1e0c2f.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn-attachments.timesofmalta.com/dbc32db8a668e6e8bfea8156110eb70c43a6f6b3-1797940867-73c1d984-1920x1280.png"
-  },
-  {
    "id": "1636b3f1c3bf",
    "title": "Watch: Invasive Jellyfish Makes Another Appearance In Maltese Waters",
    "url": "https://lovinmalta.com/news/watch-invasive-jellyfish-makes-another-appearance-in-maltese-waters/",
@@ -198,39 +462,6 @@
    "image": "news-img/1636b3f1c3bf.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-RIANA-9-1024x536.jpg"
-  },
-  {
-   "id": "5dcc3fbfbd42",
-   "title": "Watch: Enormous Fin Whale Spotted Swimming In Maltese Waters | Lovin Malta",
-   "url": "https://lovinmalta.com/news/local/watch-enormous-fin-whale-spotted-swimming-in-maltese-waters/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T11:48:21+00:00",
-   "summary": "A fin whale, the second-largest animal on Earth after the blue whale, was spotted swimming in Maltese waters earlier this year.   View this post on Instagram   A post shared by Lovin Malta (@lovinmalta) Marine biologist ",
-   "image": "news-img/5dcc3fbfbd42.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T124318.803-1024x536.jpg"
-  },
-  {
-   "id": "4bd2e87d6a7f",
-   "title": "‘Stability And Continuity’: HSBC Malta CEO Reassures Customers As CrediaBank Takeover Nears",
-   "url": "https://lovinmalta.com/news/local/stability-and-continuity-hsbc-malta-ceo-reassures-customers-as-crediabank-takeover-nears/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T11:45:36+00:00",
-   "summary": "HSBC Malta CEO Geoffrey Fichte has reassured customers that they will continue to be served by the same team of professionals as the bank moves closer to its takeover by CrediaBank. “What matters most to our customers, e",
-   "image": "news-img/4bd2e87d6a7f.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T113132.441-1024x536.jpg"
-  },
-  {
-   "id": "21021beacba0",
-   "title": "Meet Haley Bugeja This Festive Season While Supporting Dar Bjorn | Lovin Malta",
-   "url": "https://lovinmalta.com/news/local/meet-haley-bugeja-this-festive-season-while-supporting-dar-bjorn/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T11:29:23+00:00",
-   "summary": "Maltese football star Haley Bugeja will be taking part in a special meet and greet this December, bringing fans together in support of Dar Bjorn. Organised by PlanetConsoles, the event will take place on Monday 28th Dece",
-   "image": "news-img/21021beacba0.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-74-1-1024x536.jpg"
   },
   {
    "id": "0e247decb57c",
@@ -244,72 +475,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/pexels-ddoneo-11710137.jpg"
   },
   {
-   "id": "99c3faac93a5",
-   "title": "Rome Fiumicino Crowned Malta International Airport’s Busiest Route Of 2026 | Lovin Malta",
-   "url": "https://lovinmalta.com/news/local/rome-fiumicino-crowned-malta-international-airports-busiest-route-of-2026/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T11:26:33+00:00",
-   "summary": "It seems Malta’s love affair with Italy isn’t going anywhere anytime soon! Rome Fiumicino has emerged as Malta International Airport’s busiest route of 2026, as the airport celebrates yet another record-breaking year for",
-   "image": "news-img/99c3faac93a5.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-75-1-1024x536.jpg"
-  },
-  {
-   "id": "6b1a29bbecbd",
-   "title": "Francesca Curmi Makes History As She Secures Spot In Australian Open Qualifiers | Lovin Malta",
-   "url": "https://lovinmalta.com/news/local/francesca-curmi-makes-history-as-she-secures-spot-in-australian-open-qualifiers/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T11:23:12+00:00",
-   "summary": "Malta’s very own Francesca Curmi is officially heading to the 2027 Australian Open, marking a historic moment for Maltese tennis. The 24-year-old has been named on the women’s qualifying entry list published on 22nd Dece",
-   "image": "news-img/6b1a29bbecbd.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T120215.448-1024x536.jpg"
-  },
-  {
-   "id": "89f3b5d0eaed",
-   "title": "Man Accused Of Threatening Partner With Knife  Granted Bail After Claiming  She Also Attacked Him",
-   "url": "https://lovinmalta.com/court/man-accused-of-threatening-partner-with-knife-granted-bail-after-claiming-she-also-attacked-him/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T11:15:52+00:00",
-   "summary": "A 39-year-old man accused of threatening his partner with a 30cm knife during a domestic dispute in Siġġiewi was granted bail on Monday after his defence argued that he was also a victim of domestic violence. According t",
-   "image": "news-img/89f3b5d0eaed.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-22T110647.320-1024x536.jpg"
-  },
-  {
-   "id": "6b0ee713d29c",
-   "title": "UK man who raped, drugged wife in Pelicot-like case jailed for at least 24 years",
-   "url": "https://timesofmalta.com/article/uk-man-raped-drugged-wife-pelicotlike-case-jailed-least-24-years.1138940",
-   "source": "Times of Malta",
-   "published": "2026-12-22T11:14:00+00:00",
-   "summary": "A person holds a placard near Winchester Crown Court in Winchester, southern England, on December 21, 2026, following the sentencing of Philip Young. Photo: AFP",
-   "image": "news-img/6b0ee713d29c.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/6f308132dfd556e2b7cd638760e8c96a73cab328-1797938169-a350bf1c-1920x1280.jpg"
-  },
-  {
-   "id": "9d893d20cb44",
-   "title": "When Money Becomes A Tool For Control: Understanding Economic Violence",
-   "url": "https://lovinmalta.com/news/when-money-becomes-a-tool-for-control-understanding-economic-violence/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T10:55:47+00:00",
-   "summary": "Money is an essential part of our life. It enables us to meet basic needs, pursue education and employment, it facilitates accessing services and it can determine future decisions that shape our life. Managing household ",
-   "image": "news-img/9d893d20cb44.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/mariam-fb-covers-4-75-1024x577.jpg"
-  },
-  {
-   "id": "046b9cf1797e",
-   "title": "Baby booklet flaws risk leaving health problems undetected",
-   "url": "https://timesofmalta.com/article/baby-booklet-flaws-risk-leaving-health-problems-undetected.1138876",
-   "source": "Times of Malta",
-   "published": "2026-12-22T10:35:00+00:00",
-   "summary": "Documentation of head circumference was both recorded and plotted in only a third of cases. Photo: Shutterstock.com",
-   "image": "news-img/046b9cf1797e.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ee4d812034eb97fe8fc099c7e7af9d84099b9e6f-1797785632-b51e9077-1920x1280.jpg"
-  },
-  {
    "id": "e8dac89b9f03",
    "title": "Local council, Għawdix object to planned hotel on Xagħra’s main square",
    "url": "https://newsbook.com.mt/en/local-council-ghawdix-object-to-planned-hotel-on-xaghras-main-square/",
@@ -319,17 +484,6 @@
    "image": "news-img/e8dac89b9f03.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/22112308/pa-8235-26-3-747x420.jpg"
-  },
-  {
-   "id": "561fa71a23a6",
-   "title": "IM says it recovered €60k from contractor who failed to deliver services",
-   "url": "https://timesofmalta.com/article/infrastructure-malta-recovers-60000-contractor-failed-carry-wo.1138933",
-   "source": "Times of Malta",
-   "published": "2026-12-22T10:17:00+00:00",
-   "summary": "File photo: Times of Malta",
-   "image": "news-img/561fa71a23a6.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/21fce9d835e225f1d8705d677c0b9150baf4fffd-1797936145-90d41f70-1920x1280.jpg"
   },
   {
    "id": "9fb92790561d",
@@ -343,105 +497,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-11-at-10.12.28.jpeg"
   },
   {
-   "id": "50382fdbae7e",
-   "title": "Virgin Mary statues beheaded in attacks on Brussels churches",
-   "url": "https://newsbook.com.mt/en/virgin-mary-statues-beheaded-in-attacks-on-brussels-churches/",
-   "source": "Newsbook",
-   "published": "2026-12-22T09:57:34+00:00",
-   "summary": "3 Catholic sites in and around Brussels have been vandalised in less than 2 weeks, with statues of the Virgin Mary beheaded in 2 separate incidents.\nThe post Virgin Mary statues beheaded in attacks on Brussels churches a",
-   "image": "news-img/50382fdbae7e.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/10/31072525/Grand-Place_Brussels.jpg"
-  },
-  {
-   "id": "70bbbe221965",
-   "title": "UN forced to appoint interim secretary general as UK row with UAE deepens",
-   "url": "https://timesofmalta.com/article/un-forced-appoint-interim-secretary-general-uk-row-uae-deepens.1138935",
-   "source": "Times of Malta",
-   "published": "2026-12-22T09:56:00+00:00",
-   "summary": "Catherine Pollard has been appointed on an interim basis. Photo: Wikicommons/Dean Calma / IAEA",
-   "image": "news-img/70bbbe221965.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/d463d6eda76ebdacf2940c0b7176440b144bb3e5-1797933665-ce5a757f-1920x1280.jpg"
-  },
-  {
-   "id": "8192010778a2",
-   "title": "‘We had to do something’: Vets revive passenger on Malta-Rome flight",
-   "url": "https://timesofmalta.com/article/italian-vets-perform-15-minutes-cpr-passenger-maltarome-flight.1138934",
-   "source": "Times of Malta",
-   "published": "2026-12-22T09:54:00+00:00",
-   "summary": "Italian vets Roberto Ziccheddu (left) and Marco Cianchella helped assist a man, who was later taken away by ambulance from the KM Malta plane. Photo: Roberto Ziccheddu",
-   "image": "news-img/8192010778a2.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/2d1f7b5aa9b9682c1d4c7a431264a428417300bc-1797934743-7e9fb887-1920x1280.png"
-  },
-  {
-   "id": "79c29333caee",
-   "title": "76-year-old man dies after falling 7 storeys in Ta’ Xbiex",
-   "url": "https://newsbook.com.mt/en/76-year-old-man-dies-after-falling-7-storeys-in-ta-xbiex/",
-   "source": "Newsbook",
-   "published": "2026-12-22T09:14:32+00:00",
-   "summary": "A 76-year-old Latvian man has died after falling approximately seven storeys into a shaft while carrying out work on the roof of his residence in Ta’ Xbiex.\nThe post 76-year-old man dies after falling 7 storeys in Ta’ Xb",
-   "image": "news-img/79c29333caee.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/08/13121301/hearse-pulizija-mewt-death-6-scaled.jpg"
-  },
-  {
-   "id": "e41462fb1b1e",
-   "title": "Man dies in seven-storey building shaft fall",
-   "url": "https://timesofmalta.com/article/man-dies-sevenstorey-building-shaft-fall.1138932",
-   "source": "Times of Malta",
-   "published": "2026-12-22T09:00:00+00:00",
-   "summary": "The incident took place at the Latvian man's residency on Tuesday. Photo: Google Maps",
-   "image": "news-img/e41462fb1b1e.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/fe010f9b6df02ff07586524821d023bbba4ed81a-1797930453-6145f4ac-1920x1280.png"
-  },
-  {
-   "id": "9b36edba5007",
-   "title": "Driver arrested after cocaine found in overturned car in Qormi",
-   "url": "https://newsbook.com.mt/en/driver-arrested-after-cocaine-found-in-overturned-car-in-qormi/",
-   "source": "Newsbook",
-   "published": "2026-12-22T08:59:01+00:00",
-   "summary": "A 32-year-old man from Birżebbuġa has been arrested after losing control of his car and overturning in Qormi, with police finding suspected cocaine and more than €2,500 in cash inside the vehicle.\nThe post Driver arreste",
-   "image": "news-img/9b36edba5007.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/22085512/Ritratt-ta-Stqarrija-Stampa-PR-711-26-Nr.1.jpeg"
-  },
-  {
-   "id": "aad9a6010ef9",
-   "title": "HSBC Malta sale to CrediaBank gets regulatory approval",
-   "url": "https://newsbook.com.mt/en/hsbc-malta-sale-to-crediabank-gets-regulatory-approval/",
-   "source": "Newsbook",
-   "published": "2026-12-22T08:52:24+00:00",
-   "summary": "HSBC Malta’s proposed sale to Greek bank CrediaBank has moved a step closer to completion after the necessary regulatory approvals were obtained.\nThe post HSBC Malta sale to CrediaBank gets regulatory approval appeared f",
-   "image": "news-img/aad9a6010ef9.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/02/26083630/hsbc-bank_1-scaled.jpg"
-  },
-  {
-   "id": "8548d4f20d48",
-   "title": "Guilty at birth",
-   "url": "https://timesofmalta.com/article/guilty-birth.1138930",
-   "source": "Times of Malta",
-   "published": "2026-12-22T08:50:00+00:00",
-   "summary": "Children peer through the gate of a makeshift shelter during the funeral of Palestinian twins Abdullah and Nour Kaskeen, who were killed in an Israeli strike the previous night on December 12, 2026. Photo:AFP",
-   "image": "news-img/8548d4f20d48.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/d6375ccf026dcee874658a2a003c23ed87a961d9-1797929478-f89a1683-1920x1280.jpg"
-  },
-  {
-   "id": "cea442ae4e19",
-   "title": "Plans for Vittoriosa guest house with rooftop pool withdrawn",
-   "url": "https://timesofmalta.com/article/plans-vittoriosa-guest-house-rooftop-pool-withdrawn.1138845",
-   "source": "Times of Malta",
-   "published": "2026-12-22T08:47:00+00:00",
-   "summary": "Plans to extend the property (second from left) on Triq it-Tramuntana in Vittoriosa and install a rooftop pool have been withdrawn Photo: Chris Sant Fournier",
-   "image": "news-img/cea442ae4e19.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn-attachments.timesofmalta.com/aca3ff88411317cc12ed5d19804b2ee4a0f59aa0-1797692272-a9a721de-1920x1280.png"
-  },
-  {
    "id": "f71b83979003",
    "title": "University of Malta and Government collaborate on offshore floating solar pilot project",
    "url": "https://businessnow.mt/university-of-malta-and-government-collaborate-on-offshore-floating-solar-pilot-project/",
@@ -451,50 +506,6 @@
    "image": "news-img/f71b83979003.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/floating-solar.jpeg"
-  },
-  {
-   "id": "19f0527ff0a2",
-   "title": "Europe’s new VET strategy: What does it mean for Malta’s skills and workforce?",
-   "url": "https://timesofmalta.com/article/europe-new-vet-strategy-mean-malta-skills-workforce-a2.1138929",
-   "source": "Times of Malta",
-   "published": "2026-12-22T08:07:00+00:00",
-   "summary": "The European VET Strategy is an opportunity for Malta to further strengthen its skills ecosystem.",
-   "image": "news-img/19f0527ff0a2.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/02004d4159e0b5b26cc9e22d9a68ee40f25aab4c-1797926875-eacd98cc-1920x1280.jpg"
-  },
-  {
-   "id": "b35d7757a1d5",
-   "title": "'Two days in the lock-up changed me': Cocaine driver handed suspended sentence",
-   "url": "https://timesofmalta.com/article/driver-involved-qormi-crash-found-possession-drugs.1138927",
-   "source": "Times of Malta",
-   "published": "2026-12-22T08:00:00+00:00",
-   "summary": "The 32-year-old driver will be arraigned in court on Tuesday morning. Photo: Malta Police Force",
-   "image": "news-img/b35d7757a1d5.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/3295b08a18e1a26e0809ada5860377f49382c4f2-1797926315-264312cf-1920x1280.jpeg"
-  },
-  {
-   "id": "450bfda0b558",
-   "title": "Christmas far from home: football, feasts and lucky underwear",
-   "url": "https://timesofmalta.com/article/christmas-far-home-football-feasts-lucky-underwear.1138866",
-   "source": "Times of Malta",
-   "published": "2026-12-22T07:58:00+00:00",
-   "summary": "Karen Cifuentes, Marvin Buncayo and Fr Fidelis Sopuruchi Iroka will be spending Christmas in Malta but incorporating some traditions from home.",
-   "image": "news-img/450bfda0b558.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn-attachments.timesofmalta.com/9c0f5717e64550ed7cf3d21d65fa3a3485e2f016-1797773566-044e093f-1920x1280.jpg"
-  },
-  {
-   "id": "87fc3406243b",
-   "title": "Watch: From Malta to Japan: Thousands of letters find their way to Santa’s post office",
-   "url": "https://newsbook.com.mt/en/watch-from-malta-to-japan-thousands-of-letters-find-their-way-to-santas-post-office/",
-   "source": "Newsbook",
-   "published": "2026-12-22T07:30:00+00:00",
-   "summary": "This festive season, Finland’s postal service, Posti, which operates Santa’s post office, launched its North Pole Redirect campaign to tackle what it describes as “the world’s biggest address mix-up”.\nThe post Watch: Fro",
-   "image": "news-img/87fc3406243b.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/21134751/Santa-1024x576.jpg"
   },
   {
    "id": "ecccd2c6135a",
@@ -561,17 +572,6 @@
    "image": "news-img/6ec979c79e7a.jpg",
    "topic": "Politics",
    "image_src": "https://businessnow.mt/wp-content/uploads/2023/12/pexels-mikhail-nilov-7988079-e1701787306487.jpg"
-  },
-  {
-   "id": "0f9532f24efc",
-   "title": "80% of insurance firms reviewed by MFSA need to improve succession planning",
-   "url": "https://businessnow.mt/80-of-insurance-firms-reviewed-by-mfsa-need-to-improve-succession-planning/",
-   "source": "Business Now",
-   "published": "2026-12-18T09:56:03+00:00",
-   "summary": "The financial regulator has called for stronger board oversight, greater diversity and more effective risk management across the insurance sector\nThe post 80% of insurance firms reviewed by MFSA need to improve successio",
-   "image": "news-img/0f9532f24efc.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2026/05/MFSA.mt1_-scaled-1.jpg"
   },
   {
    "id": "262494262789",
