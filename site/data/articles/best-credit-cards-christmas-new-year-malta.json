@@ -300,15 +300,12 @@
      ],
      "no_map": true,
      "schema_type": "FinancialProduct",
-     "image_site": "https://cdn.prod.website-files.com/6459ee7d5d571422507392cd/6498b0f5202d925b04f53f07_gold-credit-card.jpg",
-     "image_min_w": 600,
-     "image_credit_url": "https://www.bnf.bank/personal/gold-credit-card",
-     "image_alt": "BNF Gold Credit Card",
-     "image": "article-img/best-credit-cards-christmas-new-year-malta/02.jpg",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/card-bnf.jpg",
      "credit": {
-      "site": "bnf.bank",
-      "url": "https://www.bnf.bank/personal/gold-credit-card"
-     }
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Illustration of a BNF Gold credit card"
     },
     {
      "name": "APS Gold Credit Card",
@@ -522,14 +519,12 @@
      ],
      "no_map": true,
      "schema_type": "FinancialProduct",
-     "image_site": "https://cdn.prod.website-files.com/6459ee7d5d571422507392cd/6498b0f5202d925b04f53f07_gold-credit-card.jpg",
-     "image_credit_url": "https://www.bnf.bank/cards",
-     "image_alt": "BNF credit card",
-     "image": "article-img/best-credit-cards-christmas-new-year-malta/06.jpg",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/card-bnfc.jpg",
      "credit": {
-      "site": "bnf.bank",
-      "url": "https://www.bnf.bank/cards"
-     }
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Illustration of a BNF Classic credit card"
     },
     {
      "name": "APS Classic Credit Card",
@@ -888,9 +883,9 @@
   }
  ],
  "outro": {
-  "en": "Cashback rates, limits and eligibility come from each bank's own pages and product guides, checked on 23 December 2026; offers can change, so check the bank's terms before you apply. Card pictures for Lombard, BOV and Blackcat are our own illustrations, not the banks' real card designs. CompareMalta.ai is independent and is not paid by any of the banks above.",
-  "mt": "Ir-rati tal-cashback, il-limiti u l-eliġibbiltà ġejjin mill-paġni u l-gwidi tal-prodotti ta' kull bank, iċċekkjati fit-23 ta' Diċembru 2026; l-offerti jistgħu jinbidlu, għalhekk iċċekkja t-termini tal-bank qabel tapplika. L-istampi tal-karti ta' Lombard, BOV u Blackcat huma illustrazzjonijiet tagħna, mhux id-disinji veri tal-karti. CompareMalta.ai huwa indipendenti u mhux imħallas minn ebda wieħed mill-banek imsemmija.",
-  "it": "Tassi di cashback, limiti e requisiti provengono dalle pagine e dalle guide prodotto di ciascuna banca, verificati il 23 dicembre 2026; le offerte possono cambiare, quindi controlla le condizioni della banca prima di richiederla. Le immagini delle carte Lombard, BOV e Blackcat sono nostre illustrazioni, non i design reali. CompareMalta.ai è indipendente e non è pagato da nessuna delle banche citate."
+  "en": "Cashback rates, limits and eligibility come from each bank's own pages and product guides, checked on 23 December 2026; offers can change, so check the bank's terms before you apply. Card pictures for Lombard, BNF, BOV and Blackcat are our own illustrations, not the banks' real card designs. CompareMalta.ai is independent and is not paid by any of the banks above.",
+  "mt": "Ir-rati tal-cashback, il-limiti u l-eliġibbiltà ġejjin mill-paġni u l-gwidi tal-prodotti ta' kull bank, iċċekkjati fit-23 ta' Diċembru 2026; l-offerti jistgħu jinbidlu, għalhekk iċċekkja t-termini tal-bank qabel tapplika. L-istampi tal-karti ta' Lombard, BNF, BOV u Blackcat huma illustrazzjonijiet tagħna, mhux id-disinji veri tal-karti. CompareMalta.ai huwa indipendenti u mhux imħallas minn ebda wieħed mill-banek imsemmija.",
+  "it": "Tassi di cashback, limiti e requisiti provengono dalle pagine e dalle guide prodotto di ciascuna banca, verificati il 23 dicembre 2026; le offerte possono cambiare, quindi controlla le condizioni della banca prima di richiederla. Le immagini delle carte Lombard, BNF, BOV e Blackcat sono nostre illustrazioni, non i design reali. CompareMalta.ai è indipendente e non è pagato da nessuna delle banche citate."
  },
  "sources": [
   {
