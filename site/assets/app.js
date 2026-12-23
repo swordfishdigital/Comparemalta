@@ -551,8 +551,11 @@ document.addEventListener("click", e => {
 });
 // final places in the news stream (0-based): Blue's three newest articles 2nd, 7th and 9th, the ads 3rd, 6th and 8th, so all six sit in the top ten
 const ART_SLOTS = [1, 6, 8], AD_SLOTS = [2, 5, 7];
+// the newest article first, then any article with "home_pin_until" still in date, then the rest by date
+const homeArts = list => { const today = new Date().toISOString().slice(0, 10), keep = list.filter(a => a.pin && a.pin >= today && a !== list[0]);
+  return list.length ? [list[0], ...keep, ...list.slice(1).filter(a => !keep.includes(a))] : list; };
 function mixNews(items, arts) {
-  const A = artItems(arts);
+  const A = homeArts(artItems(arts));
   const pinned = A.slice(0, ART_SLOTS.length);
   const out = [...items, ...A.slice(ART_SLOTS.length)].sort((a, b) => String(b.published).localeCompare(String(a.published)));
   const place = [...pinned.map((x, i) => [ART_SLOTS[i], x]), ...adItems().slice(0, AD_SLOTS.length).map((x, i) => [AD_SLOTS[i], x])].sort((p, q) => p[0] - q[0]);
@@ -600,11 +603,11 @@ async function topTableHtml() {
 const HR = {en: {ad: "Ad", news: "News", pick: "Blue Pick", play: "Play the ad"}, mt: {ad: "Reklam", news: "Aħbarijiet", pick: "Blue Pick", play: "Ara r-reklam"},
   it: {ad: "Pubblicità", news: "Notizie", pick: "Blue Pick", play: "Guarda lo spot"}};
 function heroSlides(items, arts) {
-  const h = HR[lang] || HR.en, ads = adItems(), A = artItems(arts).filter(a => a.image);
+  const h = HR[lang] || HR.en, ads = adItems(), A = homeArts(artItems(arts).filter(a => a.image));
   // the banner carries light news only: no politics, war or crime
   const heavy = /\b(politic\w*|PN|PL|Labour|Nationalist|Abela|Delia|Borg|minist\w*|parliament\w*|MPs?|PM|elect\w*|government|opposition|president|party|democra\w*|Meloni|Le Pen|Trump|Putin|Israel\w*|Hamas|Gaza|Ukrain\w*|Russia\w*|war|militar\w*|army|kill\w*|murder\w*|dead|death|died|court|police|arrest\w*|charged|crime|attack\w*|shoot\w*|stab\w*)\b/i;
   const N = items.filter(n => n.kind !== "article" && n.image && n.topic !== "Politics" && !heavy.test(n.title + " " + (n.summary || "")));
-  const seq = [["blue"], ["ad", ads[0]], ["news", N[0]], ["pick", A[0]], ["ad", ads[1]], ["news", N[1]], ["pick", A[1]], ["ad", ads[2]]].filter(([k, x]) => k === "blue" || x);
+  const seq = [["blue"], ["ad", ads[0]], ["news", N[0]], ["pick", A[0]], ["ad", ads[1]], ["news", N[1]], ["pick", A[1]], ["ad", ads[2]], ["pick", A[2]]].filter(([k, x]) => k === "blue" || x);
   const box = (eb, title) => `<div class="says"><p class="eyebrow">${eb}</p><p>${esc(title)}</p></div>`;
   const img = src => `<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`;
   const slides = seq.map(([k, x], i) => {
