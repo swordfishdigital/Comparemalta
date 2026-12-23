@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:40:48+00:00",
+ "updated": "2026-12-23T06:48:40+00:00",
  "items": [
   {
    "slug": "best-credit-cards-christmas-new-year-malta",
@@ -30,7 +30,27 @@
     "it": "Blue Pick"
    },
    "home_pin_until": null,
-   "sponsor": null,
+   "sponsor": {
+    "name": "wamo",
+    "gold": true,
+    "card": false,
+    "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas-cards",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Get a wamo POS",
+     "mt": "Ikseb POS ta' wamo",
+     "it": "Richiedi un POS wamo"
+    },
+    "text": {
+     "en": "This guide is supported by wamo: the business account and POS that let Maltese cafés, restaurants and shops get paid by card and phone.",
+     "mt": "Din il-gwida hija appoġġjata minn wamo: il-kont tan-negozju u l-POS li jħallu lill-kafejiet, ristoranti u ħwienet Maltin jitħallsu bil-karta u bil-mowbajl.",
+     "it": "Questa guida è sostenuta da wamo: il conto business e il POS con cui caffè, ristoranti e negozi maltesi incassano con carta e telefono."
+    }
+   },
    "author": "Kevin Falzon"
   },
   {
