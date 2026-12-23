@@ -2236,12 +2236,12 @@
   "v": 2
  },
  "10-most-beautiful-boutique-hotels-in-malta/05": {
-  "query": "Senglea bastion Grand Harbour",
+  "query": "File:Malta 11 Great Harbour.jpg",
   "credit": {
-   "author": "Txllxt TxllxT",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_St._James_Bastion_-_360%C2%B0_Panorama_02.jpg",
-   "file": "File:Malta - Valletta - St. James Bastion - 360° Panorama 02.jpg"
+   "author": "Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_11_Great_Harbour.jpg",
+   "file": "File:Malta 11 Great Harbour.jpg"
   },
   "v": 2
  },
@@ -2255,13 +2255,14 @@
   "crop": null
  },
  "10-most-beautiful-boutique-hotels-in-malta/07": {
-  "query": "https://www.ikcollection.com/our-collection/holm-boutique-spa",
+  "query": "File:Baluta Bay Night View.jpg",
   "credit": {
-   "site": "ikcollection.com",
-   "url": "https://www.ikcollection.com/our-collection/holm-boutique-spa"
+   "author": "Freddyolsson",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Baluta_Bay_Night_View.jpg",
+   "file": "File:Baluta Bay Night View.jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "10-most-beautiful-boutique-hotels-in-malta/09": {
   "query": "Xlendi Valley Gozo",
@@ -2270,6 +2271,26 @@
    "license": "CC BY-SA 3.0",
    "url": "https://commons.wikimedia.org/wiki/File:Sudika_Xlendi_Il-Kantra.jpg",
    "file": "File:Sudika Xlendi Il-Kantra.jpg"
+  },
+  "v": 2
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/hero": {
+  "query": "File:Entering the Grand Harbour; Valletta, Malta.jpg",
+  "credit": {
+   "author": "John Haslam",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Entering_the_Grand_Harbour;_Valletta,_Malta.jpg",
+   "file": "File:Entering the Grand Harbour; Valletta, Malta.jpg"
+  },
+  "v": 2
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/08": {
+  "query": "File:Malta, Spinola Bay.jpg",
+  "credit": {
+   "author": "Boguslaw Garbacz",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta,_Spinola_Bay.jpg",
+   "file": "File:Malta, Spinola Bay.jpg"
   },
   "v": 2
  }

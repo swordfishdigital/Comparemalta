@@ -28,7 +28,7 @@
   "mt": "Fl-aħħar snin Malta saret bil-kwiet wieħed mill-aqwa postijiet fil-Mediterran għal lukandi żgħar. Il-palazzi l-qodma tal-Belt, ħafna minnhom vojta għal għexieren ta' snin, ġew restawrati f'lukandi ta' ftit għexieren ta' kmamar jew inqas, u l-Gwida MICHELIN issa tagħti Keys lill-aqwa fosthom.\nGħażilna għaxra għal kif jidhru u kif tħossok toqgħod fihom: erba' palazzi fil-Belt, żewġ lukandi mibnija fis-swar, tnejn ħdejn il-baħar f'San Ġiljan u żewġ irziezet f'Għawdex. Ħadd minnhom ma ħallas biex ikun hawn.",
   "it": "Negli ultimi anni Malta è diventata, senza far rumore, uno dei posti migliori del Mediterraneo per i piccoli hotel. I vecchi palazzi della Valletta, molti vuoti da decenni, sono stati restaurati in hotel di poche decine di camere o meno, e la Guida MICHELIN ora assegna le sue Chiavi ai migliori.\nNe abbiamo scelti dieci per come appaiono e per come ci si sta: quattro palazzi alla Valletta, due hotel ricavati nei bastioni, due sul mare a St Julian's e due case coloniche a Gozo. Nessuno ha pagato per esserci."
  },
- "hero_query": "Valletta balconies",
+ "hero_query": "File:Entering the Grand Harbour; Valletta, Malta.jpg",
  "sections": [
   {
    "heading": {
@@ -417,7 +417,14 @@
      "schema_type": "Hotel",
      "image_alt": "Cugó Gran Macina, Senglea",
      "url": "https://www.marriott.com/MLACG",
-     "image_query": "Macina Senglea"
+     "image_query": "File:Malta 11 Great Harbour.jpg",
+     "image": "article-img/10-most-beautiful-boutique-hotels-in-malta/05.jpg",
+     "credit": {
+      "author": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_11_Great_Harbour.jpg",
+      "file": "File:Malta 11 Great Harbour.jpg"
+     }
     },
     {
      "name": "The Xara Palace",
@@ -511,7 +518,14 @@
      "schema_type": "Hotel",
      "image_alt": "HOLM Boutique & Spa, St Julian's",
      "url": "https://www.ikcollection.com/our-collection/holm-boutique-spa",
-     "image_query": "Balluta Bay"
+     "image_query": "File:Baluta Bay Night View.jpg",
+     "image": "article-img/10-most-beautiful-boutique-hotels-in-malta/07.jpg",
+     "credit": {
+      "author": "Freddyolsson",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Baluta_Bay_Night_View.jpg",
+      "file": "File:Baluta Bay Night View.jpg"
+     }
     },
     {
      "name": "Hotel Juliani",
@@ -546,7 +560,14 @@
      ],
      "schema_type": "Hotel",
      "image_alt": "Hotel Juliani, St Julian's",
-     "image_query": "Spinola Bay"
+     "image_query": "File:Malta, Spinola Bay.jpg",
+     "image": "article-img/10-most-beautiful-boutique-hotels-in-malta/08.jpg",
+     "credit": {
+      "author": "Boguslaw Garbacz",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta,_Spinola_Bay.jpg",
+      "file": "File:Malta, Spinola Bay.jpg"
+     }
     }
    ]
   },
@@ -637,7 +658,7 @@
      ],
      "schema_type": "Hotel",
      "image_alt": "Thirtyseven Gozo, Munxar, Gozo",
-     "image_query": "Munxar"
+     "image_query": "Xlendi Bay Gozo"
     }
    ],
    "links": [
@@ -725,5 +746,12 @@
   }
  ],
  "_preview": true,
- "author": "Patricia Van Der Boer"
+ "author": "Patricia Van Der Boer",
+ "hero_image": "article-img/10-most-beautiful-boutique-hotels-in-malta/hero.jpg?v=3b91eb6b",
+ "hero_credit": {
+  "author": "John Haslam",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Entering_the_Grand_Harbour;_Valletta,_Malta.jpg",
+  "file": "File:Entering the Grand Harbour; Valletta, Malta.jpg"
+ }
 }
