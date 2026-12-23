@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-23T11:26:47+00:00",
+ "updated": "2026-12-23T11:58:48+00:00",
  "items": [
   {
+   "id": "55bb01ae30d4",
+   "title": "What it means to play the dame in a Christmas panto",
+   "url": "https://timesofmalta.com/article/hold-vid-means-play-dame-christmas-panto.1138921",
+   "source": "Times of Malta",
+   "published": "2026-12-23T11:30:00+00:00",
+   "summary": "Clockwise: Edward Mercieca, Rodney Gauci, Noel Zarb and Jean Pierre Busuttil bring their larger-than-life characters to the stage this festive season.",
+   "image": "news-img/55bb01ae30d4.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/596163dd1b6a630365c100099bdab3f4e22ef7b7-1797937647-23fa27bb-1920x1280.jpg"
+  },
+  {
    "id": "a3f449aeddf0",
-   "title": "Man who shot dead Jean Paul Busuttil in road-rage shooting jailed 37 years",
+   "title": "Man who killed Jean Paul Busuttil in road-rage shooting jailed 37 years",
    "url": "https://timesofmalta.com/article/man-shot-dead-jean-paul-busuttil-roadrage-shooting-jailed-37-years.1138971",
    "source": "Times of Malta",
    "published": "2026-12-23T11:20:00+00:00",
@@ -22,6 +33,17 @@
    "image": "news-img/2587777f755b.jpg",
    "topic": "Politics",
    "image_src": "https://cdn-attachments.timesofmalta.com/fb01a07157d959d78692f971e9a42074fb01f785-1798023833-b289ec4a-1920x1280.jpg"
+  },
+  {
+   "id": "fac1b0a3f23f",
+   "title": "Press freedom groups welcome media reform bill but highlight remaining gaps",
+   "url": "https://newsbook.com.mt/en/press-freedom-groups-welcome-media-reform-bills-but-highlight-remaining-gaps/",
+   "source": "Newsbook",
+   "published": "2026-12-23T10:54:00+00:00",
+   "summary": "The International Press Institute (IPI) and six other international press freedom organisations have welcomed the draft media reform bill presented by government, but highlighted that significant gaps remained, not least",
+   "image": "news-img/fac1b0a3f23f.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/17152601/gurnalisti-journalists-protesta-daphne-caruana-galizia-16-09-26_21-scaled.jpg"
   },
   {
    "id": "60fa65519a70",
@@ -112,6 +134,17 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-85-1024x536.jpg"
   },
   {
+   "id": "9f1f883fffa4",
+   "title": "Government must act now on ‘traffic emergency,’ Momentum insists",
+   "url": "https://newsbook.com.mt/en/government-must-act-now-on-traffic-emergency-momentum-insists/",
+   "source": "Newsbook",
+   "published": "2026-12-23T10:05:19+00:00",
+   "summary": "Momentum called on the government to take “immediate and drastic action,” on the country’s situation, including requiring workplaces to have their workers work from home where possible in the short-term.\nThe post Governm",
+   "image": "news-img/9f1f883fffa4.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/30201108/GO-Trends-Traffic.jpg"
+  },
+  {
    "id": "bb887c0ddc27",
    "title": "Press organisations welcome 'long-overdue' media reform bill",
    "url": "https://timesofmalta.com/article/press-organisations-welcome-longoverdue-media-reform-bill.1138982",
@@ -154,6 +187,17 @@
    "image": "news-img/ecb81113bba4.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/c1d54c1671bfd7d600e8cdb2339409517dc65fac-1798019477-a7a9adf6-1920x1280.jpg"
+  },
+  {
+   "id": "30a792ac99a3",
+   "title": "Clint Eastwood dies, aged 96",
+   "url": "https://newsbook.com.mt/en/clint-eastwood-dies-aged-96/",
+   "source": "Newsbook",
+   "published": "2026-12-23T09:44:45+00:00",
+   "summary": "Prolific American actor and director Clint Eastwood has died on Tuesday at the age of 96, a family spokesperson has confirmed.\nThe post Clint Eastwood dies, aged 96 appeared first on Newsbook.",
+   "image": "news-img/30a792ac99a3.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/23071817/14538844.jpg"
   },
   {
    "id": "362033798e69",
@@ -277,6 +321,17 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/177b8153b5a4a79c2f2d9988fc8b51c3e38349e2-1797942368-343c9234-1920x1280.jpg"
   },
   {
+   "id": "40cce9fc4f77",
+   "title": "Today’s Mass and the Rosary",
+   "url": "https://newsbook.com.mt/en/join-daily-online-prayer-here-mass-rosary/",
+   "source": "Newsbook",
+   "published": "2026-12-23T06:00:00+00:00",
+   "summary": "On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am. \nThe post Today’s Mass and the Rosary appeared first on Newsbook.",
+   "image": "news-img/40cce9fc4f77.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
+  },
+  {
    "id": "823c091b1483",
    "title": "Sabotage a real possibility in deadly Serbia blasts, Maltese EU diplomat says",
    "url": "https://timesofmalta.com/article/sabotage-real-possibility-deadly-serbia-blasts-maltese.1138958",
@@ -321,15 +376,15 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/a17a30fe8eace9ca7b5d44511c139af49434abeb-1797955516-08b28ca0-1920x1280.jpg"
   },
   {
-   "id": "6a821e254e01",
-   "title": "Behind the Christmas lights: the loneliness we don’t see",
-   "url": "https://timesofmalta.com/article/behind-christmas-lights-loneliness-don-t-see.1138949",
-   "source": "Times of Malta",
-   "published": "2026-12-23T05:30:00+00:00",
-   "summary": "Addressing loneliness among older persons requires more than seasonal gestures; it calls for sustained attention, compassion and meaningful social connections. Photo: Shutterstock.com",
-   "image": "news-img/6a821e254e01.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/d6b9178929e178b28554ca7e4e1dc8963fb6e5b4-1797948554-e130f1db-1920x1280.jpg"
+   "id": "40af7b78b854",
+   "title": "MFHEA issues new guidelines for AI use in higher education",
+   "url": "https://newsbook.com.mt/en/mfhea-issues-new-guidelines-for-ai-use-in-higher-education/",
+   "source": "Newsbook",
+   "published": "2026-12-22T17:21:18+00:00",
+   "summary": "New national guidelines issued by the Malta Further and Higher Education Authority (MFHEA) – the authority that accredits higher education institutions in Malta – allow such institutions to incorporate AI in their teachi",
+   "image": "news-img/40af7b78b854.jpg",
+   "topic": "Tech",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26153031/budget-2027-Artificial-Intelligence-AI.jpg"
   },
   {
    "id": "d5845d8b0273",
@@ -343,6 +398,17 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/1-14-1024x577.jpg"
   },
   {
+   "id": "9f7b695a8aed",
+   "title": "Orange weather warning issued as heavy rains expected",
+   "url": "https://newsbook.com.mt/en/orange-weather-warning-issued-as-heavy-rains-expected/",
+   "source": "Newsbook",
+   "published": "2026-12-22T16:54:58+00:00",
+   "summary": "The Civil Protection Department has issued an orange weather warning for Tuesday evening as moderate to heavy showers, locally accompanied by thunder and hail, are expected to hit the Maltese islands.\nThe post Orange wea",
+   "image": "news-img/9f7b695a8aed.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/22083928/xita.jpg"
+  },
+  {
    "id": "7d8a7ebba694",
    "title": "Orange Weather Warning Issued As Heavy Rain, Thunder And Hail Set To Hit Malta | Lovin Malta",
    "url": "https://lovinmalta.com/news/weather/orange-weather-warning-issued-as-heavy-rain-thunder-and-hail-set-to-hit-malta/",
@@ -352,6 +418,17 @@
    "image": "news-img/7d8a7ebba694.jpg",
    "topic": "Lifestyle",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-81-1024x536.jpg"
+  },
+  {
+   "id": "7372c11ba26b",
+   "title": "Yet another mobile phone found in prison",
+   "url": "https://newsbook.com.mt/en/yet-another-mobile-phone-found-in-prison/",
+   "source": "Newsbook",
+   "published": "2026-12-22T16:30:54+00:00",
+   "summary": "The Corradino Correctional Facility has yet another security breach to answer for as yet another mobile phone has been found in one of its cells.\nThe post Yet another mobile phone found in prison appeared first on Newsbo",
+   "image": "news-img/7372c11ba26b.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/17095202/mowbal-mobile-habs-prison.jpg"
   },
   {
    "id": "06d57bb1b679",
@@ -365,6 +442,17 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-80-1024x536.jpg"
   },
   {
+   "id": "4d0b0ca68e87",
+   "title": "Archbishop urges government to review measure ending free childcare for TCNs",
+   "url": "https://newsbook.com.mt/en/archbishop-urges-government-to-reconsider-end-of-free-childcare-for-tcns/",
+   "source": "Newsbook",
+   "published": "2026-12-22T16:08:29+00:00",
+   "summary": "Archbishop Charles Scicluna urged the government to revise the controversial budget measures imposing significant fiscal burdens on third-country nationals (TCNs) as he and prime minister Robert Abela exchanged Christmas",
+   "image": "news-img/4d0b0ca68e87.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/22164321/L%E2%80%91Arcisqof-Charles-Scicluna-u-l%E2%80%91Isqof-Awziljarju-Joseph-Galea%E2%80%91Curmi-jilqghu-lill%E2%80%91awtoritajiet-tal%E2%80%91Istat-u-lill%E2%80%91korpi-kostitwiti-ghall%E2%80%91bdil-tal%E2%80%91awguri-tal%E2%80%91Milied-u-l%E2%80%91bidu-tas%E2%80%91Sena-l%E2%80%91Gdida-9-630x420.jpg"
+  },
+  {
    "id": "468715592308",
    "title": "Gozo’s GDP surpasses €1 billion",
    "url": "https://businessnow.mt/gozos-gdp-surpasses-e1-billion/",
@@ -374,6 +462,28 @@
    "image": "news-img/468715592308.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2025/11/gozo-property-house-pexels-pho-tomass-883344227-31585906.jpg"
+  },
+  {
+   "id": "3ac5051f9b10",
+   "title": "Pharmacies open on Sunday 27 December",
+   "url": "https://newsbook.com.mt/en/pharmacies-open-on-sunday-27-december/",
+   "source": "Newsbook",
+   "published": "2026-12-22T14:43:58+00:00",
+   "summary": "On Sunday 27 December 2026, the mobile blood donation unit will be located at Qrendi near Saint Mary Musical Society Club and at Gozo Xewkija Health Centre from 8:30am till 1:00pm. \nThe post Pharmacies open on Sunday 27 ",
+   "image": "news-img/3ac5051f9b10.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2023/12/22140819/Spizeriji-Pharmacy-1024x683.jpg"
+  },
+  {
+   "id": "860ad4a66698",
+   "title": "Franco Mercieca made tourism minister as Jo Etienne Abela resigns",
+   "url": "https://newsbook.com.mt/en/franco-mercieca-made-tourism-minister-as-jo-etienne-abela-resigns/",
+   "source": "Newsbook",
+   "published": "2026-12-22T14:14:27+00:00",
+   "summary": "Jo Etienne Abela has resigned as tourism minister, and the government has announced the appointment of another Gozitan surgeon – Franco Mercieca – as his replacement.\nThe post Franco Mercieca made tourism minister as Jo ",
+   "image": "news-img/860ad4a66698.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/05/11121726/Jo-Etienne-Abela-Robert-Abela-Ian-Borg-Partit-Laburista-elezzjoni-Int-Malta-3.jpeg"
   },
   {
    "id": "0e247decb57c",
@@ -462,6 +572,116 @@
    "image": "news-img/b271097c3c20.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/02/pexels-efrem-efre-2786187-19670563.jpg"
+  },
+  {
+   "id": "262494262789",
+   "title": "L-Istrina bov piggy bank campaign enters its final stage",
+   "url": "https://newsbook.com.mt/en/l-istrina-bov-piggy-bank-campaign-enters-its-final-stage/",
+   "source": "Newsbook Business",
+   "published": "2026-12-16T11:35:57+00:00",
+   "summary": "President of Malta visits BOV Centre as employees volunteer to count donations\nThe post L-Istrina bov piggy bank campaign enters its final stage appeared first on Newsbook.",
+   "image": "news-img/262494262789.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/16122052/BOV-IMG-3-603x420.jpg"
+  },
+  {
+   "id": "8a9afc63e561",
+   "title": "BOV puts customer dignity at the heart of dementia support",
+   "url": "https://newsbook.com.mt/en/bov-puts-customer-dignity-at-the-heart-of-dementia-support/",
+   "source": "Newsbook Business",
+   "published": "2026-12-14T17:32:09+00:00",
+   "summary": "Forty-two Bank of Valletta (BOV) employees took part in two dementia awareness sessions delivered in partnership with the Malta Dementia Society.\nThe post BOV puts customer dignity at the heart of dementia support appear",
+   "image": "news-img/8a9afc63e561.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14182241/PR-Image-04-1-747x420.jpg"
+  },
+  {
+   "id": "fc87b5158292",
+   "title": "Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headquarters",
+   "url": "https://newsbook.com.mt/en/atlas-insurance-supports-refurbishment-of-din-l-art-helwas-valletta-headquarters/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T14:18:35+00:00",
+   "summary": "Atlas Insurance directors recently joined Din l-Art Ħelwa in marking the completion of refurbishment works at its premises in Valletta.\nThe post Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headqu",
+   "image": "news-img/fc87b5158292.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09151249/PR-Atlas-Insurance.jpg"
+  },
+  {
+   "id": "e87284d8a84e",
+   "title": "APS highlights strength of relationship banking for Maltese businesses",
+   "url": "https://newsbook.com.mt/en/aps-highlights-strength-of-relationship-banking-for-maltese-businesses/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T10:03:16+00:00",
+   "summary": "APS Bank has reported significant growth across its commercial banking business, with business lending and business deposits\nThe post APS highlights strength of relationship banking for Maltese businesses appeared first ",
+   "image": "news-img/e87284d8a84e.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09110212/20260616-MAR-PR-69-APS-highlights-strength-of-relationship-banking-for-Maltese-businesses.jpg"
+  },
+  {
+   "id": "16ef2d029993",
+   "title": "Fenech & Fenech and Fenlex launch the Innovation Lab to build the future of Maltese legal and professional services",
+   "url": "https://newsbook.com.mt/en/fenech-fenech-and-fenlex-launch-the-innovation-lab-to-build-the-future-of-maltese-legal-and-professional-services/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T08:55:31+00:00",
+   "summary": "Fenech & Fenech Advocates and Fenlex have launched the Innovation Lab, a dedicated team of lawyers, professionals, software engineers and technologists that manages, designs and builds operational and legal technology de",
+   "image": "news-img/16ef2d029993.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09095444/sasun-bughdaryan-zbQ5UaREHx4-unsplash-scaled.jpg"
+  },
+  {
+   "id": "d6a7a929c736",
+   "title": "SiGMA Group lays off around 200 employees worldwide, including in Malta",
+   "url": "https://newsbook.com.mt/en/sigma-group-lays-off-around-200-employees-worldwide-including-in-malta/",
+   "source": "Newsbook Business",
+   "published": "2026-12-07T16:06:06+00:00",
+   "summary": "SiGMA Group has laid off around 200 employees worldwide, including a number of staff in Malta, in a global restructuring announced just weeks before Christmas, Newsbook Malta is informed. \nThe post SiGMA Group lays off a",
+   "image": "news-img/d6a7a929c736.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/01123008/SiGMA-Euro-Med-MMH-6-scaled.jpg"
+  },
+  {
+   "id": "45febfb470f5",
+   "title": "BOV named The Banker’s Bank of the Year 2026 for Malta",
+   "url": "https://newsbook.com.mt/en/bov-named-the-bankers-bank-of-the-year-2026-for-malta/",
+   "source": "Newsbook Business",
+   "published": "2026-12-04T15:51:54+00:00",
+   "summary": "Bank of Valletta has been named Bank of The Year 2026 for Malta by The Banker, the international banking publication of the Financial Times Group.\nThe post BOV named The Banker’s Bank of the Year 2026 for Malta appeared ",
+   "image": "news-img/45febfb470f5.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04164348/Pr-BOV-Bank-of-the-year-awards.jpg"
+  },
+  {
+   "id": "ab2cbc59bb38",
+   "title": "Farsons announces Chairman’s planned retirement and succession",
+   "url": "https://newsbook.com.mt/en/farsons-announces-chairmans-planned-retirement-and-succession/",
+   "source": "Newsbook Business",
+   "published": "2026-12-03T07:02:35+00:00",
+   "summary": "The Board has appointed Mr David Valenzia as Chairman-designate. \nThe post Farsons announces Chairman’s planned retirement and succession appeared first on Newsbook.",
+   "image": "news-img/ab2cbc59bb38.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/03075955/Simonds-Farsons-Chairman.jpg"
+  },
+  {
+   "id": "6f20567905d8",
+   "title": "IOM Malta trains 141 fleet operators, couriers and drivers",
+   "url": "https://newsbook.com.mt/en/iom-malta-trains-141-fleet-operators-couriers-and-drivers/",
+   "source": "Newsbook Business",
+   "published": "2026-12-02T09:23:29+00:00",
+   "summary": "The International Organisation for Migration (IOM), the UN Migration Agency, has completed a year-long programme supported by the Bolt Urban Fund to improve the integration of migrant workers in Malta’s ride-hailing and ",
+   "image": "news-img/6f20567905d8.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02102045/20261116_105512.jpg"
+  },
+  {
+   "id": "9d5608c60ae7",
+   "title": "Silvio Debono receives Lifetime Achievement Award for contribution to Malta’s tourism industry",
+   "url": "https://newsbook.com.mt/en/silvio-debono-receives-lifetime-achievement-award-for-contribution-to-maltas-tourism-industry/",
+   "source": "Newsbook Business",
+   "published": "2026-11-27T09:19:21+00:00",
+   "summary": "db Group Founder and Chairman Silvio Debono has received the MARE NOSTRUM Lifetime Achievement Award at the Mediterranean Tourism Awards 2026, in recognition of more than four decades of entrepreneurship and investment i",
+   "image": "news-img/9d5608c60ae7.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/27095040/Silvio-Debono-award.jpeg"
   }
  ]
 }
