@@ -10,35 +10,35 @@
   "values": {
    "rate": 2.35
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.medirect.com.mt/save/fixed-term-deposit/"
  },
  "savings::MeDirect|Fixed Term Deposit 2 Years": {
   "values": {
    "rate": 2.4
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.medirect.com.mt/save/fixed-term-deposit/"
  },
  "savings::BNF Bank|Fixed Term Account 1 Year": {
   "values": {
    "rate": 2.2
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.bnf.bank/support/articles/interest-rates"
  },
  "savings::BNF Bank|Fixed Term Account 2 Years": {
   "values": {
    "rate": 2.25
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.bnf.bank/support/articles/interest-rates"
  },
  "savings::APS Bank|Fixed Term Deposit 1 Year": {
   "values": {
    "rate": 2.0
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.apsbank.com.mt/interest-rates/"
  },
  "savings::Lombard Bank|Term Deposit 1 Year": {
@@ -53,56 +53,56 @@
   "values": {
    "rate": 1.0
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.hsbc.com.mt/savings-accounts/products/term-deposit/"
  },
  "telco-mobile::GO|Freedom Data (data only)": {
   "values": {
    "price": 15.99
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/"
  },
  "telco-mobile::GO|Freedom Data & Talk": {
   "values": {
    "price": 26.99
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/"
  },
  "telco-mobile::GO|Freedom Plus": {
   "values": {
    "price": 30.99
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.go.com.mt/mobile-plans/unlimited-pay-monthly-freedom-plans/"
  },
  "mortgages::HSBC Malta|Classic Home Loan": {
   "values": {
    "rate": 2.85
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.hsbc.com.mt/home-loans/products/classic-home-loan/"
  },
  "mortgages::APS Bank|Fixed Interest Rate Home Loan": {
   "values": {
    "rate": 2.45
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.apsbank.com.mt/home-loans/"
  },
  "mortgages::BNF Bank|Home Loan (2-year fixed)": {
   "values": {
    "rate": 2.1
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.bnf.bank/personal/home-loan"
  },
  "mortgages::BNF Bank|Home Loan (variable)": {
   "values": {
    "rate": 2.7
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.bnf.bank/personal/home-loan"
  },
  "personal-loans::HSBC Malta|Personal Loan": {
@@ -110,14 +110,14 @@
    "apr": 6.5,
    "aprc": 6.7
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.hsbc.com.mt/loans/products/personal/"
  },
  "credit-cards::HSBC Malta|Visa Credit Card": {
   "values": {
    "annual_fee": 21.0
   },
-  "checked": "2026-12-23T07:28:52+00:00",
+  "checked": "2026-12-23T07:31:21+00:00",
   "source_url": "https://www.hsbc.com.mt/credit-cards/products/visa/"
  }
 }
