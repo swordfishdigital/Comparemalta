@@ -1281,7 +1281,8 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Kebab+Factory+Malta",
    "featured": true,
    "source_url": "https://kebabfactory.com.mt",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "photo_src": "https://kebabfactory.com.mt/images/slides/hero-desktop.jpg"
   },
   {
    "provider": "ION Harbour by Simon Rogan",
