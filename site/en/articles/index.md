@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [Money Health: a free 3-minute check that scores your budget from 1 to 100](https://comparemalta.ai/en/articles/money-health-free-money-score-malta/) (2026-12-24): Answer nine simple questions and get a Money Health Score built on four published indicators, practical next steps and a what-if simulator. No sign-up, and your answers never leave your browser.
 - [Malta's 10 most beautiful boutique hotels](https://comparemalta.ai/en/articles/10-most-beautiful-boutique-hotels-in-malta/) (2026-12-23): A two-Michelin-star roof over the Grand Harbour, a family palace with a marquis as your guide, a 1554 bastion with a pool on top and two Gozo farmhouses: where to stay for the night itself.
 - [The best credit cards for Christmas and New Year in Malta: cashback, perks and how to apply](https://comparemalta.ai/en/articles/best-credit-cards-christmas-new-year-malta/) (2026-12-23): Lombard Visa Gold pays back the most at 0.30%, BNF Gold adds airport lounges, APS Gold has no fee and the lowest APR, and HSBC Advance wins abroad. Our ranking, what €1,000 of festive spending earns and how to apply.
 - [10 beautiful cafés in Malta and Gozo](https://comparemalta.ai/en/articles/10-beautiful-cafes-in-malta/) (2026-12-22): A painted ceiling in Valletta, afternoon tea in a palace garden, a terrace on the walls of Mdina and a 1920s bar in Gozo: the cafés worth a detour this winter.

@@ -1,6 +1,6 @@
 {
  "slug": "mortgages",
- "updated": "2026-12-23T14:23:38+00:00",
+ "updated": "2026-12-23T14:25:45+00:00",
  "items": [
   {
    "provider": "Bank of Valletta",
@@ -24,7 +24,7 @@
    "product": "Home Loan (2-year fixed)",
    "url": "https://www.bnf.bank/personal/home-loan",
    "source_url": "https://www.bnf.bank/personal/home-loan",
-   "checked": "2026-12-23T14:23:37+00:00",
+   "checked": "2026-12-23T14:25:45+00:00",
    "rate_type": "Fixed 2Y",
    "rate": 2.1,
    "ltv": 90,
@@ -41,7 +41,7 @@
    "product": "Fixed Interest Rate Home Loan",
    "url": "https://www.apsbank.com.mt/home-loans/",
    "source_url": "https://www.apsbank.com.mt/home-loans/",
-   "checked": "2026-12-23T14:23:37+00:00",
+   "checked": "2026-12-23T14:25:45+00:00",
    "rate_type": "Fixed 5Y, then variable",
    "rate": 2.45,
    "ltv": null,
@@ -58,7 +58,7 @@
    "product": "Home Loan (variable)",
    "url": "https://www.bnf.bank/personal/home-loan",
    "source_url": "https://www.bnf.bank/personal/home-loan",
-   "checked": "2026-12-23T14:23:37+00:00",
+   "checked": "2026-12-23T14:25:45+00:00",
    "rate_type": "Variable",
    "rate": 2.7,
    "ltv": 90,
@@ -75,7 +75,7 @@
    "product": "Classic Home Loan",
    "url": "https://www.hsbc.com.mt/home-loans/products/classic-home-loan/",
    "source_url": "https://www.hsbc.com.mt/home-loans/products/classic-home-loan/",
-   "checked": "2026-12-23T14:23:37+00:00",
+   "checked": "2026-12-23T14:25:45+00:00",
    "rate_type": "Variable",
    "rate": 2.85,
    "ltv": 90,
