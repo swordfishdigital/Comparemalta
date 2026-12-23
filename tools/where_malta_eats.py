@@ -98,11 +98,11 @@ def main():
         items.append(it)
     allm = sorted([r for r in rest if dist_of(r)], key=lambda r: (ORDER[dist_of(r)], r["provider"]))
     table = {"columns": [{"label": L("Where", "Fejn", "Dove")}, {"label": L("Cuisine", "Kċina", "Cucina")}, {"label": L("MICHELIN Guide 2026", "Gwida MICHELIN 2026", "Guida MICHELIN 2026")}],
-             "rows": [{"name": ("🆕 " if r.get("added") == d.isoformat() else "") + r["provider"], **({"url": r["url"]} if r.get("url") and "google.com/search" not in r["url"] else {}),
+             "rows": [{"name": L(r["provider"] + " · new", r["provider"] + " · ġdid", r["provider"] + " · nuovo") if r.get("added") == d.isoformat() else r["provider"], **({"url": r["url"]} if r.get("url") and "google.com/search" not in r["url"] else {}),
                        "cells": [{"p": r.get("area") or ""}, {"p": r.get("cuisine") or ""}, {"p": DIST[dist_of(r)]}]} for r in allm],
-             "note": L(f"{len(allm)} restaurants on our list so far, new ones marked 🆕. We add a few more from the MICHELIN Guide Malta every Monday.",
-                       f"{len(allm)} ristorant fil-lista tagħna s'issa, il-ġodda mmarkati 🆕. Inżidu ftit oħra mill-Gwida MICHELIN Malta kull nhar ta' Tnejn.",
-                       f"{len(allm)} ristoranti nella nostra lista finora, i nuovi segnati 🆕. Ne aggiungiamo alcuni dalla Guida MICHELIN Malta ogni lunedì.")}
+             "note": L(f"{len(allm)} restaurants on our list so far, the new ones marked as new. We add a few more from the MICHELIN Guide Malta every Monday.",
+                       f"{len(allm)} ristorant fil-lista tagħna s'issa, il-ġodda mmarkati bħala ġodda. Inżidu ftit oħra mill-Gwida MICHELIN Malta kull nhar ta' Tnejn.",
+                       f"{len(allm)} ristoranti nella nostra lista finora, i nuovi segnati come nuovi. Ne aggiungiamo alcuni dalla Guida MICHELIN Malta ogni lunedì.")}
     n = len(new)
     art = {"slug": slug, "date": f"{d.isoformat()}T{hhmm}:00+00:00",
            "publish_at": datetime.fromisoformat(f"{d.isoformat()}T{hhmm}:00+00:00").replace(minute=max(0, int(hhmm[3:]) - 10)).isoformat(), "preview": True,

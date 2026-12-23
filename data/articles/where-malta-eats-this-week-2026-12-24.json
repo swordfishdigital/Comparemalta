@@ -332,7 +332,7 @@
       "name": "AYU",
       "cells": [
        {
-        "p": ""
+        "p": "Gżira"
        },
        {
         "p": ""
@@ -419,7 +419,11 @@
       ]
      },
      {
-      "name": "🆕 59 Republic",
+      "name": {
+       "en": "59 Republic · new",
+       "mt": "59 Republic · ġdid",
+       "it": "59 Republic · nuovo"
+      },
       "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
       "cells": [
        {
@@ -438,7 +442,11 @@
       ]
      },
      {
-      "name": "🆕 Caviar & Bull",
+      "name": {
+       "en": "Caviar & Bull · new",
+       "mt": "Caviar & Bull · ġdid",
+       "it": "Caviar & Bull · nuovo"
+      },
       "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
       "cells": [
        {
@@ -457,7 +465,11 @@
       ]
      },
      {
-      "name": "🆕 Legligin",
+      "name": {
+       "en": "Legligin · new",
+       "mt": "Legligin · ġdid",
+       "it": "Legligin · nuovo"
+      },
       "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
       "cells": [
        {
@@ -476,7 +488,11 @@
       ]
      },
      {
-      "name": "🆕 Ta' Frenc",
+      "name": {
+       "en": "Ta' Frenc · new",
+       "mt": "Ta' Frenc · ġdid",
+       "it": "Ta' Frenc · nuovo"
+      },
       "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
       "cells": [
        {
@@ -496,9 +512,9 @@
      }
     ],
     "note": {
-     "en": "16 restaurants on our list so far, new ones marked 🆕. We add a few more from the MICHELIN Guide Malta every Monday.",
-     "mt": "16 ristorant fil-lista tagħna s'issa, il-ġodda mmarkati 🆕. Inżidu ftit oħra mill-Gwida MICHELIN Malta kull nhar ta' Tnejn.",
-     "it": "16 ristoranti nella nostra lista finora, i nuovi segnati 🆕. Ne aggiungiamo alcuni dalla Guida MICHELIN Malta ogni lunedì."
+     "en": "16 restaurants on our list so far, the new ones marked as new. We add a few more from the MICHELIN Guide Malta every Monday.",
+     "mt": "16 ristorant fil-lista tagħna s'issa, il-ġodda mmarkati bħala ġodda. Inżidu ftit oħra mill-Gwida MICHELIN Malta kull nhar ta' Tnejn.",
+     "it": "16 ristoranti nella nostra lista finora, i nuovi segnati come nuovi. Ne aggiungiamo alcuni dalla Guida MICHELIN Malta ogni lunedì."
     }
    },
    "links": [
