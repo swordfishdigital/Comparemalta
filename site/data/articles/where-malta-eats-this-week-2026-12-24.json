@@ -1,0 +1,554 @@
+{
+ "slug": "where-malta-eats-this-week-2026-12-24",
+ "date": "2026-12-24T10:30:00+00:00",
+ "publish_at": "2026-12-24T10:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Food",
+  "mt": "Ikel",
+  "it": "Cibo"
+ },
+ "kicker": {
+  "en": "Where Malta eats",
+  "mt": "Fejn tiekol Malta",
+  "it": "Dove mangia Malta"
+ },
+ "title": {
+  "en": "Where Malta eats this week: 4 new MICHELIN picks (24 December)",
+  "mt": "Fejn tiekol Malta din il-ġimgħa: 4 għażliet ġodda tal-MICHELIN (24 Diċembru)",
+  "it": "Dove mangia Malta questa settimana: 4 nuove scelte MICHELIN (24 dicembre)"
+ },
+ "summary": {
+  "en": "New on our restaurant list this week: Legligin, 59 Republic, Caviar & Bull and Ta' Frenc. Plus the full list of MICHELIN starred, Bib Gourmand and recommended restaurants we cover.",
+  "mt": "Ġodda fil-lista tar-ristoranti tagħna din il-ġimgħa: Legligin, 59 Republic, Caviar & Bull u Ta' Frenc. U l-lista sħiħa tar-ristoranti bi stilel MICHELIN, Bib Gourmand u rakkomandati li nkopru.",
+  "it": "Nuovi nella nostra lista questa settimana: Legligin, 59 Republic, Caviar & Bull e Ta' Frenc. Più l'elenco completo dei ristoranti stellati MICHELIN, Bib Gourmand e consigliati che seguiamo."
+ },
+ "intro": {
+  "en": "Every Monday we add a few restaurants from the MICHELIN Guide Malta to our \"Where Malta eats this week\" list, so it slowly grows into a complete map of the islands' best tables. Here is what is new this week, followed by the full list.",
+  "mt": "Kull nhar ta' Tnejn inżidu ftit ristoranti mill-Gwida MICHELIN Malta mal-lista tagħna \"Fejn tiekol Malta din il-ġimgħa\", biex bil-mod issir mappa sħiħa tal-aqwa mwejjed tal-gżejjer. Hawn x'hemm ġdid din il-ġimgħa, u wara l-lista sħiħa.",
+  "it": "Ogni lunedì aggiungiamo alcuni ristoranti della Guida MICHELIN Malta alla nostra lista \"Dove mangia Malta questa settimana\", che così diventa a poco a poco una mappa completa delle migliori tavole delle isole. Ecco le novità della settimana, poi l'elenco completo."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "New this week",
+    "mt": "Ġodda din il-ġimgħa",
+    "it": "Novità della settimana"
+   },
+   "items": [
+    {
+     "name": "Legligin",
+     "locality": "Valletta",
+     "cuisine": "Maltese, Mediterranean",
+     "badge": {
+      "en": "MICHELIN Guide selection",
+      "mt": "Magħżul mill-Gwida MICHELIN",
+      "it": "Selezione Guida MICHELIN"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "A small, rustic dining room on St Lucy Street with candles, ceramics and a slightly bohemian feel. There is no à la carte: one tasting menu of Maltese and Mediterranean home cooking that changes almost every day, five courses at lunch and seven at dinner, with bread from a wood-fired oven and Gozitan olive oil.",
+      "mt": "Kamra rustika u żgħira fi Triq Santa Luċija b'xemgħat, ċeramika u atmosfera kemmxejn bohemjana. M'hemmx à la carte: menu wieħed ta' tidwiq ta' tisjir tad-dar Malti u Mediterranju li jinbidel kważi kuljum, ħames platti nofsinhar u seba' filgħaxija, bil-ħobż mill-forn tal-injam u żejt taż-żebbuġa Għawdxi.",
+      "it": "Una piccola sala rustica in Triq Santa Lucia, con candele, ceramiche e un'aria un po' bohémien. Niente à la carte: un unico menu degustazione di cucina casalinga maltese e mediterranea che cambia quasi ogni giorno, cinque portate a pranzo e sette a cena, con pane dal forno a legna e olio d'oliva di Gozo."
+     },
+     "points": [
+      {
+       "en": "Book ahead: seats are few",
+       "mt": "Ibbukkja kmieni: il-postijiet huma ftit",
+       "it": "Prenotate: i posti sono pochi"
+      },
+      {
+       "en": "€€ · Triq Santa Lucia 116-119",
+       "mt": "€€ · Triq Santa Luċija 116-119",
+       "it": "€€ · Triq Santa Lucia 116-119"
+      }
+     ],
+     "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
+     "schema_type": "Restaurant",
+     "image_alt": "Legligin, Valletta",
+     "image_query": "Legligin Valletta Malta"
+    },
+    {
+     "name": "59 Republic",
+     "locality": "Valletta",
+     "cuisine": "Classic, international",
+     "badge": {
+      "en": "MICHELIN Guide selection",
+      "mt": "Magħżul mill-Gwida MICHELIN",
+      "it": "Selezione Guida MICHELIN"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "On St George's Square, right opposite the Grandmaster's Palace, with a terrace for most of the year and a cosy basement dining room in its signature pink. The cooking blends classic French technique with Mediterranean flavour: imaginative bites to share, lobster gyoza and a house Beef Wellington.",
+      "mt": "Fi Pjazza San Ġorġ, eżatt quddiem il-Palazz tal-Gran Mastru, b'terrazzin għal ħafna mis-sena u kamra tal-ikel komda fil-kantina bir-roża tipiku tagħha. It-tisjir iħallat it-teknika Franċiża klassika ma' togħmiet Mediterranji: bites immaġinattivi biex taqsam, gyoza tal-awwista u Beef Wellington tad-dar.",
+      "it": "In Piazza San Giorgio, proprio di fronte al Palazzo del Gran Maestro, con terrazza per gran parte dell'anno e un'accogliente sala nel seminterrato nel suo rosa caratteristico. La cucina unisce la tecnica classica francese ai sapori mediterranei: assaggi creativi da condividere, gyoza all'aragosta e il Beef Wellington della casa."
+     },
+     "points": [
+      {
+       "en": "Ask for the terrace on a sunny day",
+       "mt": "Itlob it-terrazzin f'jum xemxi",
+       "it": "Chiedete la terrazza nelle giornate di sole"
+      },
+      {
+       "en": "House speciality: Beef Wellington",
+       "mt": "Speċjalità tad-dar: Beef Wellington",
+       "it": "Specialità della casa: Beef Wellington"
+      }
+     ],
+     "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
+     "schema_type": "Restaurant",
+     "image_alt": "59 Republic, Valletta",
+     "image_query": "59 Republic Valletta Malta",
+     "image": "article-img/where-malta-eats-this-week-2026-12-24/02.jpg",
+     "credit": {
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Republic_Street_-_View_along_St._John%27s_Square.jpg",
+      "file": "File:Malta - Valletta - Republic Street - View along St. John's Square.jpg"
+     }
+    },
+    {
+     "name": "Caviar & Bull",
+     "locality": "St Julian's",
+     "cuisine": "Beef, caviar",
+     "badge": {
+      "en": "MICHELIN Guide selection",
+      "mt": "Magħżul mill-Gwida MICHELIN",
+      "it": "Selezione Guida MICHELIN"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "The name says it all: a menu built around caviar and aged beef, with the beef on display in a glass cabinet by the entrance. It sits on St George's Bay with a terrace and sea view, a cocktail bar and an extensive wine list, and the service feels like a private club. The beef tartare and Argentine ribs are the ones to order.",
+      "mt": "L-isem jgħid kollox: menu mibni madwar il-kavjar u ċ-ċanga mqadma, biċ-ċanga murija f'vetrina tal-ħġieġ ħdejn id-daħla. Jinsab fil-Bajja ta' San Ġorġ b'terrazzin u veduta tal-baħar, cocktail bar u lista twila ta' nbejjed, u s-servizz iħossok f'klabb privat. It-tartare taċ-ċanga u l-kustilji Arġentini huma dawk li għandek tordna.",
+      "it": "Il nome dice tutto: un menu costruito attorno a caviale e manzo frollato, con la carne esposta in una vetrina all'ingresso. Si trova sulla baia di St George con terrazza vista mare, cocktail bar e un'ampia carta dei vini, e il servizio sembra quello di un club privato. Da ordinare: tartare di manzo e costine argentine."
+     },
+     "points": [
+      {
+       "en": "Sea-view terrace on St George's Bay",
+       "mt": "Terrazzin b'veduta tal-baħar fil-Bajja ta' San Ġorġ",
+       "it": "Terrazza vista mare sulla baia di St George"
+      },
+      {
+       "en": "€€€ · dinner daily, Sunday lunch",
+       "mt": "€€€ · ikla ta' filgħaxija kuljum, nofsinhar il-Ħadd",
+       "it": "€€€ · cena ogni giorno, pranzo la domenica"
+      }
+     ],
+     "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
+     "schema_type": "Restaurant",
+     "image_alt": "Caviar & Bull, St Julian's",
+     "image_query": "Caviar & Bull St Julian's Malta"
+    },
+    {
+     "name": "Ta' Frenc",
+     "locality": "Xagħra, Gozo",
+     "cuisine": "Mediterranean",
+     "badge": {
+      "en": "MICHELIN Guide selection",
+      "mt": "Magħżul mill-Gwida MICHELIN",
+      "it": "Selezione Guida MICHELIN"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "A beautifully restored farmhouse on the road down to Marsalforn, run by the same team for many years, with views over the Xagħra countryside, its own herb garden and a cellar of over 700 wines. The Mediterranean cooking uses the island's best produce with a modern touch, and some dishes, like the Crêpes Ta' Frenc, are finished at your table.",
+      "mt": "Razzett restawrat sabiħ fit-triq 'l isfel lejn Marsalforn, immexxi mill-istess tim għal ħafna snin, b'veduta fuq il-kampanja tax-Xagħra, il-ġnien tal-ħxejjex tiegħu u kantina b'aktar minn 700 inbid. It-tisjir Mediterranju juża l-aqwa prodotti tal-gżira b'mess modern, u xi platti, bħall-Crêpes Ta' Frenc, jitlestew fuq il-mejda tiegħek.",
+      "it": "Una casa colonica splendidamente restaurata sulla strada che scende a Marsalforn, gestita dalla stessa squadra da molti anni, con vista sulla campagna di Xagħra, un orto di erbe aromatiche e una cantina di oltre 700 etichette. La cucina mediterranea usa i migliori prodotti dell'isola con un tocco moderno, e alcuni piatti, come le Crêpes Ta' Frenc, vengono completati al tavolo."
+     },
+     "points": [
+      {
+       "en": "Book the garden terrace in summer",
+       "mt": "Fis-sajf ibbukkja t-terrazzin tal-ġnien",
+       "it": "D'estate prenotate la terrazza in giardino"
+      },
+      {
+       "en": "Closed Tuesdays",
+       "mt": "Magħluq nhar ta' Tlieta",
+       "it": "Chiuso il martedì"
+      }
+     ],
+     "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
+     "schema_type": "Restaurant",
+     "image_alt": "Ta' Frenc, Xagħra, Gozo",
+     "image_query": "Ta' Frenc Xagħra, Gozo Malta"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "The full list",
+    "mt": "Il-lista sħiħa",
+    "it": "L'elenco completo"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Where",
+       "mt": "Fejn",
+       "it": "Dove"
+      }
+     },
+     {
+      "label": {
+       "en": "Cuisine",
+       "mt": "Kċina",
+       "it": "Cucina"
+      }
+     },
+     {
+      "label": {
+       "en": "MICHELIN Guide 2026",
+       "mt": "Gwida MICHELIN 2026",
+       "it": "Guida MICHELIN 2026"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "ION Harbour by Simon Rogan",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Two MICHELIN stars",
+         "mt": "Żewġ stilel MICHELIN",
+         "it": "Due stelle MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "De Mondion",
+      "cells": [
+       {
+        "p": "Mdina"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Fernandõ Gastrotheque",
+      "cells": [
+       {
+        "p": "Sliema"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Le GV",
+      "cells": [
+       {
+        "p": "Sliema"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Noni",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Rosamì",
+      "cells": [
+       {
+        "p": "St Julian's"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Under Grain",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "AYU",
+      "cells": [
+       {
+        "p": ""
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Commando",
+      "cells": [
+       {
+        "p": "Mellieħa"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Grain Street",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Rubino",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Verbena",
+      "cells": [
+       {
+        "p": "Mġarr"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "🆕 59 Republic",
+      "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Classic, international"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "🆕 Caviar & Bull",
+      "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
+      "cells": [
+       {
+        "p": "St Julian's"
+       },
+       {
+        "p": "Beef, caviar"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "🆕 Legligin",
+      "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Maltese, Mediterranean"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "🆕 Ta' Frenc",
+      "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
+      "cells": [
+       {
+        "p": "Xagħra, Gozo"
+       },
+       {
+        "p": "Mediterranean"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "16 restaurants on our list so far, new ones marked 🆕. We add a few more from the MICHELIN Guide Malta every Monday.",
+     "mt": "16 ristorant fil-lista tagħna s'issa, il-ġodda mmarkati 🆕. Inżidu ftit oħra mill-Gwida MICHELIN Malta kull nhar ta' Tnejn.",
+     "it": "16 ristoranti nella nostra lista finora, i nuovi segnati 🆕. Ne aggiungiamo alcuni dalla Guida MICHELIN Malta ogni lunedì."
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Browse all restaurants",
+      "mt": "Ara r-ristoranti kollha",
+      "it": "Vedi tutti i ristoranti"
+     },
+     "href": "#dining",
+     "url": "https://comparemalta.ai/en/restaurants/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Distinctions are from the MICHELIN Guide Malta 2026. Opening hours and menus change, so check with the restaurant before you go. No restaurant paid to be on this list.",
+  "mt": "Id-distinzjonijiet huma mill-Gwida MICHELIN Malta 2026. Il-ħinijiet u l-menus jinbidlu, allura iċċekkja mar-ristorant qabel tmur. L-ebda ristorant ma ħallas biex ikun f'din il-lista.",
+  "it": "Le distinzioni sono della Guida MICHELIN Malta 2026. Orari e menu cambiano, quindi verificate con il ristorante prima di andare. Nessun ristorante ha pagato per essere in questa lista."
+ },
+ "sources": [
+  {
+   "name": "Malta Tourism Authority: MICHELIN Guide Malta 2026",
+   "url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/"
+  },
+  {
+   "name": "MICHELIN Guide: Legligin",
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin"
+  },
+  {
+   "name": "MICHELIN Guide: 59 Republic",
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic"
+  },
+  {
+   "name": "MICHELIN Guide: Caviar & Bull",
+   "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull"
+  },
+  {
+   "name": "MICHELIN Guide: Ta' Frenc",
+   "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc"
+  }
+ ],
+ "_preview": true,
+ "author": "Patricia Van Der Boer",
+ "hero_image": "article-img/where-malta-eats-this-week-2026-12-24/hero.jpg"
+}

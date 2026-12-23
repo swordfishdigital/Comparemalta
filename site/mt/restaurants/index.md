@@ -4,7 +4,7 @@ _Aġġornat 23 Diċembru 2026 · https://comparemalta.ai/mt/restaurants/_
 
 ## Tweġiba qasira
 
-Inqabblu 13 prodotti ta' Restoranti minn 13-il fornitur f'Malta, iċċekkjati 23 Diċembru 2026. L-assigurazzjoni m'għandhiex score ġenerali: il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk qabbel il-kundizzjonijiet tal-polza, mhux il-prezz tal-bidu biss.
+Inqabblu 17 prodotti ta' Restoranti minn 17-il fornitur f'Malta, iċċekkjati 23 Diċembru 2026. L-assigurazzjoni m'għandhiex score ġenerali: il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk qabbel il-kundizzjonijiet tal-polza, mhux il-prezz tal-bidu biss.
 
 ## Paragun sħiħ
 
@@ -23,6 +23,10 @@ Inqabblu 13 prodotti ta' Restoranti minn 13-il fornitur f'Malta, iċċekkjati 23
 | Grain Street | Valletta | - | - | - | Bib Gourmand (2026) |
 | Verbena | Mġarr | - | - | - | Bib Gourmand, new in 2026 |
 | AYU | - | - | - | - | Bib Gourmand (2026) |
+| Legligin | Valletta | Maltese, Mediterranean | €€ | - | MICHELIN Guide selection (2026): one daily tasting menu of Maltese home cooking |
+| 59 Republic | Valletta | Classic, international | €€€ | - | MICHELIN Guide selection (2026): terrace facing the Grandmaster's Palace |
+| Caviar & Bull | St Julian's | Beef, caviar | €€€ | - | MICHELIN Guide selection (2026): caviar and aged beef on St George's Bay |
+| Ta' Frenc | Xagħra, Gozo | Mediterranean | €€ | - | MICHELIN Guide selection (2026): restored farmhouse in the Gozo countryside |
 
 
 ## Kif nikklassifikaw

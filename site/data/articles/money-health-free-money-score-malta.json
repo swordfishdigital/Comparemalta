@@ -256,16 +256,9 @@
     "columns": [
      {
       "label": {
-       "en": "Score",
-       "mt": "Punteġġ",
-       "it": "Punteggio"
-      }
-     },
-     {
-      "label": {
-       "en": "What it says",
-       "mt": "X'jgħid",
-       "it": "Cosa dice"
+       "en": "What your score says",
+       "mt": "X'jgħid il-punteġġ tiegħek",
+       "it": "Cosa dice il tuo punteggio"
       }
      }
     ],

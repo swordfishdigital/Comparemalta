@@ -4,7 +4,7 @@ _Aggiornato il 23 dicembre 2026 · https://comparemalta.ai/it/restaurants/_
 
 ## Risposta rapida
 
-Confrontiamo 13 offerte di ristoranti di 13 fornitori a Malta, verificate il 23 dicembre 2026. Le assicurazioni non hanno un punteggio complessivo: coperture, franchigie ed esclusioni cambiano, quindi confronta le condizioni di polizza e non solo il prezzo di partenza.
+Confrontiamo 17 offerte di ristoranti di 17 fornitori a Malta, verificate il 23 dicembre 2026. Le assicurazioni non hanno un punteggio complessivo: coperture, franchigie ed esclusioni cambiano, quindi confronta le condizioni di polizza e non solo il prezzo di partenza.
 
 ## Confronto completo
 
@@ -23,6 +23,10 @@ Confrontiamo 13 offerte di ristoranti di 13 fornitori a Malta, verificate il 23 
 | Grain Street | Valletta | - | - | - | Bib Gourmand (2026) |
 | Verbena | Mġarr | - | - | - | Bib Gourmand, new in 2026 |
 | AYU | - | - | - | - | Bib Gourmand (2026) |
+| Legligin | Valletta | Maltese, Mediterranean | €€ | - | MICHELIN Guide selection (2026): one daily tasting menu of Maltese home cooking |
+| 59 Republic | Valletta | Classic, international | €€€ | - | MICHELIN Guide selection (2026): terrace facing the Grandmaster's Palace |
+| Caviar & Bull | St Julian's | Beef, caviar | €€€ | - | MICHELIN Guide selection (2026): caviar and aged beef on St George's Bay |
+| Ta' Frenc | Xagħra, Gozo | Mediterranean | €€ | - | MICHELIN Guide selection (2026): restored farmhouse in the Gozo countryside |
 
 
 ## Come classifichiamo

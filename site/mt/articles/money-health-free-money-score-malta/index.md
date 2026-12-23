@@ -23,8 +23,8 @@ Wieġeb disa' mistoqsijiet sempliċi u ikseb Money Health Score mibni fuq erba' 
 
 ## Eżempju maħdum
 
-| | Punteġġ | X'jgħid |
-|---|---|---|
+| | X'jgħid il-punteġġ tiegħek |
+|---|---|
 | 85 to 100 | Pedamenti sodi |
 | 70 to 84 | Pożizzjoni finanzjarja aktar soda |
 | 50 to 69 | Qed tibni r-riżerva finanzjarja tiegħek |

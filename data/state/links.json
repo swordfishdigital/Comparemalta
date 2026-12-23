@@ -522,5 +522,21 @@
  "https://www.melita.com/": {
   "ok": true,
   "checked": "2026-12-17T11:27:17+00:00"
+ },
+ "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc": {
+  "ok": true,
+  "checked": "2026-12-23T14:31:40+00:00"
+ },
+ "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic": {
+  "ok": true,
+  "checked": "2026-12-23T14:31:40+00:00"
+ },
+ "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull": {
+  "ok": true,
+  "checked": "2026-12-23T14:31:40+00:00"
+ },
+ "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin": {
+  "ok": true,
+  "checked": "2026-12-23T14:31:40+00:00"
  }
 }

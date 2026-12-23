@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:25:45+00:00",
+ "updated": "2026-12-23T14:31:40+00:00",
  "config": {
   "open-account": {
    "title": "Online Hesap Aç",
@@ -1459,10 +1459,10 @@
   },
   {
    "slug": "restaurants",
-   "count": 13,
+   "count": 17,
    "best": "Kebab Factory",
-   "providers": 13,
-   "live": 13
+   "providers": 17,
+   "live": 17
   },
   {
    "slug": "groceries",

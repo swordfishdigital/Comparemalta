@@ -23,8 +23,8 @@ Rispondi a nove semplici domande e ottieni un Money Health Score basato su quatt
 
 ## Un esempio pratico
 
-| | Punteggio | Cosa dice |
-|---|---|---|
+| | Cosa dice il tuo punteggio |
+|---|---|
 | 85 to 100 | Basi solide |
 | 70 to 84 | Una posizione finanziaria più stabile |
 | 50 to 69 | Stai costruendo il tuo cuscinetto finanziario |

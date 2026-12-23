@@ -23,8 +23,8 @@ Answer nine simple questions and get a Money Health Score built on four publishe
 
 ## A worked example
 
-| | Score | What it says |
-|---|---|---|
+| | What your score says |
+|---|---|
 | 85 to 100 | Strong foundations |
 | 70 to 84 | A steadier financial position |
 | 50 to 69 | Building your financial buffer |
