@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:41:55+00:00",
+ "updated": "2026-12-23T14:49:13+00:00",
  "date": "2026-12-23",
  "picks": [
   {
@@ -14,7 +14,8 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Kebab+Factory+Malta",
    "featured": true,
    "source_url": "https://kebabfactory.com.mt",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "photo_src": "https://kebabfactory.com.mt/images/slides/hero-desktop.jpg"
   }
  ]
 }
