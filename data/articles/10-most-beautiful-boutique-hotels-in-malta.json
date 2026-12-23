@@ -28,7 +28,11 @@
   "mt": "Fl-aħħar snin Malta saret bil-kwiet wieħed mill-aqwa postijiet fil-Mediterran għal lukandi żgħar. Il-palazzi l-qodma tal-Belt, ħafna minnhom vojta għal għexieren ta' snin, ġew restawrati f'lukandi ta' ftit għexieren ta' kmamar jew inqas, u l-Gwida MICHELIN issa tagħti Keys lill-aqwa fosthom.\nGħażilna għaxra għal kif jidhru u kif tħossok toqgħod fihom: erba' palazzi fil-Belt, żewġ lukandi mibnija fis-swar, tnejn ħdejn il-baħar f'San Ġiljan u żewġ irziezet f'Għawdex. Ħadd minnhom ma ħallas biex ikun hawn.",
   "it": "Negli ultimi anni Malta è diventata, senza far rumore, uno dei posti migliori del Mediterraneo per i piccoli hotel. I vecchi palazzi della Valletta, molti vuoti da decenni, sono stati restaurati in hotel di poche decine di camere o meno, e la Guida MICHELIN ora assegna le sue Chiavi ai migliori.\nNe abbiamo scelti dieci per come appaiono e per come ci si sta: quattro palazzi alla Valletta, due hotel ricavati nei bastioni, due sul mare a St Julian's e due case coloniche a Gozo. Nessuno ha pagato per esserci."
  },
- "hero_query": "File:Entering the Grand Harbour; Valletta, Malta.jpg",
+ "hero_photo": "hero-iniala.jpg",
+ "hero_credit": {
+  "site": "iniala.com",
+  "url": "https://www.iniala.com/"
+ },
  "sections": [
   {
    "heading": {
