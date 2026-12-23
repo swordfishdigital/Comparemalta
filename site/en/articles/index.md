@@ -2,6 +2,7 @@
 
 Guides, rankings and deep dives from CompareMalta.ai to help you live, eat and bank better in Malta.
 
+- [The best credit cards for Christmas and New Year in Malta: cashback, perks and how to apply](https://comparemalta.ai/en/articles/best-credit-cards-christmas-new-year-malta/) (2026-12-23): Lombard Visa Gold pays back the most at 0.30%, BNF Gold adds airport lounges, APS Gold has no fee and the lowest APR, and HSBC Advance wins abroad. Our ranking, what €1,000 of festive spending earns and how to apply.
 - [10 beautiful cafés in Malta and Gozo](https://comparemalta.ai/en/articles/10-beautiful-cafes-in-malta/) (2026-12-22): A painted ceiling in Valletta, afternoon tea in a palace garden, a terrace on the walls of Mdina and a 1920s bar in Gozo: the cafés worth a detour this winter.
 - [When did banking start in Malta? The first bank, its buildings and the story of Maltese money](https://comparemalta.ai/en/articles/history-of-banking-and-money-in-malta/) (2026-12-22): From the Knights' pawn house of 1598 to the first bank of 1809, the run of 1973 and the euro: four centuries of Maltese banking, the buildings you can still visit and how scudi became euros.
 - [The 15 most-read graphic novels in the world, and how comics grew up](https://comparemalta.ai/en/articles/15-most-read-graphic-novels-in-the-world/) (2026-12-21): From Maus, Watchmen and Persepolis to Heartstopper, plus a Maltese-born pioneer of comics journalism and two books strongly recommended by the Blue: the graphic novels the world reads, and how the form was born.

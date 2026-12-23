@@ -1,0 +1,959 @@
+{
+ "slug": "best-credit-cards-christmas-new-year-malta",
+ "date": "2026-12-23T07:30:00+00:00",
+ "topic": {
+  "en": "Money",
+  "mt": "Flus",
+  "it": "Soldi"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "The best credit cards for Christmas and New Year in Malta: cashback, perks and how to apply",
+  "mt": "L-aħjar karti ta' kreditu għall-Milied u s-Sena l-Ġdida f'Malta: cashback, vantaġġi u kif tapplika",
+  "it": "Le migliori carte di credito per Natale e Capodanno a Malta: cashback, vantaggi e come richiederle"
+ },
+ "summary": {
+  "en": "Lombard Visa Gold pays back the most at 0.30%, BNF Gold adds airport lounges, APS Gold has no fee and the lowest APR, and HSBC Advance wins abroad. Our ranking, what €1,000 of festive spending earns and how to apply.",
+  "mt": "Lombard Visa Gold tħallas l-aktar lura b'0.30%, BNF Gold iżżid lounges tal-ajruport, APS Gold m'għandhiex miżata u għandha l-inqas APR, u HSBC Advance tirbaħ barra. Il-klassifika tagħna, kemm idaħħal infiq ta' €1,000 fil-festi u kif tapplika.",
+  "it": "Lombard Visa Gold restituisce di più con lo 0,30%, BNF Gold aggiunge le lounge aeroportuali, APS Gold non ha canone e ha il TAEG più basso, e HSBC Advance vince all'estero. La nostra classifica, quanto rendono 1.000 € di spese delle feste e come richiederle."
+ },
+ "intro": {
+  "en": "Gifts, dinners out, a New Year trip: December is the month most of us lean on a card. Several Maltese credit cards pay a little back on every purchase, and some add travel insurance, purchase protection or airport lounges that are worth more than the cashback itself.\nWe compared the credit cards from Lombard, BNF, APS, HSBC and Bank of Valletta on what matters this season: how much they pay back, what extras come with them, what they cost and how you apply. One rule before you start: the cashback on any of these cards is a few euro, while the interest on an unpaid balance is 7.8% to 15% a year, so the best card is the one you pay off in full.",
+  "mt": "Rigali, ikliet barra, vjaġġ tas-Sena l-Ġdida: Diċembru huwa x-xahar li fih l-aktar nistrieħu fuq il-karta. Diversi karti ta' kreditu Maltin iħallsu ftit lura fuq kull xiri, u xi wħud iżidu assigurazzjoni tal-ivvjaġġar, protezzjoni tax-xiri jew lounges tal-ajruport li jiswew aktar mill-cashback innifsu.\nQabbilna l-karti ta' kreditu ta' Lombard, BNF, APS, HSBC u Bank of Valletta fuq dak li jgħodd f'dan l-istaġun: kemm iħallsu lura, x'extras jiġu magħhom, kemm jiswew u kif tapplika. Regola waħda qabel tibda: il-cashback fuq kwalunkwe minn dawn il-karti huwa ftit ewro, filwaqt li l-imgħax fuq bilanċ mhux imħallas huwa minn 7.8% sa 15% fis-sena, għalhekk l-aħjar karta hija dik li tħallasha kollha.",
+  "it": "Regali, cene fuori, un viaggio di Capodanno: dicembre è il mese in cui usiamo di più la carta. Diverse carte di credito maltesi restituiscono qualcosa su ogni acquisto, e alcune aggiungono assicurazione viaggio, protezione acquisti o lounge aeroportuali che valgono più del cashback stesso.\nAbbiamo confrontato le carte di credito di Lombard, BNF, APS, HSBC e Bank of Valletta su ciò che conta in questa stagione: quanto restituiscono, quali extra includono, quanto costano e come si richiedono. Una regola prima di iniziare: il cashback su queste carte vale pochi euro, mentre l'interesse su un saldo non pagato va dal 7,8% al 15% annuo, quindi la carta migliore è quella che saldi per intero."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "Our ranking for the festive season",
+    "mt": "Il-klassifika tagħna għall-festi",
+    "it": "La nostra classifica per le feste"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Cashback",
+       "mt": "Cashback",
+       "it": "Cashback"
+      }
+     },
+     {
+      "label": {
+       "en": "Annual fee",
+       "mt": "Miżata annwali",
+       "it": "Canone"
+      }
+     },
+     {
+      "label": {
+       "en": "Best for",
+       "mt": "L-aħjar għal",
+       "it": "Ideale per"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "1. Lombard Visa Gold",
+      "best": [
+       0
+      ],
+      "cells": [
+       {
+        "p": "0.30%"
+       },
+       {
+        "p": {
+         "en": "See tariff",
+         "mt": "Ara t-tariffa",
+         "it": "Vedi tariffario"
+        }
+       },
+       {
+        "p": {
+         "en": "Biggest payback, free travel insurance",
+         "mt": "L-akbar ħlas lura, assigurazzjoni tal-ivvjaġġar b'xejn",
+         "it": "Massimo ritorno, assicurazione viaggio gratis"
+        }
+       }
+      ]
+     },
+     {
+      "name": "2. BNF Gold",
+      "cells": [
+       {
+        "p": "0.25%"
+       },
+       {
+        "p": {
+         "en": "See tariff",
+         "mt": "Ara t-tariffa",
+         "it": "Vedi tariffario"
+        }
+       },
+       {
+        "p": {
+         "en": "Priority Pass for New Year flights",
+         "mt": "Priority Pass għat-titjiriet tas-Sena l-Ġdida",
+         "it": "Priority Pass per i voli di Capodanno"
+        }
+       }
+      ]
+     },
+     {
+      "name": "3. APS Gold",
+      "cells": [
+       {
+        "p": "0.20%"
+       },
+       {
+        "p": {
+         "en": "None",
+         "mt": "Xejn",
+         "it": "Nessuno"
+        }
+       },
+       {
+        "p": {
+         "en": "No fee, lowest APR (7.8%)",
+         "mt": "L-ebda miżata, l-inqas APR (7.8%)",
+         "it": "Nessun canone, TAEG più basso (7,8%)"
+        }
+       }
+      ]
+     },
+     {
+      "name": "4. HSBC Advance Visa Platinum",
+      "cells": [
+       {
+        "p": {
+         "en": "0.13% in euro, 0.40% abroad",
+         "mt": "0.13% f'ewro, 0.40% barra",
+         "it": "0,13% in euro, 0,40% all'estero"
+        }
+       },
+       {
+        "p": {
+         "en": "Free with Advance",
+         "mt": "B'xejn ma' Advance",
+         "it": "Gratis con Advance"
+        }
+       },
+       {
+        "p": {
+         "en": "Trips outside the euro area",
+         "mt": "Vjaġġi barra ż-żona tal-ewro",
+         "it": "Viaggi fuori dall'area euro"
+        }
+       }
+      ]
+     },
+     {
+      "name": "5. BOV Visa Gold",
+      "cells": [
+       {
+        "p": {
+         "en": "Loyalty points",
+         "mt": "Punti tal-lealtà",
+         "it": "Punti fedeltà"
+        }
+       },
+       {
+        "p": {
+         "en": "See tariff",
+         "mt": "Ara t-tariffa",
+         "it": "Vedi tariffario"
+        }
+       },
+       {
+        "p": {
+         "en": "Lounges and BOV rewards",
+         "mt": "Lounges u premjijiet tal-BOV",
+         "it": "Lounge e premi BOV"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Cashback rates are from each bank's own card pages in December 2026. Fees, limits and approval depend on each bank's credit assessment.",
+     "mt": "Ir-rati tal-cashback huma mill-paġni tal-karti ta' kull bank f'Diċembru 2026. Il-miżati, il-limiti u l-approvazzjoni jiddependu mill-valutazzjoni tal-kreditu ta' kull bank.",
+     "it": "I tassi di cashback provengono dalle pagine delle carte di ciascuna banca a dicembre 2026. Canoni, limiti e approvazione dipendono dalla valutazione del credito di ogni banca."
+    }
+   },
+   "figure": {
+    "src": "article-img/best-credit-cards-christmas-new-year-malta/cashback.jpg",
+    "alt": {
+     "en": "Cashback on €1,000 spent with each card",
+     "mt": "Cashback fuq €1,000 minfuqa b'kull karta",
+     "it": "Cashback su 1.000 € spesi con ogni carta"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "The top five, card by card",
+    "mt": "L-aqwa ħamsa, karta b'karta",
+    "it": "Le prime cinque, carta per carta"
+   },
+   "items": [
+    {
+     "name": "Lombard Visa Gold",
+     "cuisine": {
+      "en": "Highest cashback we found · 0.30%",
+      "mt": "L-ogħla cashback li sibna · 0.30%",
+      "it": "Il cashback più alto trovato · 0,30%"
+     },
+     "badge": {
+      "en": "#1",
+      "mt": "#1",
+      "it": "#1"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "The best payback for festive spending: €0.03 back for every €10 spent, which is 0.30%, on purchases in Malta, abroad and online. It also comes with free travel insurance for a New Year trip, free purchase protection insurance on the gifts you buy and a joining gift for new cardholders. The cashback is added up and credited to the card once a year. The minimum credit limit is €6,000, subject to the bank's credit assessment.",
+      "mt": "L-aħjar ħlas lura fuq l-infiq tal-festi: €0.03 lura għal kull €10 minfuqa, jiġifieri 0.30%, fuq xiri f'Malta, barra u online. Għandha wkoll assigurazzjoni tal-ivvjaġġar b'xejn għal vjaġġ tas-Sena l-Ġdida, assigurazzjoni b'xejn tal-protezzjoni tax-xiri fuq ir-rigali li tixtri u rigal tal-bidu għal min jiftaħ karta ġdida. Il-cashback jinġabar u jiddaħħal fil-karta darba fis-sena. Il-limitu minimu tal-kreditu huwa €6,000, soġġett għall-valutazzjoni tal-bank.",
+      "it": "Il miglior ritorno sulle spese delle feste: 0,03 € per ogni 10 € spesi, cioè lo 0,30%, sugli acquisti a Malta, all'estero e online. Include anche l'assicurazione viaggio gratuita per una gita di Capodanno, l'assicurazione gratuita sugli acquisti per i regali e un regalo di benvenuto per i nuovi titolari. Il cashback si accumula e viene accreditato sulla carta una volta l'anno. Il limite minimo di credito è di 6.000 €, soggetto alla valutazione della banca."
+     },
+     "points": [
+      {
+       "en": "Best for: big festive spending and travel",
+       "mt": "L-aħjar għal: infiq kbir tal-festi u vjaġġi",
+       "it": "Ideale per: grandi spese delle feste e viaggi"
+      },
+      {
+       "en": "Apply with the form at any Lombard branch",
+       "mt": "Applika bil-formola f'kull fergħa ta' Lombard",
+       "it": "Si richiede con il modulo in qualsiasi filiale Lombard"
+      }
+     ],
+     "url": "https://www.lombardmalta.com/visa-gold",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.lombardmalta.com/visa-gold"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/card-lombard.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Illustration of a Lombard Visa Gold credit card"
+    },
+    {
+     "name": "BNF Gold Credit Card",
+     "cuisine": {
+      "en": "0.25% cashback · Priority Pass",
+      "mt": "0.25% cashback · Priority Pass",
+      "it": "Cashback 0,25% · Priority Pass"
+     },
+     "badge": {
+      "en": "#2",
+      "mt": "#2",
+      "it": "#2"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "A strong all-rounder for the holidays: 0.25% cashback on purchases online and in store, a standard credit limit of €7,000 and Priority Pass membership for airport lounges, handy if you fly for New Year. It is a Mastercard, so it also gives access to Mastercard's travel and lifestyle perks and purchase protection. You need to be 18 or over with a gross annual income of at least €25,000, and the interest rate is 8.25% if you carry a balance, with up to 55 days interest free.",
+      "mt": "Karta tajba għal kollox għall-festi: 0.25% cashback fuq xiri online u fil-ħwienet, limitu standard ta' €7,000 u sħubija Priority Pass għal-lounges tal-ajruport, utli jekk ittir għas-Sena l-Ġdida. Hija Mastercard, għalhekk tagħtik ukoll aċċess għall-vantaġġi tal-ivvjaġġar u tal-istil ta' ħajja ta' Mastercard u l-protezzjoni tax-xiri. Trid tkun ta' 18-il sena jew aktar bi dħul gross annwali ta' mill-inqas €25,000, u r-rata tal-imgħax hija 8.25% jekk iżżomm bilanċ, b'sa 55 jum mingħajr imgħax.",
+      "it": "Un'ottima carta tuttofare per le feste: cashback dello 0,25% sugli acquisti online e in negozio, limite standard di 7.000 € e iscrizione Priority Pass per le lounge aeroportuali, utile se voli per Capodanno. È una Mastercard, quindi dà accesso anche ai vantaggi viaggio e lifestyle Mastercard e alla protezione acquisti. Servono almeno 18 anni e un reddito lordo annuo di almeno 25.000 €; il tasso è dell'8,25% se lasci un saldo, con fino a 55 giorni senza interessi."
+     },
+     "points": [
+      {
+       "en": "Best for: New Year travellers",
+       "mt": "L-aħjar għal: min se jivvjaġġa għas-Sena l-Ġdida",
+       "it": "Ideale per: chi viaggia a Capodanno"
+      },
+      {
+       "en": "Bring ID, FS3 and three months of payslips",
+       "mt": "Ġib l-ID, l-FS3 u tliet xhur ta' payslips",
+       "it": "Porta documento, FS3 e tre buste paga"
+      }
+     ],
+     "url": "https://www.bnf.bank/personal/gold-credit-card",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.bnf.bank/personal/gold-credit-card"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image_site": "https://cdn.prod.website-files.com/6459ee7d5d571422507392cd/6498b0f5202d925b04f53f07_gold-credit-card.jpg",
+     "image_min_w": 600,
+     "image_credit_url": "https://www.bnf.bank/personal/gold-credit-card",
+     "image_alt": "BNF Gold Credit Card",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/02.jpg",
+     "credit": {
+      "site": "bnf.bank",
+      "url": "https://www.bnf.bank/personal/gold-credit-card"
+     }
+    },
+    {
+     "name": "APS Gold Credit Card",
+     "cuisine": {
+      "en": "No annual fee · 0.20% cashback",
+      "mt": "L-ebda miżata annwali · 0.20% cashback",
+      "it": "Nessun canone · cashback 0,20%"
+     },
+     "badge": {
+      "en": "#3",
+      "mt": "#3",
+      "it": "#3"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "The best value with no annual fee: €0.02 back for every €10 spent, which is 0.20%, a credit limit of up to €10,000 and extras such as travel insurance, vehicle hire excess protection and life insurance on top of the purchase protection that comes with every APS card. At 7.8%, it also has the lowest APR on our list if you cannot clear the bill in one go. Book an appointment with APS to apply.",
+      "mt": "L-aħjar valur mingħajr miżata annwali: €0.02 lura għal kull €10 minfuqa, jiġifieri 0.20%, limitu tal-kreditu sa €10,000 u extras bħal assigurazzjoni tal-ivvjaġġar, protezzjoni tal-eċċess fuq il-kiri tal-karozzi u assigurazzjoni tal-ħajja fuq il-protezzjoni tax-xiri li tiġi ma' kull karta tal-APS. B'7.8%, għandha wkoll l-inqas APR fil-lista tagħna jekk ma tistax tħallas il-kont kollu f'daqqa. Agħmel appuntament mal-APS biex tapplika.",
+      "it": "Il miglior rapporto qualità prezzo senza canone: 0,02 € per ogni 10 € spesi, cioè lo 0,20%, limite di credito fino a 10.000 € ed extra come assicurazione viaggio, protezione franchigia per il noleggio auto e assicurazione vita, oltre alla protezione acquisti di ogni carta APS. Con il 7,8% ha anche il TAEG più basso della nostra lista se non riesci a saldare tutto in una volta. Per richiederla si prenota un appuntamento con APS."
+     },
+     "points": [
+      {
+       "en": "Best for: no fee and the lowest interest",
+       "mt": "L-aħjar għal: l-ebda miżata u l-inqas imgħax",
+       "it": "Ideale per: niente canone e interessi più bassi"
+      },
+      {
+       "en": "Classic version: up to €6,000, 0.10% cashback",
+       "mt": "Il-verżjoni Classic: sa €6,000, 0.10% cashback",
+       "it": "Versione Classic: fino a 6.000 €, cashback 0,10%"
+      }
+     ],
+     "url": "https://www.apsbank.com.mt/credit-cards/",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.apsbank.com.mt/credit-cards/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image_site": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-Credit-Cards.jpg",
+     "image_credit_url": "https://www.apsbank.com.mt/credit-cards/",
+     "image_alt": "APS Classic, Gold and PAVI-PAMA credit cards",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/03.jpg",
+     "credit": {
+      "site": "apsbank.com.mt",
+      "url": "https://www.apsbank.com.mt/credit-cards/"
+     }
+    },
+    {
+     "name": "HSBC Advance Visa Platinum",
+     "cuisine": {
+      "en": "Free with HSBC Advance · best abroad",
+      "mt": "B'xejn ma' HSBC Advance · l-aħjar barra",
+      "it": "Gratuita con HSBC Advance · la migliore all'estero"
+     },
+     "badge": {
+      "en": "#4",
+      "mt": "#4",
+      "it": "#4"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "If you already bank with HSBC Advance, this card is free and pays back automatically: you earn one point for every €3 spent in euro and one for every €1 in other currencies, and every 5,000 points HSBC credits €20 to your card. That is about 0.13% at home but roughly 0.40% when you spend in pounds, dollars or other currencies, so it is the one to pack for a New Year trip outside the euro area. You also get up to 56 days interest free and life cover on the balance up to €6,000. You apply through a branch appointment.",
+      "mt": "Jekk diġà għandek HSBC Advance, din il-karta hija b'xejn u tħallas lura waħedha: tieħu punt għal kull €3 minfuqa f'ewro u punt għal kull €1 f'muniti oħra, u kull 5,000 punt l-HSBC iddaħħal €20 fil-karta tiegħek. Dan huwa madwar 0.13% f'Malta imma madwar 0.40% meta tonfoq f'sterlini, dollari jew muniti oħra, għalhekk hija l-karta li tieħu miegħek għal vjaġġ tas-Sena l-Ġdida barra ż-żona tal-ewro. Għandek ukoll sa 56 jum mingħajr imgħax u kopertura tal-ħajja fuq il-bilanċ sa €6,000. Tapplika b'appuntament fil-fergħa.",
+      "it": "Se sei già cliente HSBC Advance, questa carta è gratuita e ti rimborsa in automatico: un punto ogni 3 € spesi in euro e uno ogni 1 € in altre valute, e ogni 5.000 punti HSBC accredita 20 € sulla carta. È circa lo 0,13% a Malta ma circa lo 0,40% quando spendi in sterline, dollari o altre valute, quindi è la carta da portare per un Capodanno fuori dall'area euro. Hai anche fino a 56 giorni senza interessi e copertura vita sul saldo fino a 6.000 €. Si richiede con un appuntamento in filiale."
+     },
+     "points": [
+      {
+       "en": "Best for: spending outside the euro area",
+       "mt": "L-aħjar għal: infiq barra ż-żona tal-ewro",
+       "it": "Ideale per: spese fuori dall'area euro"
+      },
+      {
+       "en": "APR 8.7% (variable) on a €1,000 example",
+       "mt": "APR 8.7% (varjabbli) fuq eżempju ta' €1,000",
+       "it": "TAEG 8,7% (variabile) su un esempio di 1.000 €"
+      }
+     ],
+     "url": "https://www.hsbc.com.mt/credit-cards/products/advance-visa-platinum/",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.hsbc.com.mt/credit-cards/products/advance-visa-platinum/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image_site": "https://www.hsbc.com.mt/content/dam/hsbc/hbmt/images/credit-cards/16-9/13430-visa-international-credit-2000x1125.jpg/jcr:content/renditions/cq5dam.web.1680.1000.jpeg",
+     "image_crop": [
+      0.2,
+      0.0,
+      0.85,
+      1.0
+     ],
+     "image_credit_url": "https://www.hsbc.com.mt/credit-cards/products/advance-visa-platinum/",
+     "image_alt": "HSBC Visa credit card",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/04.jpg",
+     "credit": {
+      "site": "hsbc.com.mt",
+      "url": "https://www.hsbc.com.mt/credit-cards/products/advance-visa-platinum/"
+     }
+    },
+    {
+     "name": "BOV Visa Gold",
+     "cuisine": {
+      "en": "Lounges and loyalty points",
+      "mt": "Lounges u punti tal-lealtà",
+      "it": "Lounge e punti fedeltà"
+     },
+     "badge": {
+      "en": "#5",
+      "mt": "#5",
+      "it": "#5"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Malta's biggest bank does not publish a cashback rate, but its Gold card earns points in the BOV Loyalty Rewards Programme on every purchase, which you can redeem against the annual fee, airline tickets or vouchers at partner shops. For festive travel it waives the US$99 Priority Pass membership, so you pay only per lounge visit, and it includes life assurance and travel insurance. The minimum credit limit is €7,000. Apply at any BOV branch or book an appointment on bov.com.",
+      "mt": "L-akbar bank ta' Malta ma jippubblikax rata ta' cashback, imma l-karta Gold tiegħu taqla' punti fil-BOV Loyalty Rewards Programme fuq kull xiri, li tista' tbiddilhom mal-miżata annwali, biljetti tal-ajru jew vouchers f'ħwienet sħab. Għall-ivvjaġġar tal-festi tneħħi s-sħubija Priority Pass ta' US$99, għalhekk tħallas biss għal kull żjara fil-lounge, u tinkludi assigurazzjoni tal-ħajja u tal-ivvjaġġar. Il-limitu minimu tal-kreditu huwa €7,000. Applika f'kull fergħa tal-BOV jew agħmel appuntament fuq bov.com.",
+      "it": "La banca più grande di Malta non pubblica un tasso di cashback, ma la sua carta Gold accumula punti nel BOV Loyalty Rewards Programme su ogni acquisto, da usare per il canone annuo, biglietti aerei o buoni nei negozi partner. Per i viaggi delle feste rinuncia all'iscrizione Priority Pass da 99 US$, così paghi solo ogni accesso in lounge, e include assicurazione vita e viaggio. Il limite minimo di credito è di 7.000 €. Si richiede in qualsiasi filiale BOV o prenotando un appuntamento su bov.com."
+     },
+     "points": [
+      {
+       "en": "Best for: BOV customers who travel",
+       "mt": "L-aħjar għal: klijenti tal-BOV li jivvjaġġaw",
+       "it": "Ideale per: clienti BOV che viaggiano"
+      },
+      {
+       "en": "Bring ID and a recent payslip or FS3",
+       "mt": "Ġib l-ID u payslip riċenti jew l-FS3",
+       "it": "Porta documento e busta paga recente o FS3"
+      }
+     ],
+     "url": "https://www.bov.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.bov.com/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/card-bov.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Illustration of a BOV Visa Gold credit card"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "No-frills cards with no or a low fee",
+    "mt": "Karti sempliċi mingħajr jew b'miżata baxxa",
+    "it": "Carte essenziali senza canone o con canone basso"
+   },
+   "intro": {
+    "en": "If you only want a card for the odd big purchase and plan to clear it every month, these three keep costs down.",
+    "mt": "Jekk trid karta biss għal xi xiri kbir u se tħallasha kull xahar, dawn it-tlieta jżommu l-ispejjeż baxxi.",
+    "it": "Se ti serve una carta solo per qualche acquisto importante e pensi di saldarla ogni mese, queste tre tengono bassi i costi."
+   },
+   "items": [
+    {
+     "name": "BNF Classic Credit Card",
+     "cuisine": {
+      "en": "0.15% cashback",
+      "mt": "0.15% cashback",
+      "it": "Cashback 0,15%"
+     },
+     "badge": {
+      "en": "Entry level",
+      "mt": "Livell bażiku",
+      "it": "Base"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "The best cashback on an entry-level card: 0.15% back on purchases, up to 55 days interest free and an 8.25% interest rate if you carry a balance.",
+      "mt": "L-aħjar cashback fuq karta bażika: 0.15% lura fuq ix-xiri, sa 55 jum mingħajr imgħax u rata tal-imgħax ta' 8.25% jekk iżżomm bilanċ.",
+      "it": "Il miglior cashback su una carta base: 0,15% sugli acquisti, fino a 55 giorni senza interessi e un tasso dell'8,25% se lasci un saldo."
+     },
+     "points": [
+      {
+       "en": "Mastercard, contactless",
+       "mt": "Mastercard, contactless",
+       "it": "Mastercard, contactless"
+      }
+     ],
+     "url": "https://www.bnf.bank/cards",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.bnf.bank/cards"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image_site": "https://cdn.prod.website-files.com/6459ee7d5d571422507392cd/6498b0f5202d925b04f53f07_gold-credit-card.jpg",
+     "image_credit_url": "https://www.bnf.bank/cards",
+     "image_alt": "BNF credit card",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/06.jpg",
+     "credit": {
+      "site": "bnf.bank",
+      "url": "https://www.bnf.bank/cards"
+     }
+    },
+    {
+     "name": "APS Classic Credit Card",
+     "cuisine": {
+      "en": "No annual fee · 0.10% cashback",
+      "mt": "L-ebda miżata · 0.10% cashback",
+      "it": "Nessun canone · cashback 0,10%"
+     },
+     "badge": {
+      "en": "Entry level",
+      "mt": "Livell bażiku",
+      "it": "Base"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "No annual fee, €0.01 back for every €10 spent, a limit of up to €6,000, purchase protection insurance and the same 7.8% APR as the Gold card.",
+      "mt": "L-ebda miżata annwali, €0.01 lura għal kull €10 minfuqa, limitu sa €6,000, assigurazzjoni tal-protezzjoni tax-xiri u l-istess APR ta' 7.8% bħall-karta Gold.",
+      "it": "Nessun canone, 0,01 € ogni 10 € spesi, limite fino a 6.000 €, protezione acquisti e lo stesso TAEG del 7,8% della Gold."
+     },
+     "points": [
+      {
+       "en": "Choose from Maltese-themed card designs",
+       "mt": "Agħżel minn disinji Maltin tal-karta",
+       "it": "Si sceglie tra design a tema maltese"
+      }
+     ],
+     "url": "https://www.apsbank.com.mt/credit-cards/",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.apsbank.com.mt/credit-cards/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image_site": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-Credit-Cards.jpg",
+     "image_credit_url": "https://www.apsbank.com.mt/credit-cards/",
+     "image_alt": "APS credit cards",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/07.jpg",
+     "credit": {
+      "site": "apsbank.com.mt",
+      "url": "https://www.apsbank.com.mt/credit-cards/"
+     }
+    },
+    {
+     "name": "HSBC Visa Credit Card",
+     "cuisine": {
+      "en": "€21 a year · up to 56 days interest free",
+      "mt": "€21 fis-sena · sa 56 jum mingħajr imgħax",
+      "it": "21 € l'anno · fino a 56 giorni senza interessi"
+     },
+     "badge": {
+      "en": "Entry level",
+      "mt": "Livell bażiku",
+      "it": "Base"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "No cashback, but HSBC home&Away discounts on dining, travel and shopping and Visa hotel benefits. The fee is €21 a year, or €30 for both the Visa and the Mastercard together; the representative APR is 15.10% on a €700 limit, so this one only makes sense if you pay in full.",
+      "mt": "L-ebda cashback, imma skontijiet HSBC home&Away fuq ikel, vjaġġi u xiri u benefiċċji tal-lukandi ta' Visa. Il-miżata hija €21 fis-sena, jew €30 għall-Visa u l-Mastercard flimkien; l-APR rappreżentattiv huwa 15.10% fuq limitu ta' €700, għalhekk din tagħmel sens biss jekk tħallas kollox.",
+      "it": "Niente cashback, ma sconti HSBC home&Away su ristoranti, viaggi e shopping e vantaggi alberghieri Visa. Il canone è di 21 € l'anno, o 30 € per Visa e Mastercard insieme; il TAEG rappresentativo è del 15,10% su un limite di 700 €, quindi conviene solo se saldi tutto."
+     },
+     "points": [
+      {
+       "en": "Existing HSBC customers",
+       "mt": "Klijenti eżistenti tal-HSBC",
+       "it": "Clienti HSBC esistenti"
+      }
+     ],
+     "url": "https://www.hsbc.com.mt/credit-cards/products/visa/",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.hsbc.com.mt/credit-cards/products/visa/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image_site": "https://www.hsbc.com.mt/content/dam/hsbc/hbmt/images/credit-cards/16-9/13430-visa-international-credit-2000x1125.jpg/jcr:content/renditions/cq5dam.web.1680.1000.jpeg",
+     "image_crop": [
+      0.2,
+      0.0,
+      0.85,
+      1.0
+     ],
+     "image_credit_url": "https://www.hsbc.com.mt/credit-cards/products/visa/",
+     "image_alt": "HSBC Visa Credit Card",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/08.jpg",
+     "credit": {
+      "site": "hsbc.com.mt",
+      "url": "https://www.hsbc.com.mt/credit-cards/products/visa/"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Festive extras worth knowing before 31 December",
+    "mt": "Extras tal-festi li tajjeb tkun taf qabel il-31 ta' Diċembru",
+    "it": "Extra delle feste da conoscere prima del 31 dicembre"
+   },
+   "items": [
+    {
+     "name": "APS PAVI-PAMA Credit Card",
+     "cuisine": {
+      "en": "Double points at PAVI and PAMA",
+      "mt": "Punti doppji f'PAVI u PAMA",
+      "it": "Punti doppi da PAVI e PAMA"
+     },
+     "badge": {
+      "en": "Until 31 December",
+      "mt": "Sal-31 ta' Diċembru",
+      "it": "Fino al 31 dicembre"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "For the Christmas food shop: no annual fee, double loyalty points when you shop at the PAVI and PAMA supermarkets and 500 points on sign-up. A promotion for applications made at the APS Bank desks inside PAVI and PAMA runs until 31 December 2026 or while stock lasts.",
+      "mt": "Għax-xiri tal-ikel tal-Milied: l-ebda miżata annwali, punti tal-lealtà doppji meta tixtri mis-supermarkets PAVI u PAMA u 500 punt meta tapplika. Promozzjoni għal applikazzjonijiet magħmula fid-desks tal-APS Bank ġewwa PAVI u PAMA għaddejja sal-31 ta' Diċembru 2026 jew sakemm idumu l-istokks.",
+      "it": "Per la spesa di Natale: nessun canone, punti fedeltà doppi nei supermercati PAVI e PAMA e 500 punti all'iscrizione. Una promozione per le richieste fatte ai banchi APS Bank dentro PAVI e PAMA dura fino al 31 dicembre 2026 o fino a esaurimento scorte."
+     },
+     "points": [
+      {
+       "en": "Points stay on your PAVI-PAMA loyalty card",
+       "mt": "Il-punti jibqgħu fuq il-loyalty card ta' PAVI-PAMA",
+       "it": "I punti restano sulla carta fedeltà PAVI-PAMA"
+      }
+     ],
+     "url": "https://www.apsbank.com.mt/pavi-pama/",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://www.apsbank.com.mt/pavi-pama/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image_site": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-Credit-Cards.jpg",
+     "image_credit_url": "https://www.apsbank.com.mt/pavi-pama/",
+     "image_alt": "APS PAVI-PAMA credit card",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/09.jpg",
+     "credit": {
+      "site": "apsbank.com.mt",
+      "url": "https://www.apsbank.com.mt/pavi-pama/"
+     }
+    },
+    {
+     "name": "Blackcat",
+     "cuisine": {
+      "en": "4% cashback on Amazon · not a credit card",
+      "mt": "4% cashback fuq Amazon · mhix karta ta' kreditu",
+      "it": "Cashback 4% su Amazon · non è una carta di credito"
+     },
+     "badge": {
+      "en": "Until 31 December",
+      "mt": "Sal-31 ta' Diċembru",
+      "it": "Fino al 31 dicembre"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Not a credit card, but the biggest festive cashback we found: the Malta-based fintech Blackcat pays 4% back on Amazon purchases made with its card from 1 November to 31 December 2026, calculated on the price you actually pay, sale prices included. Worth it for last-minute gifts ordered online.",
+      "mt": "Mhix karta ta' kreditu, imma l-akbar cashback tal-festi li sibna: il-fintech Malti Blackcat iħallas 4% lura fuq xiri minn Amazon magħmul bil-karta tiegħu mill-1 ta' Novembru sal-31 ta' Diċembru 2026, ikkalkulat fuq il-prezz li tħallas tassew, inklużi l-prezzijiet tal-bejgħ. Tiswa għar-rigali tal-aħħar minuta ordnati online.",
+      "it": "Non è una carta di credito, ma il cashback delle feste più alto che abbiamo trovato: la fintech maltese Blackcat restituisce il 4% sugli acquisti Amazon fatti con la sua carta dal 1° novembre al 31 dicembre 2026, calcolato sul prezzo effettivamente pagato, saldi compresi. Conviene per i regali dell'ultimo minuto ordinati online."
+     },
+     "points": [
+      {
+       "en": "Ends 31 December 2026",
+       "mt": "Jispiċċa fil-31 ta' Diċembru 2026",
+       "it": "Termina il 31 dicembre 2026"
+      }
+     ],
+     "url": "https://lovinmalta.com/sponsored/blackcat-friday-amazon-cashback-malta/",
+     "actions": [
+      {
+       "label": {
+        "en": "How to apply",
+        "mt": "Kif tapplika",
+        "it": "Come richiederla"
+       },
+       "url": "https://lovinmalta.com/sponsored/blackcat-friday-amazon-cashback-malta/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "FinancialProduct",
+     "image": "article-img/best-credit-cards-christmas-new-year-malta/card-blackcat.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": "Illustration of a Blackcat payment card"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "How to apply, bank by bank",
+    "mt": "Kif tapplika, bank b'bank",
+    "it": "Come richiederla, banca per banca"
+   },
+   "intro": {
+    "en": "Most Maltese banks still want to see you in a branch for a credit card, and almost all of them want you to hold a current account with them first. Here is what each one asks for.",
+    "mt": "Il-biċċa l-kbira tal-banek Maltin għadhom iridu jarawk f'fergħa għal karta ta' kreditu, u kważi kollha jridu li l-ewwel ikollok kont kurrenti magħhom. Hawn x'jitlob kull wieħed.",
+    "it": "La maggior parte delle banche maltesi vuole ancora vederti in filiale per una carta di credito, e quasi tutte chiedono prima un conto corrente presso di loro. Ecco cosa chiede ognuna."
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "How to apply",
+       "mt": "Kif tapplika",
+       "it": "Come richiederla"
+      }
+     },
+     {
+      "label": {
+       "en": "What to bring",
+       "mt": "X'għandek iġġib",
+       "it": "Cosa portare"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "Lombard Bank",
+      "cells": [
+       {
+        "p": {
+         "en": "Application form at a branch",
+         "mt": "Formola tal-applikazzjoni f'fergħa",
+         "it": "Modulo in filiale"
+        }
+       },
+       {
+        "p": {
+         "en": "ID, proof of income",
+         "mt": "ID, prova tad-dħul",
+         "it": "Documento, prova di reddito"
+        }
+       }
+      ]
+     },
+     {
+      "name": "BNF Bank",
+      "cells": [
+       {
+        "p": {
+         "en": "Online request or branch",
+         "mt": "Talba online jew fergħa",
+         "it": "Richiesta online o in filiale"
+        }
+       },
+       {
+        "p": {
+         "en": "ID valid 6+ months, FS3 and 3 payslips, other bank statements",
+         "mt": "ID validu għal 6+ xhur, FS3 u 3 payslips, statements ta' banek oħra",
+         "it": "Documento valido 6+ mesi, FS3 e 3 buste paga, estratti di altre banche"
+        }
+       }
+      ]
+     },
+     {
+      "name": "APS Bank",
+      "cells": [
+       {
+        "p": {
+         "en": "Book an appointment",
+         "mt": "Agħmel appuntament",
+         "it": "Prenota un appuntamento"
+        }
+       },
+       {
+        "p": {
+         "en": "ID, proof of income",
+         "mt": "ID, prova tad-dħul",
+         "it": "Documento, prova di reddito"
+        }
+       }
+      ]
+     },
+     {
+      "name": "HSBC Malta",
+      "cells": [
+       {
+        "p": {
+         "en": "Branch appointment; Advance card needs an Advance account",
+         "mt": "Appuntament fil-fergħa; il-karta Advance teħtieġ kont Advance",
+         "it": "Appuntamento in filiale; la carta Advance richiede un conto Advance"
+        }
+       },
+       {
+        "p": {
+         "en": "ID, proof of income",
+         "mt": "ID, prova tad-dħul",
+         "it": "Documento, prova di reddito"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Bank of Valletta",
+      "cells": [
+       {
+        "p": {
+         "en": "Any branch or Book an Appointment on bov.com",
+         "mt": "Kull fergħa jew Book an Appointment fuq bov.com",
+         "it": "Qualsiasi filiale o Book an Appointment su bov.com"
+        }
+       },
+       {
+        "p": {
+         "en": "ID, recent payslip or FS3",
+         "mt": "ID, payslip riċenti jew FS3",
+         "it": "Documento, busta paga recente o FS3"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "You must be 18 or over and every bank runs a credit check. Applications in the week before Christmas can take longer, so a card applied for today may only arrive in January.",
+     "mt": "Trid tkun ta' 18-il sena jew aktar u kull bank jagħmel verifika tal-kreditu. L-applikazzjonijiet fil-ġimgħa ta' qabel il-Milied jistgħu jieħdu aktar, għalhekk karta li tapplika għaliha llum tista' tasal biss f'Jannar.",
+     "it": "Servono almeno 18 anni e ogni banca verifica il credito. Le richieste nella settimana prima di Natale possono richiedere più tempo, quindi una carta richiesta oggi potrebbe arrivare solo a gennaio."
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Compare every credit card live",
+      "mt": "Qabbel il-karti ta' kreditu kollha live",
+      "it": "Confronta tutte le carte di credito"
+     },
+     "href": "#cat/credit-cards",
+     "url": "https://comparemalta.ai/en/credit-cards/"
+    },
+    {
+     "label": {
+      "en": "Read: which bank to open an account with",
+      "mt": "Aqra: ma' liema bank tiftaħ kont",
+      "it": "Leggi: con quale banca aprire un conto"
+     },
+     "href": "#article/open-personal-bank-account-malta-best-rates",
+     "url": "https://comparemalta.ai/en/articles/open-personal-bank-account-malta-best-rates/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Cashback rates, limits and eligibility come from each bank's own pages and product guides, checked on 23 December 2026; offers can change, so check the bank's terms before you apply. Card pictures for Lombard, BOV and Blackcat are our own illustrations, not the banks' real card designs. CompareMalta.ai is independent and is not paid by any of the banks above.",
+  "mt": "Ir-rati tal-cashback, il-limiti u l-eliġibbiltà ġejjin mill-paġni u l-gwidi tal-prodotti ta' kull bank, iċċekkjati fit-23 ta' Diċembru 2026; l-offerti jistgħu jinbidlu, għalhekk iċċekkja t-termini tal-bank qabel tapplika. L-istampi tal-karti ta' Lombard, BOV u Blackcat huma illustrazzjonijiet tagħna, mhux id-disinji veri tal-karti. CompareMalta.ai huwa indipendenti u mhux imħallas minn ebda wieħed mill-banek imsemmija.",
+  "it": "Tassi di cashback, limiti e requisiti provengono dalle pagine e dalle guide prodotto di ciascuna banca, verificati il 23 dicembre 2026; le offerte possono cambiare, quindi controlla le condizioni della banca prima di richiederla. Le immagini delle carte Lombard, BOV e Blackcat sono nostre illustrazioni, non i design reali. CompareMalta.ai è indipendente e non è pagato da nessuna delle banche citate."
+ },
+ "sources": [
+  {
+   "name": "Lombard Bank: Visa Gold",
+   "url": "https://www.lombardmalta.com/visa-gold"
+  },
+  {
+   "name": "Lombard Bank: Visa Classic",
+   "url": "https://www.lombardmalta.com/visa-classic"
+  },
+  {
+   "name": "Malta Business Weekly: Cash-Back with Lombard VISA credit cards",
+   "url": "https://maltabusinessweekly.com/cash-back-with-lombard-visa-credit-cards/29159/"
+  },
+  {
+   "name": "BNF Bank: Gold Credit Card",
+   "url": "https://www.bnf.bank/personal/gold-credit-card"
+  },
+  {
+   "name": "BNF Bank: personal credit cards",
+   "url": "https://bnf.bank/cards?l=1"
+  },
+  {
+   "name": "APS Bank: credit cards",
+   "url": "https://www.apsbank.com.mt/credit-cards/"
+  },
+  {
+   "name": "APS Bank: how to choose a credit card in Malta",
+   "url": "https://www.apsbank.com.mt/blog/credit-card-in-malta/"
+  },
+  {
+   "name": "APS Bank: PAVI-PAMA credit card",
+   "url": "https://www.apsbank.com.mt/pavi-pama/"
+  },
+  {
+   "name": "HSBC Malta: Advance Visa Platinum",
+   "url": "https://hsbc.com.mt/credit-cards/products/advance-visa-platinum"
+  },
+  {
+   "name": "HSBC Malta: Advance rates and rewards",
+   "url": "https://www.hsbc.com.mt/advance/rates-and-rewards/"
+  },
+  {
+   "name": "HSBC Malta: compare Advance credit card",
+   "url": "https://www.hsbc.com.mt/credit-cards/compare/advance-credit-card/"
+  },
+  {
+   "name": "HSBC Malta: compare Visa credit card",
+   "url": "https://www.hsbc.com.mt/credit-cards/compare/visa-credit-card/"
+  },
+  {
+   "name": "HSBC Malta: Visa credit card",
+   "url": "https://hsbc.com.mt/credit-cards/products/visa"
+  },
+  {
+   "name": "Bank of Valletta: BOV Visa Gold product guide",
+   "url": "https://www.bov.com/sites/default/files/2026-02/bov-visa-gold-card-product-guide%20DEC%2025.pdf"
+  },
+  {
+   "name": "Lovin Malta: Blackcat 4% Amazon cashback",
+   "url": "https://lovinmalta.com/sponsored/blackcat-friday-amazon-cashback-malta/"
+  }
+ ],
+ "author": "Kevin Falzon",
+ "hero_image": "article-img/best-credit-cards-christmas-new-year-malta/hero.jpg"
+}

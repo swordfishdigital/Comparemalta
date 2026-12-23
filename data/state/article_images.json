@@ -2114,5 +2114,78 @@
    "file": "File:Malta - Valletta - Triq il-Papa Piju V - Central Bank of Malta 03 ies.jpg"
   },
   "v": 2
+ },
+ "best-credit-cards-christmas-new-year-malta/02": {
+  "query": "https://cdn.prod.website-files.com/6459ee7d5d571422507392cd/6498b0f5202d925b04f53f07_gold-credit-card.jpg",
+  "credit": {
+   "site": "bnf.bank",
+   "url": "https://www.bnf.bank/personal/gold-credit-card"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-credit-cards-christmas-new-year-malta/03": {
+  "query": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-Credit-Cards.jpg",
+  "credit": {
+   "site": "apsbank.com.mt",
+   "url": "https://www.apsbank.com.mt/credit-cards/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-credit-cards-christmas-new-year-malta/04": {
+  "query": "https://www.hsbc.com.mt/content/dam/hsbc/hbmt/images/credit-cards/16-9/13430-visa-international-credit-2000x1125.jpg/jcr:content/renditions/cq5dam.web.1680.1000.jpeg",
+  "credit": {
+   "site": "hsbc.com.mt",
+   "url": "https://www.hsbc.com.mt/credit-cards/products/advance-visa-platinum/"
+  },
+  "v": 3,
+  "crop": [
+   0.2,
+   0.0,
+   0.85,
+   1.0
+  ]
+ },
+ "best-credit-cards-christmas-new-year-malta/06": {
+  "query": "https://cdn.prod.website-files.com/6459ee7d5d571422507392cd/6498b0f5202d925b04f53f07_gold-credit-card.jpg",
+  "credit": {
+   "site": "bnf.bank",
+   "url": "https://www.bnf.bank/cards"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-credit-cards-christmas-new-year-malta/07": {
+  "query": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-Credit-Cards.jpg",
+  "credit": {
+   "site": "apsbank.com.mt",
+   "url": "https://www.apsbank.com.mt/credit-cards/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-credit-cards-christmas-new-year-malta/08": {
+  "query": "https://www.hsbc.com.mt/content/dam/hsbc/hbmt/images/credit-cards/16-9/13430-visa-international-credit-2000x1125.jpg/jcr:content/renditions/cq5dam.web.1680.1000.jpeg",
+  "credit": {
+   "site": "hsbc.com.mt",
+   "url": "https://www.hsbc.com.mt/credit-cards/products/visa/"
+  },
+  "v": 3,
+  "crop": [
+   0.2,
+   0.0,
+   0.85,
+   1.0
+  ]
+ },
+ "best-credit-cards-christmas-new-year-malta/09": {
+  "query": "https://www.apsbank.com.mt/wp-content/uploads/2026/07/APS-Credit-Cards.jpg",
+  "credit": {
+   "site": "apsbank.com.mt",
+   "url": "https://www.apsbank.com.mt/pavi-pama/"
+  },
+  "v": 3,
+  "crop": null
  }
 }

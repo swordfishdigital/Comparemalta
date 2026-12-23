@@ -1,213 +1,213 @@
 {
- "generated": "2026-12-23T03:04:09+00:00",
+ "generated": "2026-12-23T06:38:36+00:00",
  "ok": 32,
  "total": 35,
  "feeds": {
   "fx": {
    "status": "ok",
    "count": 13,
-   "at": "2026-12-22T20:57:03+00:00",
+   "at": "2026-12-23T06:37:36+00:00",
    "note": ""
   },
   "markets.global": {
    "status": "ok",
    "count": 20,
-   "at": "2026-12-22T20:57:05+00:00",
+   "at": "2026-12-23T06:37:38+00:00",
    "note": ""
   },
   "markets.crypto": {
    "status": "ok",
    "count": 3,
-   "at": "2026-12-22T20:57:05+00:00",
+   "at": "2026-12-23T06:37:38+00:00",
    "note": ""
   },
   "markets.mse": {
    "status": "ok",
    "count": 34,
-   "at": "2026-12-22T20:57:05+00:00",
+   "at": "2026-12-23T06:37:38+00:00",
    "note": ""
   },
   "markets.mse_index": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:07+00:00",
+   "at": "2026-12-23T06:37:39+00:00",
    "note": ""
   },
   "news.Times of Malta": {
    "status": "ok",
    "count": 20,
-   "at": "2026-12-23T03:03:37+00:00",
+   "at": "2026-12-23T06:37:41+00:00",
    "note": ""
   },
   "news.Malta Today": {
    "status": "stale",
-   "at": "2026-12-23T03:03:37+00:00",
+   "at": "2026-12-23T06:37:41+00:00",
    "note": "403 Client Error: Forbidden for url: https://www.maltatoday.com.mt/rss/news"
   },
   "news.Newsbook": {
    "status": "ok",
    "count": 10,
-   "at": "2026-12-23T03:03:37+00:00",
+   "at": "2026-12-23T06:37:41+00:00",
    "note": ""
   },
   "news.Lovin Malta": {
    "status": "ok",
    "count": 12,
-   "at": "2026-12-23T03:03:37+00:00",
+   "at": "2026-12-23T06:37:41+00:00",
    "note": ""
   },
   "news.Business Now": {
    "status": "ok",
    "count": 10,
-   "at": "2026-12-23T03:03:37+00:00",
+   "at": "2026-12-23T06:37:41+00:00",
    "note": ""
   },
   "news.Newsbook Business": {
    "status": "ok",
    "count": 10,
-   "at": "2026-12-23T03:03:37+00:00",
+   "at": "2026-12-23T06:37:41+00:00",
    "note": ""
   },
   "news.images": {
    "status": "ok",
    "count": 62,
-   "at": "2026-12-23T03:03:42+00:00",
+   "at": "2026-12-23T06:37:42+00:00",
    "note": ""
   },
   "articles": {
    "status": "ok",
-   "count": 31,
-   "at": "2026-12-23T03:04:06+00:00",
-   "note": "31 articles, 235 pictures"
+   "count": 32,
+   "at": "2026-12-23T06:38:04+00:00",
+   "note": "32 articles, 245 pictures"
   },
   "restaurants": {
    "status": "stale",
-   "at": "2026-12-22T20:57:34+00:00",
+   "at": "2026-12-23T06:38:04+00:00",
    "note": "using cached/seed list (set GOOGLE_PLACES_KEY for live data)"
   },
   "logos": {
    "status": "ok",
    "count": 40,
-   "at": "2026-12-22T20:57:34+00:00",
+   "at": "2026-12-23T06:38:30+00:00",
    "note": "40/43 providers have a logo"
   },
   "product.savings::MeDirect|Fixed Term Deposit 1 Year": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.savings::MeDirect|Fixed Term Deposit 2 Years": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.savings::BNF Bank|Fixed Term Account 1 Year": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.savings::BNF Bank|Fixed Term Account 2 Years": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.savings::APS Bank|Fixed Term Deposit 1 Year": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.savings::Lombard Bank|Term Deposit 1 Year": {
    "status": "stale",
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": "403 Client Error: Forbidden for url: https://www.lombardmalta.com/en/on-euro-deposits"
   },
   "product.savings::HSBC Malta|Term Deposit 12 Months": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.telco-mobile::GO|Freedom Data (data only)": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.telco-mobile::GO|Freedom Data & Talk": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.telco-mobile::GO|Freedom Plus": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.mortgages::HSBC Malta|Classic Home Loan": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.mortgages::APS Bank|Fixed Interest Rate Home Loan": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.mortgages::BNF Bank|Home Loan (2-year fixed)": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.mortgages::BNF Bank|Home Loan (variable)": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.personal-loans::HSBC Malta|Personal Loan": {
    "status": "ok",
    "count": 2,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "product.credit-cards::HSBC Malta|Visa Credit Card": {
    "status": "ok",
    "count": 1,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": ""
   },
   "links": {
    "status": "ok",
    "count": 102,
-   "at": "2026-12-22T20:57:38+00:00",
+   "at": "2026-12-23T06:38:33+00:00",
    "note": "2 broken"
   },
   "fxcompare": {
    "status": "ok",
    "count": 61,
-   "at": "2026-12-23T03:04:09+00:00",
+   "at": "2026-12-23T06:38:35+00:00",
    "note": "8/8 currencies live"
   },
   "newsletter": {
    "status": "ok",
    "count": 9,
-   "at": "2026-12-22T20:57:41+00:00",
+   "at": "2026-12-23T06:38:35+00:00",
    "note": "2026-W52"
   },
   "seo": {
    "status": "ok",
    "count": 51,
-   "at": "2026-12-23T03:04:09+00:00",
+   "at": "2026-12-23T06:38:36+00:00",
    "note": "51 static pages in 3 languages, sitemap, robots, llms.txt"
   }
  }
