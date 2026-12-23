@@ -460,14 +460,13 @@
      "schema_type": "Hotel",
      "image_alt": "The Xara Palace, Mdina",
      "url": "https://xarapalace.com.mt/",
-     "image_site": "https://xarapalace.com.mt/about-us/",
-     "image_min_w": 800,
-     "image_credit_url": "https://xarapalace.com.mt/",
-     "image_query": "Mdina bastions Malta",
+     "image_query": "File:Aerial view Mdina, Malta.jpg",
      "image": "article-img/10-most-beautiful-boutique-hotels-in-malta/06.jpg",
      "credit": {
-      "site": "xarapalace.com.mt",
-      "url": "https://xarapalace.com.mt/"
+      "author": "R Muscat",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_Mdina,_Malta.jpg",
+      "file": "File:Aerial view Mdina, Malta.jpg"
      }
     }
    ]
@@ -752,7 +751,6 @@
    "url": "https://www.timeout.com/europe/hotels/best-hotels-in-malta"
   }
  ],
- "_preview": true,
  "author": "Patricia Van Der Boer",
  "hero_image": "article-img/10-most-beautiful-boutique-hotels-in-malta/hero.jpg?v=3b91eb6b",
  "hero_credit": {

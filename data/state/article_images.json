@@ -2246,13 +2246,14 @@
   "v": 2
  },
  "10-most-beautiful-boutique-hotels-in-malta/06": {
-  "query": "https://xarapalace.com.mt/about-us/",
+  "query": "File:Aerial view Mdina, Malta.jpg",
   "credit": {
-   "site": "xarapalace.com.mt",
-   "url": "https://xarapalace.com.mt/"
+   "author": "R Muscat",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_Mdina,_Malta.jpg",
+   "file": "File:Aerial view Mdina, Malta.jpg"
   },
-  "v": 3,
-  "crop": null
+  "v": 2
  },
  "10-most-beautiful-boutique-hotels-in-malta/07": {
   "query": "File:Baluta Bay Night View.jpg",

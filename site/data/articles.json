@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-23T07:35:29+00:00",
+ "updated": "2026-12-23T10:27:31+00:00",
  "items": [
+  {
+   "slug": "10-most-beautiful-boutique-hotels-in-malta",
+   "date": "2026-12-23T10:30:00+00:00",
+   "topic": {
+    "en": "Travel",
+    "mt": "Vjaġġar",
+    "it": "Viaggi"
+   },
+   "title": {
+    "en": "Malta's 10 most beautiful boutique hotels",
+    "mt": "L-10 boutique hotels l-isbaħ f'Malta",
+    "it": "I 10 boutique hotel più belli di Malta"
+   },
+   "summary": {
+    "en": "A two-Michelin-star roof over the Grand Harbour, a family palace with a marquis as your guide, a 1554 bastion with a pool on top and two Gozo farmhouses: where to stay for the night itself.",
+    "mt": "Bejt b'żewġ stilel Michelin fuq il-Port il-Kbir, palazz tal-familja b'markiż bħala gwida, sur tal-1554 b'pixxina fuqu u żewġ irziezet f'Għawdex: fejn toqgħod għall-lejl innifsu.",
+    "it": "Un tetto con due stelle Michelin sul Grand Harbour, un palazzo di famiglia con un marchese come guida, un bastione del 1554 con piscina e due case coloniche a Gozo: dove dormire per il piacere della notte stessa."
+   },
+   "hero_image": "article-img/10-most-beautiful-boutique-hotels-in-malta/hero.jpg?v=3b91eb6b",
+   "hero_credit": {
+    "author": "John Haslam",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Entering_the_Grand_Harbour;_Valletta,_Malta.jpg",
+    "file": "File:Entering the Grand Harbour; Valletta, Malta.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Patricia Van Der Boer"
+  },
   {
    "slug": "best-credit-cards-christmas-new-year-malta",
    "date": "2026-12-23T07:30:00+00:00",

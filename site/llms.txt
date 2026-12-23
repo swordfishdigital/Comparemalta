@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-23T07:35:33+00:00
+Last updated: 2026-12-23T10:27:34+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [Malta's 10 most beautiful boutique hotels](https://comparemalta.ai/en/articles/10-most-beautiful-boutique-hotels-in-malta/) (2026-12-23)
 - [The best credit cards for Christmas and New Year in Malta: cashback, perks and how to apply](https://comparemalta.ai/en/articles/best-credit-cards-christmas-new-year-malta/) (2026-12-23)
 - [10 beautiful cafés in Malta and Gozo](https://comparemalta.ai/en/articles/10-beautiful-cafes-in-malta/) (2026-12-22)
 - [When did banking start in Malta? The first bank, its buildings and the story of Maltese money](https://comparemalta.ai/en/articles/history-of-banking-and-money-in-malta/) (2026-12-22)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Malta's eight best rooftops, from Valletta to Mellieħa](https://comparemalta.ai/en/articles/best-rooftops-malta/) (2026-11-27)
 - [Lahmacun: what it is, where it comes from and three places to eat it in Malta](https://comparemalta.ai/en/articles/lahmacun-history-where-to-eat-malta/) (2026-11-25)
 - [Malta's three best supermarket experiences](https://comparemalta.ai/en/articles/best-supermarket-experiences-malta/) (2026-11-23)
-- [Malta's big five banks on your phone: how their apps really score](https://comparemalta.ai/en/articles/malta-bank-apps-compared/) (2026-11-22)
