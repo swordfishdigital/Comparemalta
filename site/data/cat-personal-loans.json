@@ -1,6 +1,6 @@
 {
  "slug": "personal-loans",
- "updated": "2026-12-23T14:11:21+00:00",
+ "updated": "2026-12-23T14:14:17+00:00",
  "items": [
   {
    "provider": "Bank of Valletta",
@@ -57,7 +57,7 @@
    "product": "Personal Loan",
    "url": "https://www.hsbc.com.mt/loans/products/personal/",
    "source_url": "https://www.hsbc.com.mt/loans/products/personal/",
-   "checked": "2026-12-23T14:11:21+00:00",
+   "checked": "2026-12-23T14:14:17+00:00",
    "apr": 6.5,
    "aprc": 6.7,
    "max_amount": 70000,

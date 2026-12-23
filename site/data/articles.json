@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:11:18+00:00",
+ "updated": "2026-12-23T14:14:13+00:00",
  "items": [
   {
    "slug": "10-most-beautiful-boutique-hotels-in-malta",
@@ -61,7 +61,7 @@
     "mt": "Blue Pick",
     "it": "Blue Pick"
    },
-   "home_pin_until": null,
+   "home_pin_until": "2026-12-31",
    "sponsor": {
     "name": "wamo",
     "gold": true,
@@ -251,7 +251,7 @@
     "mt": "Blue Pick",
     "it": "Blue Pick"
    },
-   "home_pin_until": null,
+   "home_pin_until": "2026-12-31",
    "sponsor": null,
    "author": "Hiero Sanchez"
   },
