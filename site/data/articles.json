@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:59:08+00:00",
+ "updated": "2026-12-23T12:30:18+00:00",
  "items": [
   {
    "slug": "10-most-beautiful-boutique-hotels-in-malta",
@@ -19,12 +19,10 @@
     "mt": "Bejt b'żewġ stilel Michelin fuq il-Port il-Kbir, palazz tal-familja b'markiż bħala gwida, sur tal-1554 b'pixxina fuqu u żewġ irziezet f'Għawdex: fejn toqgħod għall-lejl innifsu.",
     "it": "Un tetto con due stelle Michelin sul Grand Harbour, un palazzo di famiglia con un marchese come guida, un bastione del 1554 con piscina e due case coloniche a Gozo: dove dormire per il piacere della notte stessa."
    },
-   "hero_image": "article-img/10-most-beautiful-boutique-hotels-in-malta/hero.jpg?v=3b91eb6b",
+   "hero_image": "article-img/10-most-beautiful-boutique-hotels-in-malta/hero-iniala.jpg",
    "hero_credit": {
-    "author": "John Haslam",
-    "license": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Entering_the_Grand_Harbour;_Valletta,_Malta.jpg",
-    "file": "File:Entering the Grand Harbour; Valletta, Malta.jpg"
+    "site": "iniala.com",
+    "url": "https://www.iniala.com/"
    },
    "kicker": {
     "en": "Blue Pick",

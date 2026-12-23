@@ -1,9 +1,86 @@
 {
- "updated": "2026-12-23T11:58:48+00:00",
+ "updated": "2026-12-23T12:29:59+00:00",
  "items": [
   {
+   "id": "16b78a64f77a",
+   "title": "Man who killed Jean Paul Busuttil jailed for 37 years",
+   "url": "https://newsbook.com.mt/en/man-who-killed-jean-paul-busuttil-jailed-for-37-years/",
+   "source": "Newsbook",
+   "published": "2026-12-23T12:23:41+00:00",
+   "summary": "The man who shot businessman Jean Paul Busuttil dead in an apparent road-rage shooting in Bidnija last year has been jailed for 37 years after pleading guilty to the crime.\nThe post Man who killed Jean Paul Busuttil jail",
+   "image": "news-img/16b78a64f77a.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/29154234/Bidnija-qtil-2025-2-218x150.jpeg"
+  },
+  {
+   "id": "f9de4aab5340",
+   "title": "Teenager reported missing",
+   "url": "https://timesofmalta.com/article/teenager-reported-missing.1138996",
+   "source": "Times of Malta",
+   "published": "2026-12-23T12:20:00+00:00",
+   "summary": "Photo: Malta Police Force",
+   "image": "news-img/f9de4aab5340.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1920x1280.jpg"
+  },
+  {
+   "id": "2c104832a80e",
+   "title": "3,000-Year-Old Goat Tooth Reveals Malta’s Ancient Mediterranean Trade Links",
+   "url": "https://lovinmalta.com/news/local/3000-year-old-goat-tooth-reveals-maltas-ancient-mediterranean-trade-links/",
+   "source": "Lovin Malta",
+   "published": "2026-12-23T12:15:34+00:00",
+   "summary": "New scientific research suggests that a goat was transported to Malta from overseas nearly 3,000 years ago, providing rare physical evidence of the island’s early maritime connections. As reported by MaltaToday, research",
+   "image": "news-img/2c104832a80e.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-88-1024x536.jpg"
+  },
+  {
+   "id": "c0740b46e56b",
+   "title": "Missing: Police Appeal For Help In Finding 14-Year-Old Amber Graziella Apap",
+   "url": "https://lovinmalta.com/news/local/missing-police-appeal-for-help-in-finding-14-year-old-amber-graziella-apap/",
+   "source": "Lovin Malta",
+   "published": "2026-12-23T12:13:30+00:00",
+   "summary": "Police have issued an appeal to the public for help in locating 14-year-old Amber Graziella Apap, who has been reported missing. Amber was last seen in the Mosta area, wearing white shoes, black leggings, a blue top and ",
+   "image": "news-img/c0740b46e56b.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-91-1024x536.jpg"
+  },
+  {
+   "id": "36fa5a22af49",
+   "title": "Watch: Msida Resident Calls For Action Over Foul-Smelling, Rubbish-Filled Water In Valley Road",
+   "url": "https://lovinmalta.com/news/local/watch-msida-resident-calls-for-action-over-foul-smelling-rubbish-filled-water-in-valley-road/",
+   "source": "Lovin Malta",
+   "published": "2026-12-23T12:07:01+00:00",
+   "summary": "A frustrated Msida resident has reached out to Lovin Malta, calling on the local council to take action over the accumulation of foul-smelling water and rubbish along Valley Road. Sharing footage of what they sarcastical",
+   "image": "news-img/36fa5a22af49.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-87-1024x536.jpg"
+  },
+  {
+   "id": "92f57378068b",
+   "title": "Mohamed Hamdan Sentenced To 37 Years In Prison For Murder Of Jean Paul Busuttil",
+   "url": "https://lovinmalta.com/court/mohamed-hamdan-sentenced-to-37-years-in-prison-for-murder-of-jean-paul-busuttil/",
+   "source": "Lovin Malta",
+   "published": "2026-12-23T12:01:53+00:00",
+   "summary": "Mohamed Hamdan has been sentenced to 37 years in prison after admitting to the murder of businessman Jean Paul Busuttil in Bidnija in June 2025. Hamdan admitted to the murder rather than undergoing a trial, TVM reported.",
+   "image": "news-img/92f57378068b.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-90-1024x536.jpg"
+  },
+  {
+   "id": "6973c37c8c77",
+   "title": "Hotels want to be reimbursed for credit card fees when taking eco-tax payments",
+   "url": "https://timesofmalta.com/article/hotels-want-reimbursed-credit-card-fees-taking-ecotax-payments.1138995",
+   "source": "Times of Malta",
+   "published": "2026-12-23T12:00:00+00:00",
+   "summary": "Hotels want to see credit card fees incurred when taking eco-tax payments returned to them. File photo: Matthew Mirabelli.",
+   "image": "news-img/6973c37c8c77.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a47c22209fcbbdedf6d981b36595087ab24b7ee7-1798027225-525129ff-1920x1280.jpg"
+  },
+  {
    "id": "55bb01ae30d4",
-   "title": "What it means to play the dame in a Christmas panto",
+   "title": "Oh yes they do! The fine art of being a pantomime dame",
    "url": "https://timesofmalta.com/article/hold-vid-means-play-dame-christmas-panto.1138921",
    "source": "Times of Malta",
    "published": "2026-12-23T11:30:00+00:00",
@@ -266,17 +343,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-82-1024x536.jpg"
   },
   {
-   "id": "952e3a8df4d6",
-   "title": "Millions Of Views Later: Lovin Malta’s Top 10 Instagram Reels Of 2026",
-   "url": "https://lovinmalta.com/news/millions-of-views-later-lovin-maltas-top-10-instagram-reels-of-2026/",
-   "source": "Lovin Malta",
-   "published": "2026-12-23T08:34:56+00:00",
-   "summary": "From unexpected moments on Malta’s streets to international stories that sparked conversations across the globe, 2026 was another year filled with viral moments on Lovin Malta’s Instagram page. Whether it was a giant foo",
-   "image": "news-img/952e3a8df4d6.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-5-3-1024x536.jpg"
-  },
-  {
    "id": "a3fc24c186d3",
    "title": "December 23: The front page of Times of Malta 10, 25 and 50 years ago",
    "url": "https://timesofmalta.com/article/december-23-front-page-times-malta-10-25-50-years-ago.1138694",
@@ -354,28 +420,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/a7b0d0b3ea03b0e9f3e7a7a0f71994b501b65cff-1798004983-869cec5d-1920x1280.jpg"
   },
   {
-   "id": "0f53a6b935d4",
-   "title": "Head of Labour councillors quits party roles after 28 years",
-   "url": "https://timesofmalta.com/article/head-labour-councillors-quits-party-roles-28-years.1138965",
-   "source": "Times of Malta",
-   "published": "2026-12-23T05:30:00+00:00",
-   "summary": "Mario Fava had been active in the Labour Party since 1998. Photo: Facebook/Mario Fava",
-   "image": "news-img/0f53a6b935d4.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ca6c25ad143c72a47021914a1b0f98aabe8d19ca-1797962464-7dde079f-1920x1280.png"
-  },
-  {
-   "id": "0224b085d287",
-   "title": "Announcements – December 23, 2026",
-   "url": "https://timesofmalta.com/article/announcements-december-23-2026.1138961",
-   "source": "Times of Malta",
-   "published": "2026-12-23T05:30:00+00:00",
-   "summary": "Photo: Times of Malta",
-   "image": "news-img/0224b085d287.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a17a30fe8eace9ca7b5d44511c139af49434abeb-1797955516-08b28ca0-1920x1280.jpg"
-  },
-  {
    "id": "40af7b78b854",
    "title": "MFHEA issues new guidelines for AI use in higher education",
    "url": "https://newsbook.com.mt/en/mfhea-issues-new-guidelines-for-ai-use-in-higher-education/",
@@ -385,17 +429,6 @@
    "image": "news-img/40af7b78b854.jpg",
    "topic": "Tech",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26153031/budget-2027-Artificial-Intelligence-AI.jpg"
-  },
-  {
-   "id": "d5845d8b0273",
-   "title": "Christmas Dinner Sorted: Welbee’s Full Festive Feast For Just €25 Per Person With €16 Cashback",
-   "url": "https://lovinmalta.com/sponsored/christmas-dinner-sorted-welbees-full-festive-feast-for-just-e25-per-person-with-e16-cashback/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T16:55:37+00:00",
-   "summary": "Hosting Christmas lunch or dinner this year but already stressing about the endless shopping lists, food preparation and hours spent in the kitchen? Welbee’s Supermarkets might just have the perfect solution. This festiv",
-   "image": "news-img/d5845d8b0273.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/1-14-1024x577.jpg"
   },
   {
    "id": "9f7b695a8aed",
@@ -409,17 +442,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/22083928/xita.jpg"
   },
   {
-   "id": "7d8a7ebba694",
-   "title": "Orange Weather Warning Issued As Heavy Rain, Thunder And Hail Set To Hit Malta | Lovin Malta",
-   "url": "https://lovinmalta.com/news/weather/orange-weather-warning-issued-as-heavy-rain-thunder-and-hail-set-to-hit-malta/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T16:42:37+00:00",
-   "summary": "Malta and Gozo are bracing for another bout of stormy weather this evening, with an orange weather warning issued by the Meteorological Office at Malta International Airport. Moderate to heavy showers, locally accompanie",
-   "image": "news-img/7d8a7ebba694.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-81-1024x536.jpg"
-  },
-  {
    "id": "7372c11ba26b",
    "title": "Yet another mobile phone found in prison",
    "url": "https://newsbook.com.mt/en/yet-another-mobile-phone-found-in-prison/",
@@ -429,17 +451,6 @@
    "image": "news-img/7372c11ba26b.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/17095202/mowbal-mobile-habs-prison.jpg"
-  },
-  {
-   "id": "06d57bb1b679",
-   "title": "Another Mobile Phone Discovered Inside Inmate’s Cell At Corradino Prison",
-   "url": "https://lovinmalta.com/news/local/another-mobile-phone-discovered-inside-inmates-cell-at-corradino-prison/",
-   "source": "Lovin Malta",
-   "published": "2026-12-22T16:23:02+00:00",
-   "summary": "Police have launched an investigation after yet another mobile phone was discovered inside an inmate’s cell at the Corradino Correctional Facility. Home Affairs Minister Glenn Bedingfield took to Facebook on Tuesday to r",
-   "image": "news-img/06d57bb1b679.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-80-1024x536.jpg"
   },
   {
    "id": "4d0b0ca68e87",
@@ -473,17 +484,6 @@
    "image": "news-img/3ac5051f9b10.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2023/12/22140819/Spizeriji-Pharmacy-1024x683.jpg"
-  },
-  {
-   "id": "860ad4a66698",
-   "title": "Franco Mercieca made tourism minister as Jo Etienne Abela resigns",
-   "url": "https://newsbook.com.mt/en/franco-mercieca-made-tourism-minister-as-jo-etienne-abela-resigns/",
-   "source": "Newsbook",
-   "published": "2026-12-22T14:14:27+00:00",
-   "summary": "Jo Etienne Abela has resigned as tourism minister, and the government has announced the appointment of another Gozitan surgeon – Franco Mercieca – as his replacement.\nThe post Franco Mercieca made tourism minister as Jo ",
-   "image": "news-img/860ad4a66698.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/05/11121726/Jo-Etienne-Abela-Robert-Abela-Ian-Borg-Partit-Laburista-elezzjoni-Int-Malta-3.jpeg"
   },
   {
    "id": "0e247decb57c",
