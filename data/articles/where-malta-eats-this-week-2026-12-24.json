@@ -68,9 +68,12 @@
        "it": "€€ · Triq Santa Lucia 116-119"
       }
      ],
-     "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
+     "url": "https://legliginmalta.com/",
      "schema_type": "Restaurant",
      "image_alt": "Legligin, Valletta",
+     "image_site": "https://prod-pics.guide.michelin.com/api/public/content/f398ea1785ea443a96158680b6a2e1a9.jpeg?format=jpeg&w=1000&h=1000",
+     "image_min_w": 600,
+     "image_credit_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
      "image_query": "Legligin Valletta Malta"
     },
     {
@@ -100,9 +103,12 @@
        "it": "Specialità della casa: Beef Wellington"
       }
      ],
-     "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
+     "url": "https://www.fiftyninerepublic.com/",
      "schema_type": "Restaurant",
      "image_alt": "59 Republic, Valletta",
+     "image_site": "https://prod-pics.guide.michelin.com/api/public/content/20607fd5ad984ed28466f8af9694bb81.jpeg?format=jpeg&w=1000&h=1000",
+     "image_min_w": 600,
+     "image_credit_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
      "image_query": "59 Republic Valletta Malta"
     },
     {
@@ -132,9 +138,12 @@
        "it": "€€€ · cena ogni giorno, pranzo la domenica"
       }
      ],
-     "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
+     "url": "https://caviarandbull.com.mt/",
      "schema_type": "Restaurant",
      "image_alt": "Caviar & Bull, St Julian's",
+     "image_site": "https://prod-pics.guide.michelin.com/api/public/content/7f7af7bb72314ea698a48ec66bc8f3d1.png?format=jpeg&w=1000&h=1000",
+     "image_min_w": 600,
+     "image_credit_url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
      "image_query": "Caviar & Bull St Julian's Malta"
     },
     {
@@ -164,9 +173,12 @@
        "it": "Chiuso il martedì"
       }
      ],
-     "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
+     "url": "https://www.tafrenc.mt/",
      "schema_type": "Restaurant",
      "image_alt": "Ta' Frenc, Xagħra, Gozo",
+     "image_site": "https://prod-pics.guide.michelin.com/api/public/content/6b20d18dae1746dcb960671513616931.jpeg?format=jpeg&w=1000&h=1000",
+     "image_min_w": 600,
+     "image_credit_url": "https://guide.michelin.com/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
      "image_query": "Ta' Frenc Xagħra, Gozo Malta"
     }
    ]
@@ -204,6 +216,7 @@
     "rows": [
      {
       "name": "ION Harbour by Simon Rogan",
+      "url": "https://ionharbour.com/",
       "cells": [
        {
         "p": "Valletta"
@@ -222,6 +235,7 @@
      },
      {
       "name": "De Mondion",
+      "url": "https://demondion.xaracollection.com/",
       "cells": [
        {
         "p": "Mdina"
@@ -240,6 +254,7 @@
      },
      {
       "name": "Fernandõ Gastrotheque",
+      "url": "https://www.fernando.com.mt/",
       "cells": [
        {
         "p": "Sliema"
@@ -258,6 +273,7 @@
      },
      {
       "name": "Le GV",
+      "url": "https://legv.mt",
       "cells": [
        {
         "p": "Sliema"
@@ -276,6 +292,7 @@
      },
      {
       "name": "Noni",
+      "url": "https://noni.com.mt/",
       "cells": [
        {
         "p": "Valletta"
@@ -294,6 +311,7 @@
      },
      {
       "name": "Rosamì",
+      "url": "https://rosami.xaracollection.com/",
       "cells": [
        {
         "p": "St Julian's"
@@ -312,6 +330,7 @@
      },
      {
       "name": "Under Grain",
+      "url": "https://grain.mt/",
       "cells": [
        {
         "p": "Valletta"
@@ -330,6 +349,7 @@
      },
      {
       "name": "AYU",
+      "url": "https://ayu.mt",
       "cells": [
        {
         "p": "Gżira"
@@ -348,6 +368,7 @@
      },
      {
       "name": "Commando",
+      "url": "https://www.commandorestaurant.com/",
       "cells": [
        {
         "p": "Mellieħa"
@@ -366,6 +387,7 @@
      },
      {
       "name": "Grain Street",
+      "url": "https://grain.mt/",
       "cells": [
        {
         "p": "Valletta"
@@ -384,6 +406,7 @@
      },
      {
       "name": "Rubino",
+      "url": "https://www.rubinomalta.com",
       "cells": [
        {
         "p": "Valletta"
@@ -402,6 +425,7 @@
      },
      {
       "name": "Verbena",
+      "url": "https://verbenamalta.com/",
       "cells": [
        {
         "p": "Mġarr"
@@ -424,7 +448,7 @@
        "mt": "59 Republic · ġdid",
        "it": "59 Republic · nuovo"
       },
-      "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
+      "url": "https://www.fiftyninerepublic.com/",
       "cells": [
        {
         "p": "Valletta"
@@ -447,7 +471,7 @@
        "mt": "Caviar & Bull · ġdid",
        "it": "Caviar & Bull · nuovo"
       },
-      "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
+      "url": "https://caviarandbull.com.mt/",
       "cells": [
        {
         "p": "St Julian's"
@@ -470,7 +494,7 @@
        "mt": "Legligin · ġdid",
        "it": "Legligin · nuovo"
       },
-      "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
+      "url": "https://legliginmalta.com/",
       "cells": [
        {
         "p": "Valletta"
@@ -493,7 +517,7 @@
        "mt": "Ta' Frenc · ġdid",
        "it": "Ta' Frenc · nuovo"
       },
-      "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
+      "url": "https://www.tafrenc.mt/",
       "cells": [
        {
         "p": "Xagħra, Gozo"
@@ -554,7 +578,7 @@
   },
   {
    "name": "MICHELIN Guide: Ta' Frenc",
-   "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc"
+   "url": "https://guide.michelin.com/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc"
   }
  ]
 }

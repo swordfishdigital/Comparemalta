@@ -146,6 +146,8 @@ def run(status):
         for r in rows:
             r["logo"] = None if slug == "restaurants" else logos.logo_for(r.get("url"))
             r["logo_light"] = bool(r["logo"]) and logos.logo_light(r.get("url"))
+        if slug == "restaurants":
+            _restaurant_photos(rows)
         built[slug] = rows
         if not any((r.get("score") or 0) > 0 for r in rows):
             cfg["no_score"] = True  # nothing to score yet (e.g. restaurants before ratings load): no score column, no "best pick"
@@ -161,3 +163,23 @@ def run(status):
                 "categories": len(fin) + (1 if "fx" in cats else 0),
                 "live": sum(1 for v in fin.values() for r in v if not r.get("demo") and not r.get("stale"))}
     save_json(OUT / "categories.json", {"updated": now_iso(), "config": cats, "index": index, "coverage": coverage})
+
+
+def _restaurant_photos(rows):
+    """Seed "photo_src" (the restaurant's own picture, e.g. its MICHELIN Guide page photo) saved once as site/rest-img/<hash>.jpg."""
+    import hashlib
+    from . import articles
+    folder = OUT.parent / "rest-img"
+    for r in rows:
+        src = r.get("photo_src")
+        if not src or r.get("photo"):
+            continue
+        name = hashlib.md5(src.encode()).hexdigest()[:12] + ".jpg"
+        dest = folder / name
+        try:
+            if not dest.exists():
+                folder.mkdir(parents=True, exist_ok=True)
+                articles._save(src, dest, fit=True, min_w=400)
+            r["photo"] = f"rest-img/{name}"
+        except Exception as e:  # noqa: BLE001  the card falls back to its illustration
+            print(f"restaurants: no photo for {r.get('provider')}: {e}")

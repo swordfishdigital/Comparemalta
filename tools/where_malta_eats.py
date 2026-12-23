@@ -4,7 +4,9 @@ Usage:  python3 tools/where_malta_eats.py 2026-12-28 [--time 10:30]
 
 1. Restaurants live in data/seed/products.json under "restaurants". Each weekly update adds a few
    entries from data/seed/michelin_queue.json (MICHELIN Guide Malta recommended addresses), each with
-   "added": "<date>", "michelin": "selected" | "bib" | "star" | "stars2", and a three-language "blurb".
+   "added": "<date>", "michelin": "selected" | "bib" | "star" | "stars2", a three-language "blurb",
+   "url" (the restaurant's own website), "michelin_url" (its guide.michelin.com page) and "photo_src"
+   (the og:image of that MICHELIN page; the build saves it to site/rest-img/ for the restaurants page).
 2. This script then writes data/articles/where-malta-eats-this-week-<date>.json: the restaurants added on
    <date> first, then the full list, and renders its hero image into site/article-img/<slug>/hero.jpg.
 The site's restaurants page marks anything added in the last 7 days as "New this week".
@@ -92,8 +94,8 @@ def main():
         it = {"name": r["provider"], "locality": r.get("area", ""), "cuisine": r.get("cuisine") or "", "badge": DIST[dist_of(r) or "selected"],
               "badge_kind": "best", "text": r.get("blurb") or L(r.get("highlight", ""), r.get("highlight", ""), r.get("highlight", "")),
               "points": r.get("points", []), "url": r.get("url"), "schema_type": "Restaurant", "image_alt": f"{r['provider']}, {r.get('area', '')}"}
-        if r.get("image_site"):
-            it.update(image_site=r["image_site"], image_min_w=600, image_credit_url=r["image_site"])
+        if r.get("photo_src") or r.get("image_site"):  # the restaurant's own photo (its MICHELIN Guide page picture)
+            it.update(image_site=r.get("photo_src") or r["image_site"], image_min_w=600, image_credit_url=r.get("michelin_url") or r.get("url"))
         it["image_query"] = r.get("image_query") or f"{r['provider']} {r.get('area', '')} Malta"
         items.append(it)
     allm = sorted([r for r in rest if dist_of(r)], key=lambda r: (ORDER[dist_of(r)], r["provider"]))
@@ -125,7 +127,7 @@ def main():
                       "Id-distinzjonijiet huma mill-Gwida MICHELIN Malta 2026. Il-ħinijiet u l-menus jinbidlu, allura iċċekkja mar-ristorant qabel tmur. L-ebda ristorant ma ħallas biex ikun f'din il-lista.",
                       "Le distinzioni sono della Guida MICHELIN Malta 2026. Orari e menu cambiano, quindi verificate con il ristorante prima di andare. Nessun ristorante ha pagato per essere in questa lista."),
            "sources": [{"name": "Malta Tourism Authority: MICHELIN Guide Malta 2026", "url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/"}] +
-                      [{"name": f"MICHELIN Guide: {r['provider']}", "url": r["url"]} for r in new if r.get("url") and "guide.michelin.com" in r["url"]]}
+                      [{"name": f"MICHELIN Guide: {r['provider']}", "url": r.get("michelin_url") or r["url"]} for r in new if "guide.michelin.com" in (r.get("michelin_url") or r.get("url") or "")]}
     out = ROOT / "data/articles" / f"{slug}.json"
     out.write_text(json.dumps(art, ensure_ascii=False, indent=1))
     print("wrote", out.relative_to(ROOT), "with", n, "new and", len(allm), "in total")

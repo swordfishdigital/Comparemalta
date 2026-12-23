@@ -1291,10 +1291,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "Two MICHELIN stars (2026)",
-   "url": "https://www.google.com/search?q=ION+Harbour+by+Simon+Rogan+Malta",
+   "url": "https://ionharbour.com/",
    "maps": "https://www.google.com/maps/search/?api=1&query=ION+Harbour+by+Simon+Rogan+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/ion-the-harbour",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/5fc6c73114b344c5910a82d4d0c8c588.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Under Grain",
@@ -1304,10 +1306,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "One MICHELIN star (2026)",
-   "url": "https://www.google.com/search?q=Under+Grain+Malta",
+   "url": "https://grain.mt/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Under+Grain+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/under-grain",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/42eeebbc5bdf46068678bb4a3180037a.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Noni",
@@ -1317,10 +1321,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "One MICHELIN star (2026)",
-   "url": "https://www.google.com/search?q=Noni+Malta",
+   "url": "https://noni.com.mt/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Noni+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/noni",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/3221b1dce8b340db97af87b736b34d20.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Rosamì",
@@ -1330,10 +1336,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "One MICHELIN star and the MICHELIN Service Award (2026)",
-   "url": "https://www.google.com/search?q=Rosamì+Malta",
+   "url": "https://rosami.xaracollection.com/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Rosamì+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/rosami",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/127c1ce1319346e3be6ee8c2e032c402.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Fernandõ Gastrotheque",
@@ -1343,10 +1351,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "One MICHELIN star (2026)",
-   "url": "https://www.google.com/search?q=Fernandõ+Gastrotheque+Malta",
+   "url": "https://www.fernando.com.mt/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Fernandõ+Gastrotheque+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-central-region/sliema/restaurant/fernando-gastrotheque",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/20f1d935ea4d459e8f14524aec314861.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Le GV",
@@ -1356,10 +1366,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "One MICHELIN star (2026)",
-   "url": "https://www.google.com/search?q=Le+GV+Malta",
+   "url": "https://legv.mt",
    "maps": "https://www.google.com/maps/search/?api=1&query=Le+GV+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-central-region/sliema/restaurant/le-gv",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/40890d67333b4c9ab9aa61f3d4264176.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "De Mondion",
@@ -1369,10 +1381,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "One MICHELIN star (2026)",
-   "url": "https://www.google.com/search?q=De+Mondion+Malta",
+   "url": "https://demondion.xaracollection.com/",
    "maps": "https://www.google.com/maps/search/?api=1&query=De+Mondion+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-northern-region/mdina/restaurant/de-mondion",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/8f95b2e21f124a54b9803f29576c77c5.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Rubino",
@@ -1382,10 +1396,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "Bib Gourmand (2026)",
-   "url": "https://www.google.com/search?q=Rubino+Malta",
+   "url": "https://www.rubinomalta.com",
    "maps": "https://www.google.com/maps/search/?api=1&query=Rubino+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/rubino",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/33e8e3b6a2e6411299c3178055a191c6.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Commando",
@@ -1395,10 +1411,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "Bib Gourmand (2026)",
-   "url": "https://www.google.com/search?q=Commando+Malta",
+   "url": "https://www.commandorestaurant.com/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Commando+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-northern-region/melliea/restaurant/commando",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/413e9e796cb149db9dc15e28c7354197.png?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Grain Street",
@@ -1408,10 +1426,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "Bib Gourmand (2026)",
-   "url": "https://www.google.com/search?q=Grain+Street+Malta",
+   "url": "https://grain.mt/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Grain+Street+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/grain-street",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/d7b4c365e6444843bbe9b5520c549bfd.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Verbena",
@@ -1421,10 +1441,12 @@
    "rating": null,
    "reviews": null,
    "highlight": "Bib Gourmand, new in 2026",
-   "url": "https://www.google.com/search?q=Verbena+Malta",
+   "url": "https://verbenamalta.com/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Verbena+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-northern-region/marr/restaurant/verbena",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/903e2745e9644609b7884b02bbe698ca.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "AYU",
@@ -1434,17 +1456,19 @@
    "rating": null,
    "reviews": null,
    "highlight": "Bib Gourmand (2026)",
-   "url": "https://www.google.com/search?q=AYU+Malta",
+   "url": "https://ayu.mt",
    "maps": "https://www.google.com/maps/search/?api=1&query=AYU+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
-   "checked": "2026-12-17T10:00:00+00:00"
+   "checked": "2026-12-17T10:00:00+00:00",
+   "michelin_url": "https://guide.michelin.com/en/malta-central-region/gira/restaurant/ayu",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/77155f79e5534d798a0b962f9a879889.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Legligin",
    "area": "Valletta",
    "cuisine": "Maltese, Mediterranean",
    "price_level": 2,
-   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
+   "url": "https://legliginmalta.com/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Legligin+Valletta",
    "highlight": "MICHELIN Guide selection (2026): one daily tasting menu of Maltese home cooking",
    "blurb": {
@@ -1469,14 +1493,16 @@
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
    "checked": "2026-12-23T15:00:00+00:00",
    "michelin": "selected",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/f398ea1785ea443a96158680b6a2e1a9.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "59 Republic",
    "area": "Valletta",
    "cuisine": "Classic, international",
    "price_level": 3,
-   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
+   "url": "https://www.fiftyninerepublic.com/",
    "maps": "https://www.google.com/maps/search/?api=1&query=59+Republic+Valletta",
    "highlight": "MICHELIN Guide selection (2026): terrace facing the Grandmaster's Palace",
    "blurb": {
@@ -1501,14 +1527,16 @@
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
    "checked": "2026-12-23T15:00:00+00:00",
    "michelin": "selected",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/20607fd5ad984ed28466f8af9694bb81.jpeg?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Caviar & Bull",
    "area": "St Julian's",
    "cuisine": "Beef, caviar",
    "price_level": 3,
-   "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
+   "url": "https://caviarandbull.com.mt/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Caviar+%26+Bull+St+Julian%27s",
    "highlight": "MICHELIN Guide selection (2026): caviar and aged beef on St George's Bay",
    "blurb": {
@@ -1533,14 +1561,16 @@
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
    "checked": "2026-12-23T15:00:00+00:00",
    "michelin": "selected",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "michelin_url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/7f7af7bb72314ea698a48ec66bc8f3d1.png?format=jpeg&w=1000&h=1000"
   },
   {
    "provider": "Ta' Frenc",
    "area": "Xagħra, Gozo",
    "cuisine": "Mediterranean",
    "price_level": 2,
-   "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
+   "url": "https://www.tafrenc.mt/",
    "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Frenc+Gozo",
    "highlight": "MICHELIN Guide selection (2026): restored farmhouse in the Gozo countryside",
    "blurb": {
@@ -1565,7 +1595,9 @@
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
    "checked": "2026-12-23T15:00:00+00:00",
    "michelin": "selected",
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "michelin_url": "https://guide.michelin.com/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/6b20d18dae1746dcb960671513616931.jpeg?format=jpeg&w=1000&h=1000"
   }
  ],
  "groceries": [
