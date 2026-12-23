@@ -1,6 +1,6 @@
 {
  "slug": "savings",
- "updated": "2026-12-23T10:27:34+00:00",
+ "updated": "2026-12-23T11:27:03+00:00",
  "items": [
   {
    "provider": "MeDirect",
@@ -12,7 +12,7 @@
    "url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
    "source_url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
    "checked": "2026-12-23T10:27:34+00:00",
-   "stale": false,
+   "stale": true,
    "score": 10.0,
    "logo": "logos/medirect.com.mt.png",
    "logo_light": false
@@ -27,7 +27,7 @@
    "url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
    "source_url": "https://www.medirect.com.mt/save/fixed-term-deposit/",
    "checked": "2026-12-23T10:27:34+00:00",
-   "stale": false,
+   "stale": true,
    "score": 9.6,
    "logo": "logos/medirect.com.mt.png",
    "logo_light": false
@@ -41,7 +41,7 @@
    "access": "Fixed term",
    "url": "https://www.bnf.bank/personal/fixed-term-account",
    "source_url": "https://www.bnf.bank/support/articles/interest-rates",
-   "checked": "2026-12-23T10:27:34+00:00",
+   "checked": "2026-12-23T11:27:03+00:00",
    "stale": false,
    "score": 8.9,
    "logo": "logos/bnf.bank.png",
@@ -56,7 +56,7 @@
    "access": "Fixed term",
    "url": "https://www.bnf.bank/personal/fixed-term-account",
    "source_url": "https://www.bnf.bank/support/articles/interest-rates",
-   "checked": "2026-12-23T10:27:34+00:00",
+   "checked": "2026-12-23T11:27:03+00:00",
    "stale": false,
    "score": 8.6,
    "logo": "logos/bnf.bank.png",
@@ -72,7 +72,7 @@
    "url": "https://www.apsbank.com.mt/term-deposit-accounts",
    "source_url": "https://www.apsbank.com.mt/interest-rates/",
    "checked": "2026-12-23T10:27:34+00:00",
-   "stale": false,
+   "stale": true,
    "score": 7.1,
    "logo": "logos/apsbank.com.mt.png",
    "logo_light": false
@@ -101,7 +101,7 @@
    "access": "Fixed term",
    "url": "https://www.hsbc.com.mt/savings-accounts/products/term-deposit/",
    "source_url": "https://www.hsbc.com.mt/savings-accounts/products/term-deposit/",
-   "checked": "2026-12-23T10:27:34+00:00",
+   "checked": "2026-12-23T11:27:03+00:00",
    "stale": false,
    "score": 0.0,
    "logo": "logos/hsbc.com.mt.png",
