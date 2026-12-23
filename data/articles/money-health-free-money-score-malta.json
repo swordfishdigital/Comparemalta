@@ -1,0 +1,490 @@
+{
+ "slug": "money-health-free-money-score-malta",
+ "date": "2026-12-24T06:30:00+00:00",
+ "publish_at": "2026-12-24T06:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Money",
+  "mt": "Flus",
+  "it": "Soldi"
+ },
+ "kicker": {
+  "en": "New on CompareMalta",
+  "mt": "Ġdid fuq CompareMalta",
+  "it": "Novità su CompareMalta"
+ },
+ "title": {
+  "en": "Money Health: a free 3-minute check that scores your budget from 1 to 100",
+  "mt": "Money Health: kontroll b'xejn ta' 3 minuti li jagħti punteġġ lill-baġit tiegħek minn 1 sa 100",
+  "it": "Money Health: un controllo gratuito di 3 minuti che valuta il tuo budget da 1 a 100"
+ },
+ "summary": {
+  "en": "Answer nine simple questions and get a Money Health Score built on four published indicators, practical next steps and a what-if simulator. No sign-up, and your answers never leave your browser.",
+  "mt": "Wieġeb disa' mistoqsijiet sempliċi u ikseb Money Health Score mibni fuq erba' indikaturi ppubblikati, passi prattiċi u simulatur ta' x'jiġri jekk. Mingħajr reġistrazzjoni, u t-tweġibiet tiegħek qatt ma jitilqu mill-browser.",
+  "it": "Rispondi a nove semplici domande e ottieni un Money Health Score basato su quattro indicatori pubblici, consigli pratici e un simulatore. Senza registrazione, e le tue risposte non lasciano mai il browser."
+ },
+ "intro": {
+  "en": "Most of us know roughly what we earn, much less what is really left at the end of the month or how long our savings would last. Money Health is CompareMalta's free tool to answer exactly that: a short check of your monthly balance, savings buffer and financial flexibility that gives you a score from 1 to 100 and a few practical next steps.\nIt takes around three minutes, needs no account, and the score is worked out in your browser with fixed, published rules. No AI decides it. Here is how it works, screen by screen.",
+  "mt": "Ħafna minna nafu bejn wieħed u ieħor kemm naqilgħu, ħafna inqas x'jibqa' verament fl-aħħar tax-xahar jew kemm idum it-tfaddil tagħna. Money Health hija l-għodda b'xejn ta' CompareMalta biex twieġeb eżatt dan: kontroll qasir tal-bilanċ ta' kull xahar, ir-riżerva tat-tfaddil u l-flessibbiltà finanzjarja li jagħtik punteġġ minn 1 sa 100 u ftit passi prattiċi.\nIddum madwar tliet minuti, ma teħtieġ l-ebda kont, u l-punteġġ jinħadem fil-browser tiegħek b'regoli fissi u ppubblikati. L-ebda AI ma tiddeċiedih. Hawn kif taħdem, skrin wara skrin.",
+  "it": "Quasi tutti sappiamo più o meno quanto guadagniamo, molto meno cosa resta davvero a fine mese o quanto durerebbero i risparmi. Money Health è lo strumento gratuito di CompareMalta che risponde proprio a questo: un breve controllo di saldo mensile, cuscinetto di risparmio e flessibilità finanziaria che ti dà un punteggio da 1 a 100 e qualche consiglio pratico.\nRichiede circa tre minuti, nessun account, e il punteggio viene calcolato nel tuo browser con regole fisse e pubbliche. Nessuna AI lo decide. Ecco come funziona, schermata per schermata."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "A clearer picture of your money",
+    "mt": "Stampa aktar ċara tal-flus tiegħek",
+    "it": "Un quadro più chiaro dei tuoi soldi"
+   },
+   "intro": {
+    "en": "Open Money Health from the button at the top of every page. You can answer the questions yourself, or start from your documents. It is free, it is not a credit score and it is not a prediction of whether a bank would lend to you.",
+    "mt": "Iftaħ Money Health mill-buttuna fin-naħa ta' fuq ta' kull paġna. Tista' twieġeb il-mistoqsijiet int stess, jew tibda mid-dokumenti tiegħek. Huwa b'xejn, mhuwiex punteġġ tal-kreditu u mhuwiex tbassir ta' jekk bank jagħtikx self.",
+    "it": "Apri Money Health dal pulsante in alto in ogni pagina. Puoi rispondere tu alle domande o partire dai tuoi documenti. È gratuito, non è un punteggio di credito e non prevede se una banca ti concederebbe un prestito."
+   },
+   "figure": {
+    "src": "article-img/money-health-free-money-score-malta/intro.jpg",
+    "alt": {
+     "en": "The Money Health start screen",
+     "mt": "L-iskrin tal-bidu ta' Money Health",
+     "it": "La schermata iniziale di Money Health"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Check my Money Health",
+      "mt": "Iċċekkja l-Money Health tiegħi",
+      "it": "Controlla il mio Money Health"
+     },
+     "href": "#money-health"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Nine short steps",
+    "mt": "Disa' passi qosra",
+    "it": "Nove brevi passaggi"
+   },
+   "intro": {
+    "en": "The questions cover whose finances you are checking, what you want help with, how you are paid, your monthly income after tax, your spending split into housing, everyday costs and repayments, how much of it is essential, your accessible savings and how many of the last three months your income covered your costs. You can answer weekly, monthly or yearly, and a final screen shows all your figures so you can correct anything before you see the score. Your goal only shapes the tips, never the score.",
+    "mt": "Il-mistoqsijiet ikopru l-finanzi ta' min qed tiċċekkja, b'xiex trid l-għajnuna, kif titħallas, id-dħul ta' kull xahar wara t-taxxa, l-infiq tiegħek maqsum f'dar, spejjeż ta' kuljum u ħlasijiet lura, kemm minnu huwa essenzjali, it-tfaddil aċċessibbli u f'kemm mill-aħħar tliet xhur id-dħul kopra l-ispejjeż. Tista' twieġeb kull ġimgħa, kull xahar jew kull sena, u skrin finali juri n-numri kollha biex tikkoreġi kollox qabel tara l-punteġġ. L-għan tiegħek jinfluwenza biss il-pariri, qatt il-punteġġ.",
+    "it": "Le domande riguardano di chi sono le finanze, in cosa vuoi aiuto, come vieni pagato, il reddito mensile netto, le spese divise tra casa, spese quotidiane e rate, quanto è essenziale, i risparmi disponibili e in quanti degli ultimi tre mesi il reddito ha coperto le spese. Puoi rispondere su base settimanale, mensile o annuale, e una schermata finale riepiloga le cifre perché tu possa correggerle prima di vedere il punteggio. Il tuo obiettivo influisce solo sui consigli, mai sul punteggio."
+   },
+   "figure": {
+    "src": "article-img/money-health-free-money-score-malta/questions.jpg",
+    "alt": {
+     "en": "The spending question and the summary screen",
+     "mt": "Il-mistoqsija tal-infiq u l-iskrin tas-sommarju",
+     "it": "La domanda sulle spese e la schermata di riepilogo"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "How the score is measured",
+    "mt": "Kif jitkejjel il-punteġġ",
+    "it": "Come si misura il punteggio"
+   },
+   "intro": {
+    "en": "Your score is built from four indicators with fixed weights. Missing information is never counted as zero, and not having used credit never lowers your score. Nationality, age, employer, marital status, health and social media are never used, and using CompareMalta or uploading documents never adds points.",
+    "mt": "Il-punteġġ tiegħek huwa mibni minn erba' indikaturi b'piżijiet fissi. Informazzjoni nieqsa qatt ma tingħadd bħala żero, u li ma użajtx kreditu qatt ma jniżżel il-punteġġ. In-nazzjonalità, l-età, min iħaddmek, l-istat ċivili, is-saħħa u l-midja soċjali qatt ma jintużaw, u l-użu ta' CompareMalta jew it-tlugħ ta' dokumenti qatt ma jżid punti.",
+    "it": "Il punteggio nasce da quattro indicatori con pesi fissi. Le informazioni mancanti non valgono mai zero, e non aver usato credito non abbassa mai il punteggio. Nazionalità, età, datore di lavoro, stato civile, salute e social media non vengono mai usati, e usare CompareMalta o caricare documenti non aggiunge mai punti."
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Weight",
+       "mt": "Piż",
+       "it": "Peso"
+      }
+     },
+     {
+      "label": {
+       "en": "What it measures",
+       "mt": "X'ikejjel",
+       "it": "Cosa misura"
+      }
+     },
+     {
+      "label": {
+       "en": "Full points when",
+       "mt": "Punti sħaħ meta",
+       "it": "Punteggio pieno quando"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": {
+       "en": "Monthly breathing room",
+       "mt": "Spazju biex tieħu nifs kull xahar",
+       "it": "Margine mensile"
+      },
+      "cells": [
+       {
+        "p": "30%"
+       },
+       {
+        "p": {
+         "en": "What is left after spending and repayments, as a share of income",
+         "mt": "X'jibqa' wara l-infiq u l-ħlasijiet lura, bħala sehem mid-dħul",
+         "it": "Quanto resta dopo spese e rate, in percentuale del reddito"
+        }
+       },
+       {
+        "p": {
+         "en": "30% or more of income is left over",
+         "mt": "Jibqa' 30% jew aktar mid-dħul",
+         "it": "Resta il 30% o più del reddito"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Savings buffer",
+       "mt": "Riżerva ta' tfaddil",
+       "it": "Cuscinetto di risparmio"
+      },
+      "cells": [
+       {
+        "p": "30%"
+       },
+       {
+        "p": {
+         "en": "How many months of essential costs your accessible savings cover",
+         "mt": "Kemm-il xahar ta' spejjeż essenzjali jkopri t-tfaddil aċċessibbli tiegħek",
+         "it": "Quanti mesi di spese essenziali coprono i risparmi disponibili"
+        }
+       },
+       {
+        "p": {
+         "en": "Six months or more",
+         "mt": "Sitt xhur jew aktar",
+         "it": "Sei mesi o più"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Budget consistency",
+       "mt": "Konsistenza tal-baġit",
+       "it": "Costanza del budget"
+      },
+      "cells": [
+       {
+        "p": "25%"
+       },
+       {
+        "p": {
+         "en": "In how many of the last three months income covered your costs",
+         "mt": "F'kemm mill-aħħar tliet xhur id-dħul kopra l-ispejjeż",
+         "it": "In quanti degli ultimi tre mesi il reddito ha coperto le spese"
+        }
+       },
+       {
+        "p": {
+         "en": "All three months",
+         "mt": "It-tliet xhur kollha",
+         "it": "Tutti e tre i mesi"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Financial flexibility",
+       "mt": "Flessibbiltà finanzjarja",
+       "it": "Flessibilità finanziaria"
+      },
+      "cells": [
+       {
+        "p": "15%"
+       },
+       {
+        "p": {
+         "en": "The share of income not tied to essentials",
+         "mt": "Is-sehem mid-dħul li mhux marbut mal-essenzjali",
+         "it": "La quota di reddito non vincolata alle spese essenziali"
+        }
+       },
+       {
+        "p": {
+         "en": "40% or more of income is free",
+         "mt": "40% jew aktar mid-dħul huwa ħieles",
+         "it": "Il 40% o più del reddito è libero"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Each indicator turns your numbers into 0 to 100 points on a fixed scale. The score is 1 + 0.99 × the weighted average, so it always lands between 1 and 100.",
+     "mt": "Kull indikatur jibdel in-numri tiegħek f'0 sa 100 punt fuq skala fissa. Il-punteġġ huwa 1 + 0.99 × il-medja peżata, għalhekk dejjem jaqa' bejn 1 u 100.",
+     "it": "Ogni indicatore trasforma i tuoi numeri in 0-100 punti su una scala fissa. Il punteggio è 1 + 0,99 × la media ponderata, quindi è sempre tra 1 e 100."
+    }
+   },
+   "figure": {
+    "src": "article-img/money-health-free-money-score-malta/score.jpg",
+    "alt": {
+     "en": "A Money Health result of 65 with its four indicators",
+     "mt": "Riżultat ta' Money Health ta' 65 bl-erba' indikaturi",
+     "it": "Un risultato Money Health di 65 con i quattro indicatori"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "A worked example",
+    "mt": "Eżempju maħdum",
+    "it": "Un esempio pratico"
+   },
+   "intro": {
+    "en": "Take someone earning €2,200 a month after tax who spends €1,950 (€900 rent, €800 everyday costs and €250 repayments), €1,500 of it essential, with €2,500 in accessible savings, and whose income covered their costs in two of the last three months. They have €250 left each month (11% of income), about 1.5 months of essentials saved and 32% of income free after essentials. Their indicators come out at 63, 57, 67 and 80, which gives a Money Health Score of 65: building your financial buffer.",
+    "mt": "Ħu lil xi ħadd li jaqla' €2,200 fix-xahar wara t-taxxa u jonfoq €1,950 (€900 kera, €800 spejjeż ta' kuljum u €250 ħlasijiet lura), €1,500 minnhom essenzjali, b'€2,500 tfaddil aċċessibbli, u li d-dħul tiegħu kopra l-ispejjeż f'tnejn mill-aħħar tliet xhur. Jibqgħalu €250 kull xahar (11% tad-dħul), madwar xahar u nofs ta' essenzjali mfaddla u 32% tad-dħul ħieles wara l-essenzjali. L-indikaturi joħorġu 63, 57, 67 u 80, u dan jagħti Money Health Score ta' 65: qed tibni r-riżerva finanzjarja tiegħek.",
+    "it": "Prendiamo chi guadagna 2.200 € al mese netti e ne spende 1.950 (900 € di affitto, 800 € di spese quotidiane e 250 € di rate), di cui 1.500 essenziali, con 2.500 € di risparmi disponibili, e il cui reddito ha coperto le spese in due degli ultimi tre mesi. Restano 250 € al mese (11% del reddito), circa un mese e mezzo di spese essenziali da parte e il 32% del reddito libero dopo le spese essenziali. Gli indicatori risultano 63, 57, 67 e 80, per un Money Health Score di 65: stai costruendo il tuo cuscinetto finanziario."
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Score",
+       "mt": "Punteġġ",
+       "it": "Punteggio"
+      }
+     },
+     {
+      "label": {
+       "en": "What it says",
+       "mt": "X'jgħid",
+       "it": "Cosa dice"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "85 to 100",
+      "cells": [
+       {
+        "p": {
+         "en": "Strong foundations",
+         "mt": "Pedamenti sodi",
+         "it": "Basi solide"
+        }
+       }
+      ]
+     },
+     {
+      "name": "70 to 84",
+      "cells": [
+       {
+        "p": {
+         "en": "A steadier financial position",
+         "mt": "Pożizzjoni finanzjarja aktar soda",
+         "it": "Una posizione finanziaria più stabile"
+        }
+       }
+      ]
+     },
+     {
+      "name": "50 to 69",
+      "cells": [
+       {
+        "p": {
+         "en": "Building your financial buffer",
+         "mt": "Qed tibni r-riżerva finanzjarja tiegħek",
+         "it": "Stai costruendo il tuo cuscinetto finanziario"
+        }
+       }
+      ]
+     },
+     {
+      "name": "25 to 49",
+      "cells": [
+       {
+        "p": {
+         "en": "Limited financial breathing room",
+         "mt": "Ftit spazju finanzjarju",
+         "it": "Margine finanziario limitato"
+        }
+       }
+      ]
+     },
+     {
+      "name": "1 to 24",
+      "cells": [
+       {
+        "p": {
+         "en": "Your budget needs attention",
+         "mt": "Il-baġit tiegħek jeħtieġ attenzjoni",
+         "it": "Il tuo budget richiede attenzione"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "heading": {
+    "en": "What it can help you with",
+    "mt": "B'xiex jista' jgħinek",
+    "it": "In cosa può aiutarti"
+   },
+   "intro": {
+    "en": "Under your score you get up to three next steps chosen from your own figures. They are about your budget, not about raising a number, and each one links to the comparison that helps.",
+    "mt": "Taħt il-punteġġ tiegħek tieħu sa tliet passi li jmiss magħżula min-numri tiegħek stess. Huma dwar il-baġit tiegħek, mhux dwar li togħla numru, u kull wieħed għandu link għall-paragun li jgħin.",
+    "it": "Sotto il punteggio ricevi fino a tre passi successivi scelti dalle tue cifre. Riguardano il budget, non l'aumento di un numero, e ciascuno rimanda al confronto utile."
+   },
+   "figure": {
+    "src": "article-img/money-health-free-money-score-malta/next.jpg",
+    "alt": {
+     "en": "Next steps suggested by Money Health",
+     "mt": "Il-passi li jmiss issuġġeriti minn Money Health",
+     "it": "I passi successivi suggeriti da Money Health"
+    }
+   },
+   "items": [
+    {
+     "name": {
+      "en": "Close the monthly gap",
+      "mt": "Agħlaq id-distakk ta' kull xahar",
+      "it": "Chiudi il divario mensile"
+     },
+     "no_photo": true,
+     "text": {
+      "en": "If you spend more than comes in, it shows how big the gap is and how much of it sits in non-essential spending, then points you to our supermarket price check.",
+      "mt": "Jekk tonfoq aktar milli jidħol, juri kemm huwa kbir id-distakk u kemm minnu huwa infiq mhux essenzjali, imbagħad jibgħatek għall-kontroll tagħna tal-prezzijiet tas-supermarkets.",
+      "it": "Se spendi più di quanto entra, mostra quanto è grande il divario e quanto dipende da spese non essenziali, poi ti indirizza al nostro confronto prezzi dei supermercati."
+     }
+    },
+    {
+     "name": {
+      "en": "Build your next month of savings",
+      "mt": "Ibni x-xahar li jmiss ta' tfaddil",
+      "it": "Costruisci il prossimo mese di risparmi"
+     },
+     "no_photo": true,
+     "text": {
+      "en": "With less than three months of essentials put aside, it suggests a realistic monthly amount and how long it takes to add one more month, with a link to compare savings accounts.",
+      "mt": "B'inqas minn tliet xhur ta' essenzjali mwarrba, jissuġġerixxi ammont realistiku kull xahar u kemm idum biex iżżid xahar ieħor, b'link biex tqabbel il-kontijiet tat-tfaddil.",
+      "it": "Con meno di tre mesi di spese essenziali da parte, suggerisce un importo mensile realistico e quanto serve per aggiungere un altro mese, con un link per confrontare i conti di risparmio."
+     }
+    },
+    {
+     "name": {
+      "en": "Review what your repayments cost",
+      "mt": "Irrevedi kemm jiswewk il-ħlasijiet lura",
+      "it": "Rivedi quanto ti costano le rate"
+     },
+     "no_photo": true,
+     "text": {
+      "en": "When repayments take a fifth of your income or more, it flags it and links to our loan and mortgage comparisons.",
+      "mt": "Meta l-ħlasijiet lura jieħdu ħamsa mid-dħul tiegħek jew aktar, jindikah u jagħtik link għall-paraguni tagħna tas-self u l-ipoteki.",
+      "it": "Quando le rate assorbono un quinto del reddito o più, lo segnala e rimanda ai nostri confronti di prestiti e mutui."
+     }
+    },
+    {
+     "name": {
+      "en": "Plan for the months that don't balance",
+      "mt": "Ippjana għax-xhur li ma jibbilanċjawx",
+      "it": "Pianifica i mesi che non tornano"
+     },
+     "no_photo": true,
+     "text": {
+      "en": "If some months ran short, it suggests moving a fixed amount on payday so uneven months are easier to absorb.",
+      "mt": "Jekk xi xhur kienu skarsi, jissuġġerixxi li tittrasferixxi ammont fiss f'jum il-paga biex ix-xhur mhux indaqs ikunu aktar faċli.",
+      "it": "Se alcuni mesi non sono bastati, suggerisce di spostare una cifra fissa il giorno di paga per assorbire meglio i mesi irregolari."
+     }
+    },
+    {
+     "name": {
+      "en": "Make a healthy buffer work harder",
+      "mt": "Agħmel li riżerva b'saħħitha taħdem aktar",
+      "it": "Fai rendere di più un buon cuscinetto"
+     },
+     "no_photo": true,
+     "text": {
+      "en": "Already have three months or more aside? It points you to savings and term deposit rates so that money earns more.",
+      "mt": "Diġà għandek tliet xhur jew aktar imwarrba? Jibgħatek għar-rati tat-tfaddil u d-depożiti fissi biex dawk il-flus idaħħlu aktar.",
+      "it": "Hai già tre mesi o più da parte? Ti indirizza ai tassi di conti deposito e depositi vincolati perché quei soldi rendano di più."
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "What would change if…",
+    "mt": "X'jinbidel jekk…",
+    "it": "Cosa cambierebbe se…"
+   },
+   "intro": {
+    "en": "Three sliders let you try a scenario: save more each month, cut your costs or change your income. In our example, saving an extra €200 a month would take the savings buffer from 1.5 to 3.5 months within a year and the illustrative score from 65 to 74. The simulator is an estimate only and is never saved to your history.",
+    "mt": "Tliet slajders iħalluk tipprova xenarju: iffranka aktar kull xahar, naqqas l-ispejjeż jew ibdel id-dħul. Fl-eżempju tagħna, iffrankar ta' €200 żejda fix-xahar jieħu r-riżerva tat-tfaddil minn 1.5 għal 3.5 xhur f'sena u l-punteġġ illustrattiv minn 65 għal 74. Is-simulatur huwa stima biss u qatt ma jiġi salvat fl-istorja tiegħek.",
+    "it": "Tre cursori ti fanno provare uno scenario: risparmiare di più ogni mese, ridurre le spese o cambiare il reddito. Nel nostro esempio, risparmiare 200 € in più al mese porterebbe il cuscinetto da 1,5 a 3,5 mesi in un anno e il punteggio indicativo da 65 a 74. Il simulatore è solo una stima e non viene mai salvato nello storico."
+   },
+   "figure": {
+    "src": "article-img/money-health-free-money-score-malta/sim.jpg",
+    "alt": {
+     "en": "The what-if simulator",
+     "mt": "Is-simulatur ta' x'jiġri jekk",
+     "it": "Il simulatore di scenari"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Use your documents, if you want",
+    "mt": "Uża d-dokumenti tiegħek, jekk trid",
+    "it": "Usa i tuoi documenti, se vuoi"
+   },
+   "intro": {
+    "en": "Not sure of your figures? You can upload a bank statement, payslip, savings or loan statement as a PDF or photo, and Blue reads the income, spending, repayments and balances for you. You tick the figures you want to use, and nothing changes until you confirm. Uploading a document never raises your score; it only replaces guesses with real numbers. Please only upload your own documents, and never share passwords, PINs or security codes.",
+    "mt": "M'intix ċert min-numri tiegħek? Tista' ttella' statement tal-bank, payslip, statement tat-tfaddil jew tas-self bħala PDF jew ritratt, u Blue jaqra d-dħul, l-infiq, il-ħlasijiet lura u l-bilanċi għalik. Int timmarka n-numri li trid tuża, u xejn ma jinbidel qabel tikkonferma. It-tlugħ ta' dokument qatt ma jgħolli l-punteġġ; jibdel biss l-istimi b'numri reali. Jekk jogħġbok tella' biss id-dokumenti tiegħek, u qatt taqsam passwords, PINs jew kodiċi tas-sigurtà.",
+    "it": "Non sei sicuro delle cifre? Puoi caricare un estratto conto, una busta paga, un estratto di risparmio o di prestito in PDF o foto, e Blue legge per te entrate, spese, rate e saldi. Scegli tu quali cifre usare, e nulla cambia finché non confermi. Caricare un documento non aumenta mai il punteggio; sostituisce solo le stime con numeri reali. Carica solo documenti tuoi e non condividere mai password, PIN o codici di sicurezza."
+   },
+   "figure": {
+    "src": "article-img/money-health-free-money-score-malta/docs.jpg",
+    "alt": {
+     "en": "Choosing a document to check your numbers",
+     "mt": "Agħżel dokument biex tiċċekkja n-numri",
+     "it": "Scegliere un documento per verificare le cifre"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Your answers stay with you",
+    "mt": "It-tweġibiet tiegħek jibqgħu għandek",
+    "it": "Le tue risposte restano tue"
+   },
+   "intro": {
+    "en": "Your answers live in this browser tab only, and results are saved on your device only if you press save, so you can track your score over time. CompareMalta does not receive or store them. If you choose to check your numbers with a document, the file is sent once to our AI provider in a single request after you tick the consent box; we do not store or log it, and names, addresses and account numbers are not returned.",
+    "mt": "It-tweġibiet tiegħek jibqgħu f'din it-tab tal-browser biss, u r-riżultati jiġu salvati fuq l-apparat tiegħek biss jekk tagħfas salva, biex tkun tista' ssegwi l-punteġġ maż-żmien. CompareMalta ma tirċevihomx u ma taħżinhomx. Jekk tagħżel li tiċċekkja n-numri b'dokument, il-fajl jintbagħat darba lill-fornitur tal-AI tagħna f'talba waħda wara li timmarka l-kunsens; aħna ma naħżnuhx u ma nirreġistrawhx, u l-ismijiet, l-indirizzi u n-numri tal-kontijiet ma jiġux lura.",
+    "it": "Le risposte restano solo in questa scheda del browser, e i risultati vengono salvati sul tuo dispositivo solo se premi salva, così puoi seguire il punteggio nel tempo. CompareMalta non li riceve né li conserva. Se scegli di verificare le cifre con un documento, il file viene inviato una sola volta al nostro fornitore di AI con un'unica richiesta dopo il consenso; non lo conserviamo né lo registriamo, e nomi, indirizzi e numeri di conto non vengono restituiti."
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Check my Money Health",
+      "mt": "Iċċekkja l-Money Health tiegħi",
+      "it": "Controlla il mio Money Health"
+     },
+     "href": "#money-health"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Money Health is a personal budgeting indicator, not financial advice, a credit score or a lending decision. The weights are a product design choice by CompareMalta, not statistical thresholds from the Maltese population. Screens shown use the example figures above.",
+  "mt": "Money Health huwa indikatur personali tal-baġit, mhux parir finanzjarju, punteġġ tal-kreditu jew deċiżjoni ta' self. Il-piżijiet huma għażla tad-disinn tal-prodott minn CompareMalta, mhux limiti statistiċi mill-popolazzjoni Maltija. L-iskrins murija jużaw in-numri tal-eżempju ta' hawn fuq.",
+  "it": "Money Health è un indicatore personale di budget, non una consulenza finanziaria, un punteggio di credito o una decisione di prestito. I pesi sono una scelta di progetto di CompareMalta, non soglie statistiche della popolazione maltese. Le schermate mostrate usano le cifre dell'esempio sopra."
+ }
+}
