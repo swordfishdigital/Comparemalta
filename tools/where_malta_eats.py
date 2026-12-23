@@ -13,7 +13,7 @@ The site's restaurants page marks anything added in the last 7 days as "New this
 """
 import json
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -64,8 +64,11 @@ def hero(path, d, names):
     g.text((cx, cy - 40), str(len(names)), font=font(200, True), fill="#0d2a4a", anchor="mm")
     g.text((cx, cy + 90), "NEW THIS WEEK", font=font(34, True), fill="#c0392b", anchor="mm")
     g.text((90, 110), "WHERE MALTA EATS THIS WEEK", font=font(30, True), fill="#f2b26b")
-    g.text((90, 160), f"{d.day} {MONTHS['en'][d.month - 1]} {d.year}", font=font(76, True), fill="#ffffff")
-    y = 300
+    e = d + timedelta(days=6)  # the week the list is for: publishing day to the following Sunday
+    span = f"{d.day} to {e.day} {MONTHS['en'][d.month - 1]}" if e.month == d.month else f"{d.day} {MONTHS['en'][d.month - 1][:3]} to {e.day} {MONTHS['en'][e.month - 1][:3]}"
+    g.text((90, 160), span, font=font(76, True), fill="#ffffff")
+    g.text((92, 252), f"Week of {d.day} {MONTHS['en'][d.month - 1]} {d.year}", font=font(30), fill="#b9c7da")
+    y = 330
     for n in names:
         g.rounded_rectangle([90, y, 700, y + 92], 22, fill="#163b66")
         g.text((124, y + 46), n, font=font(40, True), fill="#ffffff", anchor="lm")
@@ -84,7 +87,7 @@ def main():
         sys.exit(f"no restaurants with added = {d} in {SEED}")
     slug = f"where-malta-eats-this-week-{d.isoformat()}"
     img = f"article-img/{slug}"
-    hero(ROOT / "site" / img / "hero.jpg", d, [r["provider"] for r in new])
+    hero(ROOT / "site" / img / "cover.jpg", d, [r["provider"] for r in new])
     when = {k: f"{d.day} {MONTHS[k][d.month - 1]}" for k in MONTHS}
     names = ", ".join(r["provider"] for r in new[:-1]) + " and " + new[-1]["provider"] if len(new) > 1 else new[0]["provider"]
     namesmt = names.replace(" and ", " u ")
@@ -118,7 +121,7 @@ def main():
            "intro": L("Every Monday we add a few restaurants from the MICHELIN Guide Malta to our \"Where Malta eats this week\" list, so it slowly grows into a complete map of the islands' best tables. Here is what is new this week, followed by the full list.",
                       "Kull nhar ta' Tnejn inżidu ftit ristoranti mill-Gwida MICHELIN Malta mal-lista tagħna \"Fejn tiekol Malta din il-ġimgħa\", biex bil-mod issir mappa sħiħa tal-aqwa mwejjed tal-gżejjer. Hawn x'hemm ġdid din il-ġimgħa, u wara l-lista sħiħa.",
                       "Ogni lunedì aggiungiamo alcuni ristoranti della Guida MICHELIN Malta alla nostra lista \"Dove mangia Malta questa settimana\", che così diventa a poco a poco una mappa completa delle migliori tavole delle isole. Ecco le novità della settimana, poi l'elenco completo."),
-           "hero_photo": "hero.jpg", "hero_credit": {"own": True, "author": "CompareMalta.ai"},
+           "hero_photo": "cover.jpg", "hero_credit": {"own": True, "author": "CompareMalta.ai"},
            "sections": [
                {"heading": L("New this week", "Ġodda din il-ġimgħa", "Novità della settimana"), "items": items},
                {"heading": L("The full list", "Il-lista sħiħa", "L'elenco completo"), "table": table,
