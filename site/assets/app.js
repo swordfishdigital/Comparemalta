@@ -609,7 +609,7 @@ function heroSlides(items, arts) {
   const img = src => `<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`;
   const slides = seq.map(([k, x], i) => {
     const on = i === 0 ? " on" : "";
-    if (k === "blue") return `<div class="hs hs-blue${on}">${V.hero()}<div class="says"><p class="eyebrow">${t("says")}</p><p>“${t("quote")}”</p></div></div>`;
+    if (k === "blue") return `<div class="hs hs-blue${on}">${V.hero().replace("<svg ", '<svg preserveAspectRatio="xMidYMid slice" ')}<div class="says"><p class="eyebrow">${t("says")}</p><p>“${t("quote")}”</p></div></div>`;
     if (k === "ad") return `<div class="hs hs-ad${on}" data-yt="${esc(x.yt)}" data-tr="hero_ad_${esc(x.id)}"><img src="https://i.ytimg.com/vi/${esc(x.yt)}/hq720.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(!/hqdefault/.test(this.src))this.src=this.src.replace('hq720','hqdefault')"><button class="hs-play" type="button" aria-label="${esc(h.play)}: ${esc(tx(x.title))}">▶</button>${box(`<span class="hs-tag">${h.ad}</span> · ${esc(x.brand)}`, tx(x.title))}</div>`;
     if (k === "news") return `<a class="hs${on}" ${nLink(x)} data-tr="hero_news">${img(x.image)}${box(`${h.news} · ${esc(x.source || "")}`, x.title)}</a>`;
     return `<a class="hs${on}" href="${esc(x.url)}" data-tr="hero_pick">${img(x.image)}${box(h.pick, x.title)}</a>`;
@@ -653,14 +653,8 @@ async function pageHome() {
   const stoxx = (mk?.global || []).find(x => /stoxx/i.test(x.name));
   return `
   <div class="wrap">
-  <section class="hero">
-    <div>
-      <p class="eyebrow">${t("eyebrow")}</p>
-      <h1>${t("h1a")}<br><span class="blue">${t("h1b")}</span></h1>
-      <p class="lead">${leadTxt()}</p>
-      <form class="search" id="heroForm"><input id="heroQ" placeholder="${t("ph")}" autocomplete="off"><button class="btn navy">${t("compare")}</button></form>
-      <div class="chips">${t("chips").map(c => `<button class="chip" type="button" data-q="${esc(c)}">${esc(c)}</button>`).join("")}</div>
-    </div>
+  <section class="hero hero-full">
+    <h1 class="sr-only">${t("h1a")} ${t("h1b")}</h1>
     <div class="hero-card" id="heroRot">${heroSlides(items, arts)}</div>
   </section>
 
@@ -711,8 +705,8 @@ function bindHome() {
     p.querySelectorAll(".mk-tabs button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-selected", x === b); });
     p.querySelectorAll(".mk-pane").forEach(x => x.hidden = x.dataset.k !== b.dataset.k);
   });
-  const f = $("#heroForm"); if (!f) return;
-  f.onsubmit = e => { e.preventDefault(); openAsk($("#heroQ").value); };
+  const f = $("#heroForm");
+  if (f) f.onsubmit = e => { e.preventDefault(); openAsk($("#heroQ").value); };
   document.querySelectorAll(".hero .chip").forEach(c => c.onclick = () => openAsk(c.dataset.q));
   document.querySelectorAll("#topTabs button").forEach(b => b.onclick = async () => {
     topTab = b.dataset.k;
@@ -1475,7 +1469,7 @@ async function route() {
   document.querySelectorAll(".vid-intro").forEach(o => { o.querySelector("video")?.pause(); o.remove(); });
   const pages = {"money-health": pageMoneyHealth, articles: pageBlog, blog: pageBlog, newsletter: pageNewsletter, partners: pagePartners, contact: pagePartners, news: pageNews, check: pageCheck, privacy: pagePrivacy, dining: pageDining, calculators: pageCalcs, categories: pageCategories, "how-we-rank": pageHow, contact: pageContact};
   $("#app").innerHTML = await (r.startsWith("article/") ? pageArticle(r.slice(8)) : pages[r] ? pages[r]() : D.categories?.config[r] ? pageCategory(r) : pageHome());
-  if ($("#heroForm")) bindHome();
+  if ($("#heroRot")) bindHome();
   if (r === "money-health") { window.CMMoneyHealth?.mount(); introOnce("money-health"); }
   if (r === "check") { introOnce("check-my-bill"); track("ck_open"); }
   bindNewsletter();
