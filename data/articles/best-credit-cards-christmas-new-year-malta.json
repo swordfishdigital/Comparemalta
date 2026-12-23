@@ -26,6 +26,27 @@
   "mt": "Rigali, ikliet barra, vjaġġ tas-Sena l-Ġdida: Diċembru huwa x-xahar li fih l-aktar nistrieħu fuq il-karta. Diversi karti ta' kreditu Maltin iħallsu ftit lura fuq kull xiri, u xi wħud iżidu assigurazzjoni tal-ivvjaġġar, protezzjoni tax-xiri jew lounges tal-ajruport li jiswew aktar mill-cashback innifsu.\nQabbilna l-karti ta' kreditu ta' Lombard, BNF, APS, HSBC u Bank of Valletta fuq dak li jgħodd f'dan l-istaġun: kemm iħallsu lura, x'extras jiġu magħhom, kemm jiswew u kif tapplika. Regola waħda qabel tibda: il-cashback fuq kwalunkwe minn dawn il-karti huwa ftit ewro, filwaqt li l-imgħax fuq bilanċ mhux imħallas huwa minn 7.8% sa 15% fis-sena, għalhekk l-aħjar karta hija dik li tħallasha kollha.",
   "it": "Regali, cene fuori, un viaggio di Capodanno: dicembre è il mese in cui usiamo di più la carta. Diverse carte di credito maltesi restituiscono qualcosa su ogni acquisto, e alcune aggiungono assicurazione viaggio, protezione acquisti o lounge aeroportuali che valgono più del cashback stesso.\nAbbiamo confrontato le carte di credito di Lombard, BNF, APS, HSBC e Bank of Valletta su ciò che conta in questa stagione: quanto restituiscono, quali extra includono, quanto costano e come si richiedono. Una regola prima di iniziare: il cashback su queste carte vale pochi euro, mentre l'interesse su un saldo non pagato va dal 7,8% al 15% annuo, quindi la carta migliore è quella che saldi per intero."
  },
+ "sponsor": {
+  "name": "wamo",
+  "gold": true,
+  "card": false,
+  "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas-cards",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "Get a wamo POS",
+   "mt": "Ikseb POS ta' wamo",
+   "it": "Richiedi un POS wamo"
+  },
+  "text": {
+   "en": "This guide is supported by wamo: the business account and POS that let Maltese cafés, restaurants and shops get paid by card and phone.",
+   "mt": "Din il-gwida hija appoġġjata minn wamo: il-kont tan-negozju u l-POS li jħallu lill-kafejiet, ristoranti u ħwienet Maltin jitħallsu bil-karta u bil-mowbajl.",
+   "it": "Questa guida è sostenuta da wamo: il conto business e il POS con cui caffè, ristoranti e negozi maltesi incassano con carta e telefono."
+  }
+ },
  "hero_photo": "hero.jpg",
  "hero_credit": {
   "own": true,
@@ -456,6 +477,43 @@
       "author": "CompareMalta.ai"
      },
      "image_alt": "Illustration of a BOV Visa Gold credit card"
+    },
+    {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "wamo POS",
+     "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas-cards",
+     "badge": {
+      "en": "Gold Supporter",
+      "mt": "Gold Supporter",
+      "it": "Gold Supporter"
+     },
+     "image": "article-img/history-of-banking-and-money-in-malta/wamo-pos.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Paying by phone on a wamo POS terminal at a café counter",
+      "mt": "Ħlas bil-mowbajl fuq terminal POS ta' wamo f'kafè",
+      "it": "Pagamento con il telefono su un terminale POS wamo al banco di un caffè"
+     },
+     "text": {
+      "en": "This guide is supported by wamo. Every card in this list needs a terminal on the other side of the counter, and December is the busiest month at the till for Malta's shops, cafés and restaurants: according to wamo, two in every five restaurants in Malta now take payments on a wamo POS. The POS Pro prints receipts at the till, the pocket-sized POS Lite goes to the table or the terrace, and the festive takings usually land in the wamo business account by the next business morning, with every sale visible in the app as it happens.",
+      "mt": "Din il-gwida hija appoġġjata minn wamo. Kull karta f'din il-lista teħtieġ terminal fuq in-naħa l-oħra tal-kontatur, u Diċembru huwa l-aktar xahar impenjat fil-kaxxa għall-ħwienet, kafejiet u ristoranti ta' Malta: skont wamo, żewġ ristoranti minn kull ħamsa f'Malta issa jaċċettaw ħlasijiet fuq POS ta' wamo. Il-POS Pro jistampa l-irċevuti fil-kaxxa, il-POS Lite żgħir imur sal-mejda jew it-terrazzin, u d-dħul tal-festi normalment jasal fil-kont tan-negozju ta' wamo sal-għodwa tal-jum tax-xogħol ta' wara, b'kull bejgħ jidher fl-app hekk kif isir.",
+      "it": "Questa guida è sostenuta da wamo. Ogni carta di questa lista ha bisogno di un terminale dall'altra parte del bancone, e dicembre è il mese più intenso alla cassa per negozi, caffè e ristoranti maltesi: secondo wamo, due ristoranti su cinque a Malta oggi incassano con un POS wamo. Il POS Pro stampa gli scontrini alla cassa, il tascabile POS Lite arriva al tavolo o in terrazza, e gli incassi delle feste arrivano di solito sul conto business wamo entro la mattina del giorno lavorativo successivo, con ogni vendita visibile nell'app in tempo reale."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Get a wamo POS",
+        "mt": "Ikseb POS ta' wamo",
+        "it": "Richiedi un POS wamo"
+       },
+       "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=xmas-cards"
+      }
+     ]
     }
    ]
   },
@@ -858,9 +916,9 @@
   }
  ],
  "outro": {
-  "en": "Cashback rates, limits and eligibility come from each bank's own pages and product guides, checked on 23 December 2026; offers can change, so check the bank's terms before you apply. Card pictures for Lombard, BNF, BOV and Blackcat are our own illustrations, not the banks' real card designs. CompareMalta.ai is independent and is not paid by any of the banks above.",
-  "mt": "Ir-rati tal-cashback, il-limiti u l-eliġibbiltà ġejjin mill-paġni u l-gwidi tal-prodotti ta' kull bank, iċċekkjati fit-23 ta' Diċembru 2026; l-offerti jistgħu jinbidlu, għalhekk iċċekkja t-termini tal-bank qabel tapplika. L-istampi tal-karti ta' Lombard, BNF, BOV u Blackcat huma illustrazzjonijiet tagħna, mhux id-disinji veri tal-karti. CompareMalta.ai huwa indipendenti u mhux imħallas minn ebda wieħed mill-banek imsemmija.",
-  "it": "Tassi di cashback, limiti e requisiti provengono dalle pagine e dalle guide prodotto di ciascuna banca, verificati il 23 dicembre 2026; le offerte possono cambiare, quindi controlla le condizioni della banca prima di richiederla. Le immagini delle carte Lombard, BNF, BOV e Blackcat sono nostre illustrazioni, non i design reali. CompareMalta.ai è indipendente e non è pagato da nessuna delle banche citate."
+  "en": "Cashback rates, limits and eligibility come from each bank's own pages and product guides, checked on 23 December 2026; offers can change, so check the bank's terms before you apply. Card pictures for Lombard, BNF, BOV and Blackcat are our own illustrations, not the banks' real card designs. CompareMalta.ai is independent and is not paid by any of the banks above; wamo, our Gold Supporter, had no say in the ranking.",
+  "mt": "Ir-rati tal-cashback, il-limiti u l-eliġibbiltà ġejjin mill-paġni u l-gwidi tal-prodotti ta' kull bank, iċċekkjati fit-23 ta' Diċembru 2026; l-offerti jistgħu jinbidlu, għalhekk iċċekkja t-termini tal-bank qabel tapplika. L-istampi tal-karti ta' Lombard, BNF, BOV u Blackcat huma illustrazzjonijiet tagħna, mhux id-disinji veri tal-karti. CompareMalta.ai huwa indipendenti u mhux imħallas minn ebda wieħed mill-banek imsemmija; wamo, il-Gold Supporter tagħna, ma kellha l-ebda sehem fil-klassifika.",
+  "it": "Tassi di cashback, limiti e requisiti provengono dalle pagine e dalle guide prodotto di ciascuna banca, verificati il 23 dicembre 2026; le offerte possono cambiare, quindi controlla le condizioni della banca prima di richiederla. Le immagini delle carte Lombard, BNF, BOV e Blackcat sono nostre illustrazioni, non i design reali. CompareMalta.ai è indipendente e non è pagato da nessuna delle banche citate; wamo, il nostro Gold Supporter, non ha avuto alcun ruolo nella classifica."
  },
  "sources": [
   {
