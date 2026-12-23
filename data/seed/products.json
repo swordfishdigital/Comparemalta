@@ -1438,6 +1438,134 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=AYU+Malta",
    "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
    "checked": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "provider": "Legligin",
+   "area": "Valletta",
+   "cuisine": "Maltese, Mediterranean",
+   "price_level": 2,
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Legligin+Valletta",
+   "highlight": "MICHELIN Guide selection (2026): one daily tasting menu of Maltese home cooking",
+   "blurb": {
+    "en": "A small, rustic dining room on St Lucy Street with candles, ceramics and a slightly bohemian feel. There is no à la carte: one tasting menu of Maltese and Mediterranean home cooking that changes almost every day, five courses at lunch and seven at dinner, with bread from a wood-fired oven and Gozitan olive oil.",
+    "mt": "Kamra rustika u żgħira fi Triq Santa Luċija b'xemgħat, ċeramika u atmosfera kemmxejn bohemjana. M'hemmx à la carte: menu wieħed ta' tidwiq ta' tisjir tad-dar Malti u Mediterranju li jinbidel kważi kuljum, ħames platti nofsinhar u seba' filgħaxija, bil-ħobż mill-forn tal-injam u żejt taż-żebbuġa Għawdxi.",
+    "it": "Una piccola sala rustica in Triq Santa Lucia, con candele, ceramiche e un'aria un po' bohémien. Niente à la carte: un unico menu degustazione di cucina casalinga maltese e mediterranea che cambia quasi ogni giorno, cinque portate a pranzo e sette a cena, con pane dal forno a legna e olio d'oliva di Gozo."
+   },
+   "points": [
+    {
+     "en": "Book ahead: seats are few",
+     "mt": "Ibbukkja kmieni: il-postijiet huma ftit",
+     "it": "Prenotate: i posti sono pochi"
+    },
+    {
+     "en": "€€ · Triq Santa Lucia 116-119",
+     "mt": "€€ · Triq Santa Luċija 116-119",
+     "it": "€€ · Triq Santa Lucia 116-119"
+    }
+   ],
+   "rating": null,
+   "reviews": null,
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-23T15:00:00+00:00",
+   "michelin": "selected",
+   "added": "2026-12-24"
+  },
+  {
+   "provider": "59 Republic",
+   "area": "Valletta",
+   "cuisine": "Classic, international",
+   "price_level": 3,
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic",
+   "maps": "https://www.google.com/maps/search/?api=1&query=59+Republic+Valletta",
+   "highlight": "MICHELIN Guide selection (2026): terrace facing the Grandmaster's Palace",
+   "blurb": {
+    "en": "On St George's Square, right opposite the Grandmaster's Palace, with a terrace for most of the year and a cosy basement dining room in its signature pink. The cooking blends classic French technique with Mediterranean flavour: imaginative bites to share, lobster gyoza and a house Beef Wellington.",
+    "mt": "Fi Pjazza San Ġorġ, eżatt quddiem il-Palazz tal-Gran Mastru, b'terrazzin għal ħafna mis-sena u kamra tal-ikel komda fil-kantina bir-roża tipiku tagħha. It-tisjir iħallat it-teknika Franċiża klassika ma' togħmiet Mediterranji: bites immaġinattivi biex taqsam, gyoza tal-awwista u Beef Wellington tad-dar.",
+    "it": "In Piazza San Giorgio, proprio di fronte al Palazzo del Gran Maestro, con terrazza per gran parte dell'anno e un'accogliente sala nel seminterrato nel suo rosa caratteristico. La cucina unisce la tecnica classica francese ai sapori mediterranei: assaggi creativi da condividere, gyoza all'aragosta e il Beef Wellington della casa."
+   },
+   "points": [
+    {
+     "en": "Ask for the terrace on a sunny day",
+     "mt": "Itlob it-terrazzin f'jum xemxi",
+     "it": "Chiedete la terrazza nelle giornate di sole"
+    },
+    {
+     "en": "House speciality: Beef Wellington",
+     "mt": "Speċjalità tad-dar: Beef Wellington",
+     "it": "Specialità della casa: Beef Wellington"
+    }
+   ],
+   "rating": null,
+   "reviews": null,
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-23T15:00:00+00:00",
+   "michelin": "selected",
+   "added": "2026-12-24"
+  },
+  {
+   "provider": "Caviar & Bull",
+   "area": "St Julian's",
+   "cuisine": "Beef, caviar",
+   "price_level": 3,
+   "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Caviar+%26+Bull+St+Julian%27s",
+   "highlight": "MICHELIN Guide selection (2026): caviar and aged beef on St George's Bay",
+   "blurb": {
+    "en": "The name says it all: a menu built around caviar and aged beef, with the beef on display in a glass cabinet by the entrance. It sits on St George's Bay with a terrace and sea view, a cocktail bar and an extensive wine list, and the service feels like a private club. The beef tartare and Argentine ribs are the ones to order.",
+    "mt": "L-isem jgħid kollox: menu mibni madwar il-kavjar u ċ-ċanga mqadma, biċ-ċanga murija f'vetrina tal-ħġieġ ħdejn id-daħla. Jinsab fil-Bajja ta' San Ġorġ b'terrazzin u veduta tal-baħar, cocktail bar u lista twila ta' nbejjed, u s-servizz iħossok f'klabb privat. It-tartare taċ-ċanga u l-kustilji Arġentini huma dawk li għandek tordna.",
+    "it": "Il nome dice tutto: un menu costruito attorno a caviale e manzo frollato, con la carne esposta in una vetrina all'ingresso. Si trova sulla baia di St George con terrazza vista mare, cocktail bar e un'ampia carta dei vini, e il servizio sembra quello di un club privato. Da ordinare: tartare di manzo e costine argentine."
+   },
+   "points": [
+    {
+     "en": "Sea-view terrace on St George's Bay",
+     "mt": "Terrazzin b'veduta tal-baħar fil-Bajja ta' San Ġorġ",
+     "it": "Terrazza vista mare sulla baia di St George"
+    },
+    {
+     "en": "€€€ · dinner daily, Sunday lunch",
+     "mt": "€€€ · ikla ta' filgħaxija kuljum, nofsinhar il-Ħadd",
+     "it": "€€€ · cena ogni giorno, pranzo la domenica"
+    }
+   ],
+   "rating": null,
+   "reviews": null,
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-23T15:00:00+00:00",
+   "michelin": "selected",
+   "added": "2026-12-24"
+  },
+  {
+   "provider": "Ta' Frenc",
+   "area": "Xagħra, Gozo",
+   "cuisine": "Mediterranean",
+   "price_level": 2,
+   "url": "https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ta%27+Frenc+Gozo",
+   "highlight": "MICHELIN Guide selection (2026): restored farmhouse in the Gozo countryside",
+   "blurb": {
+    "en": "A beautifully restored farmhouse on the road down to Marsalforn, run by the same team for many years, with views over the Xagħra countryside, its own herb garden and a cellar of over 700 wines. The Mediterranean cooking uses the island's best produce with a modern touch, and some dishes, like the Crêpes Ta' Frenc, are finished at your table.",
+    "mt": "Razzett restawrat sabiħ fit-triq 'l isfel lejn Marsalforn, immexxi mill-istess tim għal ħafna snin, b'veduta fuq il-kampanja tax-Xagħra, il-ġnien tal-ħxejjex tiegħu u kantina b'aktar minn 700 inbid. It-tisjir Mediterranju juża l-aqwa prodotti tal-gżira b'mess modern, u xi platti, bħall-Crêpes Ta' Frenc, jitlestew fuq il-mejda tiegħek.",
+    "it": "Una casa colonica splendidamente restaurata sulla strada che scende a Marsalforn, gestita dalla stessa squadra da molti anni, con vista sulla campagna di Xagħra, un orto di erbe aromatiche e una cantina di oltre 700 etichette. La cucina mediterranea usa i migliori prodotti dell'isola con un tocco moderno, e alcuni piatti, come le Crêpes Ta' Frenc, vengono completati al tavolo."
+   },
+   "points": [
+    {
+     "en": "Book the garden terrace in summer",
+     "mt": "Fis-sajf ibbukkja t-terrazzin tal-ġnien",
+     "it": "D'estate prenotate la terrazza in giardino"
+    },
+    {
+     "en": "Closed Tuesdays",
+     "mt": "Magħluq nhar ta' Tlieta",
+     "it": "Chiuso il martedì"
+    }
+   ],
+   "rating": null,
+   "reviews": null,
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-23T15:00:00+00:00",
+   "michelin": "selected",
+   "added": "2026-12-24"
   }
  ],
  "groceries": [

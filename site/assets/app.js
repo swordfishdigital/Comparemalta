@@ -569,12 +569,13 @@ const bluePick = n => `
     <h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p><span class="bp-cta">${t("readArt")} →</span>${sponChip(n.sponsor)}</div>
   </a>`;
 const nLink = n => n.kind === "article" ? `href="${esc(n.url)}"` : `href="${esc(n.url)}" target="_blank" rel="noopener"`;
+const isNewEat = r => r.added && Date.now() - new Date(r.added) < 7 * 864e5;  // added to the weekly list in the last 7 days
 const dishCard = (r, i) => `
   <div class="card dish">
     <div class="dish-img">${r.photo ? `<img class="cover" src="${esc(r.photo)}" alt="${esc(r.provider)}" loading="lazy">` : V.foodCover(r.provider, r.cuisine)}<span class="num">${i + 1}</span></div>
     <div class="dish-body">
       <div class="meta">${esc(r.area)} · ${esc(r.cuisine)}</div>
-      <h3>${esc(r.provider)}${r.featured ? ` <span class="feat">${t("featured")}</span>` : ""}</h3>
+      <h3>${esc(r.provider)}${r.featured ? ` <span class="feat">${t("featured")}</span>` : ""}${isNewEat(r) ? ` <span class="feat new">${({en: "New this week", mt: "Ġdid din il-ġimgħa", it: "Novità"})[lang] || "New this week"}</span>` : ""}</h3>
       <div><span class="price">${"€".repeat(r.price_level || 2)}</span>${r.rating ? ` · ★ ${nf(r.rating, 1)} <span class="muted">(${r.reviews || 0})</span>` : ""}</div>
       <p class="hl">${esc(r.highlight || "")}</p>
       <div class="dish-cta">${ctaBtn(r, "restaurants", true)}${r.maps ? `<a class="visit" href="${esc(r.maps)}" target="_blank" rel="noopener">${t("dirs")} ↗</a>` : ""}</div>
@@ -1175,7 +1176,7 @@ async function pageMarkets() {
 }
 async function pageDining() {
   const [dining, data] = await Promise.all([get("dining"), get("cat-restaurants")]);
-  const items = data?.items || [];
+  const items = [...(data?.items || [])].sort((a, b) => (isNewEat(b) - isNewEat(a)) || String(b.added || "").localeCompare(String(a.added || "")));
   const areas = [...new Set(items.map(r => r.area))].sort(), cuis = [...new Set(items.map(r => r.cuisine))].sort();
   setTimeout(() => {
     const draw = () => { const a = $("#fa").value, c = $("#fc").value, p = +$("#fp").value;
