@@ -1,0 +1,697 @@
+{
+ "slug": "10-most-beautiful-boutique-hotels-in-malta",
+ "date": "2026-12-23T10:30:00+00:00",
+ "publish_at": "2026-12-23T10:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Travel",
+  "mt": "Vjaġġar",
+  "it": "Viaggi"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Malta's 10 most beautiful boutique hotels",
+  "mt": "L-10 boutique hotels l-isbaħ f'Malta",
+  "it": "I 10 boutique hotel più belli di Malta"
+ },
+ "summary": {
+  "en": "A two-Michelin-star roof over the Grand Harbour, a family palace with a marquis as your guide, a 1554 bastion with a pool on top and two Gozo farmhouses: where to stay for the night itself.",
+  "mt": "Bejt b'żewġ stilel Michelin fuq il-Port il-Kbir, palazz tal-familja b'markiż bħala gwida, sur tal-1554 b'pixxina fuqu u żewġ irziezet f'Għawdex: fejn toqgħod għall-lejl innifsu.",
+  "it": "Un tetto con due stelle Michelin sul Grand Harbour, un palazzo di famiglia con un marchese come guida, un bastione del 1554 con piscina e due case coloniche a Gozo: dove dormire per il piacere della notte stessa."
+ },
+ "intro": {
+  "en": "In the past few years Malta has quietly become one of the Mediterranean's best places for small hotels. Valletta's old palazzi, many of them empty for decades, have been restored into hotels of a few dozen rooms or fewer, and the MICHELIN Guide now awards Keys to the best of them.\nWe picked ten for how they look and how it feels to stay there: four Valletta palazzi, two hotels built into bastions, two by the sea in St Julian's and two farmhouses in Gozo. None of them paid to be here.",
+  "mt": "Fl-aħħar snin Malta saret bil-kwiet wieħed mill-aqwa postijiet fil-Mediterran għal lukandi żgħar. Il-palazzi l-qodma tal-Belt, ħafna minnhom vojta għal għexieren ta' snin, ġew restawrati f'lukandi ta' ftit għexieren ta' kmamar jew inqas, u l-Gwida MICHELIN issa tagħti Keys lill-aqwa fosthom.\nGħażilna għaxra għal kif jidhru u kif tħossok toqgħod fihom: erba' palazzi fil-Belt, żewġ lukandi mibnija fis-swar, tnejn ħdejn il-baħar f'San Ġiljan u żewġ irziezet f'Għawdex. Ħadd minnhom ma ħallas biex ikun hawn.",
+  "it": "Negli ultimi anni Malta è diventata, senza far rumore, uno dei posti migliori del Mediterraneo per i piccoli hotel. I vecchi palazzi della Valletta, molti vuoti da decenni, sono stati restaurati in hotel di poche decine di camere o meno, e la Guida MICHELIN ora assegna le sue Chiavi ai migliori.\nNe abbiamo scelti dieci per come appaiono e per come ci si sta: quattro palazzi alla Valletta, due hotel ricavati nei bastioni, due sul mare a St Julian's e due case coloniche a Gozo. Nessuno ha pagato per esserci."
+ },
+ "hero_query": "Valletta Grand Harbour St Barbara Bastion",
+ "sections": [
+  {
+   "heading": {
+    "en": "The ten at a glance",
+    "mt": "L-għaxra f'daqqa t'għajn",
+    "it": "I dieci in breve"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Where",
+       "mt": "Fejn",
+       "it": "Dove"
+      }
+     },
+     {
+      "label": {
+       "en": "Known for",
+       "mt": "Magħruf għal",
+       "it": "Famoso per"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "1. Iniala Valletta",
+      "url": "https://www.iniala.com/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Two-Michelin-star rooftop"
+       }
+      ]
+     },
+     {
+      "name": "2. Rosselli AX Privilege",
+      "url": "https://axhotelsmalta.com/rosselli/boutique-luxury-rooms",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Michelin-starred Under Grain"
+       }
+      ]
+     },
+     {
+      "name": "3. Casa Ellul",
+      "url": "https://slh.com/hotels/casa-ellul",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Nine suites, 1830s palazzo"
+       }
+      ]
+     },
+     {
+      "name": "4. Casa Rocca Piccola",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Stay with the de Piro family"
+       }
+      ]
+     },
+     {
+      "name": "5. Cugó Gran Macina",
+      "url": "https://www.marriott.com/MLACG",
+      "cells": [
+       {
+        "p": "Senglea"
+       },
+       {
+        "p": "Hotel in a 1554 bastion"
+       }
+      ]
+     },
+     {
+      "name": "6. The Xara Palace",
+      "url": "https://xarapalace.com.mt/",
+      "cells": [
+       {
+        "p": "Mdina"
+       },
+       {
+        "p": "Only hotel inside Mdina"
+       }
+      ]
+     },
+     {
+      "name": "7. HOLM Boutique & Spa",
+      "url": "https://www.ikcollection.com/our-collection/holm-boutique-spa",
+      "cells": [
+       {
+        "p": "St Julian's"
+       },
+       {
+        "p": "Pink rooftop pool"
+       }
+      ]
+     },
+     {
+      "name": "8. Hotel Juliani",
+      "cells": [
+       {
+        "p": "St Julian's"
+       },
+       {
+        "p": "Rooftop pool on Spinola Bay"
+       }
+      ]
+     },
+     {
+      "name": "9. Cesca Boutique Hotel",
+      "cells": [
+       {
+        "p": "Xlendi Valley, Gozo"
+       },
+       {
+        "p": "Valley-view farmhouse"
+       }
+      ]
+     },
+     {
+      "name": "10. Thirtyseven Gozo",
+      "cells": [
+       {
+        "p": "Munxar, Gozo"
+       },
+       {
+        "p": "Art-filled farmhouse"
+       }
+      ]
+     }
+    ]
+   },
+   "figure": {
+    "src": "article-img/10-most-beautiful-boutique-hotels-in-malta/map.jpg",
+    "alt": {
+     "en": "Map of the 10 boutique hotels in Malta and Gozo",
+     "mt": "Mappa tal-10 boutique hotels f'Malta u Għawdex",
+     "it": "Mappa dei 10 boutique hotel a Malta e Gozo"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Valletta palazzi",
+    "mt": "Palazzi tal-Belt",
+    "it": "Palazzi della Valletta"
+   },
+   "intro": {
+    "en": "Baroque façades, family courtyards and Michelin dining, all inside the capital's walls.",
+    "mt": "Faċċati barokki, btieħi tal-familja u ikel Michelin, kollha ġewwa s-swar tal-belt kapitali.",
+    "it": "Facciate barocche, cortili di famiglia e cucina Michelin, tutto dentro le mura della capitale."
+   },
+   "items": [
+    {
+     "name": "Iniala Valletta",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Valletta palazzi",
+      "mt": "Palazzi tal-Belt",
+      "it": "Palazzi della Valletta"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Valletta · St Barbara Bastion",
+      "mt": "Il-Belt · Sur ta' Santa Barbara",
+      "it": "La Valletta · Bastione di Santa Barbara"
+     },
+     "text": {
+      "en": "Four 17th-century townhouses on St Barbara Bastion, looking straight across the Grand Harbour to the Three Cities. Three design studios, Autoban from Istanbul, A-cero from Spain and DAAA Haus from Malta, gave each house its own look, and the spa with its indoor pool sits in the old stone vaults. On the roof is ION Harbour by Simon Rogan, still Malta's only restaurant with two Michelin stars in the 2026 guide, and the hotel itself holds two Michelin Keys.",
+      "mt": "Erba' djar tas-seklu 17 fuq is-Sur ta' Santa Barbara, iħarsu dritt fuq il-Port il-Kbir lejn it-Tlett Ibliet. Tliet studjos tad-disinn, Autoban minn Istanbul, A-cero minn Spanja u DAAA Haus minn Malta, taw lil kull dar id-dehra tagħha, u l-ispa bil-pixxina ta' ġewwa tinsab fil-kantini antiki tal-ġebel. Fuq il-bejt hemm ION Harbour ta' Simon Rogan, għadu l-uniku ristorant f'Malta b'żewġ stilel Michelin fil-gwida tal-2026, u l-lukanda nnifisha għandha żewġ Michelin Keys.",
+      "it": "Quattro case del Seicento sul Bastione di Santa Barbara, affacciate sul Grand Harbour verso le Tre Città. Tre studi di design, Autoban di Istanbul, A-cero dalla Spagna e DAAA Haus da Malta, hanno dato a ogni casa il suo stile, e la spa con la piscina coperta occupa le antiche volte in pietra. Sul tetto c'è ION Harbour di Simon Rogan, ancora l'unico ristorante maltese con due stelle Michelin nella guida 2026, e l'hotel stesso ha due Chiavi Michelin."
+     },
+     "points": [
+      {
+       "en": "Book ION Harbour well before you arrive",
+       "mt": "Ibbukkja ION Harbour ħafna qabel tasal",
+       "it": "Prenotate ION Harbour molto prima dell'arrivo"
+      },
+      {
+       "en": "Ask for a room facing the harbour",
+       "mt": "Itlob kamra li tħares lejn il-port",
+       "it": "Chiedete una camera vista porto"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "Iniala Valletta, Valletta",
+     "url": "https://www.iniala.com/",
+     "image_site": "https://www.iniala.com/iniala-valletta/experiences",
+     "image_min_w": 800,
+     "image_credit_url": "https://www.iniala.com/",
+     "image_query": "Valletta St Barbara Bastion Grand Harbour"
+    },
+    {
+     "name": "Rosselli AX Privilege",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Valletta palazzi",
+      "mt": "Palazzi tal-Belt",
+      "it": "Palazzi della Valletta"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Valletta · Merchants Street",
+      "mt": "Il-Belt · Triq il-Merkanti",
+      "it": "La Valletta · Merchants Street"
+     },
+     "text": {
+      "en": "Behind a baroque façade on Merchants Street, the 17th-century Casa Rosselli-Massa has been turned by Forward Architects into a design hotel with six different room styles around a glass-roofed atrium. Its basement restaurant Under Grain holds a Michelin star, with a dining room inspired by the tailor shops that once lined the street; Grain Street is the casual bistro and Over Grain the rooftop lounge with a tiny pool.",
+      "mt": "Wara faċċata barokka fi Triq il-Merkanti, Casa Rosselli-Massa tas-seklu 17 inbidlet minn Forward Architects f'lukanda tad-disinn b'sitt stili differenti ta' kmamar madwar atrium b'saqaf tal-ħġieġ. Ir-ristorant fil-kantina, Under Grain, għandu stilla Michelin, b'sala ispirata mill-ħwienet tal-ħajjata li darba kienu jimlew it-triq; Grain Street huwa l-bistro kaswali u Over Grain il-lounge fuq il-bejt b'pixxina ċkejkna.",
+      "it": "Dietro una facciata barocca in Merchants Street, la seicentesca Casa Rosselli-Massa è stata trasformata da Forward Architects in un hotel di design con sei stili di camera attorno a un atrio con tetto in vetro. Il ristorante nel seminterrato, Under Grain, ha una stella Michelin e una sala ispirata alle sartorie che un tempo occupavano la via; Grain Street è il bistrot informale e Over Grain la lounge sul tetto con una minuscola piscina."
+     },
+     "points": [
+      {
+       "en": "Dinner at Under Grain is the reason to book",
+       "mt": "Il-pranzu f'Under Grain huwa r-raġuni biex tibbukkja",
+       "it": "La cena da Under Grain è il motivo per prenotare"
+      },
+      {
+       "en": "Step out into the Merchants Street market in the morning",
+       "mt": "Filgħodu oħroġ fis-suq ta' Triq il-Merkanti",
+       "it": "Al mattino uscite nel mercato di Merchants Street"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "Rosselli AX Privilege, Valletta",
+     "url": "https://axhotelsmalta.com/rosselli/boutique-luxury-rooms",
+     "image_site": "https://axhotelsmalta.com/rosselli/boutique-luxury-rooms",
+     "image_min_w": 800,
+     "image_credit_url": "https://axhotelsmalta.com/rosselli/boutique-luxury-rooms",
+     "image_query": "Merchants Street Valletta"
+    },
+    {
+     "name": "Casa Ellul",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Valletta palazzi",
+      "mt": "Palazzi tal-Belt",
+      "it": "Palazzi della Valletta"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Valletta · Old Theatre Street",
+      "mt": "Il-Belt · Triq it-Teatru l-Antik",
+      "it": "La Valletta · Old Theatre Street"
+     },
+     "text": {
+      "en": "The Ellul family, wine merchants in Valletta, have owned this Victorian palazzo on Old Theatre Street since the 1830s, and brothers Matthew and Andrew Ellul opened it as a hotel in 2014. There are just nine suites around a quiet courtyard with classical statues and the original Maltese tiles, mixing antiques with modern art. Suites 6, 7 and 8 have their own rooftop terraces over the city.",
+      "mt": "Il-familja Ellul, negozjanti tal-inbid fil-Belt, għandhom dan il-palazz Vittorjan fi Triq it-Teatru l-Antik mis-snin 1830, u l-aħwa Matthew u Andrew Ellul fetħuh bħala lukanda fl-2014. Hemm disa' suites biss madwar bitħa kwieta bi statwi klassiċi u l-madum Malti oriġinali, li jħalltu l-antikitajiet mal-arti moderna. Is-suites 6, 7 u 8 għandhom it-terrazzini tagħhom fuq il-bejt, b'veduta fuq il-belt.",
+      "it": "La famiglia Ellul, mercanti di vino alla Valletta, possiede questo palazzo vittoriano in Old Theatre Street dagli anni Trenta dell'Ottocento, e i fratelli Matthew e Andrew Ellul lo hanno aperto come hotel nel 2014. Ci sono solo nove suite attorno a un cortile tranquillo con statue classiche e le piastrelle maltesi originali, tra pezzi d'antiquariato e arte moderna. Le suite 6, 7 e 8 hanno una terrazza privata sul tetto."
+     },
+     "points": [
+      {
+       "en": "Ask for suite 6, 7 or 8 for a private roof terrace",
+       "mt": "Itlob is-suite 6, 7 jew 8 għal terrazzin privat",
+       "it": "Chiedete la suite 6, 7 o 8 per la terrazza privata"
+      },
+      {
+       "en": "Nine suites only: book early for spring",
+       "mt": "Disa' suites biss: ibbukkja kmieni għar-rebbiegħa",
+       "it": "Solo nove suite: prenotate presto per la primavera"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "Casa Ellul, Valletta",
+     "url": "https://slh.com/hotels/casa-ellul",
+     "image_site": "https://slh.com/hotels/casa-ellul",
+     "image_min_w": 800,
+     "image_credit_url": "https://slh.com/hotels/casa-ellul",
+     "image_query": "Old Theatre Street Valletta Carmelite Basilica"
+    },
+    {
+     "name": "Casa Rocca Piccola",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Valletta palazzi",
+      "mt": "Palazzi tal-Belt",
+      "it": "Palazzi della Valletta"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Valletta · a family palace",
+      "mt": "Il-Belt · palazz tal-familja",
+      "it": "La Valletta · un palazzo di famiglia"
+     },
+     "text": {
+      "en": "A 16th-century palace that is still the home of the noble de Piro family, whose ancestors came to Malta with the Knights from Rhodes. Part of it is a museum, with a wartime bomb shelter underneath, and five themed rooms are let as a B&B. Breakfast is served in the courtyard garden, and guests often get a tour of the house from the Marquis de Piro himself.",
+      "mt": "Palazz tas-seklu 16 li għadu d-dar tal-familja nobbli de Piro, li l-antenati tagħha ġew Malta mal-Kavallieri minn Rodi. Parti minnu hija mużew, b'xelter tal-gwerra taħtu, u ħames kmamar, kull waħda b'tema, jinkrew bħala B&B. Il-kolazzjon jiġi servut fil-ġnien tal-bitħa, u l-mistednin spiss jingħataw żjara tad-dar mill-Markiż de Piro nnifsu.",
+      "it": "Un palazzo del Cinquecento che è ancora la casa della nobile famiglia de Piro, i cui antenati arrivarono a Malta con i Cavalieri da Rodi. Una parte è museo, con un rifugio antiaereo della guerra sotto l'edificio, e cinque camere a tema sono affittate come B&B. La colazione si serve nel giardino del cortile, e spesso gli ospiti visitano la casa con il marchese de Piro in persona."
+     },
+     "points": [
+      {
+       "en": "Do the house tour, ideally with the Marquis",
+       "mt": "Agħmel iż-żjara tad-dar, aħjar mal-Markiż",
+       "it": "Fate la visita della casa, meglio con il marchese"
+      },
+      {
+       "en": "Don't miss the bomb shelter below",
+       "mt": "Tinsiex ix-xelter taħt il-palazz",
+       "it": "Non perdete il rifugio sotterraneo"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "Casa Rocca Piccola, Valletta",
+     "image_query": "Casa Rocca Piccola Valletta"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Bastions and harbours",
+    "mt": "Swar u portijiet",
+    "it": "Bastioni e porti"
+   },
+   "intro": {
+    "en": "Sleep inside the fortifications: one hotel in a harbour bastion, one on the walls of Mdina.",
+    "mt": "Orqod ġewwa s-swar: lukanda waħda f'sur fuq il-port, oħra fuq is-swar tal-Imdina.",
+    "it": "Dormire dentro le fortificazioni: un hotel in un bastione sul porto, uno sulle mura di Mdina."
+   },
+   "items": [
+    {
+     "name": "Cugó Gran Macina",
+     "locality": "Senglea",
+     "badge": {
+      "en": "Bastions and harbours",
+      "mt": "Swar u portijiet",
+      "it": "Bastioni e porti"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Senglea · inside a 1554 bastion",
+      "mt": "L-Isla · ġo sur tal-1554",
+      "it": "Senglea · dentro un bastione del 1554"
+     },
+     "text": {
+      "en": "Built in 1554 under Grand Master Claude de la Sengle, this bastion once carried Il-Macina, the great crane that lifted ships out of the water until it was taken down in 1927. It later housed Admiralty offices and, from the 1970s, the Labour Party's headquarters. Today it holds 21 suites, each shaped by the old walls, with a rooftop pool over the harbour. It was the first Maltese member of Design Hotels, and the ferry to Valletta is a short walk away.",
+      "mt": "Mibni fl-1554 taħt il-Gran Mastru Claude de la Sengle, dan is-sur darba kien iżomm il-Maċina, il-krejn kbir li kien itella' l-vapuri mill-ilma sakemm twaqqa' fl-1927. Wara kellu l-uffiċini tal-Ammiraljat u, mis-snin 70, il-kwartieri ġenerali tal-Partit Laburista. Illum fih 21 suite, kull waħda bil-forma tal-ħitan il-qodma, b'pixxina fuq il-bejt li tħares fuq il-port. Kienet l-ewwel membru Malti ta' Design Hotels, u l-vapur għall-Belt huwa mixja qasira 'l bogħod.",
+      "it": "Costruito nel 1554 sotto il Gran Maestro Claude de la Sengle, questo bastione sosteneva Il-Macina, la grande gru che sollevava le navi dall'acqua fino al suo smantellamento nel 1927. Ha poi ospitato uffici dell'Ammiragliato e, dagli anni Settanta, la sede del Partito Laburista. Oggi conta 21 suite, ognuna modellata dalle vecchie mura, con una piscina sul tetto affacciata sul porto. È stato il primo membro maltese di Design Hotels, e il traghetto per la Valletta è a pochi passi."
+     },
+     "points": [
+      {
+       "en": "Take the ferry to Valletta instead of a taxi",
+       "mt": "Ħu l-vapur għall-Belt minflok taxi",
+       "it": "Prendete il traghetto per la Valletta invece del taxi"
+      },
+      {
+       "en": "A Grand Harbour Suite gives you the loft ceilings",
+       "mt": "Grand Harbour Suite tagħtik is-soqfa għoljin",
+       "it": "Una Grand Harbour Suite offre i soffitti alti"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "Cugó Gran Macina, Senglea",
+     "url": "https://www.marriott.com/MLACG",
+     "image_site": "https://www.marriott.com/MLACG",
+     "image_min_w": 800,
+     "image_credit_url": "https://www.marriott.com/MLACG",
+     "image_query": "Senglea bastion Grand Harbour"
+    },
+    {
+     "name": "The Xara Palace",
+     "locality": "Mdina",
+     "badge": {
+      "en": "Bastions and harbours",
+      "mt": "Swar u portijiet",
+      "it": "Bastioni e porti"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Mdina · on the walls of the Silent City",
+      "mt": "L-Imdina · fuq is-swar tal-Belt Siekta",
+      "it": "Mdina · sulle mura della Città Silenziosa"
+     },
+     "text": {
+      "en": "The only hotel inside the walls of Mdina was built in the 17th century as a home for the noble Moscati Parisio family, and its walls form part of the city's bastions. It opened as a hotel in 1999, joined Relais & Châteaux in 2001 and has around 17 rooms and suites set around a glass-roofed courtyard. Its restaurant de Mondion, built into the bastion with a view over half the island, holds a Michelin star, and World Travel Awards named Xara Malta's Leading Boutique Hotel for 2025.",
+      "mt": "L-unika lukanda ġewwa s-swar tal-Imdina nbniet fis-seklu 17 bħala dar għall-familja nobbli Moscati Parisio, u l-ħitan tagħha huma parti mis-swar tal-belt. Fetħet bħala lukanda fl-1999, issieħbet f'Relais & Châteaux fl-2001 u għandha madwar 17-il kamra u suite madwar bitħa b'saqaf tal-ħġieġ. Ir-ristorant tagħha de Mondion, mibni fis-sur b'veduta fuq nofs il-gżira, għandu stilla Michelin, u l-World Travel Awards semmew lil Xara bħala l-Aqwa Boutique Hotel ta' Malta għall-2025.",
+      "it": "L'unico hotel dentro le mura di Mdina fu costruito nel Seicento come residenza della nobile famiglia Moscati Parisio, e le sue mura fanno parte dei bastioni della città. Ha aperto come hotel nel 1999, è entrato in Relais & Châteaux nel 2001 e conta circa 17 camere e suite attorno a un cortile coperto in vetro. Il ristorante de Mondion, ricavato nel bastione con vista su mezza isola, ha una stella Michelin, e i World Travel Awards hanno nominato lo Xara miglior boutique hotel di Malta per il 2025."
+     },
+     "points": [
+      {
+       "en": "Walk Mdina after the day visitors leave",
+       "mt": "Imxi fl-Imdina wara li jitilqu l-viżitaturi tal-ġurnata",
+       "it": "Passeggiate per Mdina dopo che i visitatori se ne vanno"
+      },
+      {
+       "en": "Have a sundowner on the de Mondion terrace",
+       "mt": "Ixrob xi ħaġa fil-għabex fuq it-terrazzin ta' de Mondion",
+       "it": "Un aperitivo al tramonto sulla terrazza del de Mondion"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "The Xara Palace, Mdina",
+     "url": "https://xarapalace.com.mt/",
+     "image_site": "https://xarapalace.com.mt/about-us/",
+     "image_min_w": 800,
+     "image_credit_url": "https://xarapalace.com.mt/",
+     "image_query": "Mdina bastions Malta"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "By the sea",
+    "mt": "Ħdejn il-baħar",
+    "it": "Sul mare"
+   },
+   "intro": {
+    "en": "For a pool on the roof and the sea at the door.",
+    "mt": "Għal pixxina fuq il-bejt u l-baħar quddiem il-bieb.",
+    "it": "Per una piscina sul tetto e il mare davanti alla porta."
+   },
+   "items": [
+    {
+     "name": "HOLM Boutique & Spa",
+     "locality": "St Julian's",
+     "badge": {
+      "en": "By the sea",
+      "mt": "Ħdejn il-baħar",
+      "it": "Sul mare"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "St Julian's · Balluta Bay",
+      "mt": "San Ġiljan · il-Bajja tal-Balluta",
+      "it": "St Julian's · Balluta Bay"
+     },
+     "text": {
+      "en": "The boldest design on this list: 29 rooms off Balluta Bay where no two look alike, some with their own terrace and hot tub. The pink rooftop pool looks out over the sea and the St Julian's skyline, and below there is a full spa with an indoor pool, sauna and steam room. Michelin's hotel guide calls it unafraid of a little self-expression, which is putting it gently.",
+      "mt": "L-iktar disinn kuraġġuż f'din il-lista: 29 kamra ħdejn il-Bajja tal-Balluta fejn l-ebda tnejn ma jixxiebhu, uħud bit-terrazzin u l-hot tub tagħhom. Il-pixxina roża fuq il-bejt tħares fuq il-baħar u l-linja tal-bini ta' San Ġiljan, u isfel hemm spa sħiħa b'pixxina ta' ġewwa, sawna u steam room. Il-gwida tal-lukandi ta' Michelin tgħid li ma tibżax tesprimi ruħha, u dan huwa dikjarazzjoni ħafifa.",
+      "it": "Il design più audace della lista: 29 camere vicino a Balluta Bay, tutte diverse, alcune con terrazza e vasca idromassaggio. La piscina rosa sul tetto guarda il mare e lo skyline di St Julian's, e sotto c'è una spa completa con piscina coperta, sauna e bagno turco. La guida hotel della Michelin dice che non ha paura di esprimersi, ed è dire poco."
+     },
+     "points": [
+      {
+       "en": "Book a room with its own terrace and hot tub",
+       "mt": "Ibbukkja kamra bit-terrazzin u l-hot tub tagħha",
+       "it": "Prenotate una camera con terrazza e idromassaggio"
+      },
+      {
+       "en": "Balluta Bay beach is a three-minute walk",
+       "mt": "Il-bajja tal-Balluta hija tliet minuti mixi",
+       "it": "La spiaggia di Balluta è a tre minuti a piedi"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "HOLM Boutique & Spa, St Julian's",
+     "url": "https://www.ikcollection.com/our-collection/holm-boutique-spa",
+     "image_site": "https://www.ikcollection.com/our-collection/holm-boutique-spa",
+     "image_min_w": 800,
+     "image_credit_url": "https://www.ikcollection.com/our-collection/holm-boutique-spa",
+     "image_query": "Balluta Bay St Julian's"
+    },
+    {
+     "name": "Hotel Juliani",
+     "locality": "St Julian's",
+     "badge": {
+      "en": "By the sea",
+      "mt": "Ħdejn il-baħar",
+      "it": "Sul mare"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "St Julian's · Spinola Bay",
+      "mt": "San Ġiljan · il-Bajja ta' Spinola",
+      "it": "St Julian's · Spinola Bay"
+     },
+     "text": {
+      "en": "Often called Malta's first true boutique hotel, the family-owned Juliani opened in a restored seafront townhouse on Spinola Bay in 2004. Its 44 rooms are light and Mediterranean, many looking over the fishing boats in the bay, and the rooftop pool terrace has one of the best views in St Julian's. Restaurants, the promenade and the buses are all at the front door.",
+      "mt": "Spiss imsejħa l-ewwel boutique hotel veru ta' Malta, il-Juliani tal-familja fetaħ f'dar restawrata fuq ix-xatt tal-Bajja ta' Spinola fl-2004. Il-44 kamra tiegħu huma ċari u Mediterranji, ħafna minnhom iħarsu fuq id-dgħajjes tas-sajd fil-bajja, u t-terrazzin bil-pixxina fuq il-bejt għandu waħda mill-isbaħ veduti f'San Ġiljan. Ir-ristoranti, ix-xatt u l-karozzi tal-linja huma eżatt quddiem il-bieb.",
+      "it": "Spesso indicato come il primo vero boutique hotel di Malta, il Juliani, di proprietà familiare, ha aperto nel 2004 in una casa restaurata sul lungomare di Spinola Bay. Le sue 44 camere sono luminose e mediterranee, molte affacciate sulle barche da pesca della baia, e la terrazza con piscina sul tetto ha una delle viste più belle di St Julian's. Ristoranti, lungomare e autobus sono davanti alla porta."
+     },
+     "points": [
+      {
+       "en": "Ask for a sea-view room over Spinola Bay",
+       "mt": "Itlob kamra b'veduta fuq il-Bajja ta' Spinola",
+       "it": "Chiedete una camera vista mare su Spinola Bay"
+      },
+      {
+       "en": "Easy base without a car",
+       "mt": "Bażi faċli mingħajr karozza",
+       "it": "Base comoda senza auto"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "Hotel Juliani, St Julian's",
+     "image_query": "Spinola Bay St Julian's Malta"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Gozo farmhouses",
+    "mt": "Irziezet t'Għawdex",
+    "it": "Case coloniche di Gozo"
+   },
+   "intro": {
+    "en": "Old stone, big skies and silence: Gozo at its best.",
+    "mt": "Ġebel antik, smewwiet kbar u silenzju: Għawdex fl-aqwa tiegħu.",
+    "it": "Pietra antica, cieli ampi e silenzio: Gozo al suo meglio."
+   },
+   "items": [
+    {
+     "name": "Cesca Boutique Hotel",
+     "locality": "Xlendi Valley, Gozo",
+     "badge": {
+      "en": "Gozo farmhouses",
+      "mt": "Irziezet t'Għawdex",
+      "it": "Case coloniche di Gozo"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Gozo · Xlendi Valley",
+      "mt": "Għawdex · il-Wied ta' Xlendi",
+      "it": "Gozo · Valle di Xlendi"
+     },
+     "text": {
+      "en": "On the edge of the Xlendi Valley, this farmhouse of around 350 years was once surrounded by a working farm whose owners grew cotton. Their great-grandsons turned it into a small hotel with stone walls, Maltese tiles and private balconies over the valley. The rooftop pool has the view, the restaurant La Vallée does breakfast and dinner, and you can walk down to Xlendi Bay or up to Victoria.",
+      "mt": "Fit-tarf tal-Wied ta' Xlendi, dan ir-razzett ta' madwar 350 sena darba kien imdawwar b'għalqa fejn is-sidien kienu jkabbru l-qoton. Il-pronipoti tagħhom bidluh f'lukanda żgħira b'ħitan tal-ġebel, madum Malti u gallariji privati fuq il-wied. Il-pixxina fuq il-bejt għandha l-veduta, ir-ristorant La Vallée jservi kolazzjon u ikla ta' filgħaxija, u tista' timxi 'l isfel sal-Bajja ta' Xlendi jew 'il fuq sar-Rabat.",
+      "it": "Sul bordo della valle di Xlendi, questa casa colonica di circa 350 anni era circondata da una fattoria i cui proprietari coltivavano cotone. I pronipoti l'hanno trasformata in un piccolo hotel con muri in pietra, piastrelle maltesi e balconi privati sulla valle. La piscina sul tetto ha la vista, il ristorante La Vallée serve colazione e cena, e a piedi si scende alla baia di Xlendi o si sale a Victoria."
+     },
+     "points": [
+      {
+       "en": "Get a room with a balcony over the valley",
+       "mt": "Ħu kamra b'gallarija fuq il-wied",
+       "it": "Prendete una camera con balcone sulla valle"
+      },
+      {
+       "en": "Walk to Xlendi Bay for a seafood lunch",
+       "mt": "Imxi sal-Bajja ta' Xlendi għal ikla tal-ħut",
+       "it": "Scendete a Xlendi per un pranzo di pesce"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "Cesca Boutique Hotel, Xlendi Valley, Gozo",
+     "image_query": "Xlendi Valley Gozo"
+    },
+    {
+     "name": "Thirtyseven Gozo",
+     "locality": "Munxar, Gozo",
+     "badge": {
+      "en": "Gozo farmhouses",
+      "mt": "Irziezet t'Għawdex",
+      "it": "Case coloniche di Gozo"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Gozo · Munxar village",
+      "mt": "Għawdex · ir-raħal tal-Munxar",
+      "it": "Gozo · villaggio di Munxar"
+     },
+     "text": {
+      "en": "Behind a plain door marked 37 in the village of Munxar is a 400-year-old farmhouse that Patti and Giuseppe, who left the fashion world of Milan, bought abandoned and spent years restoring. Its ten suites are each themed after their travels, with art everywhere from pop art to old Maltese antiques, two pools in a bougainvillea garden and home-cooked dinners on request. The hosts also arrange boat trips along the cliffs.",
+      "mt": "Wara bieb sempliċi bin-numru 37 fir-raħal tal-Munxar hemm razzett ta' 400 sena li Patti u Giuseppe, li ħallew id-dinja tal-moda ta' Milan, xtrawh abbandunat u qattgħu snin jirrestawrawh. L-għaxar suites tiegħu għandhom kull waħda tema mill-vjaġġi tagħhom, b'arti kullimkien mill-pop art sal-antikitajiet Maltin, żewġ pixxini f'ġnien bil-bougainvillea u ikliet tad-dar fuq talba. Is-sidien jorganizzaw ukoll vjaġġi bid-dgħajsa mal-irdum.",
+      "it": "Dietro una semplice porta con il numero 37 nel villaggio di Munxar c'è una casa colonica di 400 anni che Patti e Giuseppe, lasciato il mondo della moda milanese, hanno comprato abbandonata e restaurato per anni. Le sue dieci suite sono ispirate ciascuna ai loro viaggi, con arte ovunque dalla pop art all'antiquariato maltese, due piscine in un giardino di bouganville e cene casalinghe su richiesta. I padroni di casa organizzano anche gite in barca lungo le scogliere."
+     },
+     "points": [
+      {
+       "en": "Book dinner at the house at least once",
+       "mt": "Ibbukkja l-ikla tad-dar għall-inqas darba",
+       "it": "Prenotate la cena in casa almeno una volta"
+      },
+      {
+       "en": "Ask the hosts about a boat trip to the cliffs",
+       "mt": "Staqsi lis-sidien għal vjaġġ bid-dgħajsa mal-irdum",
+       "it": "Chiedete ai padroni una gita in barca alle scogliere"
+      }
+     ],
+     "schema_type": "Hotel",
+     "image_alt": "Thirtyseven Gozo, Munxar, Gozo",
+     "image_query": "Munxar Gozo"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "en": "Read next: 10 beautiful cafés in Malta and Gozo",
+      "mt": "Aqra wkoll: 10 kafejiet sbieħ f'Malta u Għawdex",
+      "it": "Leggi anche: 10 bei caffè a Malta e Gozo"
+     },
+     "href": "#article/10-beautiful-cafes-in-malta",
+     "url": "https://comparemalta.ai/en/articles/10-beautiful-cafes-in-malta/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Photos come from the hotels' own websites where they publish them, and otherwise from Wikimedia Commons under free licences, credited on each picture. Room counts and facilities change with renovations, so check the hotel's own site before you book.",
+  "mt": "Ir-ritratti ġejjin mis-siti tal-lukandi stess fejn jippubblikawhom, u inkella minn Wikimedia Commons b'liċenzji ħielsa, bil-kreditu fuq kull ritratt. In-numru ta' kmamar u l-faċilitajiet jinbidlu mar-restawr, allura iċċekkja s-sit tal-lukanda qabel tibbukkja.",
+  "it": "Le foto provengono dai siti degli hotel dove le pubblicano, altrimenti da Wikimedia Commons con licenze libere, con il credito su ogni immagine. Numero di camere e servizi cambiano con i lavori: controllate il sito dell'hotel prima di prenotare."
+ },
+ "sources": [
+  {
+   "name": "MICHELIN Guide: Iniala Harbour House (Iniala Valletta)",
+   "url": "https://guide.michelin.com/en/hotels-stays/valletta/iniala-harbour-house-12940"
+  },
+  {
+   "name": "Malta Tourism Authority: MICHELIN Guide Malta 2026, ION Harbour keeps two stars",
+   "url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/"
+  },
+  {
+   "name": "MICHELIN Guide: Rosselli AX Privilege",
+   "url": "https://guide.michelin.com/en/hotels-stays/valletta/rosselli-ax-privilege-9221"
+  },
+  {
+   "name": "Small Luxury Hotels of the World: Casa Ellul",
+   "url": "https://slh.com/hotels/casa-ellul"
+  },
+  {
+   "name": "Oyster: Casa Ellul history",
+   "url": "https://oyster.com/malta/hotels/casa-ellul"
+  },
+  {
+   "name": "Malta Uncovered: Casa Rocca Piccola B&B",
+   "url": "https://www.maltauncovered.com/best-places-to-visit-attractions/casa-rocca-piccola/"
+  },
+  {
+   "name": "Lovin Malta: the hotel carved into a Senglea bastion",
+   "url": "https://lovinmalta.com/lifestyle/living-in-malta/inside-the-new-luxury-hotel-carved-into-a-senglea-bastion"
+  },
+  {
+   "name": "Time Out: Cugó Gran Macina",
+   "url": "https://www.timeout.com/europe/hotels/cugo-gran-macina"
+  },
+  {
+   "name": "The Xara Palace: about us",
+   "url": "https://xarapalace.com.mt/about-us/"
+  },
+  {
+   "name": "World Travel Awards: Malta's Leading Boutique Hotel",
+   "url": "https://www.worldtravelawards.com/award-maltas-leading-boutique-hotel-2026"
+  },
+  {
+   "name": "MICHELIN Guide: HOLM Boutique & Spa",
+   "url": "https://guide.michelin.com/ee/en/hotels-stays/st-julians/holm-boutique-spa-11696"
+  },
+  {
+   "name": "The Hotel Guru: Hotel Juliani",
+   "url": "https://thehotelguru.com/hotel/hotel-juliani-malta"
+  },
+  {
+   "name": "The Malta Independent: Hotel Juliani's first anniversary",
+   "url": "https://www.independent.com.mt/articles/2005-02-14/business-news/Hotel-Celebrates-first-anniversary-72122"
+  },
+  {
+   "name": "AFAR: Cesca Boutique Hotel",
+   "url": "https://www.afar.com/places/cesca-boutique-hotel"
+  },
+  {
+   "name": "i-escape: Thirtyseven Gozo",
+   "url": "https://i-escape.com/thirtyseven-gozo"
+  },
+  {
+   "name": "Time Out: the best hotels in Malta",
+   "url": "https://www.timeout.com/europe/hotels/best-hotels-in-malta"
+  }
+ ]
+}
