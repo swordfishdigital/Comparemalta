@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T06:48:18+00:00",
+ "updated": "2026-12-23T07:28:15+00:00",
  "items": [
+  {
+   "id": "a3fc24c186d3",
+   "title": "December 23: The front page of Times of Malta 10, 25 and 50 years ago",
+   "url": "https://timesofmalta.com/article/december-23-front-page-times-malta-10-25-50-years-ago.1138694",
+   "source": "Times of Malta",
+   "published": "2026-12-23T07:04:00+00:00",
+   "summary": "Times of Malta through the years.",
+   "image": "news-img/a3fc24c186d3.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/91b421be1fd4d805c7052739b2eaac51a01926ef-1797500333-fc8f7f98-1920x1280.jpg"
+  },
   {
    "id": "d392e1ae0378",
    "title": "Today's front pages- December 23, 2026",
@@ -319,17 +330,6 @@
    "image": "news-img/914b51eca70f.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/f13253e21817140118033aeda895575669caf191-1797955147-196fa849-1920x1280.jpg"
-  },
-  {
-   "id": "e1130675730a",
-   "title": "Car overturns near Spinola Bay, causing long tailbacks",
-   "url": "https://timesofmalta.com/article/car-overturns-near-spinola-bay-st-julian.1138957",
-   "source": "Times of Malta",
-   "published": "2026-12-22T15:18:00+00:00",
-   "summary": "A person was inside the vehicle when it overturned on the road leading down to Spinola Bay",
-   "image": "news-img/e1130675730a.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a6aa513c0bfcfe1d570984a8d6fa8a9fb91e6d50-1797953319-2740cb31-1920x1280.png"
   },
   {
    "id": "3ac5051f9b10",

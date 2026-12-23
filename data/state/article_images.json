@@ -2196,5 +2196,81 @@
   },
   "v": 3,
   "crop": null
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/01": {
+  "query": "https://www.iniala.com/iniala-valletta/experiences",
+  "credit": {
+   "site": "iniala.com",
+   "url": "https://www.iniala.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/02": {
+  "query": "Merchants Street Valletta",
+  "credit": {
+   "author": "Rhododendrites",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Merchants_Street_Valletta_(80646).jpg",
+   "file": "File:Merchants Street Valletta (80646).jpg"
+  },
+  "v": 2
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/03": {
+  "query": "https://slh.com/hotels/casa-ellul",
+  "credit": {
+   "site": "slh.com",
+   "url": "https://slh.com/hotels/casa-ellul"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/04": {
+  "query": "Casa Rocca Piccola Valletta",
+  "credit": {
+   "author": "Continentaleurope",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Casa_Rocca_Piccola.jpeg",
+   "file": "File:Casa Rocca Piccola.jpeg"
+  },
+  "v": 2
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/05": {
+  "query": "Senglea bastion Grand Harbour",
+  "credit": {
+   "author": "Txllxt TxllxT",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_St._James_Bastion_-_360%C2%B0_Panorama_02.jpg",
+   "file": "File:Malta - Valletta - St. James Bastion - 360° Panorama 02.jpg"
+  },
+  "v": 2
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/06": {
+  "query": "https://xarapalace.com.mt/about-us/",
+  "credit": {
+   "site": "xarapalace.com.mt",
+   "url": "https://xarapalace.com.mt/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/07": {
+  "query": "https://www.ikcollection.com/our-collection/holm-boutique-spa",
+  "credit": {
+   "site": "ikcollection.com",
+   "url": "https://www.ikcollection.com/our-collection/holm-boutique-spa"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "10-most-beautiful-boutique-hotels-in-malta/09": {
+  "query": "Xlendi Valley Gozo",
+  "credit": {
+   "author": "Balazs Sudar",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sudika_Xlendi_Il-Kantra.jpg",
+   "file": "File:Sudika Xlendi Il-Kantra.jpg"
+  },
+  "v": 2
  }
 }

@@ -2,6 +2,7 @@
 
 Gwidi, klassifiki u analiżi minn CompareMalta.ai biex tgħix, tiekol u tibbankja aħjar f'Malta.
 
+- [L-10 boutique hotels l-isbaħ f'Malta](https://comparemalta.ai/mt/articles/10-most-beautiful-boutique-hotels-in-malta/) (2026-12-23): Bejt b'żewġ stilel Michelin fuq il-Port il-Kbir, palazz tal-familja b'markiż bħala gwida, sur tal-1554 b'pixxina fuqu u żewġ irziezet f'Għawdex: fejn toqgħod għall-lejl innifsu.
 - [L-aħjar karti ta' kreditu għall-Milied u s-Sena l-Ġdida f'Malta: cashback, vantaġġi u kif tapplika](https://comparemalta.ai/mt/articles/best-credit-cards-christmas-new-year-malta/) (2026-12-23): Lombard Visa Gold tħallas l-aktar lura b'0.30%, BNF Gold iżżid lounges tal-ajruport, APS Gold m'għandhiex miżata u għandha l-inqas APR, u HSBC Advance tirbaħ barra. Il-klassifika tagħna, kemm idaħħal infiq ta' €1,000 fil-festi u kif tapplika.
 - [10 kafejiet sbieħ f'Malta u Għawdex](https://comparemalta.ai/mt/articles/10-beautiful-cafes-in-malta/) (2026-12-22): Saqaf impinġi fil-Belt, te ta' waranofsinhar f'ġnien ta' palazz, terrazzin fuq is-swar tal-Imdina u bar tas-snin 20 f'Għawdex: il-kafejiet li jixirqilhom deviżjoni din ix-xitwa.
 - [Meta bdew il-banek f'Malta? L-ewwel bank, il-bini tiegħu u l-istorja tal-flus Maltin](https://comparemalta.ai/mt/articles/history-of-banking-and-money-in-malta/) (2026-12-22): Mill-monti tar-rahan tal-Kavallieri tal-1598 sal-ewwel bank tal-1809, il-ġirja fuq il-bank tal-1973 u l-euro: erba' sekli ta' banek Maltin, il-bini li għadek tista' żżur u kif l-iskudi saru ewro.
