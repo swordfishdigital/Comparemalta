@@ -28,7 +28,7 @@
   "mt": "Kull nhar ta' Tnejn inżidu ftit ristoranti mill-Gwida MICHELIN Malta mal-lista tagħna \"Fejn tiekol Malta din il-ġimgħa\", biex bil-mod issir mappa sħiħa tal-aqwa mwejjed tal-gżejjer. Hawn x'hemm ġdid din il-ġimgħa, u wara l-lista sħiħa.",
   "it": "Ogni lunedì aggiungiamo alcuni ristoranti della Guida MICHELIN Malta alla nostra lista \"Dove mangia Malta questa settimana\", che così diventa a poco a poco una mappa completa delle migliori tavole delle isole. Ecco le novità della settimana, poi l'elenco completo."
  },
- "hero_photo": "hero.jpg",
+ "hero_photo": "cover.jpg",
  "hero_credit": {
   "own": true,
   "author": "CompareMalta.ai"
@@ -603,5 +603,5 @@
  ],
  "_preview": true,
  "author": "Patricia Van Der Boer",
- "hero_image": "article-img/where-malta-eats-this-week-2026-12-24/hero.jpg"
+ "hero_image": "article-img/where-malta-eats-this-week-2026-12-24/cover.jpg"
 }

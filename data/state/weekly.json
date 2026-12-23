@@ -117,9 +117,12 @@
    "money-transfer": "Wise"
   },
   "markets": {
-   "MSE Equity Total Return Index": 10784.126,
-   "EUR / USD": 1.069,
-   "EUR / GBP": 0.83609
+   "MSE Equity Total Return Index": 10799.876,
+   "EUR / USD": 1.0678,
+   "EUR / GBP": 0.8367,
+   "Euro Stoxx 50": 6241.5,
+   "Gold (USD/oz)": 3633.9,
+   "Brent": 88.57
   }
  }
 }
