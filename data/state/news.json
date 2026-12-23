@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:31:17+00:00",
+ "updated": "2026-12-23T14:41:34+00:00",
  "items": [
   {
    "id": "fb43e52178bd",
@@ -11,6 +11,17 @@
    "image": "news-img/fb43e52178bd.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/ac0406eb8887651941a2fc3a6a31432bb6c1b6dd-1798035198-8f3a1bd0-1920x1280.jpg"
+  },
+  {
+   "id": "85f6a6a0d4e5",
+   "title": "Man jailed six years for grooming and having sex with 14-year-old girl",
+   "url": "https://timesofmalta.com/article/man-jailed-six-years-grooming-sex-14yearold-girl.1139006",
+   "source": "Times of Malta",
+   "published": "2026-12-23T14:15:00+00:00",
+   "summary": "A man who lured a 14-year-old girl to his house and had sex with her has been jailed.",
+   "image": "news-img/85f6a6a0d4e5.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1798036317-828aab0f-1920x1280.jpg"
   },
   {
    "id": "69bba9ee17b3",
@@ -451,17 +462,6 @@
    "image": "news-img/677e1fbadef0.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/bb2affdc69db5ae8033aeab2096d97b836a721d4-1797783176-79b331a6-1920x1280.jpeg"
-  },
-  {
-   "id": "ecb81113bba4",
-   "title": "China accuses foreign forces of ‘exploiting’ hospitalised Jimmy Lai",
-   "url": "https://timesofmalta.com/article/china-accuses-foreign-forces-exploiting-hospitalised-jimmy-lai.1138984",
-   "source": "Times of Malta",
-   "published": "2026-12-23T09:52:00+00:00",
-   "summary": "Jimmy Lai in 2020 before his detention began. Photo: AFP",
-   "image": "news-img/ecb81113bba4.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/c1d54c1671bfd7d600e8cdb2339409517dc65fac-1798019477-a7a9adf6-1920x1280.jpg"
   },
   {
    "id": "30a792ac99a3",

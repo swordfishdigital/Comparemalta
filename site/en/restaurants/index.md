@@ -22,7 +22,7 @@ We compare 17 restaurants from 17 providers in Malta, checked 23 December 2026. 
 | Commando | Mellieħa | - | - | - | Bib Gourmand (2026) |
 | Grain Street | Valletta | - | - | - | Bib Gourmand (2026) |
 | Verbena | Mġarr | - | - | - | Bib Gourmand, new in 2026 |
-| AYU | - | - | - | - | Bib Gourmand (2026) |
+| AYU | Gżira | - | - | - | Bib Gourmand (2026) |
 | Legligin | Valletta | Maltese, Mediterranean | €€ | - | MICHELIN Guide selection (2026): one daily tasting menu of Maltese home cooking |
 | 59 Republic | Valletta | Classic, international | €€€ | - | MICHELIN Guide selection (2026): terrace facing the Grandmaster's Palace |
 | Caviar & Bull | St Julian's | Beef, caviar | €€€ | - | MICHELIN Guide selection (2026): caviar and aged beef on St George's Bay |

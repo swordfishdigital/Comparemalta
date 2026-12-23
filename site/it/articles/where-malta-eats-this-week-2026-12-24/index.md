@@ -23,16 +23,16 @@ Nuovi nella nostra lista questa settimana: Legligin, 59 Republic, Caviar & Bull 
 | Noni | Valletta |  | Una stella MICHELIN |
 | Rosamì | St Julian's |  | Una stella MICHELIN |
 | Under Grain | Valletta |  | Una stella MICHELIN |
-| AYU |  |  | Bib Gourmand |
+| AYU | Gżira |  | Bib Gourmand |
 | Commando | Mellieħa |  | Bib Gourmand |
 | Grain Street | Valletta |  | Bib Gourmand |
 | Rubino | Valletta |  | Bib Gourmand |
 | Verbena | Mġarr |  | Bib Gourmand |
-| 🆕 59 Republic | Valletta | Classic, international | Selezione Guida MICHELIN |
-| 🆕 Caviar & Bull | St Julian's | Beef, caviar | Selezione Guida MICHELIN |
-| 🆕 Legligin | Valletta | Maltese, Mediterranean | Selezione Guida MICHELIN |
-| 🆕 Ta' Frenc | Xagħra, Gozo | Mediterranean | Selezione Guida MICHELIN |
+| 59 Republic · nuovo | Valletta | Classic, international | Selezione Guida MICHELIN |
+| Caviar & Bull · nuovo | St Julian's | Beef, caviar | Selezione Guida MICHELIN |
+| Legligin · nuovo | Valletta | Maltese, Mediterranean | Selezione Guida MICHELIN |
+| Ta' Frenc · nuovo | Xagħra, Gozo | Mediterranean | Selezione Guida MICHELIN |
 
 Le distinzioni sono della Guida MICHELIN Malta 2026. Orari e menu cambiano, quindi verificate con il ristorante prima di andare. Nessun ristorante ha pagato per essere in questa lista.
 
-Fonti: [Malta Tourism Authority: MICHELIN Guide Malta 2026](https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/), [MICHELIN Guide: Legligin](https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin), [MICHELIN Guide: 59 Republic](https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic), [MICHELIN Guide: Caviar & Bull](https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull), [MICHELIN Guide: Ta' Frenc](https://guide.michelin.com/mt/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc)
+Fonti: [Malta Tourism Authority: MICHELIN Guide Malta 2026](https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/), [MICHELIN Guide: Legligin](https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin), [MICHELIN Guide: 59 Republic](https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic), [MICHELIN Guide: Caviar & Bull](https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull), [MICHELIN Guide: Ta' Frenc](https://guide.michelin.com/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc)

@@ -248,5 +248,80 @@
   "ok": true,
   "src": "https://guide.michelin.com/apple-touch-icon.png",
   "checked": "2026-12-23T14:31:37+00:00"
+ },
+ "ayu.mt": {
+  "ok": true,
+  "src": "https://www.google.com/s2/favicons?domain=ayu.mt&sz=128",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "caviarandbull.com.mt": {
+  "ok": true,
+  "src": "https://caviarandbull.com.mt/wp-content/uploads/2025/01/MALTA-1-300x300.png",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "commandorestaurant.com": {
+  "ok": false,
+  "src": null,
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "demondion.xaracollection.com": {
+  "ok": true,
+  "src": "https://demondion.xaracollection.com/wp-content/uploads/sites/3/2019/04/cropped-demondion_favicon_v1-180x180.png",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "fernando.com.mt": {
+  "ok": true,
+  "src": "https://fernando.com.mt/assets/upload/files/logo-ios.png",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "fiftyninerepublic.com": {
+  "ok": true,
+  "src": "https://fiftyninerepublic.com/wp-content/uploads/2023/06/cropped-FAVICON-180x180.png",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "grain.mt": {
+  "ok": true,
+  "src": "https://grain.mt/wp-content/uploads/2019/06/cropped-favicon-180x180.png",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "ionharbour.com": {
+  "ok": true,
+  "src": "https://ionharbour.com/wp-content/uploads/2023/03/cropped-BLUE-LOGO-180x180.jpg",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "legliginmalta.com": {
+  "ok": true,
+  "src": "https://legliginmalta.com/wp-content/uploads/2024/05/cropped-legligin-sqaure@2000x-100-180x180.jpg",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "legv.mt": {
+  "ok": true,
+  "src": "https://legv.mt/wp-content/uploads/2024/05/cropped-Website-Icon-180x180.png",
+  "checked": "2026-12-23T14:42:01+00:00"
+ },
+ "noni.com.mt": {
+  "ok": false,
+  "src": null,
+  "checked": "2026-12-23T14:42:02+00:00"
+ },
+ "rosami.xaracollection.com": {
+  "ok": true,
+  "src": "https://rosami.xaracollection.com/wp-content/uploads/sites/8/2022/09/rosami-favicon2.png",
+  "checked": "2026-12-23T14:42:02+00:00"
+ },
+ "rubinomalta.com": {
+  "ok": true,
+  "src": "https://rubinomalta.com/uploads/K7rPnLeF/favicon.ico",
+  "checked": "2026-12-23T14:42:02+00:00"
+ },
+ "tafrenc.mt": {
+  "ok": true,
+  "src": "https://www.tafrenc.mt/wp-content/uploads/2020/12/cropped-FAVICON-512x512-1-180x180.jpg",
+  "checked": "2026-12-23T14:42:03+00:00"
+ },
+ "verbenamalta.com": {
+  "ok": true,
+  "src": "https://www.google.com/s2/favicons?domain=verbenamalta.com&sz=128",
+  "checked": "2026-12-23T14:42:03+00:00"
  }
 }

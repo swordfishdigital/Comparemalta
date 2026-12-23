@@ -538,5 +538,65 @@
  "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin": {
   "ok": true,
   "checked": "2026-12-23T14:31:40+00:00"
+ },
+ "https://www.rubinomalta.com": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:09+00:00"
+ },
+ "https://legliginmalta.com/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:09+00:00"
+ },
+ "https://verbenamalta.com/": {
+  "ok": false,
+  "checked": "2026-12-23T14:42:09+00:00"
+ },
+ "https://caviarandbull.com.mt/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://noni.com.mt/": {
+  "ok": false,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://www.commandorestaurant.com/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://grain.mt/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://www.tafrenc.mt/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://ionharbour.com/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://legv.mt": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://demondion.xaracollection.com/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://www.fernando.com.mt/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://rosami.xaracollection.com/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:10+00:00"
+ },
+ "https://www.fiftyninerepublic.com/": {
+  "ok": true,
+  "checked": "2026-12-23T14:42:11+00:00"
+ },
+ "https://ayu.mt": {
+  "ok": false,
+  "checked": "2026-12-23T14:42:11+00:00"
  }
 }

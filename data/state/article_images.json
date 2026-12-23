@@ -2306,13 +2306,39 @@
   "v": 2
  },
  "where-malta-eats-this-week-2026-12-24/02": {
-  "query": "59 Republic Valletta Malta",
+  "query": "https://prod-pics.guide.michelin.com/api/public/content/20607fd5ad984ed28466f8af9694bb81.jpeg?format=jpeg&w=1000&h=1000",
   "credit": {
-   "author": "Txllxt TxllxT",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Republic_Street_-_View_along_St._John%27s_Square.jpg",
-   "file": "File:Malta - Valletta - Republic Street - View along St. John's Square.jpg"
+   "site": "guide.michelin.com",
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/59-republic"
   },
-  "v": 2
+  "v": 3,
+  "crop": null
+ },
+ "where-malta-eats-this-week-2026-12-24/01": {
+  "query": "https://prod-pics.guide.michelin.com/api/public/content/f398ea1785ea443a96158680b6a2e1a9.jpeg?format=jpeg&w=1000&h=1000",
+  "credit": {
+   "site": "guide.michelin.com",
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/legligin"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-malta-eats-this-week-2026-12-24/03": {
+  "query": "https://prod-pics.guide.michelin.com/api/public/content/7f7af7bb72314ea698a48ec66bc8f3d1.png?format=jpeg&w=1000&h=1000",
+  "credit": {
+   "site": "guide.michelin.com",
+   "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/caviar-bull"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-malta-eats-this-week-2026-12-24/04": {
+  "query": "https://prod-pics.guide.michelin.com/api/public/content/6b20d18dae1746dcb960671513616931.jpeg?format=jpeg&w=1000&h=1000",
+  "credit": {
+   "site": "guide.michelin.com",
+   "url": "https://guide.michelin.com/en/gozo-region/xagra/restaurant/ta%C2%B4-frenc"
+  },
+  "v": 3,
+  "crop": null
  }
 }
