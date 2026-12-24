@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-24T10:27:09+00:00",
+ "updated": "2026-12-24T11:26:11+00:00",
  "items": [
+  {
+   "id": "c0d4b13522c9",
+   "title": "Malta’s inflation below eurozone average as food and dining costs rise before Christmas",
+   "url": "https://businessnow.mt/maltas-inflation-below-eurozone-average-as-food-and-dining-costs-rise-before-christmas/",
+   "source": "Business Now",
+   "published": "2026-12-24T10:50:43+00:00",
+   "summary": "Malta nevertheless remained among the eurozone countries with the lowest inflation rates\nThe post Malta’s inflation below eurozone average as food and dining costs rise before Christmas appeared first on BusinessNow.mt.",
+   "image": "news-img/c0d4b13522c9.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2025/12/pexels-nicole-michalou-5778892.jpg"
+  },
+  {
+   "id": "e8370903e3f5",
+   "title": "Don’t drive tired or under the influence this Christmas, authorities warn",
+   "url": "https://newsbook.com.mt/en/dont-drive-tired-or-under-the-influence-this-christmas-authorities-warn/",
+   "source": "Newsbook",
+   "published": "2026-12-24T10:47:34+00:00",
+   "summary": "Police, emergency doctors and Civil Protection officials have urged the public to take precautions against road accidents and household fires during the festive season.\nThe post Don’t drive tired or under the influence t",
+   "image": "news-img/e8370903e3f5.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/22120451/Supretendent-Nicholas-Vella-CPD-Anthony-Pisani-Tabib-tal-Emergenza-Michael-Spiteri.jpg"
+  },
+  {
+   "id": "de0dd281db1a",
+   "title": "Malta Tops EU Rankings For Frequent Online Shopping",
+   "url": "https://lovinmalta.com/news/local/malta-tops-eu-rankings-for-frequent-online-shopping/",
+   "source": "Lovin Malta",
+   "published": "2026-12-24T10:42:41+00:00",
+   "summary": "It seems Malta loves a good online shopping spree! According to 2025 Eurostat figures shared in a festive EU social media post, Malta has the highest percentage of frequent online shoppers across all 27 EU member states.",
+   "image": "news-img/de0dd281db1a.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-24T112537.819-1024x536.jpg"
+  },
+  {
+   "id": "5830a10192ed",
+   "title": "Students use 3D printing to help people with limited mobility",
+   "url": "https://newsbook.com.mt/en/students-use-3d-printing-to-help-people-with-limited-mobility/",
+   "source": "Newsbook",
+   "published": "2026-12-24T10:39:18+00:00",
+   "summary": "Young entrepreneurs behind Easy Grip met Speaker Carmelo Abela to discuss their initiative aimed at making everyday tasks more accessible to people with limited mobility.\nThe post Students use 3D printing to help people ",
+   "image": "news-img/5830a10192ed.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/24113704/pr262218a.jpg"
+  },
+  {
+   "id": "97518976db51",
+   "title": "Gozo Tourism Association confident in new minister's experience, commitment",
+   "url": "https://timesofmalta.com/article/gozo-tourism-association-confident-new-minister-experience-commitment.1139032",
+   "source": "Times of Malta",
+   "published": "2026-12-24T10:35:00+00:00",
+   "summary": "GTA looks forward to building a strong and constructive working relationship with Franco Mercieca. Photo: Facebook",
+   "image": "news-img/97518976db51.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/4df408474b4d4e041630e90b9228bad52ac2424a-1798108677-3292e89b-1920x1280.png"
+  },
+  {
+   "id": "8d6b974c3ed3",
+   "title": "Metsola calls for unity, hope and peace in Christmas message",
+   "url": "https://newsbook.com.mt/en/metsola-calls-for-unity-hope-and-peace-in-christmas-message/",
+   "source": "Newsbook",
+   "published": "2026-12-24T10:30:35+00:00",
+   "summary": "European Parliament President Roberta Metsola has called for solidarity and unity in her Christmas message, remembering those affected by war, loneliness and hardship.\nThe post Metsola calls for unity, hope and peace in ",
+   "image": "news-img/8d6b974c3ed3.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/24111628/Roberta-Metsola-Milied.jpeg"
+  },
+  {
+   "id": "8b506e067691",
+   "title": "Stunning Christmas Eve Supermoon Lights Up Maltese Skies",
+   "url": "https://lovinmalta.com/news/local/stunning-christmas-eve-supermoon-lights-up-maltese-skies/",
+   "source": "Lovin Malta",
+   "published": "2026-12-24T10:30:28+00:00",
+   "summary": "Malta was treated to a little celestial Christmas magic last night! Local photographers captured stunning shots of the Christmas Eve supermoon as it illuminated Maltese skies overnight and into the early hours of this mo",
+   "image": "news-img/8b506e067691.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-24T111912.623-1024x536.jpg"
+  },
+  {
+   "id": "522d34004d9e",
+   "title": "Rings, kisses and jealousy: OpenAI reveals virtual wedding arranged by agents",
+   "url": "https://timesofmalta.com/article/rings-kisses-jealousy-openai-reveals-virtual-wedding-arranged-agents.1139031",
+   "source": "Times of Malta",
+   "published": "2026-12-24T10:30:00+00:00",
+   "summary": "US President Donald Trump has rejected any attempt to regulate AI globally because it could dent his country's lead in the sensitive field. File photo: Shutterstock",
+   "image": "news-img/522d34004d9e.jpg",
+   "topic": "Tech",
+   "image_src": "https://cdn-attachments.timesofmalta.com/2090e93f6d6c6de47a15201d49a125579700c216-1798108133-08b7f193-1920x1280.jpg"
+  },
   {
    "id": "e1d52c76c606",
    "title": "GTA stresses importance of dialogue to tourism sector’s sustainability and competitiveness",
@@ -266,39 +354,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1920x1280.jpg"
   },
   {
-   "id": "6945db0d4205",
-   "title": "Gozo Tourism Association welcomes Franco Mercieca’s appointment",
-   "url": "https://newsbook.com.mt/en/gozo-tourism-association-welcomes-franco-merciecas-appointment/",
-   "source": "Newsbook",
-   "published": "2026-12-24T07:54:00+00:00",
-   "summary": "The Gozo Tourism Association has welcomed Franco Mercieca’s appointment as tourism minister, calling for continued cooperation to address the challenges facing Gozo’s tourism industry.\nThe post Gozo Tourism Association w",
-   "image": "news-img/6945db0d4205.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/23144756/Franco-Mercieca-gurament-218x150.jpg"
-  },
-  {
-   "id": "ced9461ac0ac",
-   "title": "Russia and Ukraine begin 48-hour Christmas ceasefire",
-   "url": "https://newsbook.com.mt/en/russia-and-ukraine-begin-48-hour-christmas-ceasefire/",
-   "source": "Newsbook",
-   "published": "2026-12-24T07:43:19+00:00",
-   "summary": "A temporary ceasefire between Russia and Ukraine has come into effect, marking the first of three planned pauses in fighting over the festive period.\nThe post Russia and Ukraine begin 48-hour Christmas ceasefire appeared",
-   "image": "news-img/ced9461ac0ac.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/24073235/Kyiv-ICRC-building-hit.jpg"
-  },
-  {
-   "id": "da8cd554c5e3",
-   "title": "BOV and APS experience disruptions amid cyber threat concerns",
-   "url": "https://newsbook.com.mt/en/bov-and-aps-experience-disruptions-amid-cyber-threat-concerns/",
-   "source": "Newsbook",
-   "published": "2026-12-24T07:37:23+00:00",
-   "summary": "APS Bank temporarily suspended its online banking services amid reports of cyber threats targeting banking infrastructure, following service disruptions experienced by BOV customers on Wednesday.\nThe post BOV and APS exp",
-   "image": "news-img/da8cd554c5e3.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26141148/budget-2027-flus-money-taxxa-tax-gholi-tal-hajja-cost-of-living-inflation-inflazzjoni-2-218x150.jpg"
-  },
-  {
    "id": "b8a2c0ddeffe",
    "title": "APS, BOV suspend online banking services overnight amid cyber threats",
    "url": "https://timesofmalta.com/article/aps-bov-suspend-online-banking-services-overnight-amid-cyber-threats.1139016",
@@ -366,7 +421,7 @@
   },
   {
    "id": "2106e4ccd0e2",
-   "title": "How much does Christmas cost for a family of four?",
+   "title": "The €632 Christmas: What it costs a family of four to celebrate",
    "url": "https://timesofmalta.com/article/much-christmas-cost-family-four.1139013",
    "source": "Times of Malta",
    "published": "2026-12-24T05:30:00+00:00",
@@ -431,28 +486,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/49b5e6a72355369dcc85a8d5da3c04f984cc4b28-1798014545-d2c02782-1920x1280.jpg"
   },
   {
-   "id": "a79bdc93c999",
-   "title": "Death toll rises to 54 in Peru mudslide linked to El Nino",
-   "url": "https://timesofmalta.com/article/death-toll-rises-54-peru-mudslide-linked-el-nino.1139015",
-   "source": "Times of Malta",
-   "published": "2026-12-23T20:42:00+00:00",
-   "summary": "Residents gather outside the San Gaban Health Center to collect and sort clothes for people affected by a deadly mudslide in San Gaban, in Peru's Puno region.",
-   "image": "news-img/a79bdc93c999.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/4b917ce5a2f11878fc0bc5e0f0c0358b5aa273b7-1798058673-e4e8324b-1920x1280.jpg"
-  },
-  {
-   "id": "183f83277df5",
-   "title": "President sees final preparations for this year's L-Istrina",
-   "url": "https://timesofmalta.com/article/president-sees-final-preparations-year-listrina.1139014",
-   "source": "Times of Malta",
-   "published": "2026-12-23T19:48:00+00:00",
-   "summary": "President Myriam Spiteri Debono on the set of L-Istrina.",
-   "image": "news-img/183f83277df5.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/38769c86a763882c8a808f8c8c459640835db23a-1798055533-6e9b8215-1920x1280.jpeg"
-  },
-  {
    "id": "d61b82522370",
    "title": "‘Rising Stars’ Concert Series To Give Young Maltese Musicians A Professional Stage",
    "url": "https://lovinmalta.com/news/local/rising-stars-concert-series-to-give-young-maltese-musicians-a-professional-stage/",
@@ -486,17 +519,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-95-1024x536.jpg"
   },
   {
-   "id": "272ac95724cc",
-   "title": "Man Accused Of Assaulting Police Officers In Valletta Brawl Granted Bail",
-   "url": "https://lovinmalta.com/court/man-accused-of-assaulting-police-officers-in-valletta-brawl-granted-bail/",
-   "source": "Lovin Malta",
-   "published": "2026-12-23T13:36:56+00:00",
-   "summary": "James Manfre, who stands accused of assaulting police officers during a brawl in Valletta, has been granted bail after Nazzareno Dalli, known as ‘il-Muġa’, testified in court. The case revolves around an altercation that",
-   "image": "news-img/272ac95724cc.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-94-1024x536.jpg"
-  },
-  {
    "id": "fd933c078722",
    "title": "Malta records EU’s lowest share of electricity from renewable sources in Q3 of 2026",
    "url": "https://businessnow.mt/malta-records-eus-lowest-share-of-electricity-from-renewable-sources-in-q3-of-2026/",
@@ -506,17 +528,6 @@
    "image": "news-img/fd933c078722.jpg",
    "topic": "Malta",
    "image_src": "https://businessnow.mt/wp-content/uploads/2021/01/sungrow-emea-VC-m6ULjJ6Y-unsplash-1.jpg"
-  },
-  {
-   "id": "136b4c60ace4",
-   "title": "Dance Beyond Borders Uses Theatre To Empower Students To Stand Up To Bullying",
-   "url": "https://lovinmalta.com/sponsored/dance-beyond-borders-uses-theatre-to-empower-students-to-stand-up-to-bullying/",
-   "source": "Lovin Malta",
-   "published": "2026-12-23T12:55:34+00:00",
-   "summary": "Bullying is never an easy subject to talk about, especially among young people. But what if, instead of simply discussing the issue, students could actually step into the situation and experience different ways of dealin",
-   "image": "news-img/136b4c60ace4.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/1-15-1024x577.jpg"
   },
   {
    "id": "dacd7d5f509f",
@@ -561,17 +572,6 @@
    "image": "news-img/0e247decb57c.jpg",
    "topic": "Tech",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/pexels-ddoneo-11710137.jpg"
-  },
-  {
-   "id": "9fb92790561d",
-   "title": "KM Malta Airlines ranks 19th out of 118 airlines worldwide in AirHelp Score 2026",
-   "url": "https://businessnow.mt/km-malta-airlines-ranks-19th-out-of-118-airlines-worldwide-in-airhelp-score-2026/",
-   "source": "Business Now",
-   "published": "2026-12-22T10:05:57+00:00",
-   "summary": "The annual ranking assesses airlines across three equally weighted performance criteria\nThe post KM Malta Airlines ranks 19th out of 118 airlines worldwide in AirHelp Score 2026 appeared first on BusinessNow.mt.",
-   "image": "news-img/9fb92790561d.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-11-at-10.12.28.jpeg"
   },
   {
    "id": "262494262789",
