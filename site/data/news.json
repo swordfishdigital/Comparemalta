@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-24T03:00:01+00:00",
+ "updated": "2026-12-24T06:27:22+00:00",
  "items": [
+  {
+   "id": "2338e8b7e6dd",
+   "title": "Man allegedly throws twin babies from third-floor apartment window in Paris",
+   "url": "https://timesofmalta.com/article/man-allegedly-throws-twin-babies-thirdfloor-apartment-window-paris.1138998",
+   "source": "Times of Malta",
+   "published": "2026-12-24T06:00:00+00:00",
+   "summary": "A forensic police officer collects evidences in a flat where a man threw his ex-partner’s three-month-old twin daughters out of a window. Photo: AFP",
+   "image": "news-img/2338e8b7e6dd.jpg",
+   "topic": "Property",
+   "image_src": "https://cdn-attachments.timesofmalta.com/fe42b2c54b6f0b9ac8c1a91b8001e4efe7a1cba6-1798092093-7a31fb7b-1920x1280.jpg"
+  },
+  {
+   "id": "a32c2fb7e135",
+   "title": "‘Their absence is felt in every moment’: The first Christmas without a parent",
+   "url": "https://timesofmalta.com/article/their-absence-felt-every-moment.1139012",
+   "source": "Times of Malta",
+   "published": "2026-12-24T05:50:00+00:00",
+   "summary": "Deasin El Hazzewi with his late mother Stephania Grech and nephew Matthias Camilleri, and (right) Samwel Mallia with his late father Ġorġ Mallia.",
+   "image": "news-img/a32c2fb7e135.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/fcc2f1b653af847adff17ec601959ed3bce3f871-1798046676-9f46cff4-1920x1280.jpeg"
+  },
+  {
+   "id": "2106e4ccd0e2",
+   "title": "How much does Christmas cost for a family of four?",
+   "url": "https://timesofmalta.com/article/much-christmas-cost-family-four.1139013",
+   "source": "Times of Malta",
+   "published": "2026-12-24T05:30:00+00:00",
+   "summary": "Between festive outings, gifts and dinners, families end up forking out hundreds of euros to participate in the Christmas cheer. Photo: Matthew Mirabelli",
+   "image": "news-img/2106e4ccd0e2.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/ef978072be189a35001c9d80587b6b2bae2f6a75-1798049082-400b104b-1920x1280.jpg"
+  },
+  {
+   "id": "86803901c757",
+   "title": "Announcements – December 24, 2026",
+   "url": "https://timesofmalta.com/article/announcements-december-24-2026.1139007",
+   "source": "Times of Malta",
+   "published": "2026-12-24T05:30:00+00:00",
+   "summary": "Photo: Times of Malta",
+   "image": "news-img/86803901c757.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a17a30fe8eace9ca7b5d44511c139af49434abeb-1798038047-66de80f2-1920x1280.jpg"
+  },
+  {
+   "id": "966e0dc67586",
+   "title": "Letters to the editor - December 24, 2026",
+   "url": "https://timesofmalta.com/article/letters-editor-december-24-2026.1138980",
+   "source": "Times of Malta",
+   "published": "2026-12-24T05:30:00+00:00",
+   "summary": "Image: Times of Malta",
+   "image": "news-img/966e0dc67586.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/926d91851d9ef1f69f5e6d8b64093376b8ddacaf-1798016665-b2c69e72-1920x1280.jpg"
+  },
+  {
+   "id": "49139a3ab64a",
+   "title": "Editorial: Charity is more than a coat we wear",
+   "url": "https://timesofmalta.com/article/editorial-charity-coat-wear.1138979",
+   "source": "Times of Malta",
+   "published": "2026-12-24T05:30:00+00:00",
+   "summary": "Photo: Facebook",
+   "image": "news-img/49139a3ab64a.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/e03dc5e0c666d4508644403c039f5887365e3076-1798016553-45deb60b-1920x1280.jpg"
+  },
+  {
+   "id": "3e8ca71c5d03",
+   "title": "The star of Munich",
+   "url": "https://timesofmalta.com/article/star-munich.1138977",
+   "source": "Times of Malta",
+   "published": "2026-12-24T05:30:00+00:00",
+   "summary": "A typical stall at the famous annual Christmas market in Munich. File photo: Shutterstock.com",
+   "image": "news-img/3e8ca71c5d03.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c8b1c477bcc5eb886b058584ccde8af8e6917d9a-1798016173-4d89ffa6-1920x1280.jpg"
+  },
+  {
+   "id": "ddfe24419514",
+   "title": "An ass about Christmas",
+   "url": "https://timesofmalta.com/article/ass-christmas.1138972",
+   "source": "Times of Malta",
+   "published": "2026-12-24T05:30:00+00:00",
+   "summary": "Caravaggio’s Rest on the Flight into Egypt (c. 1597). Photo: Wikimedia Commons",
+   "image": "news-img/ddfe24419514.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/49b5e6a72355369dcc85a8d5da3c04f984cc4b28-1798014545-d2c02782-1920x1280.jpg"
+  },
   {
    "id": "a79bdc93c999",
    "title": "Death toll rises to 54 in Peru mudslide linked to El Nino",
@@ -255,17 +343,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/1-15-1024x577.jpg"
   },
   {
-   "id": "4eefada9622f",
-   "title": "New tourism minister to operate for free before giving up medical practice",
-   "url": "https://timesofmalta.com/article/mercieca-stop-medical-work-minister-apart-prebooked-surgeries.1138997",
-   "source": "Times of Malta",
-   "published": "2026-12-23T12:50:00+00:00",
-   "summary": "Newly appointed Tourism Minister Franco Mercieca taking comments from the press after his swearing-in",
-   "image": "news-img/4eefada9622f.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/468de5326a7c8951bb91d34a82b6f02aa0ab9cee-1798029626-9d326a10-1920x1280.png"
-  },
-  {
    "id": "d492ce73c89b",
    "title": "Watch: The Sounds Of Dar Bjorn Become Music In Heartwarming Christmas Video",
    "url": "https://lovinmalta.com/news/local/watch-the-sounds-of-dar-bjorn-become-music-in-heartwarming-christmas-video/",
@@ -286,17 +363,6 @@
    "image": "news-img/f5d9d1236870.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-92-1024x536.jpg"
-  },
-  {
-   "id": "9ffcc30d19a7",
-   "title": "Government’s Consolidated Fund reports €628 million deficit in November",
-   "url": "https://timesofmalta.com/article/government-consolidated-fund-reports-628-million-deficit-november.1138991",
-   "source": "Times of Malta",
-   "published": "2026-12-23T12:40:00+00:00",
-   "summary": "File photo: Times of Malta",
-   "image": "news-img/9ffcc30d19a7.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/03d2b156aa218480a3baba28607ce4984997e7e1-1798029700-03846748-1920x1280.jpeg"
   },
   {
    "id": "2022611e1a12",
@@ -330,17 +396,6 @@
    "image": "news-img/16b78a64f77a.jpg",
    "topic": "Business",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/29154234/Bidnija-qtil-2025-2-218x150.jpeg"
-  },
-  {
-   "id": "f9de4aab5340",
-   "title": "Teenager reported missing",
-   "url": "https://timesofmalta.com/article/teenager-reported-missing.1138996",
-   "source": "Times of Malta",
-   "published": "2026-12-23T12:20:00+00:00",
-   "summary": "Photo: Malta Police Force",
-   "image": "news-img/f9de4aab5340.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1920x1280.jpg"
   },
   {
    "id": "2c104832a80e",
@@ -387,50 +442,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-90-1024x536.jpg"
   },
   {
-   "id": "6973c37c8c77",
-   "title": "Hotels want to be reimbursed for credit card fees when taking eco-tax payments",
-   "url": "https://timesofmalta.com/article/hotels-want-reimbursed-credit-card-fees-taking-ecotax-payments.1138995",
-   "source": "Times of Malta",
-   "published": "2026-12-23T12:00:00+00:00",
-   "summary": "Hotels want to see credit card fees incurred when taking eco-tax payments returned to them. File photo: Matthew Mirabelli.",
-   "image": "news-img/6973c37c8c77.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a47c22209fcbbdedf6d981b36595087ab24b7ee7-1798027225-525129ff-1920x1280.jpg"
-  },
-  {
-   "id": "6658d498faa0",
-   "title": "Oh yes they do! The fine art of being a pantomime dame",
-   "url": "https://timesofmalta.com/article/do-fine-art-pantomime-dame.1138921",
-   "source": "Times of Malta",
-   "published": "2026-12-23T11:30:00+00:00",
-   "summary": "Clockwise: Edward Mercieca, Rodney Gauci, Noel Zarb and Jean Pierre Busuttil bring their larger-than-life characters to the stage this festive season.",
-   "image": "news-img/6658d498faa0.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/596163dd1b6a630365c100099bdab3f4e22ef7b7-1797937647-23fa27bb-1920x1280.jpg"
-  },
-  {
-   "id": "a3f449aeddf0",
-   "title": "Man who killed Jean Paul Busuttil in road-rage shooting jailed 37 years",
-   "url": "https://timesofmalta.com/article/man-shot-dead-jean-paul-busuttil-roadrage-shooting-jailed-37-years.1138971",
-   "source": "Times of Malta",
-   "published": "2026-12-23T11:20:00+00:00",
-   "summary": "Mohammed Hamdan (inset, large) is accused of killing Jean Paul Busuttil following a crash on a country lane in Bidnija. File photos: Jonathan Borg, Facebook",
-   "image": "news-img/a3f449aeddf0.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/0c3d803801472aa8df5a510145bd53b8085e0fd9-1798014279-ed5345a5-1920x1280.jpg"
-  },
-  {
-   "id": "2587777f755b",
-   "title": "2027 will demand strong leadership, hoteliers warn new tourism minister",
-   "url": "https://timesofmalta.com/article/2027-demand-strong-leadership-hoteliers-warn-new-tourism-minister.1138987",
-   "source": "Times of Malta",
-   "published": "2026-12-23T11:00:00+00:00",
-   "summary": "The MHRA welcomed Franco Mercieca (left) and thanked Jo Etienne Abela (right). File photos: Times of Malta/Facebook",
-   "image": "news-img/2587777f755b.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/fb01a07157d959d78692f971e9a42074fb01f785-1798023833-b289ec4a-1920x1280.jpg"
-  },
-  {
    "id": "fac1b0a3f23f",
    "title": "Press freedom groups welcome media reform bill but highlight remaining gaps",
    "url": "https://newsbook.com.mt/en/press-freedom-groups-welcome-media-reform-bills-but-highlight-remaining-gaps/",
@@ -440,17 +451,6 @@
    "image": "news-img/fac1b0a3f23f.jpg",
    "topic": "Politics",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/17152601/gurnalisti-journalists-protesta-daphne-caruana-galizia-16-09-26_21-scaled.jpg"
-  },
-  {
-   "id": "60fa65519a70",
-   "title": "Malta-based gaming groups review licence options as rules shift at home, abroad",
-   "url": "https://timesofmalta.com/article/maltabased-gaming-groups-review-licence-options-rules-shift-a2.1138989",
-   "source": "Times of Malta",
-   "published": "2026-12-23T10:52:00+00:00",
-   "summary": "Player protection settings are configured per licence too, since each issuer sets its own conditions on age verification, player-set limits and self-exclusion. Photo: Shutterstock",
-   "image": "news-img/60fa65519a70.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/da0daa02d6045eea634527f256b7669ee09be665-1798023182-062dba36-1920x1280.jpg"
   },
   {
    "id": "555c6b9fb054",

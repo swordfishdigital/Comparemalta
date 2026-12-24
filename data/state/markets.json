@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-23T20:50:13+00:00",
+ "updated": "2026-12-24T06:27:17+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7367.69,
-   "change_pct": 5.64
+   "price": 7378.44,
+   "change_pct": 5.8
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50073.41,
-   "change_pct": 4.5
+   "price": 50106.46,
+   "change_pct": 4.57
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 27799.924,
-   "change_pct": 5.89
+   "price": 27865.043,
+   "change_pct": 6.14
   },
   {
    "name": "DAX",
@@ -52,20 +52,20 @@
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3633.9,
-   "change_pct": -1.2
+   "price": 3670.0,
+   "change_pct": -0.21
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 88.57,
-   "change_pct": -1.61
+   "price": 87.45,
+   "change_pct": -2.85
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.068,
-   "change_pct": 0.07
+   "price": 1.0691,
+   "change_pct": -0.37
   },
   {
    "name": "FTSE MIB",
@@ -94,14 +94,14 @@
   {
    "name": "Silver (USD/oz)",
    "symbol": "SI=F",
-   "price": 42.09,
-   "change_pct": -1.53
+   "price": 42.72,
+   "change_pct": -0.06
   },
   {
    "name": "WTI",
    "symbol": "CL=F",
-   "price": 81.47,
-   "change_pct": 0.27
+   "price": 80.58,
+   "change_pct": -0.82
   },
   {
    "name": "EU gas TTF (EUR/MWh)",
@@ -112,8 +112,8 @@
   {
    "name": "Copper (USD/lb)",
    "symbol": "HG=F",
-   "price": 5.489,
-   "change_pct": 1.97
+   "price": 5.5285,
+   "change_pct": 2.7
   },
   {
    "name": "Wheat (USc/bu)",
@@ -126,20 +126,20 @@
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 44281,
-   "change_pct": 1.7
+   "price": 44810,
+   "change_pct": 1.35
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1426.79,
-   "change_pct": 0.97
+   "price": 1448.65,
+   "change_pct": 1.46
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 55.72,
-   "change_pct": 0.51
+   "price": 55.83,
+   "change_pct": 1.77
   }
  ],
  "mse": [

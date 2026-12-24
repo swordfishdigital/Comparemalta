@@ -2,7 +2,7 @@
  "base": "EUR",
  "date": "2026-12-23",
  "source": "ECB euro foreign exchange reference rates",
- "updated": "2026-12-23T20:50:12+00:00",
+ "updated": "2026-12-24T06:27:16+00:00",
  "rates": [
   {
    "ccy": "USD",
@@ -520,6 +520,6 @@
  "policy": {
   "name": "ECB deposit facility rate",
   "rate": 2.75,
-  "date": "2026-12-23"
+  "date": "2026-12-24"
  }
 }

@@ -1,10 +1,10 @@
 # L-aħjar Internet u TV f'Malta
 
-_Aġġornat 23 Diċembru 2026 · https://comparemalta.ai/mt/telco-broadband/_
+_Aġġornat 24 Diċembru 2026 · https://comparemalta.ai/mt/telco-broadband/_
 
 ## Tweġiba qasira
 
-Inqabblu 9 prodotti ta' Internet u TV minn 3-il fornitur f'Malta, iċċekkjati 23 Diċembru 2026. L-ewwel għażla: Epic Fibre 3Gbps (5.0/10 Blue score). L-iktar baxx fix-xahar: Melita Internet Fibre Power 100Mbps b'€19.95.
+Inqabblu 9 prodotti ta' Internet u TV minn 3-il fornitur f'Malta, iċċekkjati 24 Diċembru 2026. L-ewwel għażla: Epic Fibre 3Gbps (5.0/10 Blue score). L-iktar baxx fix-xahar: Melita Internet Fibre Power 100Mbps b'€19.95.
 
 ## Paragun sħiħ
 
@@ -38,11 +38,11 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Internet u TV f'Malta bħalissa?**
 
-Fil-23 Diċembru 2026, Epic Fibre 3Gbps għandu l-ogħla Blue score fil-paragun tagħna (5.0/10), b'fix-xahar ta' €45.99.
+Fil-24 Diċembru 2026, Epic Fibre 3Gbps għandu l-ogħla Blue score fil-paragun tagħna (5.0/10), b'fix-xahar ta' €45.99.
 
 **Liema Internet u TV għandu l-iktar baxx fix-xahar?**
 
-Melita Internet Fibre Power 100Mbps għandu l-iktar baxx fix-xahar, €19.95 (iċċekkjat 23 Diċembru 2026).
+Melita Internet Fibre Power 100Mbps għandu l-iktar baxx fix-xahar, €19.95 (iċċekkjat 24 Diċembru 2026).
 
 **Kif jikklassifika CompareMalta.ai Internet u TV?**
 
@@ -50,7 +50,7 @@ Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Fix-xahar 50%, 
 
 **Kemm-il darba jiġu aġġornati dawn il-Internet u TV?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-23 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-24 Diċembru 2026.
 
 ## Sorsi
 

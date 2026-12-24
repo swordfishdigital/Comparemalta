@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-24T03:00:20+00:00",
+ "updated": "2026-12-24T06:27:40+00:00",
  "items": [
+  {
+   "slug": "money-health-free-money-score-malta",
+   "date": "2026-12-24T06:30:00+00:00",
+   "topic": {
+    "en": "Money",
+    "mt": "Flus",
+    "it": "Soldi"
+   },
+   "title": {
+    "en": "Money Health: a free 3-minute check that scores your budget from 1 to 100",
+    "mt": "Money Health: kontroll b'xejn ta' 3 minuti li jagħti punteġġ lill-baġit tiegħek minn 1 sa 100",
+    "it": "Money Health: un controllo gratuito di 3 minuti che valuta il tuo budget da 1 a 100"
+   },
+   "summary": {
+    "en": "Answer nine simple questions and get a Money Health Score built on four published indicators, practical next steps and a what-if simulator. No sign-up, and your answers never leave your browser.",
+    "mt": "Wieġeb disa' mistoqsijiet sempliċi u ikseb Money Health Score mibni fuq erba' indikaturi ppubblikati, passi prattiċi u simulatur ta' x'jiġri jekk. Mingħajr reġistrazzjoni, u t-tweġibiet tiegħek qatt ma jitilqu mill-browser.",
+    "it": "Rispondi a nove semplici domande e ottieni un Money Health Score basato su quattro indicatori pubblici, consigli pratici e un simulatore. Senza registrazione, e le tue risposte non lasciano mai il browser."
+   },
+   "hero_image": "article-img/money-health-free-money-score-malta/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "New on CompareMalta",
+    "mt": "Ġdid fuq CompareMalta",
+    "it": "Novità su CompareMalta"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "10-most-beautiful-boutique-hotels-in-malta",
    "date": "2026-12-23T10:30:00+00:00",

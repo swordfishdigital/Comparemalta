@@ -1,10 +1,10 @@
 # L-aħjar Karti tal-Kreditu f'Malta
 
-_Aġġornat 23 Diċembru 2026 · https://comparemalta.ai/mt/credit-cards/_
+_Aġġornat 24 Diċembru 2026 · https://comparemalta.ai/mt/credit-cards/_
 
 ## Tweġiba qasira
 
-Inqabblu 4 prodotti ta' Karti tal-Kreditu minn 3-il fornitur f'Malta, iċċekkjati 23 Diċembru 2026. L-ewwel għażla: APS Bank Classic or Gold Credit Card (7.5/10 Blue score). L-iktar baxx miżata annwali: APS Bank Classic or Gold Credit Card b'€0.
+Inqabblu 4 prodotti ta' Karti tal-Kreditu minn 3-il fornitur f'Malta, iċċekkjati 24 Diċembru 2026. L-ewwel għażla: APS Bank Classic or Gold Credit Card (7.5/10 Blue score). L-iktar baxx miżata annwali: APS Bank Classic or Gold Credit Card b'€0.
 
 ## Paragun sħiħ
 
@@ -27,11 +27,11 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Karti tal-Kreditu f'Malta bħalissa?**
 
-Fil-23 Diċembru 2026, APS Bank Classic or Gold Credit Card għandu l-ogħla Blue score fil-paragun tagħna (7.5/10), b'miżata annwali ta' €0.
+Fil-24 Diċembru 2026, APS Bank Classic or Gold Credit Card għandu l-ogħla Blue score fil-paragun tagħna (7.5/10), b'miżata annwali ta' €0.
 
 **Liema Karti tal-Kreditu għandu l-iktar baxx miżata annwali?**
 
-APS Bank Classic or Gold Credit Card għandu l-iktar baxx miżata annwali, €0 (iċċekkjat 23 Diċembru 2026).
+APS Bank Classic or Gold Credit Card għandu l-iktar baxx miżata annwali, €0 (iċċekkjat 24 Diċembru 2026).
 
 **Kif jikklassifika CompareMalta.ai Karti tal-Kreditu?**
 
@@ -39,7 +39,7 @@ Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Miżata annwali
 
 **Kemm-il darba jiġu aġġornati dawn il-Karti tal-Kreditu?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-23 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-24 Diċembru 2026.
 
 ## Sorsi
 
