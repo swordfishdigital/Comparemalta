@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-24T06:27:40+00:00",
+ "updated": "2026-12-24T10:27:27+00:00",
  "items": [
+  {
+   "slug": "where-malta-eats-this-week-2026-12-24",
+   "date": "2026-12-24T10:30:00+00:00",
+   "topic": {
+    "en": "Food",
+    "mt": "Ikel",
+    "it": "Cibo"
+   },
+   "title": {
+    "en": "Where Malta eats this week: 4 new MICHELIN picks (24 December)",
+    "mt": "Fejn tiekol Malta din il-ġimgħa: 4 għażliet ġodda tal-MICHELIN (24 Diċembru)",
+    "it": "Dove mangia Malta questa settimana: 4 nuove scelte MICHELIN (24 dicembre)"
+   },
+   "summary": {
+    "en": "New on our restaurant list this week: Legligin, 59 Republic, Caviar & Bull and Ta' Frenc. Plus the full list of MICHELIN starred, Bib Gourmand and recommended restaurants we cover.",
+    "mt": "Ġodda fil-lista tar-ristoranti tagħna din il-ġimgħa: Legligin, 59 Republic, Caviar & Bull u Ta' Frenc. U l-lista sħiħa tar-ristoranti bi stilel MICHELIN, Bib Gourmand u rakkomandati li nkopru.",
+    "it": "Nuovi nella nostra lista questa settimana: Legligin, 59 Republic, Caviar & Bull e Ta' Frenc. Più l'elenco completo dei ristoranti stellati MICHELIN, Bib Gourmand e consigliati che seguiamo."
+   },
+   "hero_image": "article-img/where-malta-eats-this-week-2026-12-24/cover.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Where Malta eats",
+    "mt": "Fejn tiekol Malta",
+    "it": "Dove mangia Malta"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Patricia Van Der Boer"
+  },
   {
    "slug": "money-health-free-money-score-malta",
    "date": "2026-12-24T06:30:00+00:00",

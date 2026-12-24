@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-24T06:28:07+00:00
+Last updated: 2026-12-24T10:27:30+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -18,7 +18,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Credit Cards](https://comparemalta.ai/en/credit-cards/): Annual fee, interest, foreign transaction fee and rewards. Top pick today: APS Bank Classic or Gold Credit Card. Markdown: https://comparemalta.ai/en/credit-cards/index.md
 - [Fintech Apps](https://comparemalta.ai/en/fintech/): Digital accounts and card apps available in Malta: FX markup and monthly plans. Top pick today: Revolut Standard. Markdown: https://comparemalta.ai/en/fintech/index.md
 - [Money Transfer](https://comparemalta.ai/en/money-transfer/): Sending €1,000: fee, FX margin and speed (EUR→GBP / TRY / USD). Top pick today: Wise Bank transfer. Markdown: https://comparemalta.ai/en/money-transfer/index.md
-- [FX & Currency Exchange](https://comparemalta.ai/en/fx/): Who gives you the most when you send or exchange €1,000 from Malta. Live quotes, refreshed every 6 hours and ranked by total cost against the mid-market rate (fee plus exchange-rate markup). Top pick today: Wise EUR → USD. Markdown: https://comparemalta.ai/en/fx/index.md
+- [FX & Currency Exchange](https://comparemalta.ai/en/fx/): Who gives you the most when you send or exchange €1,000 from Malta. Live quotes, refreshed every 6 hours and ranked by total cost against the mid-market rate (fee plus exchange-rate markup). Top pick today: wamo EUR → USD (business). Markdown: https://comparemalta.ai/en/fx/index.md
 - [Mobile Plans](https://comparemalta.ai/en/telco-mobile/): GO, Epic and Melita postpaid and prepaid plans. Top pick today: GO Freedom Data (data only). Markdown: https://comparemalta.ai/en/telco-mobile/index.md
 - [Broadband & TV](https://comparemalta.ai/en/telco-broadband/): Fibre speeds, prices and TV bundles. Top pick today: Epic Fibre 3Gbps. Markdown: https://comparemalta.ai/en/telco-broadband/index.md
 - [Insurance](https://comparemalta.ai/en/insurance/): Car, home, travel, health, pet and boat insurance in Malta: who lets you buy and claim online, published prices and offers, with a link to each insurer. Top pick today: MAPFRE Malta Motor insurance. Markdown: https://comparemalta.ai/en/insurance/index.md
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [Where Malta eats this week: 4 new MICHELIN picks (24 December)](https://comparemalta.ai/en/articles/where-malta-eats-this-week-2026-12-24/) (2026-12-24)
 - [Money Health: a free 3-minute check that scores your budget from 1 to 100](https://comparemalta.ai/en/articles/money-health-free-money-score-malta/) (2026-12-24)
 - [Malta's 10 most beautiful boutique hotels](https://comparemalta.ai/en/articles/10-most-beautiful-boutique-hotels-in-malta/) (2026-12-23)
 - [The best credit cards for Christmas and New Year in Malta: cashback, perks and how to apply](https://comparemalta.ai/en/articles/best-credit-cards-christmas-new-year-malta/) (2026-12-23)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [New to Malta? Seven things to sort out in your first months](https://comparemalta.ai/en/articles/seven-tips-moving-to-malta/) (2026-12-02)
 - [The best business account in Malta? We scored eight, from wamo to BOV](https://comparemalta.ai/en/articles/best-business-account-malta/) (2026-11-29)
 - [Malta's eight best rooftops, from Valletta to Mellieħa](https://comparemalta.ai/en/articles/best-rooftops-malta/) (2026-11-27)
-- [Lahmacun: what it is, where it comes from and three places to eat it in Malta](https://comparemalta.ai/en/articles/lahmacun-history-where-to-eat-malta/) (2026-11-25)
