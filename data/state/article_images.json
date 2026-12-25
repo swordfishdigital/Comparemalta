@@ -2340,5 +2340,60 @@
   },
   "v": 3,
   "crop": null
+ },
+ "best-digital-investing-platforms-malta/hero": {
+  "query": "File:Malta - Valletta - Pjazza Kastilja - Borza ta' Malta 01 ies.jpg",
+  "credit": {
+   "author": "Frank Vincentz",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Pjazza_Kastilja_-_Borza_ta%27_Malta_01_ies.jpg",
+   "file": "File:Malta - Valletta - Pjazza Kastilja - Borza ta' Malta 01 ies.jpg"
+  },
+  "v": 2
+ },
+ "best-digital-investing-platforms-malta/02": {
+  "query": "https://www.medirect.com.mt/invest/",
+  "credit": {
+   "site": "medirect.com.mt",
+   "url": "https://www.medirect.com.mt/invest/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-digital-investing-platforms-malta/04": {
+  "query": "https://mintedconnect.com/en",
+  "credit": {
+   "site": "mintedconnect.com",
+   "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=investing"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-digital-investing-platforms-malta/06": {
+  "query": "https://lightyear.com/",
+  "credit": {
+   "site": "lightyear.com",
+   "url": "https://lightyear.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-digital-investing-platforms-malta/08": {
+  "query": "https://www.etoro.com/",
+  "credit": {
+   "site": "etoro.com",
+   "url": "https://www.etoro.com/"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "best-digital-investing-platforms-malta/09": {
+  "query": "https://www.interactivebrokers.ie/",
+  "credit": {
+   "site": "interactivebrokers.ie",
+   "url": "https://www.interactivebrokers.ie/"
+  },
+  "v": 3,
+  "crop": null
  }
 }

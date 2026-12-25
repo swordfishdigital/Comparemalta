@@ -1,10 +1,10 @@
 # Best Investing in Malta
 
-_Updated 24 December 2026 · https://comparemalta.ai/en/investing/_
+_Updated 25 December 2026 · https://comparemalta.ai/en/investing/_
 
 ## Quick answer
 
-We compare 4 investing from 4 providers in Malta, checked 24 December 2026. Top pick: Trade Republic Securities account (7.8/10 Blue score). Lowest trade fee: Trade Republic Securities account at €1.00.
+We compare 4 investing from 4 providers in Malta, checked 25 December 2026. Top pick: Trade Republic Securities account (7.8/10 Blue score). Lowest trade fee: Trade Republic Securities account at €1.00.
 
 ## Full comparison
 
@@ -28,11 +28,11 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best investing in Malta right now?**
 
-On 24 December 2026, Trade Republic Securities account has the highest Blue score in our comparison (7.8/10), with trade fee of €1.00.
+On 25 December 2026, Trade Republic Securities account has the highest Blue score in our comparison (7.8/10), with trade fee of €1.00.
 
 **Which investing has the lowest trade fee?**
 
-Trade Republic Securities account has the lowest trade fee at €1.00 (checked 24 December 2026).
+Trade Republic Securities account has the lowest trade fee at €1.00 (checked 25 December 2026).
 
 **How does CompareMalta.ai rank investing?**
 
@@ -40,7 +40,7 @@ Every product gets a Blue score from 0 to 10 from these weights: Trade fee 55%, 
 
 **How often are these investing updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 24 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 25 December 2026.
 
 ## Sources
 

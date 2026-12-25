@@ -1,10 +1,10 @@
 # L-aħjar Restoranti f'Malta
 
-_Aġġornat 24 Diċembru 2026 · https://comparemalta.ai/mt/restaurants/_
+_Aġġornat 25 Diċembru 2026 · https://comparemalta.ai/mt/restaurants/_
 
 ## Tweġiba qasira
 
-Inqabblu 17 prodotti ta' Restoranti minn 17-il fornitur f'Malta, iċċekkjati 24 Diċembru 2026. L-assigurazzjoni m'għandhiex score ġenerali: il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk qabbel il-kundizzjonijiet tal-polza, mhux il-prezz tal-bidu biss.
+Inqabblu 17 prodotti ta' Restoranti minn 17-il fornitur f'Malta, iċċekkjati 25 Diċembru 2026. L-assigurazzjoni m'għandhiex score ġenerali: il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk qabbel il-kundizzjonijiet tal-polza, mhux il-prezz tal-bidu biss.
 
 ## Paragun sħiħ
 
@@ -41,7 +41,7 @@ L-assigurazzjoni m'għandhiex score ġenerali: il-kopertura, l-eċċess u l-eskl
 
 **Kemm-il darba jiġu aġġornati dawn il-Restoranti?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-24 Diċembru 2026.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-25 Diċembru 2026.
 
 ## Sorsi
 

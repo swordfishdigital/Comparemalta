@@ -1,10 +1,10 @@
 # Best Broadband & TV in Malta
 
-_Updated 24 December 2026 · https://comparemalta.ai/en/telco-broadband/_
+_Updated 25 December 2026 · https://comparemalta.ai/en/telco-broadband/_
 
 ## Quick answer
 
-We compare 9 broadband & TV from 3 providers in Malta, checked 24 December 2026. Top pick: Epic Fibre 3Gbps (5.0/10 Blue score). Lowest per month: Melita Internet Fibre Power 100Mbps at €19.95.
+We compare 9 broadband & TV from 3 providers in Malta, checked 25 December 2026. Top pick: Epic Fibre 3Gbps (5.0/10 Blue score). Lowest per month: Melita Internet Fibre Power 100Mbps at €19.95.
 
 ## Full comparison
 
@@ -38,11 +38,11 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best broadband & TV in Malta right now?**
 
-On 24 December 2026, Epic Fibre 3Gbps has the highest Blue score in our comparison (5.0/10), with per month of €45.99.
+On 25 December 2026, Epic Fibre 3Gbps has the highest Blue score in our comparison (5.0/10), with per month of €45.99.
 
 **Which broadband & TV has the lowest per month?**
 
-Melita Internet Fibre Power 100Mbps has the lowest per month at €19.95 (checked 24 December 2026).
+Melita Internet Fibre Power 100Mbps has the lowest per month at €19.95 (checked 25 December 2026).
 
 **How does CompareMalta.ai rank broadband & TV?**
 
@@ -50,7 +50,7 @@ Every product gets a Blue score from 0 to 10 from these weights: Per month 50%, 
 
 **How often are these broadband & TV updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 24 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 25 December 2026.
 
 ## Sources
 
