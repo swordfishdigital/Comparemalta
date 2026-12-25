@@ -28,7 +28,7 @@
   "mt": "Il-Milied f'Malta ma jispiċċax fil-25. Id-dwal jibqgħu mixgħula, il-presepji jibqgħu miftuħa u l-akbar attrazzjonijiet ikomplu sal-ewwel jiem ta' Jannar.\nGħażilna għaxar postijiet f'Malta u Għawdex li għadhom miftuħa mil-lum, u elenkajna meta tmur u jekk għandekx bżonn biljett. Il-lista tibda mill-Belt 'il barra u mbagħad Għawdex. Mhijiex klassifika.\nIl-ħinijiet jistgħu jinbidlu f'qasir żmien matul il-festi, għalhekk iċċekkja mal-organizzatur qabel titlaq.",
   "it": "Il Natale a Malta non finisce il 25. Le luci restano accese, i presepi restano aperti e le attrazioni più grandi proseguono fino ai primi giorni di gennaio.\nAbbiamo scelto dieci luoghi tra Malta e Gozo ancora aperti da oggi, indicando quando andare e se serve il biglietto. L'elenco parte da Valletta verso l'esterno e poi Gozo. Non è una classifica.\nGli orari possono cambiare all'ultimo momento durante le feste, quindi verifica con l'organizzatore prima di partire."
  },
- "hero_query": "Valletta Christmas lights Republic Street",
+ "hero_query": "File:220128 Triton Fountain 2 R1.jpg",
  "sections": [
   {
    "heading": {
@@ -56,13 +56,15 @@
       "mt": "Il-programm tal-belt kapitali, immexxi mill-Aġenzija Kulturali tal-Belt, jlibbes Triq ir-Repubblika bid-dwal u jpoġġi s-siġra nazzjonali tal-Milied u presepju fil-qalba tal-belt. Il-mixja fit-toroq ma tiswa xejn, u l-aħjar ħin huwa eżatt wara li jidlam meta l-vetrini jkunu mixgħula wkoll.",
       "it": "Il programma della capitale, curato dalla Valletta Cultural Agency, veste di luci Republic Street e porta l'albero nazionale e un presepe nel cuore della città. Passeggiare non costa nulla, e il momento migliore è subito dopo il tramonto, quando si accendono anche le vetrine."
      },
-     "image_query": "Valletta Christmas lights",
+     "image_query": "File:Malta - Valletta - Republic Street & Republic Square.jpg",
      "image_alt": {
-      "en": "Christmas lights in Valletta",
-      "mt": "Christmas lights in Valletta",
-      "it": "Christmas lights in Valletta"
+      "en": "Christmas in Valletta",
+      "mt": "Christmas in Valletta",
+      "it": "Christmas in Valletta"
      },
-     "url": "https://vca.gov.mt/en/?p=35422"
+     "url": "https://vca.gov.mt/en/?p=35422",
+     "image_site": "https://vca.gov.mt/en/?p=35422",
+     "image_credit_url": "https://vca.gov.mt/en/?p=35422"
     },
     {
      "name": "Fairyland, Santa's City",
@@ -83,13 +85,15 @@
       "mt": "L-akbar villaġġ tal-Milied f'Malta jimla l-pjazza madwar il-Funtana tat-Tritoni u jasal sal-Fosos fil-Furjana, b'logħob, stalls u l-Grotta ta' Santa. Illum jiftaħ mill-16:00 sal-23:00 u fil-jiem l-oħra minn nofs filgħodu, aktar tard il-Ġimgħa u s-Sibt. Il-logħob u l-attrazzjonijiet jitħallsu separatament.",
       "it": "Il più grande villaggio di Natale di Malta riempie la piazza della Fontana dei Tritoni e arriva fino ai Granai di Floriana, con giostre, bancarelle e la Grotta di Babbo Natale. Oggi apre dalle 16:00 alle 23:00 e negli altri giorni da metà mattina, più tardi venerdì e sabato. Giostre e attrazioni si pagano a parte."
      },
-     "image_query": "Triton Fountain Valletta",
+     "image_query": "File:220128 Triton Fountain 2 R1.jpg",
      "image_alt": {
-      "en": "Triton Fountain at the entrance to Valletta",
-      "mt": "Triton Fountain at the entrance to Valletta",
-      "it": "Triton Fountain at the entrance to Valletta"
+      "en": "Fairyland by the Triton Fountain, Valletta",
+      "mt": "Fairyland by the Triton Fountain, Valletta",
+      "it": "Fairyland by the Triton Fountain, Valletta"
      },
-     "url": "https://fairylandmalta.com/"
+     "url": "https://fairylandmalta.com/",
+     "image_site": "https://fairylandmalta.com/",
+     "image_credit_url": "https://fairylandmalta.com/"
     },
     {
      "name": "Valletta Waterfront Christmas Village",
@@ -110,12 +114,14 @@
       "mt": "Taħt is-swar, l-imħażen antiki tal-port jiksbu siġra ta' 35 pied, figuri ġganti tal-gingerbread u suldat Nutcracker. Id-dħul b'xejn u jiftaħ mill-11:00, għalhekk tajjeb kemm għal ikla ħdejn il-baħar kif ukoll għal mixja filgħaxija. Wirja tal-presepji ssir fil-kamra ta' ħdejh, u l-Waterfront jagħlaq is-sena b'mużika u logħob tan-nar f'nofsillejl.",
       "it": "Sotto i bastioni, i vecchi magazzini del porto ospitano un albero alto oltre dieci metri, giganti di pan di zenzero e un soldato Schiaccianoci. L'ingresso è gratuito e si apre dalle 11:00, perfetto per un pranzo sull'acqua o una passeggiata serale. Accanto c'è una mostra di presepi, e il Waterfront chiude l'anno con musica e fuochi a mezzanotte."
      },
-     "image_query": "Valletta Waterfront",
+     "image_query": "Valletta Waterfront Pinto Stores",
      "image_alt": {
       "en": "Valletta Waterfront",
       "mt": "Valletta Waterfront",
       "it": "Valletta Waterfront"
-     }
+     },
+     "image_site": "https://www.vallettawaterfront.com/",
+     "image_credit_url": "https://www.vallettawaterfront.com/"
     },
     {
      "name": "New Year's Eve in St George's Square",
@@ -136,11 +142,11 @@
       "mt": "Il-countdown nazzjonali jieħu l-pjazza quddiem il-Palazz tal-Gran Mastru mill-22:00 sas-02:00, b'logħob tan-nar fuq il-Port il-Kbir f'nofsillejl. Id-dħul b'xejn u l-folla kbira ħafna, għalhekk asal kmieni u ħalli l-karozza d-dar.",
       "it": "Il conto alla rovescia nazionale occupa la piazza davanti al Palazzo del Gran Maestro dalle 22:00 alle 02:00, con fuochi d'artificio sul Grand Harbour a mezzanotte. L'ingresso è gratuito e la folla è enorme: arriva presto e lascia l'auto a casa."
      },
-     "image_query": "St George's Square Valletta",
+     "image_query": "File:Saluting battery and Grand Harbour in Valletta.jpg",
      "image_alt": {
-      "en": "St George's Square, Valletta",
-      "mt": "St George's Square, Valletta",
-      "it": "St George's Square, Valletta"
+      "en": "The Grand Harbour seen from Valletta",
+      "mt": "The Grand Harbour seen from Valletta",
+      "it": "The Grand Harbour seen from Valletta"
      }
     }
    ]
@@ -197,7 +203,7 @@
       "mt": "Iċ-ċentru interattiv tax-xjenza ta' Malta f'Villa Bighi għandu programm festiv ta' workshops, wirjiet tax-xjenza u film fil-planetarju. Huwa l-aħjar pjan għal ġurnata tax-xita mat-tfal. Miftuħ mill-10:00 sal-17:00, magħluq illum u fl-1 ta' Jannar, u t-tfal taħt it-tliet snin jidħlu b'xejn.",
       "it": "Il centro interattivo della scienza a Villa Bighi propone un programma natalizio di laboratori, spettacoli scientifici e un film al planetario. È il piano migliore per una giornata di pioggia con i bambini. Aperto dalle 10:00 alle 17:00, chiuso oggi e il 1 gennaio, gratis sotto i tre anni."
      },
-     "image_query": "Esplora Kalkara",
+     "image_query": "File:Esplora.jpg",
      "image_alt": {
       "en": "Esplora Interactive Science Centre, Kalkara",
       "mt": "Esplora Interactive Science Centre, Kalkara",
@@ -263,11 +269,11 @@
       "mt": "Ftit passi mill-vapur tal-Imġarr, il-voluntiera jibdlu madwar 20,000 metru kwadru ta' għelieqi f'Betlehem, b'nies tas-sengħa, annimali ħajjin u l-grotta tat-twelid. Jiftaħ illum mill-16:00 sas-19:00, mis-26 sat-28 ta' Diċembru mis-14:30 sas-19:00, fl-1 ta' Jannar mill-16:00 u jagħlaq fit-3 ta' Jannar bl-Adorazzjoni tal-Maġi.",
       "it": "A pochi passi dal traghetto di Mġarr, i volontari trasformano circa 20.000 metri quadrati di campi in Betlemme, con artigiani, animali e la grotta della natività. Apre oggi dalle 16:00 alle 19:00, dal 26 al 28 dicembre dalle 14:30 alle 19:00, il 1 gennaio dalle 16:00 e chiude il 3 gennaio con l'Adorazione dei Magi."
      },
-     "image_query": "Għajnsielem Gozo",
+     "image_query": "File:Church of the Madonna of Lourdes, Għajnsielem.jpg",
      "image_alt": {
-      "en": "Għajnsielem, Gozo",
-      "mt": "Għajnsielem, Gozo",
-      "it": "Għajnsielem, Gozo"
+      "en": "The parish church of Għajnsielem, Gozo",
+      "mt": "The parish church of Għajnsielem, Gozo",
+      "it": "The parish church of Għajnsielem, Gozo"
      }
     },
     {
@@ -315,7 +321,7 @@
       "mt": "Waħda mill-isbaħ pjazez t'Għawdex, quddiem il-knisja barokka tal-Għarb, tospita ice rink u wirjiet għall-familja sal-aħħar tas-sena. Id-dħul fil-pjazza b'xejn u l-post waħdu jistħoqqlu l-vjaġġ lejn il-punent.",
       "it": "Una delle piazze più belle di Gozo, davanti alla chiesa barocca di Għarb, ospita una pista di ghiaccio e spettacoli per famiglie fino a fine anno. L'ingresso in piazza è gratuito e lo scenario da solo vale il viaggio verso ovest."
      },
-     "image_query": "Għarb church Gozo",
+     "image_query": "Gharb parish church Gozo",
      "image_alt": {
       "en": "The parish church and square of Għarb",
       "mt": "The parish church and square of Għarb",
