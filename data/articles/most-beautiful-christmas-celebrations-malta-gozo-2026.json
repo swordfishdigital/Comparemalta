@@ -1,0 +1,355 @@
+{
+ "slug": "most-beautiful-christmas-celebrations-malta-gozo-2026",
+ "date": "2026-12-25T12:30:00+00:00",
+ "publish_at": "2026-12-31T00:00:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Life in Malta",
+  "mt": "Il-ħajja f'Malta",
+  "it": "Vivere a Malta"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Malta's 10 most beautiful places to celebrate Christmas, and what is still open",
+  "mt": "L-10 isbaħ postijiet f'Malta biex tiċċelebra l-Milied, u x'għadu miftuħ",
+  "it": "I 10 posti più belli di Malta per festeggiare il Natale, e cosa è ancora aperto"
+ },
+ "summary": {
+  "en": "From Valletta's lights and Fairyland to the lantern trail at Verdala and the living Bethlehem in Gozo: ten festive places you can still visit between Christmas Day and the first days of January, with dates, hours and what is free.",
+  "mt": "Mid-dwal tal-Belt u Fairyland sat-triq tal-fanali fil-Verdala u l-Betlehem ħaj f'Għawdex: għaxar postijiet festivi li għadek tista' żżur bejn jum il-Milied u l-ewwel jiem ta' Jannar, bid-dati, il-ħinijiet u x'inhu b'xejn.",
+  "it": "Dalle luci di Valletta e Fairyland al sentiero di lanterne di Verdala e alla Betlemme vivente di Gozo: dieci luoghi di festa ancora visitabili tra il giorno di Natale e i primi giorni di gennaio, con date, orari e cosa è gratuito."
+ },
+ "intro": {
+  "en": "Christmas in Malta does not end on the 25th. The lights stay on, the cribs stay open and the biggest attractions run into the first days of January.\nWe picked ten places across Malta and Gozo that are still open from today, and listed when to go and whether you need a ticket. The list runs from Valletta outwards and then to Gozo. It is not a ranking.\nHours can change at short notice over the holidays, so check with the organiser before you set off.",
+  "mt": "Il-Milied f'Malta ma jispiċċax fil-25. Id-dwal jibqgħu mixgħula, il-presepji jibqgħu miftuħa u l-akbar attrazzjonijiet ikomplu sal-ewwel jiem ta' Jannar.\nGħażilna għaxar postijiet f'Malta u Għawdex li għadhom miftuħa mil-lum, u elenkajna meta tmur u jekk għandekx bżonn biljett. Il-lista tibda mill-Belt 'il barra u mbagħad Għawdex. Mhijiex klassifika.\nIl-ħinijiet jistgħu jinbidlu f'qasir żmien matul il-festi, għalhekk iċċekkja mal-organizzatur qabel titlaq.",
+  "it": "Il Natale a Malta non finisce il 25. Le luci restano accese, i presepi restano aperti e le attrazioni più grandi proseguono fino ai primi giorni di gennaio.\nAbbiamo scelto dieci luoghi tra Malta e Gozo ancora aperti da oggi, indicando quando andare e se serve il biglietto. L'elenco parte da Valletta verso l'esterno e poi Gozo. Non è una classifica.\nGli orari possono cambiare all'ultimo momento durante le feste, quindi verifica con l'organizzatore prima di partire."
+ },
+ "hero_query": "Valletta Christmas lights Republic Street",
+ "sections": [
+  {
+   "heading": {
+    "en": "Valletta and Floriana",
+    "mt": "Il-Belt u l-Furjana",
+    "it": "Valletta e Floriana"
+   },
+   "items": [
+    {
+     "name": "Christmas in the Capital",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Free entry",
+      "mt": "Dħul b'xejn",
+      "it": "Ingresso gratuito"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "City lights and tree · until 31 December",
+      "mt": "Dwal tal-belt u siġra · sal-31 ta' Diċembru",
+      "it": "Luci e albero · fino al 31 dicembre"
+     },
+     "text": {
+      "en": "The capital's own programme, run by the Valletta Cultural Agency, dresses Republic Street in lights and puts the national Christmas tree and a crib in the heart of the city. Walking the streets costs nothing, and the best time is just after dark when the shop windows are lit too.",
+      "mt": "Il-programm tal-belt kapitali, immexxi mill-Aġenzija Kulturali tal-Belt, jlibbes Triq ir-Repubblika bid-dwal u jpoġġi s-siġra nazzjonali tal-Milied u presepju fil-qalba tal-belt. Il-mixja fit-toroq ma tiswa xejn, u l-aħjar ħin huwa eżatt wara li jidlam meta l-vetrini jkunu mixgħula wkoll.",
+      "it": "Il programma della capitale, curato dalla Valletta Cultural Agency, veste di luci Republic Street e porta l'albero nazionale e un presepe nel cuore della città. Passeggiare non costa nulla, e il momento migliore è subito dopo il tramonto, quando si accendono anche le vetrine."
+     },
+     "image_query": "Valletta Christmas lights",
+     "image_alt": {
+      "en": "Christmas lights in Valletta",
+      "mt": "Christmas lights in Valletta",
+      "it": "Christmas lights in Valletta"
+     },
+     "url": "https://vca.gov.mt/en/?p=35422"
+    },
+    {
+     "name": "Fairyland, Santa's City",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Ticketed",
+      "mt": "Bil-biljett",
+      "it": "A pagamento"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Christmas village and rides · until 3 January",
+      "mt": "Villaġġ tal-Milied u logħob · sat-3 ta' Jannar",
+      "it": "Villaggio di Natale e giostre · fino al 3 gennaio"
+     },
+     "text": {
+      "en": "Malta's biggest Christmas village fills the square around the Triton Fountain and spills over to the Granaries in Floriana, with rides, stalls and Santa's Grotto. It opens from 16:00 to 23:00 today and from mid-morning on other days, later on Fridays and Saturdays. Rides and attractions are paid for separately.",
+      "mt": "L-akbar villaġġ tal-Milied f'Malta jimla l-pjazza madwar il-Funtana tat-Tritoni u jasal sal-Fosos fil-Furjana, b'logħob, stalls u l-Grotta ta' Santa. Illum jiftaħ mill-16:00 sal-23:00 u fil-jiem l-oħra minn nofs filgħodu, aktar tard il-Ġimgħa u s-Sibt. Il-logħob u l-attrazzjonijiet jitħallsu separatament.",
+      "it": "Il più grande villaggio di Natale di Malta riempie la piazza della Fontana dei Tritoni e arriva fino ai Granai di Floriana, con giostre, bancarelle e la Grotta di Babbo Natale. Oggi apre dalle 16:00 alle 23:00 e negli altri giorni da metà mattina, più tardi venerdì e sabato. Giostre e attrazioni si pagano a parte."
+     },
+     "image_query": "Triton Fountain Valletta",
+     "image_alt": {
+      "en": "Triton Fountain at the entrance to Valletta",
+      "mt": "Triton Fountain at the entrance to Valletta",
+      "it": "Triton Fountain at the entrance to Valletta"
+     },
+     "url": "https://fairylandmalta.com/"
+    },
+    {
+     "name": "Valletta Waterfront Christmas Village",
+     "locality": "Floriana",
+     "badge": {
+      "en": "Free entry",
+      "mt": "Dħul b'xejn",
+      "it": "Ingresso gratuito"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Harbourside village · until 6 January",
+      "mt": "Villaġġ ħdejn il-port · sas-6 ta' Jannar",
+      "it": "Villaggio sul porto · fino al 6 gennaio"
+     },
+     "text": {
+      "en": "Below the bastions, the old harbour stores get a 35-foot tree, giant gingerbread figures and a Nutcracker soldier. Entry is free and it opens from 11:00, so it works for lunch by the water as well as an evening stroll. A crib exhibition runs in the vault next door, and the Waterfront ends the year with music and midnight fireworks.",
+      "mt": "Taħt is-swar, l-imħażen antiki tal-port jiksbu siġra ta' 35 pied, figuri ġganti tal-gingerbread u suldat Nutcracker. Id-dħul b'xejn u jiftaħ mill-11:00, għalhekk tajjeb kemm għal ikla ħdejn il-baħar kif ukoll għal mixja filgħaxija. Wirja tal-presepji ssir fil-kamra ta' ħdejh, u l-Waterfront jagħlaq is-sena b'mużika u logħob tan-nar f'nofsillejl.",
+      "it": "Sotto i bastioni, i vecchi magazzini del porto ospitano un albero alto oltre dieci metri, giganti di pan di zenzero e un soldato Schiaccianoci. L'ingresso è gratuito e si apre dalle 11:00, perfetto per un pranzo sull'acqua o una passeggiata serale. Accanto c'è una mostra di presepi, e il Waterfront chiude l'anno con musica e fuochi a mezzanotte."
+     },
+     "image_query": "Valletta Waterfront",
+     "image_alt": {
+      "en": "Valletta Waterfront",
+      "mt": "Valletta Waterfront",
+      "it": "Valletta Waterfront"
+     }
+    },
+    {
+     "name": "New Year's Eve in St George's Square",
+     "locality": "Valletta",
+     "badge": {
+      "en": "Free entry",
+      "mt": "Dħul b'xejn",
+      "it": "Ingresso gratuito"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Countdown · 31 December",
+      "mt": "Countdown · 31 ta' Diċembru",
+      "it": "Conto alla rovescia · 31 dicembre"
+     },
+     "text": {
+      "en": "The national countdown takes over the square in front of the Grandmaster's Palace from 22:00 to 02:00, with fireworks over the Grand Harbour at midnight. Entry is free and the crowd is huge, so arrive early and leave the car at home.",
+      "mt": "Il-countdown nazzjonali jieħu l-pjazza quddiem il-Palazz tal-Gran Mastru mill-22:00 sas-02:00, b'logħob tan-nar fuq il-Port il-Kbir f'nofsillejl. Id-dħul b'xejn u l-folla kbira ħafna, għalhekk asal kmieni u ħalli l-karozza d-dar.",
+      "it": "Il conto alla rovescia nazionale occupa la piazza davanti al Palazzo del Gran Maestro dalle 22:00 alle 02:00, con fuochi d'artificio sul Grand Harbour a mezzanotte. L'ingresso è gratuito e la folla è enorme: arriva presto e lascia l'auto a casa."
+     },
+     "image_query": "St George's Square Valletta",
+     "image_alt": {
+      "en": "St George's Square, Valletta",
+      "mt": "St George's Square, Valletta",
+      "it": "St George's Square, Valletta"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Around Malta",
+    "mt": "Madwar Malta",
+    "it": "In giro per Malta"
+   },
+   "items": [
+    {
+     "name": "The Magical Illuminated Trail",
+     "locality": "Buskett",
+     "badge": {
+      "en": "From €9",
+      "mt": "Minn €9",
+      "it": "Da 9 euro"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Lantern trail at Verdala · until 3 January",
+      "mt": "Triq tal-fanali fil-Verdala · sat-3 ta' Jannar",
+      "it": "Sentiero di lanterne a Verdala · fino al 3 gennaio"
+     },
+     "text": {
+      "en": "Now in its seventh edition, this after-dark walk turns the gardens of Verdala Palace into a trail of giant lanterns and themed light displays, with a Christmas village and food court at the end. It runs on selected evenings from 17:00, and last entry is 21:00 until 30 December. Book a time slot before you go.",
+      "mt": "Issa fis-seba' edizzjoni tagħha, din il-mixja wara d-dlam tibdel il-ġonna tal-Palazz Verdala fi triq ta' fanali ġganti u wirjiet tad-dawl, b'villaġġ tal-Milied u żona tal-ikel fl-aħħar. Issir f'serati magħżula mill-17:00, u l-aħħar dħul huwa fid-21:00 sat-30 ta' Diċembru. Ibbukkja ħin qabel tmur.",
+      "it": "Alla settima edizione, questa passeggiata serale trasforma i giardini di Palazzo Verdala in un sentiero di lanterne giganti e installazioni luminose, con villaggio di Natale e area ristoro alla fine. Si tiene in serate selezionate dalle 17:00, con ultimo ingresso alle 21:00 fino al 30 dicembre. Prenota la fascia oraria prima di andare."
+     },
+     "image_query": "Verdala Palace",
+     "image_alt": {
+      "en": "Verdala Palace, Buskett",
+      "mt": "Verdala Palace, Buskett",
+      "it": "Verdala Palace, Buskett"
+     }
+    },
+    {
+     "name": "Santa's STEAM Factory at Esplora",
+     "locality": "Kalkara",
+     "badge": {
+      "en": "Adults €15, children €13",
+      "mt": "Adulti €15, tfal €13",
+      "it": "Adulti 15 euro, bambini 13"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Science centre · until 6 January",
+      "mt": "Ċentru tax-xjenza · sas-6 ta' Jannar",
+      "it": "Centro della scienza · fino al 6 gennaio"
+     },
+     "text": {
+      "en": "Malta's interactive science centre at Villa Bighi runs a festive programme of workshops, science shows and a planetarium film. It is the best plan for a rainy day with children. Open 10:00 to 17:00, closed today and on 1 January, and under-threes go free.",
+      "mt": "Iċ-ċentru interattiv tax-xjenza ta' Malta f'Villa Bighi għandu programm festiv ta' workshops, wirjiet tax-xjenza u film fil-planetarju. Huwa l-aħjar pjan għal ġurnata tax-xita mat-tfal. Miftuħ mill-10:00 sal-17:00, magħluq illum u fl-1 ta' Jannar, u t-tfal taħt it-tliet snin jidħlu b'xejn.",
+      "it": "Il centro interattivo della scienza a Villa Bighi propone un programma natalizio di laboratori, spettacoli scientifici e un film al planetario. È il piano migliore per una giornata di pioggia con i bambini. Aperto dalle 10:00 alle 17:00, chiuso oggi e il 1 gennaio, gratis sotto i tre anni."
+     },
+     "image_query": "Esplora Kalkara",
+     "image_alt": {
+      "en": "Esplora Interactive Science Centre, Kalkara",
+      "mt": "Esplora Interactive Science Centre, Kalkara",
+      "it": "Esplora Interactive Science Centre, Kalkara"
+     }
+    },
+    {
+     "name": "A Christmas Wonderland at the Aquarium",
+     "locality": "Qawra",
+     "badge": {
+      "en": "Daily until 3 January",
+      "mt": "Kuljum sat-3 ta' Jannar",
+      "it": "Ogni giorno fino al 3 gennaio"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Market and light sculptures",
+      "mt": "Suq u skulturi tad-dawl",
+      "it": "Mercatino e sculture luminose"
+     },
+     "text": {
+      "en": "The square outside the Malta National Aquarium hosts a Christmas market and light sculptures by the sea, open daily from 10:00 to 17:00 from today. Aquarium tickets are sold separately, which makes it an easy half day in the north.",
+      "mt": "Il-pjazza barra l-Akkwarju Nazzjonali ta' Malta tospita suq tal-Milied u skulturi tad-dawl ħdejn il-baħar, miftuħa kuljum mill-10:00 sal-17:00 mil-lum. Il-biljetti tal-akkwarju jinbiegħu separatament, u dan jagħmilha nofs ġurnata faċli fit-tramuntana.",
+      "it": "La piazza davanti al Malta National Aquarium ospita un mercatino di Natale e sculture luminose in riva al mare, aperti ogni giorno dalle 10:00 alle 17:00 da oggi. I biglietti dell'acquario si comprano a parte: una mezza giornata facile nel nord dell'isola."
+     },
+     "image_query": "Malta National Aquarium",
+     "image_alt": {
+      "en": "Malta National Aquarium, Qawra",
+      "mt": "Malta National Aquarium, Qawra",
+      "it": "Malta National Aquarium, Qawra"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Gozo",
+    "mt": "Għawdex",
+    "it": "Gozo"
+   },
+   "intro": {
+    "en": "Gozo keeps the most traditional Christmas on the islands, and most of it is free.",
+    "mt": "Għawdex iżomm l-aktar Milied tradizzjonali fil-gżejjer, u l-biċċa l-kbira tiegħu b'xejn.",
+    "it": "Gozo conserva il Natale più tradizionale dell'arcipelago, e quasi tutto è gratuito."
+   },
+   "items": [
+    {
+     "name": "Bethlehem f'Għajnsielem",
+     "locality": "Għajnsielem",
+     "badge": {
+      "en": "Free entry",
+      "mt": "Dħul b'xejn",
+      "it": "Ingresso gratuito"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Living nativity village · until 3 January",
+      "mt": "Villaġġ tal-presepju ħaj · sat-3 ta' Jannar",
+      "it": "Presepe vivente · fino al 3 gennaio"
+     },
+     "text": {
+      "en": "A short walk from the Mġarr ferry, volunteers turn about 20,000 square metres of fields into Bethlehem, with craftsmen, live animals and a nativity grotto. It opens today from 16:00 to 19:00, on 26 to 28 December from 14:30 to 19:00, on 1 January from 16:00 and closes on 3 January with the Adoration of the Magi.",
+      "mt": "Ftit passi mill-vapur tal-Imġarr, il-voluntiera jibdlu madwar 20,000 metru kwadru ta' għelieqi f'Betlehem, b'nies tas-sengħa, annimali ħajjin u l-grotta tat-twelid. Jiftaħ illum mill-16:00 sas-19:00, mis-26 sat-28 ta' Diċembru mis-14:30 sas-19:00, fl-1 ta' Jannar mill-16:00 u jagħlaq fit-3 ta' Jannar bl-Adorazzjoni tal-Maġi.",
+      "it": "A pochi passi dal traghetto di Mġarr, i volontari trasformano circa 20.000 metri quadrati di campi in Betlemme, con artigiani, animali e la grotta della natività. Apre oggi dalle 16:00 alle 19:00, dal 26 al 28 dicembre dalle 14:30 alle 19:00, il 1 gennaio dalle 16:00 e chiude il 3 gennaio con l'Adorazione dei Magi."
+     },
+     "image_query": "Għajnsielem Gozo",
+     "image_alt": {
+      "en": "Għajnsielem, Gozo",
+      "mt": "Għajnsielem, Gozo",
+      "it": "Għajnsielem, Gozo"
+     }
+    },
+    {
+     "name": "Villa Rundle Illuminated Gardens",
+     "locality": "Victoria",
+     "badge": {
+      "en": "Free entry",
+      "mt": "Dħul b'xejn",
+      "it": "Ingresso gratuito"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Garden of lights · until 6 January",
+      "mt": "Ġnien tad-dwal · sas-6 ta' Jannar",
+      "it": "Giardino di luci · fino al 6 gennaio"
+     },
+     "text": {
+      "en": "Victoria's public garden is strung with lights and large festive figures every evening until 22:30. It is free, it is a few minutes from the Citadel and it pairs well with dinner in town.",
+      "mt": "Il-ġnien pubbliku tar-Rabat ikun mimli dwal u figuri festivi kbar kull filgħaxija sal-22:30. Huwa b'xejn, ftit minuti biss miċ-Ċittadella u jmur tajjeb ma' ikla fil-belt.",
+      "it": "Il giardino pubblico di Victoria si riempie di luci e grandi figure natalizie ogni sera fino alle 22:30. È gratuito, a pochi minuti dalla Cittadella, e si abbina bene a una cena in città."
+     },
+     "image_query": "Villa Rundle Gardens Victoria Gozo",
+     "image_alt": {
+      "en": "Villa Rundle Gardens, Victoria",
+      "mt": "Villa Rundle Gardens, Victoria",
+      "it": "Villa Rundle Gardens, Victoria"
+     }
+    },
+    {
+     "name": "Milied fil-Pjazza",
+     "locality": "Għarb",
+     "badge": {
+      "en": "Free entry",
+      "mt": "Dħul b'xejn",
+      "it": "Ingresso gratuito"
+     },
+     "badge_kind": "other",
+     "cuisine": {
+      "en": "Village square with ice rink · until 31 December",
+      "mt": "Pjazza tar-raħal b'ice rink · sal-31 ta' Diċembru",
+      "it": "Piazza con pista di ghiaccio · fino al 31 dicembre"
+     },
+     "text": {
+      "en": "One of Gozo's prettiest squares, in front of the baroque church of Għarb, hosts an ice rink and family shows until the end of the year. Entry to the square is free and the setting alone is worth the drive west.",
+      "mt": "Waħda mill-isbaħ pjazez t'Għawdex, quddiem il-knisja barokka tal-Għarb, tospita ice rink u wirjiet għall-familja sal-aħħar tas-sena. Id-dħul fil-pjazza b'xejn u l-post waħdu jistħoqqlu l-vjaġġ lejn il-punent.",
+      "it": "Una delle piazze più belle di Gozo, davanti alla chiesa barocca di Għarb, ospita una pista di ghiaccio e spettacoli per famiglie fino a fine anno. L'ingresso in piazza è gratuito e lo scenario da solo vale il viaggio verso ovest."
+     },
+     "image_query": "Għarb church Gozo",
+     "image_alt": {
+      "en": "The parish church and square of Għarb",
+      "mt": "The parish church and square of Għarb",
+      "it": "The parish church and square of Għarb"
+     }
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Blue's tip: if you only have one evening, start at Fairyland at dusk, walk Republic Street under the lights and finish at the Waterfront. If you have a full day, take the ferry and give it to Gozo. Merry Christmas from all of us at CompareMalta.ai.",
+  "mt": "Il-parir ta' Blue: jekk għandek filgħaxija waħda biss, ibda minn Fairyland ma' nżul ix-xemx, imxi Triq ir-Repubblika taħt id-dwal u spiċċa l-Waterfront. Jekk għandek ġurnata sħiħa, aqbad il-vapur u agħtiha lil Għawdex. Il-Milied it-tajjeb minna lkoll f'CompareMalta.ai.",
+  "it": "Il consiglio di Blue: se hai una sola sera, parti da Fairyland al tramonto, percorri Republic Street sotto le luci e finisci al Waterfront. Se hai un giorno intero, prendi il traghetto e dedicalo a Gozo. Buon Natale da tutti noi di CompareMalta.ai."
+ },
+ "sources": [
+  {
+   "name": "Valletta Cultural Agency: Christmas in the Capital 2026",
+   "url": "https://vca.gov.mt/en/?p=35422"
+  },
+  {
+   "name": "Manic Malta: Christmas and New Year events 2026/27, checked 24 December 2026",
+   "url": "https://manicmalta.com/christmas-and-new-year-events-in-malta-2026-2027/"
+  },
+  {
+   "name": "Malta Calendar: Christmas in Malta and Gozo 2026, checked 24 December 2026",
+   "url": "https://maltacalendar.com/whats-on/christmas/"
+  },
+  {
+   "name": "Malta Info Guide: Christmas markets in Malta and Gozo 2026/27",
+   "url": "https://www.maltainfoguide.com/christmas-markets-in-malta.html"
+  },
+  {
+   "name": "eTurboNews: Christmas and New Year in Malta and Gozo",
+   "url": "https://eturbonews.com/experience-a-mediterranean-christmas-and-new-year-in-malta-and-gozo/"
+  }
+ ]
+}
