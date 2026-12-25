@@ -280,7 +280,6 @@
      },
      "no_map": true,
      "url": "https://moneybase.com/",
-     "image_site": "https://moneybase.com/",
      "image_alt": {
       "en": "Moneybase Invest",
       "mt": "Moneybase Invest",
@@ -295,7 +294,12 @@
        },
        "url": "https://moneybase.com/"
       }
-     ]
+     ],
+     "image": "article-img/best-digital-investing-platforms-malta/moneybase.jpg",
+     "credit": {
+      "site": "moneybase.com",
+      "url": "https://moneybase.com/"
+     }
     },
     {
      "name": "MeDirect",
@@ -354,11 +358,10 @@
      },
      "no_map": true,
      "url": "https://www.bov.com/",
-     "image_site": "https://www.bov.com/",
      "image_alt": {
-      "en": "Bank of Valletta eBrokerage",
-      "mt": "Bank of Valletta eBrokerage",
-      "it": "Bank of Valletta eBrokerage"
+      "en": "Bank of Valletta",
+      "mt": "Bank of Valletta",
+      "it": "Bank of Valletta"
      },
      "actions": [
       {
@@ -369,7 +372,8 @@
        },
        "url": "https://www.bov.com/"
       }
-     ]
+     ],
+     "image_query": "Bank of Valletta"
     },
     {
      "promo": true,
@@ -382,16 +386,15 @@
       "mt": "Gold Supporter",
       "it": "Gold Supporter"
      },
-     "image": "article-img/where-to-buy-currency-gold-silver-malta/minted.jpg",
+     "image": "article-img/best-digital-investing-platforms-malta/minted-xmas.jpg",
      "credit": {
       "own": true,
       "author": "CompareMalta.ai"
      },
-     "image_site": "https://mintedconnect.com/en",
      "image_alt": {
-      "en": "Minted Connect: the unified API for precious metals",
-      "mt": "Minted Connect: API waħda għall-metalli prezzjużi",
-      "it": "Minted Connect: l'API unica per i metalli preziosi"
+      "en": "Minted Connect: season's greetings",
+      "mt": "Minted Connect: xewqat tal-festi",
+      "it": "Minted Connect: auguri di buone feste"
      },
      "text": {
       "en": "This comparison is supported by Minted Connect, the API that lets banks, fintechs and e-commerce platforms offer gold, silver, platinum and palladium to their own customers, with custody in insured vaults and optional delivery of bars and coins.",
@@ -443,7 +446,6 @@
      },
      "no_map": true,
      "url": "https://www.trading212.com/",
-     "image_site": "https://www.trading212.com/",
      "image_alt": {
       "en": "Trading 212",
       "mt": "Trading 212",
@@ -458,7 +460,12 @@
        },
        "url": "https://www.trading212.com/"
       }
-     ]
+     ],
+     "image": "article-img/best-digital-investing-platforms-malta/trading212.jpg",
+     "credit": {
+      "site": "trading212.com",
+      "url": "https://www.trading212.com/invest"
+     }
     },
     {
      "name": "Lightyear",
@@ -517,7 +524,6 @@
      },
      "no_map": true,
      "url": "https://www.revolut.com/en-MT/",
-     "image_site": "https://www.revolut.com/en-MT/",
      "image_alt": {
       "en": "Revolut",
       "mt": "Revolut",
@@ -532,7 +538,12 @@
        },
        "url": "https://www.revolut.com/en-MT/stock-trading/"
       }
-     ]
+     ],
+     "image": "article-img/best-digital-investing-platforms-malta/revolut.jpg",
+     "credit": {
+      "site": "revolut.com",
+      "url": "https://www.revolut.com/en-MT/stock-trading/"
+     }
     },
     {
      "name": "eToro",
