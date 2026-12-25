@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:52:23+00:00",
+ "updated": "2026-12-25T05:54:36+00:00",
  "items": [
   {
    "id": "24ed3ec09596",
@@ -35,6 +35,17 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/036609f85e7ff5131ae2f28db49f94a3a21eeb40-1798176532-26546883-1920x1280.jpg"
   },
   {
+   "id": "6789bf714d64",
+   "title": "All Malta needs for Christmas is love",
+   "url": "https://newsbook.com.mt/en/all-malta-needs-for-christmas-is-love/",
+   "source": "Newsbook",
+   "published": "2026-12-25T05:30:00+00:00",
+   "summary": "At the heart of Christmas is a simple belief: God so loved the world that He came into it as a child. He did not come as an idea, a policy or a show of power. He came as a newborn who needed to be held, fed and protected",
+   "image": "news-img/6789bf714d64.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/24175441/800-x-533-px-2.jpg"
+  },
+  {
    "id": "c2353b1b54d3",
    "title": "Trump to decide 'within weeks' on possible Cuba military action",
    "url": "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064",
@@ -57,6 +68,17 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/62f2014a669f77714dcec1fce2c2c447ea158e66-1798143486-8e8f60cf-1920x1280.jpg"
   },
   {
+   "id": "8116f5ec8ba6",
+   "title": "Watch: President appeals for dialogue and greater solidarity in Christmas message",
+   "url": "https://newsbook.com.mt/en/president-appeals-for-dialogue-and-greater-solidarity-in-christmas-message/",
+   "source": "Newsbook",
+   "published": "2026-12-24T20:00:00+00:00",
+   "summary": "President Myriam Spiteri Debono said that it was a collective duty to be welcoming to one another so that society could become healthier, more united and more solidary in her message for Christmas and the New Year.\nThe p",
+   "image": "news-img/8116f5ec8ba6.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/07/01132658/President-Myriam-Spiteri-Debono-Premju-Papa-Gwanni-XXIII26.jpeg"
+  },
+  {
    "id": "8ae704abdb04",
    "title": "Listen to those who hold different views, President says in Christmas message",
    "url": "https://timesofmalta.com/article/listen-hold-different-views-president-says-christmas-message.1139058",
@@ -66,6 +88,17 @@
    "image": "news-img/8ae704abdb04.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/697db41fc840557eba8cc9fb532a5c2e52f42976-1798130080-cf983398-1920x1280.jpg"
+  },
+  {
+   "id": "1e237832884a",
+   "title": "Watch: Archbishop urges ‘the gift of love and respect’ this Christmas",
+   "url": "https://newsbook.com.mt/en/archbishop-urges-the-gift-of-love-and-respect-this-christmas/",
+   "source": "Newsbook",
+   "published": "2026-12-24T19:00:00+00:00",
+   "summary": "Archbishop Charles Scicluna urged Maltese society to give one another “the gift of love and respect” in a Christmas message which emphasised the importance of a welcoming society.\nThe post Watch: Archbishop urges ‘the gi",
+   "image": "news-img/1e237832884a.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/25102044/Archbishop-Charles-Scicluna-4-218x150.jpg"
   },
   {
    "id": "bd08f895e0c3",
@@ -101,6 +134,39 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/3519ada71bb777871eaac1f51c720b2eb4fb13a9-1798137019-7e26cb86-1920x1280.jpg"
   },
   {
+   "id": "ebf96d361e8d",
+   "title": "Watch: ‘What unites us is greater than what divides us’ – Alex Borg",
+   "url": "https://newsbook.com.mt/en/watch-what-unites-us-is-greater-than-what-divides-us-alex-borg/",
+   "source": "Newsbook",
+   "published": "2026-12-24T18:30:00+00:00",
+   "summary": "Opposition leader Alex Borg has called for unity and solidarity in his Christmas message, urging people to support one another throughout the year.\nThe post Watch: ‘What unites us is greater than what divides us’ – Alex ",
+   "image": "news-img/ebf96d361e8d.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/24130911/Alex-Borg-messagg-milied.jpg"
+  },
+  {
+   "id": "4f70d02ff6d3",
+   "title": "The Archbishop’s liturgical celebrations for the Christmas period",
+   "url": "https://newsbook.com.mt/en/the-archbishops-liturgical-celebrations-for-the-christmas-period/",
+   "source": "Newsbook",
+   "published": "2026-12-24T17:40:01+00:00",
+   "summary": "As is custom, the Christmas period will see Archbishop Charles Scicluna lead a series of liturgical celebrations that commence on Christmas Eve and which will be open to the public.\nThe post The Archbishop’s liturgical c",
+   "image": "news-img/4f70d02ff6d3.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/24183932/79-Quddiesa-Nofsillejl-251225-Ian-Noel-Pace-Arcidjocesi-ta-Malta.jpg"
+  },
+  {
+   "id": "64c58ae27fa1",
+   "title": "15-year-old girl reported missing",
+   "url": "https://newsbook.com.mt/en/15-year-old-girl-reported-missing-5/",
+   "source": "Newsbook",
+   "published": "2026-12-24T17:12:58+00:00",
+   "summary": "The police are asking for the public’s assistance after a 15-year-old girl was reported missing.\nThe post 15-year-old girl reported missing appeared first on Newsbook.",
+   "image": "news-img/64c58ae27fa1.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/24181229/Clipboard_12-24-2026_01.jpg"
+  },
+  {
    "id": "6e2b185c8276",
    "title": "15-Year-Old Girl Reported Missing After Last Being Seen In Iklin | Lovin Malta",
    "url": "https://lovinmalta.com/news/15-year-old-girl-reported-missing-after-last-being-seen-in-iklin/",
@@ -132,6 +198,17 @@
    "image": "news-img/d48005c421ff.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-24T164744.109-1024x536.jpg"
+  },
+  {
+   "id": "fe61ee86adbe",
+   "title": "Pharmacies open on Friday 25 December",
+   "url": "https://newsbook.com.mt/en/pharmacies-open-on-friday-25-december/",
+   "source": "Newsbook",
+   "published": "2026-12-24T15:00:00+00:00",
+   "summary": "Pharmacies are open between 9am and 12pm and from 4pm to 7pm\nThe post Pharmacies open on Friday 25 December appeared first on Newsbook.",
+   "image": "news-img/fe61ee86adbe.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/04/07152140/Pharmacy-1024x576.jpg"
   },
   {
    "id": "ba3de96a0fce",
@@ -189,6 +266,17 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/0f244f1e6cd6c89e0ef6ece558f7f69a4c1d930d-1798120903-a9181c89-1920x1280.jpeg"
   },
   {
+   "id": "3eda45eb9f86",
+   "title": "Franciscan friars celebrate Christmas with a message of unity in diversity",
+   "url": "https://newsbook.com.mt/en/franciscan-friars-celebrate-christmas-with-a-message-of-unity-in-diversity/",
+   "source": "Newsbook",
+   "published": "2026-12-24T14:05:27+00:00",
+   "summary": "Franciscan friars serving different Catholic communities in Malta and Gozo have shared Christmas greetings in several languages, reflecting the growing diversity within the Church.\nThe post Franciscan friars celebrate Ch",
+   "image": "news-img/3eda45eb9f86.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2023/01/03135802/IMG-20230103-WA0003.jpg"
+  },
+  {
    "id": "314ad5bb3840",
    "title": "Loneliness accounts for nearly a third of calls to Malta’s welfare helplines",
    "url": "https://timesofmalta.com/article/minister-urges-experiencing-loneliness-reach-christmas.1139049",
@@ -222,6 +310,17 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-24T130623.932-1024x536.jpg"
   },
   {
+   "id": "5752d291250d",
+   "title": "Prison guard arrested over suspected smuggling of mobile phones into prison",
+   "url": "https://newsbook.com.mt/en/prison-guard-arrested-over-suspected-smuggling-of-mobile-phones-into-prison/",
+   "source": "Newsbook",
+   "published": "2026-12-24T13:07:23+00:00",
+   "summary": "Sources close to the investigation told Newsbook Malta that a correctional officer was arrested on Christmas Eve on suspicion of smuggling mobile phones into prison.\nThe post Prison guard arrested over suspected smugglin",
+   "image": "news-img/5752d291250d.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2024/10/03104647/Corradino-prison-Kordin-Habs-2.jpg"
+  },
+  {
    "id": "5c5a9c9d266e",
    "title": "'No one should spend Christmas hungry or alone': burger joint offers free meals",
    "url": "https://timesofmalta.com/article/no-one-spend-christmas-hungry-alone-burger-joint-offers-free-meals.1139048",
@@ -242,6 +341,17 @@
    "image": "news-img/1371c6be8210.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/03786c338f078a6b730498a29cec57da3ff3f401-1798115064-3af36aa0-1920x1280.jpg"
+  },
+  {
+   "id": "c864a4ac40e6",
+   "title": "President urges Maltese living abroad to keep their language alive",
+   "url": "https://newsbook.com.mt/en/president-urges-maltese-living-abroad-to-keep-their-language-alive/",
+   "source": "Newsbook",
+   "published": "2026-12-24T12:01:35+00:00",
+   "summary": "President Myriam Spiteri Debono has called on the Maltese diaspora to preserve its language, culture and traditions in her Christmas and New Year message.\nThe post President urges Maltese living abroad to keep their lang",
+   "image": "news-img/c864a4ac40e6.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/24125740/pr262219a.jpeg"
   },
   {
    "id": "8fe766497f40",
@@ -462,6 +572,116 @@
    "image": "news-img/0e247decb57c.jpg",
    "topic": "Tech",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/pexels-ddoneo-11710137.jpg"
+  },
+  {
+   "id": "262494262789",
+   "title": "L-Istrina bov piggy bank campaign enters its final stage",
+   "url": "https://newsbook.com.mt/en/l-istrina-bov-piggy-bank-campaign-enters-its-final-stage/",
+   "source": "Newsbook Business",
+   "published": "2026-12-16T11:35:57+00:00",
+   "summary": "President of Malta visits BOV Centre as employees volunteer to count donations\nThe post L-Istrina bov piggy bank campaign enters its final stage appeared first on Newsbook.",
+   "image": "news-img/262494262789.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/16122052/BOV-IMG-3-603x420.jpg"
+  },
+  {
+   "id": "8a9afc63e561",
+   "title": "BOV puts customer dignity at the heart of dementia support",
+   "url": "https://newsbook.com.mt/en/bov-puts-customer-dignity-at-the-heart-of-dementia-support/",
+   "source": "Newsbook Business",
+   "published": "2026-12-14T17:32:09+00:00",
+   "summary": "Forty-two Bank of Valletta (BOV) employees took part in two dementia awareness sessions delivered in partnership with the Malta Dementia Society.\nThe post BOV puts customer dignity at the heart of dementia support appear",
+   "image": "news-img/8a9afc63e561.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14182241/PR-Image-04-1-747x420.jpg"
+  },
+  {
+   "id": "fc87b5158292",
+   "title": "Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headquarters",
+   "url": "https://newsbook.com.mt/en/atlas-insurance-supports-refurbishment-of-din-l-art-helwas-valletta-headquarters/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T14:18:35+00:00",
+   "summary": "Atlas Insurance directors recently joined Din l-Art Ħelwa in marking the completion of refurbishment works at its premises in Valletta.\nThe post Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headqu",
+   "image": "news-img/fc87b5158292.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09151249/PR-Atlas-Insurance.jpg"
+  },
+  {
+   "id": "e87284d8a84e",
+   "title": "APS highlights strength of relationship banking for Maltese businesses",
+   "url": "https://newsbook.com.mt/en/aps-highlights-strength-of-relationship-banking-for-maltese-businesses/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T10:03:16+00:00",
+   "summary": "APS Bank has reported significant growth across its commercial banking business, with business lending and business deposits\nThe post APS highlights strength of relationship banking for Maltese businesses appeared first ",
+   "image": "news-img/e87284d8a84e.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09110212/20260616-MAR-PR-69-APS-highlights-strength-of-relationship-banking-for-Maltese-businesses.jpg"
+  },
+  {
+   "id": "16ef2d029993",
+   "title": "Fenech & Fenech and Fenlex launch the Innovation Lab to build the future of Maltese legal and professional services",
+   "url": "https://newsbook.com.mt/en/fenech-fenech-and-fenlex-launch-the-innovation-lab-to-build-the-future-of-maltese-legal-and-professional-services/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T08:55:31+00:00",
+   "summary": "Fenech & Fenech Advocates and Fenlex have launched the Innovation Lab, a dedicated team of lawyers, professionals, software engineers and technologists that manages, designs and builds operational and legal technology de",
+   "image": "news-img/16ef2d029993.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09095444/sasun-bughdaryan-zbQ5UaREHx4-unsplash-scaled.jpg"
+  },
+  {
+   "id": "d6a7a929c736",
+   "title": "SiGMA Group lays off around 200 employees worldwide, including in Malta",
+   "url": "https://newsbook.com.mt/en/sigma-group-lays-off-around-200-employees-worldwide-including-in-malta/",
+   "source": "Newsbook Business",
+   "published": "2026-12-07T16:06:06+00:00",
+   "summary": "SiGMA Group has laid off around 200 employees worldwide, including a number of staff in Malta, in a global restructuring announced just weeks before Christmas, Newsbook Malta is informed. \nThe post SiGMA Group lays off a",
+   "image": "news-img/d6a7a929c736.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/01123008/SiGMA-Euro-Med-MMH-6-scaled.jpg"
+  },
+  {
+   "id": "45febfb470f5",
+   "title": "BOV named The Banker’s Bank of the Year 2026 for Malta",
+   "url": "https://newsbook.com.mt/en/bov-named-the-bankers-bank-of-the-year-2026-for-malta/",
+   "source": "Newsbook Business",
+   "published": "2026-12-04T15:51:54+00:00",
+   "summary": "Bank of Valletta has been named Bank of The Year 2026 for Malta by The Banker, the international banking publication of the Financial Times Group.\nThe post BOV named The Banker’s Bank of the Year 2026 for Malta appeared ",
+   "image": "news-img/45febfb470f5.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04164348/Pr-BOV-Bank-of-the-year-awards.jpg"
+  },
+  {
+   "id": "ab2cbc59bb38",
+   "title": "Farsons announces Chairman’s planned retirement and succession",
+   "url": "https://newsbook.com.mt/en/farsons-announces-chairmans-planned-retirement-and-succession/",
+   "source": "Newsbook Business",
+   "published": "2026-12-03T07:02:35+00:00",
+   "summary": "The Board has appointed Mr David Valenzia as Chairman-designate. \nThe post Farsons announces Chairman’s planned retirement and succession appeared first on Newsbook.",
+   "image": "news-img/ab2cbc59bb38.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/03075955/Simonds-Farsons-Chairman.jpg"
+  },
+  {
+   "id": "6f20567905d8",
+   "title": "IOM Malta trains 141 fleet operators, couriers and drivers",
+   "url": "https://newsbook.com.mt/en/iom-malta-trains-141-fleet-operators-couriers-and-drivers/",
+   "source": "Newsbook Business",
+   "published": "2026-12-02T09:23:29+00:00",
+   "summary": "The International Organisation for Migration (IOM), the UN Migration Agency, has completed a year-long programme supported by the Bolt Urban Fund to improve the integration of migrant workers in Malta’s ride-hailing and ",
+   "image": "news-img/6f20567905d8.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02102045/20261116_105512.jpg"
+  },
+  {
+   "id": "9d5608c60ae7",
+   "title": "Silvio Debono receives Lifetime Achievement Award for contribution to Malta’s tourism industry",
+   "url": "https://newsbook.com.mt/en/silvio-debono-receives-lifetime-achievement-award-for-contribution-to-maltas-tourism-industry/",
+   "source": "Newsbook Business",
+   "published": "2026-11-27T09:19:21+00:00",
+   "summary": "db Group Founder and Chairman Silvio Debono has received the MARE NOSTRUM Lifetime Achievement Award at the Mediterranean Tourism Awards 2026, in recognition of more than four decades of entrepreneurship and investment i",
+   "image": "news-img/9d5608c60ae7.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/27095040/Silvio-Debono-award.jpeg"
   }
  ]
 }
