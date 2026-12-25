@@ -359,9 +359,9 @@
      "no_map": true,
      "url": "https://www.bov.com/",
      "image_alt": {
-      "en": "Bank of Valletta",
-      "mt": "Bank of Valletta",
-      "it": "Bank of Valletta"
+      "en": "Bank of Valletta headquarters in Santa Venera",
+      "mt": "Il-kwartieri ġenerali tal-Bank of Valletta f'Santa Venera",
+      "it": "La sede di Bank of Valletta a Santa Venera"
      },
      "actions": [
       {
@@ -373,7 +373,7 @@
        "url": "https://www.bov.com/"
       }
      ],
-     "image_query": "Bank of Valletta"
+     "image_query": "File:BOV headquarters in Santa Venera 4.jpg"
     },
     {
      "promo": true,
