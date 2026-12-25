@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:40:54+00:00",
+ "updated": "2026-12-25T05:51:54+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -64,8 +64,8 @@
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0707,
-   "change_pct": 0.24
+   "price": 1.0711,
+   "change_pct": 0.28
   },
   {
    "name": "FTSE MIB",
@@ -126,20 +126,20 @@
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 46413,
-   "change_pct": 4.8
+   "price": 46393,
+   "change_pct": 4.1
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1469.85,
-   "change_pct": 2.26
+   "price": 1469.72,
+   "change_pct": 1.92
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 57.56,
-   "change_pct": 3.79
+   "price": 57.59,
+   "change_pct": 3.47
   }
  ],
  "mse": [
