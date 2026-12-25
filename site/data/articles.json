@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-25T05:54:59+00:00",
+ "updated": "2026-12-25T06:22:11+00:00",
  "items": [
+  {
+   "slug": "best-digital-investing-platforms-malta",
+   "date": "2026-12-25T06:30:00+00:00",
+   "topic": {
+    "en": "Money",
+    "mt": "Flus",
+    "it": "Soldi"
+   },
+   "title": {
+    "en": "Malta's best digital investing platforms: eight apps compared on fees, markets and protection",
+    "mt": "L-aħjar pjattaformi diġitali tal-investiment f'Malta: tmien apps imqabbla fuq miżati, swieq u protezzjoni",
+    "it": "Le migliori piattaforme digitali di investimento a Malta: otto app a confronto su costi, mercati e tutele"
+   },
+   "summary": {
+    "en": "Three platforms licensed in Malta and five European apps you can use from here. Orders start at €0 on Trading 212, €1 on Lightyear and Revolut and €1.25 on Moneybase and Interactive Brokers. Here is what each one costs, what you can buy and who protects your money.",
+    "mt": "Tliet pjattaformi liċenzjati f'Malta u ħames apps Ewropej li tista' tuża minn hawn. L-ordnijiet jibdew minn €0 fuq Trading 212, €1 fuq Lightyear u Revolut u €1.25 fuq Moneybase u Interactive Brokers. Hawn kemm tiswa kull waħda, x'tista' tixtri u min jipproteġi flusek.",
+    "it": "Tre piattaforme autorizzate a Malta e cinque app europee utilizzabili da qui. Gli ordini partono da 0 euro su Trading 212, 1 euro su Lightyear e Revolut e 1,25 euro su Moneybase e Interactive Brokers. Ecco quanto costa ciascuna, cosa puoi comprare e chi tutela il tuo denaro."
+   },
+   "hero_image": "article-img/best-digital-investing-platforms-malta/hero.jpg?v=72fd2de6",
+   "hero_credit": {
+    "author": "Frank Vincentz",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Pjazza_Kastilja_-_Borza_ta%27_Malta_01_ies.jpg",
+    "file": "File:Malta - Valletta - Pjazza Kastilja - Borza ta' Malta 01 ies.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "Minted Connect",
+    "gold": true,
+    "card": false,
+    "url": "https://mintedconnect.com/en?utm_source=comparemalta&utm_medium=article&utm_campaign=investing",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Discover Minted Connect",
+     "mt": "Skopri Minted Connect",
+     "it": "Scopri Minted Connect"
+    },
+    "text": {
+     "en": "This article is supported by Minted Connect, the unified API for precious metals.",
+     "mt": "Dan l-artiklu huwa appoġġjat minn Minted Connect, l-API waħda għall-metalli prezzjużi.",
+     "it": "Questo articolo è sostenuto da Minted Connect, l'API unica per i metalli preziosi."
+    }
+   },
+   "author": "Patricia Van Der Boer"
+  },
   {
    "slug": "where-malta-eats-this-week-2026-12-24",
    "date": "2026-12-24T10:30:00+00:00",

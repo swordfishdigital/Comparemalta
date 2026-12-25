@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-25T05:55:03+00:00
+Last updated: 2026-12-25T06:22:15+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [Malta's best digital investing platforms: eight apps compared on fees, markets and protection](https://comparemalta.ai/en/articles/best-digital-investing-platforms-malta/) (2026-12-25)
 - [Where Malta eats this week: 4 new MICHELIN picks (24 December)](https://comparemalta.ai/en/articles/where-malta-eats-this-week-2026-12-24/) (2026-12-24)
 - [Money Health: a free 3-minute check that scores your budget from 1 to 100](https://comparemalta.ai/en/articles/money-health-free-money-score-malta/) (2026-12-24)
 - [Malta's 10 most beautiful boutique hotels](https://comparemalta.ai/en/articles/10-most-beautiful-boutique-hotels-in-malta/) (2026-12-23)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Malta's 10 best fintechs right now, from Revolut to Moneybase](https://comparemalta.ai/en/articles/best-fintechs-malta/) (2026-12-03)
 - [New to Malta? Seven things to sort out in your first months](https://comparemalta.ai/en/articles/seven-tips-moving-to-malta/) (2026-12-02)
 - [The best business account in Malta? We scored eight, from wamo to BOV](https://comparemalta.ai/en/articles/best-business-account-malta/) (2026-11-29)
-- [Malta's eight best rooftops, from Valletta to Mellieħa](https://comparemalta.ai/en/articles/best-rooftops-malta/) (2026-11-27)
