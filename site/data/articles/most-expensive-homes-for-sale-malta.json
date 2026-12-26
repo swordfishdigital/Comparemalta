@@ -138,9 +138,14 @@
       "mt": "Landmark palazzo on 7,200 sqm of land, Wardija",
       "it": "Landmark palazzo on 7,200 sqm of land, Wardija"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/DHL/listings/dhlp000254501_P000254501A.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/8-bedroom-palazzo-for-sale-wardija-4122532301899334906",
-     "image_min_w": 340
+     "image_site": "https://dhalia.b-cdn.net/remind/P000254501A.jpg",
+     "image_credit_url": "https://www.dhalia.com/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/02.jpg",
+     "credit": {
+      "site": "dhalia.com",
+      "url": "https://www.dhalia.com/"
+     }
     },
     {
      "name": "3. Corner villa with a triple-height hall",
@@ -186,9 +191,14 @@
       "mt": "Corner villa with a triple-height hall, Swieqi",
       "it": "Corner villa with a triple-height hall, Swieqi"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/ZAN/listings/zan51415_20210429220811608b122be55a4.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/10-bedroom-detached-villa-for-sale-swieqi-4122532301898838763",
-     "image_min_w": 340
+     "image_site": "https://www.zanzihomes.com/web/uploads/property/51216/20210429220811608b122be55a4.jpeg",
+     "image_credit_url": "https://www.zanzihomes.com/property-detail/51216/detached-villa-in-swieqi-ref-51415",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/03.jpg",
+     "credit": {
+      "site": "zanzihomes.com",
+      "url": "https://www.zanzihomes.com/property-detail/51216/detached-villa-in-swieqi-ref-51415"
+     }
     },
     {
      "name": "4. Converted house of character on a 7,000 sqm plot",
@@ -234,9 +244,14 @@
       "mt": "Converted house of character on a 7,000 sqm plot, Mġarr",
       "it": "Converted house of character on a 7,000 sqm plot, Mġarr"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/SGM/listings/sgmshc469401_70a1f6e9-52b9-42c9-b777-2aa786d10015.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/4-bedroom-house-of-character-for-sale-mgarr-4122532301899285238",
-     "image_min_w": 340
+     "image_site": "https://cdn.reapcrm.com/media/images/ClientImages/EngelVolkers/propertyImages/70a1f6e9-52b9-42c9-b777-2aa786d10015.jpg",
+     "image_credit_url": "https://saragrech.com/property/shc469401/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/04.jpg",
+     "credit": {
+      "site": "saragrech.com",
+      "url": "https://saragrech.com/property/shc469401/"
+     }
     },
     {
      "name": "5. Detached palazzo in 10,000 sqm of gardens",
@@ -287,9 +302,14 @@
       "mt": "Detached palazzo in 10,000 sqm of gardens, Wardija",
       "it": "Detached palazzo in 10,000 sqm of gardens, Wardija"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/FSR/listings/fsr917066_4d3c8648-7300-4690-bcaa-4648d3c0648d.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/6-bedroom-house-for-sale-wardija-4122532301899086947",
-     "image_min_w": 340
+     "image_site": "https://franksalt.com.mt/property/917066/",
+     "image_credit_url": "https://franksalt.com.mt/property/917066/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/05.jpg",
+     "credit": {
+      "site": "franksalt.com.mt",
+      "url": "https://franksalt.com.mt/property/917066/"
+     }
     },
     {
      "name": "6. Sea-view villa with a corner infinity pool",
@@ -335,8 +355,8 @@
       "mt": "Sea-view villa with a corner infinity pool, Madliena",
       "it": "Sea-view villa with a corner infinity pool, Madliena"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/BLR/listings/blr815683_815683_20260106174117481344.jpeg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/4-bedroom-villa-for-sale-madliena-4122532301899204636",
+     "image_site": "https://belair.com.mt/property/815683/",
+     "image_credit_url": "https://belair.com.mt/property/815683/",
      "image_min_w": 340
     },
     {
@@ -383,9 +403,14 @@
       "mt": "Two-house country estate on 11,400 sqm, Għargħur",
       "it": "Two-house country estate on 11,400 sqm, Għargħur"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/SGM/listings/sgmw02bfwg_1978f973-c341-45e1-b82e-7e6ec7354501.jpeg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/6-bedroom-house-of-character-for-sale-gharghur-4122532301898848537",
-     "image_min_w": 340
+     "image_site": "https://cdn.reapcrm.com/media/images/ClientImages/EngelVolkers/propertyImages/1978f973-c341-45e1-b82e-7e6ec7354501.jpeg",
+     "image_credit_url": "https://saragrech.com/property/w-02bfwg/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/07.jpg",
+     "credit": {
+      "site": "saragrech.com",
+      "url": "https://saragrech.com/property/w-02bfwg/"
+     }
     },
     {
      "name": "8. Santa Maria Estate villa with a cascade pool",
@@ -436,9 +461,14 @@
       "mt": "Santa Maria Estate villa with a cascade pool, Mellieħa",
       "it": "Santa Maria Estate villa with a cascade pool, Mellieħa"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/ZAN/listings/zan13808_201712201204355a3a43c39a126.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/4-bedroom-detached-villa-for-sale-mellieha-4122532301898838116",
-     "image_min_w": 340
+     "image_site": "https://www.zanzihomes.com/web/uploads/property/13609/201712201204355a3a43c39a126.jpg",
+     "image_credit_url": "https://www.zanzihomes.com/property-detail/13609/detached-villa-in-mellieha-ref-13808",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/08.jpg",
+     "credit": {
+      "site": "zanzihomes.com",
+      "url": "https://www.zanzihomes.com/property-detail/13609/detached-villa-in-mellieha-ref-13808"
+     }
     },
     {
      "name": "9. Six-bedroom villa near the Mellieħa seafront",
@@ -489,9 +519,14 @@
       "mt": "Six-bedroom villa near the Mellieħa seafront, Mellieħa",
       "it": "Six-bedroom villa near the Mellieħa seafront, Mellieħa"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/SGM/listings/sgmw02hxzb_64e89d1c-3f17-491d-8f62-e41fe3d90e7e.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/6-bedroom-detached-villa-for-sale-mellieha-4122532301898791975",
-     "image_min_w": 340
+     "image_site": "https://cdn.reapcrm.com/media/images/ClientImages/EngelVolkers/propertyImages/64e89d1c-3f17-491d-8f62-e41fe3d90e7e.jpg",
+     "image_credit_url": "https://saragrech.com/property/w-02hxzb/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/09.jpg",
+     "credit": {
+      "site": "saragrech.com",
+      "url": "https://saragrech.com/property/w-02hxzb/"
+     }
     },
     {
      "name": "10. Bungalow on 1.9 tumoli with a 12-car garage",
@@ -533,13 +568,18 @@
       }
      ],
      "image_alt": {
-      "en": "Bungalow on 1.9 tumoli with a 12-car garage, Mellieħa",
-      "mt": "Bungalow on 1.9 tumoli with a 12-car garage, Mellieħa",
-      "it": "Bungalow on 1.9 tumoli with a 12-car garage, Mellieħa"
+      "en": "Mellieħa Bay and village",
+      "mt": "Il-Bajja u r-raħal tal-Mellieħa",
+      "it": "La baia e il paese di Mellieħa"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/RTG/listings/l_28587c13eb2640099fc5898591239954-1.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/4-bedroom-detached-bungalow-for-sale-mellieha-4122532301899284232",
-     "image_min_w": 340
+     "image_query": "File:View of Mellieha Bay and Village.JPG",
+     "image": "article-img/most-expensive-homes-for-sale-malta/10.jpg",
+     "credit": {
+      "author": "Yarah",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Mellieha_Bay_and_Village.JPG",
+      "file": "File:View of Mellieha Bay and Village.JPG"
+     }
     },
     {
      "name": "11. Villa bungalow with tennis courts on 3,000 sqm",
@@ -581,13 +621,18 @@
       }
      ],
      "image_alt": {
-      "en": "Villa bungalow with tennis courts on 3,000 sqm, San Pawl tat-Targa",
-      "mt": "Villa bungalow with tennis courts on 3,000 sqm, San Pawl tat-Targa",
-      "it": "Villa bungalow with tennis courts on 3,000 sqm, San Pawl tat-Targa"
+      "en": "San Pawl tat-Targa",
+      "mt": "San Pawl tat-Targa",
+      "it": "San Pawl tat-Targa"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/EXC/listings/exc3168_2_3168.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/5-bedroom-villa-for-sale-san-pawl-tat-targa-4122532301899264906",
-     "image_min_w": 340
+     "image_query": "File:San Pawl tat-Targa Naxxar.jpg",
+     "image": "article-img/most-expensive-homes-for-sale-malta/11.jpg",
+     "credit": {
+      "author": "NickGeorge1993",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:San_Pawl_tat-Targa_Naxxar.jpg",
+      "file": "File:San Pawl tat-Targa Naxxar.jpg"
+     }
     },
     {
      "name": "12. Hilltop home with 10,000 sqm of land",
@@ -633,9 +678,14 @@
       "mt": "Hilltop home with 10,000 sqm of land, Għargħur",
       "it": "Hilltop home with 10,000 sqm of land, Għargħur"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/FSR/listings/fsr043728_203977de-6cb4-4200-930d-4bfdaa839e40.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/5-bedroom-house-of-character-for-sale-gharghur-4122532301899153369",
-     "image_min_w": 340
+     "image_site": "https://franksalt.com.mt/property/043728/",
+     "image_credit_url": "https://franksalt.com.mt/property/043728/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/12.jpg",
+     "credit": {
+      "site": "franksalt.com.mt",
+      "url": "https://franksalt.com.mt/property/043728/"
+     }
     },
     {
      "name": "13. Palazzo Stagno, a Grade 1 palazzo from 1589",
@@ -686,9 +736,14 @@
       "mt": "Palazzo Stagno, a Grade 1 palazzo from 1589, Qormi",
       "it": "Palazzo Stagno, a Grade 1 palazzo from 1589, Qormi"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/PFR/listings/pfrsplz15715_6970e7c12634a.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/4-bedroom-palazzo-for-sale-qormi-4122532301899210161",
-     "image_min_w": 340
+     "image_query": "File:Palazzo Stagno, Qormi, Malta.jpeg",
+     "image": "article-img/most-expensive-homes-for-sale-malta/13.jpg",
+     "credit": {
+      "author": "Continentaleurope",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Palazzo_Stagno,_Qormi,_Malta.jpeg",
+      "file": "File:Palazzo Stagno, Qormi, Malta.jpeg"
+     }
     },
     {
      "name": "14. Six-level villa with a private bowling alley",
@@ -734,9 +789,14 @@
       "mt": "Six-level villa with a private bowling alley, Madliena",
       "it": "Six-level villa with a private bowling alley, Madliena"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/BRR/listings/027298_20250113140935625208_orig.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/4-bedroom-detached-villa-for-sale-madliena-4122532301899052289",
-     "image_min_w": 340
+     "image_site": "https://focus.bre.com.mt/Files/Property/P02/P0272/P027298/027298_20250113140935625208_orig.jpg",
+     "image_credit_url": "https://www.bre.com.mt/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/14.jpg",
+     "credit": {
+      "site": "bre.com.mt",
+      "url": "https://www.bre.com.mt/"
+     }
     },
     {
      "name": "15. Restored townhouse over Spinola Bay",
@@ -778,13 +838,18 @@
       }
      ],
      "image_alt": {
-      "en": "Restored townhouse over Spinola Bay, St Julian's",
-      "mt": "Restored townhouse over Spinola Bay, St Julian's",
-      "it": "Restored townhouse over Spinola Bay, St Julian's"
+      "en": "Spinola Bay, the view from this townhouse",
+      "mt": "Spinola Bay, il-veduta minn dan it-townhouse",
+      "it": "Spinola Bay, la vista da questa casa"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/PFR/listings/pfrstwh24254_69a175a00a145.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/4-bedroom-town-house-for-sale-st-julians-4122532301899227258",
-     "image_min_w": 340
+     "image_query": "File:Malta, Spinola Bay.jpg",
+     "image": "article-img/most-expensive-homes-for-sale-malta/15.jpg",
+     "credit": {
+      "author": "Boguslaw Garbacz",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta,_Spinola_Bay.jpg",
+      "file": "File:Malta, Spinola Bay.jpg"
+     }
     },
     {
      "name": "16. Palazzo with a private chapel on 4,200 sqm",
@@ -830,9 +895,14 @@
       "mt": "Palazzo with a private chapel on 4,200 sqm, Qormi",
       "it": "Palazzo with a private chapel on 4,200 sqm, Qormi"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/SGM/listings/sgmw01cq73_d4d16eb0-a06d-4be6-835e-1f5038cd669e.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/8-bedroom-palazzo-for-sale-qormi-4122532301898825227",
-     "image_min_w": 340
+     "image_site": "https://cdn.reapcrm.com/media/images/ClientImages/EngelVolkers/propertyImages/d4d16eb0-a06d-4be6-835e-1f5038cd669e.jpg",
+     "image_credit_url": "https://saragrech.com/property/w-01cq73/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/16.jpg",
+     "credit": {
+      "site": "saragrech.com",
+      "url": "https://saragrech.com/property/w-01cq73/"
+     }
     },
     {
      "name": "17. Converted farmhouse on 8,400 sqm",
@@ -878,9 +948,14 @@
       "mt": "Converted farmhouse on 8,400 sqm, Siġġiewi",
       "it": "Converted farmhouse on 8,400 sqm, Siġġiewi"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/ZAN/listings/zan70027_2023082513312964e8911100be9.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/5-bedroom-farm-house-for-sale-siggiewi-4122532301899309314",
-     "image_min_w": 340
+     "image_site": "https://www.zanzihomes.com/web/uploads/property/69828/2023082513312964e8911100be9.jpg",
+     "image_credit_url": "https://www.zanzihomes.com/property-detail/69828/farmhouse-in-siggiewi-ref-70027",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/17.jpg",
+     "credit": {
+      "site": "zanzihomes.com",
+      "url": "https://www.zanzihomes.com/property-detail/69828/farmhouse-in-siggiewi-ref-70027"
+     }
     },
     {
      "name": "18. Fifteenth-century palazzo with an 18.6 m tower",
@@ -926,9 +1001,14 @@
       "mt": "Fifteenth-century palazzo with an 18.6 m tower, Qormi",
       "it": "Fifteenth-century palazzo with an 18.6 m tower, Qormi"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/EXC/listings/exc3906_2_3906.jpg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/3-bedroom-palazzo-for-sale-qormi-4122532301898294783",
-     "image_min_w": 340
+     "image_query": "File:Casal Fornaro 06.jpg",
+     "image": "article-img/most-expensive-homes-for-sale-malta/18.jpg",
+     "credit": {
+      "author": "Continentaleurope",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Casal_Fornaro_06.jpg",
+      "file": "File:Casal Fornaro 06.jpg"
+     }
     },
     {
      "name": "19. Country home with stables on 6,000 sqm",
@@ -974,9 +1054,14 @@
       "mt": "Country home with stables on 6,000 sqm, Burmarrad",
       "it": "Country home with stables on 6,000 sqm, Burmarrad"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/FSR/listings/fsr924502_7bc63917-65e6-419b-92b8-b6f42df134f1.jpeg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/5-bedroom-farm-house-for-sale-burmarrad-4122532301899190979",
-     "image_min_w": 340
+     "image_site": "https://franksalt.com.mt/property/924502/",
+     "image_credit_url": "https://franksalt.com.mt/property/924502/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/19.jpg",
+     "credit": {
+      "site": "franksalt.com.mt",
+      "url": "https://franksalt.com.mt/property/924502/"
+     }
     },
     {
      "name": "20. Valley estate on 20,000 sqm",
@@ -1027,9 +1112,14 @@
       "mt": "Valley estate on 20,000 sqm, Wardija",
       "it": "Valley estate on 20,000 sqm, Wardija"
      },
-     "image_site": "https://www.propertymarket.com.mt/wp-content/plugins/property-market/files/PER/listings/perhc700494_HC700494_20260803100050354628.jpeg",
-     "image_credit_url": "https://www.propertymarket.com.mt/view/3-bedroom-farm-house-for-sale-wardija-4122532301899291054",
-     "image_min_w": 340
+     "image_site": "https://www.perry.com.mt/content/uploads/feed-images/HC700494_20260803100050354628.jpeg",
+     "image_credit_url": "https://www.perry.com.mt/",
+     "image_min_w": 340,
+     "image": "article-img/most-expensive-homes-for-sale-malta/20.jpg",
+     "credit": {
+      "site": "perry.com.mt",
+      "url": "https://www.perry.com.mt/"
+     }
     }
    ]
   },
@@ -1063,9 +1153,9 @@
     "it": "Come abbiamo fatto la classifica"
    },
    "intro": {
-    "en": "We searched Property Market, Malta's property portal, on 26 December 2026 for homes for sale (houses and villas, palazzos and houses of character, bungalows, apartments, penthouses and maisonettes) sorted by highest price. We left out land, commercial property, whole apartment blocks and development projects, and one listing whose price looked like a typing error. Where the same home was listed by more than one agency, we matched them by description and photos and counted it once.\nThese are asking prices set by sellers and agents, not sale prices: homes at this level often sell for less, or come off the market unsold. Photos belong to the agencies and are shown with a link to each listing. CompareMalta.ai is not paid by Property Market or any of the agencies named.",
-    "mt": "Fittixna fuq Property Market, il-portal tal-proprjetà ta' Malta, fis-26 ta' Diċembru 2026 għal djar għall-bejgħ (djar u villel, palazzi u djar tal-karattru, bungalows, appartamenti, penthouses u maisonettes) skont l-ogħla prezz. Ħallejna barra art, proprjetà kummerċjali, blokki sħaħ ta' appartamenti u proġetti ta' żvilupp, u elenkar wieħed li l-prezz tiegħu deher żball tat-tajpjar. Fejn l-istess dar kienet elenkata minn aktar minn aġenzija waħda, qbilnihom bid-deskrizzjoni u r-ritratti u għoddejniha darba.\nDawn huma prezzijiet mitluba mill-bejjiegħa u l-aġenti, mhux prezzijiet tal-bejgħ: djar f'dan il-livell spiss jinbiegħu għal inqas, jew jitneħħew mis-suq mingħajr ma jinbiegħu. Ir-ritratti huma tal-aġenziji u jidhru b'link għal kull elenkar. CompareMalta.ai mhux imħallas minn Property Market jew minn xi waħda mill-aġenziji msemmija.",
-    "it": "Abbiamo cercato su Property Market, il portale immobiliare di Malta, il 26 dicembre 2026 le case in vendita (case e ville, palazzi e case di carattere, bungalow, appartamenti, attici e maisonette) ordinate per prezzo più alto. Abbiamo escluso terreni, immobili commerciali, interi palazzi di appartamenti e progetti di sviluppo, oltre a un annuncio il cui prezzo sembrava un errore di battitura. Quando la stessa casa era pubblicata da più agenzie, l'abbiamo riconosciuta da descrizione e foto e contata una volta.\nSono prezzi richiesti da venditori e agenti, non prezzi di vendita: a questo livello le case spesso si vendono a meno o escono dal mercato invendute. Le foto appartengono alle agenzie e sono mostrate con un link a ogni annuncio. CompareMalta.ai non è pagato da Property Market né dalle agenzie citate."
+    "en": "We searched Property Market, Malta's property portal, on 26 December 2026 for homes for sale (houses and villas, palazzos and houses of character, bungalows, apartments, penthouses and maisonettes) sorted by highest price. We left out land, commercial property, whole apartment blocks and development projects, and one listing whose price looked like a typing error. Where the same home was listed by more than one agency, we matched them by description and photos and counted it once.\nThese are asking prices set by sellers and agents, not sale prices: homes at this level often sell for less, or come off the market unsold. Photos come from the agencies' own websites and are credited to them; where we could not get a listing photo we show the area or, for Palazzo Stagno, a free-licence photo of the building. CompareMalta.ai is not paid by Property Market or any of the agencies named.",
+    "mt": "Fittixna fuq Property Market, il-portal tal-proprjetà ta' Malta, fis-26 ta' Diċembru 2026 għal djar għall-bejgħ (djar u villel, palazzi u djar tal-karattru, bungalows, appartamenti, penthouses u maisonettes) skont l-ogħla prezz. Ħallejna barra art, proprjetà kummerċjali, blokki sħaħ ta' appartamenti u proġetti ta' żvilupp, u elenkar wieħed li l-prezz tiegħu deher żball tat-tajpjar. Fejn l-istess dar kienet elenkata minn aktar minn aġenzija waħda, qbilnihom bid-deskrizzjoni u r-ritratti u għoddejniha darba.\nDawn huma prezzijiet mitluba mill-bejjiegħa u l-aġenti, mhux prezzijiet tal-bejgħ: djar f'dan il-livell spiss jinbiegħu għal inqas, jew jitneħħew mis-suq mingħajr ma jinbiegħu. Ir-ritratti ġejjin mis-siti tal-aġenziji stess u l-kreditu jmur lilhom; fejn ma stajniex niksbu ritratt tal-elenkar nuru ż-żona jew, għal Palazzo Stagno, ritratt b'liċenzja ħielsa tal-bini. CompareMalta.ai mhux imħallas minn Property Market jew minn xi waħda mill-aġenziji msemmija.",
+    "it": "Abbiamo cercato su Property Market, il portale immobiliare di Malta, il 26 dicembre 2026 le case in vendita (case e ville, palazzi e case di carattere, bungalow, appartamenti, attici e maisonette) ordinate per prezzo più alto. Abbiamo escluso terreni, immobili commerciali, interi palazzi di appartamenti e progetti di sviluppo, oltre a un annuncio il cui prezzo sembrava un errore di battitura. Quando la stessa casa era pubblicata da più agenzie, l'abbiamo riconosciuta da descrizione e foto e contata una volta.\nSono prezzi richiesti da venditori e agenti, non prezzi di vendita: a questo livello le case spesso si vendono a meno o escono dal mercato invendute. Le foto provengono dai siti delle agenzie e sono accreditate a loro; dove non è stato possibile avere una foto dell'annuncio mostriamo la zona o, per Palazzo Stagno, una foto dell'edificio a licenza libera. CompareMalta.ai non è pagato da Property Market né dalle agenzie citate."
    }
   }
  ],
