@@ -11,6 +11,8 @@ import re
 from .common import CONFIG, OFFLINE, OUT, SEED, STATE, http_get, load_json, log, now_iso, save_json
 
 AMOUNT = 1000
+BIG = 10000  # second Wise quote, to split its fixed and percentage fee
+MAX_SANE = 5.0  # % markup above which a published rate is treated as broken
 CORRIDORS = ["USD", "GBP", "CHF", "TRY", "PHP", "INR", "NPR", "AUD"]
 API = "https://api.wise.com/v4/comparisons/?sourceCurrency=EUR&targetCurrency={c}&sendAmount={a}&sourceCountry=MT"
 SOURCE_PAGE = "https://wise.com/gb/compare/"
@@ -70,8 +72,20 @@ def _quotes(ccy, directory, wamo=None):
             "speed": _speed(q), "url": meta["url"], "source_url": SOURCE_PAGE,
             "checked": q.get("dateCollected") or now_iso(), "demo": False, "mid": mid,
         })
-    # wamo: live customer rate from its own rate file, measured against the same mid-market rate
-    if mid and wamo and wamo.get(ccy):
+    # Wise's fee is a fixed part plus a percentage: a second quote at a larger amount splits the two, so calculators can price any amount
+    wise = next((r for r in rows if r["provider"] == "Wise"), None)
+    if wise:
+        try:
+            big = http_get(API.format(c=ccy, a=BIG)).json()
+            qs2 = [q for p in big.get("providers", []) if p.get("name", "").lower() == "wise" for q in p.get("quotes", [])]
+            q2 = sorted(qs2, key=lambda q: q.get("sourceCountry") != "MT")[0]
+            pct = max(0.0, ((q2.get("fee") or 0) - wise["fee"]) / (BIG - AMOUNT))
+            wise.update(fee_pct=round(pct * 100, 4), fee_fixed=round(max(0.0, wise["fee"] - pct * AMOUNT), 2))
+        except Exception as e:  # noqa: BLE001
+            log.warning("fxcompare: no second Wise quote for %s: %s", ccy, e)
+    # wamo: live customer rate from its own rate file, measured against the same mid-market rate.
+    # A markup above MAX_SANE means the published rate is stale or broken (seen over holidays), so we leave wamo out for that currency.
+    if mid and wamo and wamo.get(ccy) and (1 - wamo[ccy] / mid) * 100 <= MAX_SANE:
         r = wamo[ccy]
         got = round(AMOUNT * r, 2)
         rows.append({

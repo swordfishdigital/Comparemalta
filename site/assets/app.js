@@ -1143,7 +1143,7 @@ async function pageArticle(slug) {
   const tbHtml = tb => !tb ? "" : `<div class="tbl art-mx-wrap"><table class="art-mx art-pt"><thead><tr><th></th>${tb.columns.map(c => `<th>${esc(tx(c.label))}${c.sub ? `<small>${esc(tx(c.sub))}</small>` : ""}</th>`).join("")}${tb.total ? `<th>${esc(tx(tb.total))}</th>` : ""}</tr></thead><tbody>
       ${tb.rows.map(r => `<tr><td><b>${named(tx(r.name), r.url)}</b></td>${r.cells.map((c, i) => { const v = typeof c === "object" && c && !c.en ? c : {p: c}; return `<td class="${(r.best || []).includes(i) ? "best" : ""}">${v.p == null ? "<span class=muted>n/a</span>" : esc(tx(v.p))}${v.n ? `<small>${esc(tx(v.n))}</small>` : ""}</td>`; }).join("")}${tb.total ? `<td class="tot${r.cheapest ? " best" : ""}">${r.sum == null ? "<span class=muted>n/a</span>" : "€" + r.sum.toFixed(2)}</td>` : ""}</tr>`).join("")}
       </tbody></table></div>${tb.note ? `<p class="note">${esc(tx(tb.note))}</p>` : ""}`;
-  const secs = (a.sections || []).map(sec => `<section class="art-sec"><h2>${esc(tx(sec.heading))}</h2>${sec.intro ? `<p class="art-p">${esc(tx(sec.intro))}</p>` : ""}${(sec.links || []).length ? `<div class="art-acts">${sec.links.map(x => x.href ? `<a class="btn blue sm" href="${esc(x.href)}">${esc(tx(x.label))} →</a>` : `<a class="btn outline sm" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(tx(x.label))} ↗</a>`).join("")}</div>` : ""}${sec.figure ? `<figure class="art-fig"><img src="${esc(sec.figure.src)}" alt="${esc(tx(sec.figure.alt || ""))}" loading="lazy">${sec.figure.caption ? `<figcaption class="note">${esc(tx(sec.figure.caption))}</figcaption>` : ""}</figure>` : ""}${sec.video ? `<figure class="art-video"><video src="${esc(sec.video.src)}" poster="${esc(sec.video.poster || "")}" controls playsinline preload="none"></video>${sec.video.caption ? `<figcaption class="note">${esc(tx(sec.video.caption))}</figcaption>` : ""}</figure>` : ""}${tbHtml(sec.table)}${sec.calc === "loan" ? `<div class="art-calc">${loanCalcHtml(sec.calc_defaults || {})}</div>${(setTimeout(bindCalcs, 0), "")}` : ""}${mxHtml(sec.matrix)}
+  const secs = (a.sections || []).map(sec => `<section class="art-sec"><h2>${esc(tx(sec.heading))}</h2>${sec.intro ? `<p class="art-p">${esc(tx(sec.intro))}</p>` : ""}${(sec.links || []).length ? `<div class="art-acts">${sec.links.map(x => x.href ? `<a class="btn blue sm" href="${esc(x.href)}">${esc(tx(x.label))} →</a>` : `<a class="btn outline sm" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(tx(x.label))} ↗</a>`).join("")}</div>` : ""}${sec.figure ? `<figure class="art-fig"><img src="${esc(sec.figure.src)}" alt="${esc(tx(sec.figure.alt || ""))}" loading="lazy">${sec.figure.caption ? `<figcaption class="note">${esc(tx(sec.figure.caption))}</figcaption>` : ""}</figure>` : ""}${sec.video ? `<figure class="art-video"><video src="${esc(sec.video.src)}" poster="${esc(sec.video.poster || "")}" controls playsinline preload="none"></video>${sec.video.caption ? `<figcaption class="note">${esc(tx(sec.video.caption))}</figcaption>` : ""}</figure>` : ""}${tbHtml(sec.table)}${sec.calc === "loan" ? `<div class="art-calc">${loanCalcHtml(sec.calc_defaults || {})}</div>${(setTimeout(bindCalcs, 0), "")}` : ""}${["wise", "wamo", "bps"].includes(sec.calc) ? `<div class="art-calc">${artFxHtml(sec.calc, sec.calc_defaults || {})}</div>` : ""}${mxHtml(sec.matrix)}
     ${(sec.items || []).map(it => ({...it, name: tx(it.name), locality: tx(it.locality), price: tx(it.price), image_alt: tx(it.image_alt)})).map(it => it.promo ? `<aside class="art-item art-promo${it.video ? "" : " art-tip"}${it.rainbow ? " art-rb" : ""}${it.gold ? " art-gold" : ""}">${it.video ? `<div class="ph art-vid" data-yt="${esc(it.video)}"><button class="ad-vid" type="button" aria-label="Video: ${esc(it.name)}"><img src="https://i.ytimg.com/vi/${esc(it.video)}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ad-play">▶</span></button></div>` : `<div class="ph"><a href="${esc((it.actions || [])[0]?.url || it.url)}" target="_blank" rel="noopener sponsored" data-tr="art_ad_click"><img src="${esc(it.image || "")}" alt="${esc(it.image_alt || it.name)}" loading="lazy"></a></div>`}
       <div><p class="eyebrow">${esc(tx(it.badge))}</p><h3>${named(it.name, it.url)}</h3><p class="art-p" style="margin:0 0 8px">${esc(tx(it.text))}</p>${(it.points || []).length ? `<ul class="art-pts">${it.points.map(x => `<li>${esc(tx(x))}</li>`).join("")}</ul>` : ""}${it.fine ? `<p class="note" style="margin:0 0 8px">${esc(tx(it.fine))}</p>` : ""}${(it.actions || []).length ? `<div class="art-acts">${it.actions.map(x => `<a class="btn blue sm" href="${esc(x.url)}" target="_blank" rel="noopener sponsored">${esc(tx(x.label))} ↗</a>`).join("")}</div>` : ""}</div></aside>` : (() => { rank++; return `<article class="art-item${it.no_photo && !it.video ? " nophoto" : ""}">${it.video ? `<div class="ph art-vid" data-yt="${esc(it.video)}"><button class="ad-vid" type="button" aria-label="Trailer: ${esc(it.name)}"><img src="https://i.ytimg.com/vi/${esc(it.video)}/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="ad-play">▶</span></button><span class="rk">${rank}</span></div>` : it.no_photo ? "" : `<div class="ph">${it.image ? `<img src="${esc(it.image)}" alt="${esc(it.image_alt || it.name)}" loading="lazy">` : V.foodCover(it.name, tx(it.cuisine))}<span class="rk">${rank}</span></div>`}
       <div><h3>${named(it.name, it.url)}</h3><div class="meta"><span class="art-badge ${esc(it.badge_kind || "")}">${esc(tx(it.badge))}</span>${[it.locality, tx(it.cuisine), it.price].filter(Boolean).map(esc).join(" · ")}</div>
@@ -1339,6 +1339,71 @@ function bindCalcs() {
     $("#f_out").innerHTML = kv(`${nf(a)} ${f} =`, `${nf(a / all[f] * all[to])} ${to}`, 1) + kv(`1 ${f}`, `${nf(all[to] / all[f], 4)} ${to}`); };
   document.querySelectorAll("[data-calc] input,[data-calc] select").forEach(el => el.oninput = el.onchange = () => { L(); M(); F(); });
   L(); M(); F();
+}
+
+
+/* ---------- article FX calculators: Wise (people), wamo (businesses) and what basis points cost; live from cat-fx ---------- */
+const AFX = {
+  en: {wise: "Wise converter · for individuals", wamo: "wamo FX calculator · for businesses", bps: "What basis points cost you", send: "You convert (€)", to: "Into", get: "You get", fee: "Wise fee", rate: "Exchange rate", cost: "Total cost vs mid-market", vsWise: "Against Wise today", monthly: "Converted a month (€)", months: "Months", gap: "Price difference (bps)", perYear: "a year", perConv: "Per month", fiveY: "Over five years", noRate: "wamo's live rate for this currency isn't available right now. Check wamo.io for today's price.", openWise: "Open Wise's converter", openWamo: "Open wamo's FX page", srcWise: "Live Wise prices for a transfer from Malta, from Wise's public comparison data", srcWamo: "wamo's published customer rates, margin included, no separate FX fee. Business accounts only", srcBps: "1 basis point (bp) = 0.01%. 10 bps = 0.10% = €1 on every €1,000", upd: "updated", cheaper: "cheaper", dearer: "dearer", same: "the same price", today: "Today on EUR→"},
+  mt: {wise: "Konvertitur ta' Wise · għall-individwi", wamo: "Kalkolatur FX ta' wamo · għan-negozji", bps: "Kemm jiswewlek il-basis points", send: "Tikkonverti (€)", to: "Għal", get: "Tieħu", fee: "Miżata ta' Wise", rate: "Rata tal-kambju", cost: "Spiża totali kontra r-rata tan-nofs", vsWise: "Kontra Wise illum", monthly: "Ikkonvertit fix-xahar (€)", months: "Xhur", gap: "Differenza fil-prezz (bps)", perYear: "fis-sena", perConv: "Fix-xahar", fiveY: "F'ħames snin", noRate: "Ir-rata live ta' wamo għal din il-munita mhix disponibbli bħalissa. Iċċekkja wamo.io għall-prezz tal-lum.", openWise: "Iftaħ il-konvertitur ta' Wise", openWamo: "Iftaħ il-paġna FX ta' wamo", srcWise: "Prezzijiet live ta' Wise għal trasferiment minn Malta, mid-data pubblika ta' paragun ta' Wise", srcWamo: "Ir-rati ppubblikati ta' wamo għall-klijenti, bil-marġni inkluż, mingħajr miżata FX separata. Kontijiet tan-negozju biss", srcBps: "Basis point (bp) wieħed = 0.01%. 10 bps = 0.10% = €1 fuq kull €1,000", upd: "aġġornat", cheaper: "orħos", dearer: "ogħla", same: "l-istess prezz", today: "Illum fuq EUR→"},
+  it: {wise: "Convertitore Wise · per privati", wamo: "Calcolatore cambi wamo · per aziende", bps: "Quanto ti costano i punti base", send: "Converti (€)", to: "In", get: "Ricevi", fee: "Commissione Wise", rate: "Tasso di cambio", cost: "Costo totale rispetto al tasso medio", vsWise: "Rispetto a Wise oggi", monthly: "Convertiti al mese (€)", months: "Mesi", gap: "Differenza di prezzo (bps)", perYear: "l'anno", perConv: "Al mese", fiveY: "In cinque anni", noRate: "Il tasso live di wamo per questa valuta non è disponibile ora. Controlla wamo.io per il prezzo di oggi.", openWise: "Apri il convertitore Wise", openWamo: "Apri la pagina cambi wamo", srcWise: "Prezzi Wise live per un trasferimento da Malta, dai dati pubblici di confronto di Wise", srcWamo: "Tassi pubblicati da wamo per i clienti, margine incluso, senza commissione di cambio separata. Solo conti business", srcBps: "1 punto base (bp) = 0,01%. 10 bps = 0,10% = 1 € ogni 1.000 €", upd: "aggiornato", cheaper: "più economico", dearer: "più caro", same: "lo stesso prezzo", today: "Oggi su EUR→"}};
+const afx = k => (AFX[lang] || AFX.en)[k];
+const artFxHtml = (kind, d = {}) => {
+  setTimeout(bindArtFx, 0);
+  const sel = `<div><label for="afx_${kind}_c">${afx("to")}</label><select id="afx_${kind}_c" data-ccy="${esc(d.ccy || "USD")}"></select></div>`;
+  const head = {wise: afx("wise"), wamo: afx("wamo"), bps: afx("bps")}[kind];
+  const body = kind === "bps"
+    ? `<div class="grid g3">${field("afx_bps_a", afx("monthly"), d.amount ?? 20000, 'min="0" step="1000"')}${field("afx_bps_m", afx("months"), d.months ?? 12, 'min="1" max="120"')}${field("afx_bps_g", afx("gap"), d.bps ?? 10, 'min="0" step="1"')}</div>`
+    : `<div class="grid g2"><div>${field(`afx_${kind}_a`, afx("send"), d.amount ?? 1000, 'min="1" step="100"')}</div>${sel}</div>`;
+  return `<div class="card calc art-fx" data-afx="${kind}"><h3>${V.icon("money-transfer", 18)} ${esc(head)}</h3>${body}<div class="out" id="afx_${kind}_out"></div><p class="note" id="afx_${kind}_src"></p></div>`;
+};
+async function bindArtFx() {
+  const boxes = document.querySelectorAll("[data-afx]"); if (!boxes.length) return;
+  const data = await get("cat-fx").catch(() => null); const items = data?.items || [];
+  const row = (prov, c) => items.find(r => r.provider === prov && r.corridor === c);
+  const when = data?.updated ? ` · ${afx("upd")} ${new Date(data.updated).toLocaleString(LOCALE[lang], {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"})}` : "";
+  const bp = x => nf(x * 100, 0) + " bps";
+  const wiseGet = (A, w) => { const fee = w.fee_pct != null ? w.fee_fixed + A * w.fee_pct / 100 : w.fee * A / 1000; return {fee, got: Math.max(0, A - fee) * w.fx_rate}; };
+  boxes.forEach(box => {
+    const kind = box.dataset.afx, out = $(`#afx_${kind}_out`), src = $(`#afx_${kind}_src`);
+    const csel = $(`#afx_${kind}_c`);
+    if (csel && !csel.options.length) {
+      const prov = kind === "wise" ? "Wise" : "wamo";
+      const ccys = (data?.corridors || []).filter(c => row(prov, c) || (kind === "wamo" && row("Wise", c)));
+      csel.innerHTML = ccys.map(c => `<option${c === csel.dataset.ccy ? " selected" : ""}>${c}</option>`).join("");
+    }
+    const draw = () => {
+      if (kind === "bps") {
+        const a = v("afx_bps_a"), m = v("afx_bps_m"), g = v("afx_bps_g");
+        const e = calcErr([[!(a > 0), "pos"], [!(m >= 1), "pos"], [g < 0, "fee"]]); if (e) { out.innerHTML = e; return; }
+        const per = a * g / 10000;
+        const w = row("Wise", "USD"), k = row("wamo", "USD");
+        const live = w && k ? kv(afx("today") + "USD: Wise " + bp(w.total_cost_pct / 100) + " · wamo " + bp(k.total_cost_pct / 100), "") : "";
+        out.innerHTML = kv(`${nf(g, 0)} bps × €${nf(a, 0)} × ${nf(m, 0)}`, "€" + nf(per * m), 1) + kv(afx("perConv"), "€" + nf(per)) + kv(afx("fiveY"), "€" + nf(per * 12 * 5, 0)) + live;
+        src.textContent = afx("srcBps"); return;
+      }
+      const A = v(`afx_${kind}_a`), c = csel?.value;
+      const e = calcErr([[!(A > 0), "pos"]]); if (e) { out.innerHTML = e; return; }
+      const w = row("Wise", c);
+      if (kind === "wise") {
+        if (!w) { out.innerHTML = ""; return; }
+        const {fee, got} = wiseGet(A, w), cost = 1 - got / (A * w.mid);
+        out.innerHTML = kv(afx("get"), `${nf(got)} ${c}`, 1) + kv(afx("fee"), "€" + nf(fee)) + kv(afx("rate"), `1 EUR = ${nf(w.fx_rate, 4)} ${c}`) + kv(afx("cost"), `${nf(cost * 100)}% · ${bp(cost)}`)
+          + `<a class="btn outline sm" style="margin-top:10px" href="https://wise.com/gb/currency-converter/eur-to-${c.toLowerCase()}-rate?amount=${A}" target="_blank" rel="noopener">${esc(afx("openWise"))} ↗</a>`;
+        src.textContent = afx("srcWise") + when; return;
+      }
+      const k = row("wamo", c);
+      if (!k) { out.innerHTML = warnBox(afx("noRate")); src.textContent = afx("srcWamo") + when; return; }
+      const got = A * k.fx_rate, cost = 1 - got / (A * k.mid);
+      let cmp = "";
+      if (w) { const wg = wiseGet(A, w).got, diff = (got - wg) / (A * k.mid); cmp = kv(afx("vsWise"), Math.abs(diff) < 0.00005 ? afx("same") : `${bp(Math.abs(diff))} ${diff > 0 ? afx("cheaper") : afx("dearer")} · ${nf(Math.abs(got - wg))} ${c}`); }
+      out.innerHTML = kv(afx("get"), `${nf(got)} ${c}`, 1) + kv(afx("rate"), `1 EUR = ${nf(k.fx_rate, 4)} ${c}`) + kv(afx("cost"), `${nf(cost * 100)}% · ${bp(cost)}`) + cmp
+        + `<a class="btn outline sm" style="margin-top:10px" href="https://wamo.io/currency-exchange?utm_source=comparemalta&utm_medium=article&utm_campaign=bps" target="_blank" rel="noopener">${esc(afx("openWamo"))} ↗</a>`;
+      src.textContent = afx("srcWamo") + when;
+    };
+    box.querySelectorAll("input,select").forEach(el => el.oninput = el.onchange = draw);
+    draw();
+  });
 }
 
 /* ---------- Ask Blue: plain-language router → best three ---------- */
