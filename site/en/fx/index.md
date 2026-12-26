@@ -20,7 +20,7 @@ We compare 61 FX & currency exchange from 10 providers in Malta, checked 26 Dece
 | PayPal | EUR → USD | 1,022.01 | 4.72% | €1.99 | 1.0240 | 4.53% | - | 8.8 |
 | Xoom | EUR → USD | 1,020.96 | 4.82% | €1.99 | 1.0230 | 4.63% | - | 8.8 |
 | Skrill | EUR → USD | 1,020.20 | 4.89% | €0 | 1.0202 | 4.89% | - | 8.8 |
-| Wise | EUR → GBP | 833.68 | 0.58% | €5.76 | 0.8385 | 0.00% | Minutes | 10.0 |
+| Wise | EUR → GBP | 833.68 | 0.58% | €5.76 | 0.8385 | 0.00% | Instant | 10.0 |
 | Remitly | EUR → GBP | 828.15 | 1.24% | €1.99 | 0.8298 | 1.04% | - | 9.8 |
 | WorldRemit | EUR → GBP | 821.11 | 2.08% | €3.99 | 0.8244 | 1.68% | - | 9.6 |
 | MoneyGram | EUR → GBP | 820.77 | 2.12% | €0 | 0.8208 | 2.12% | - | 9.6 |
