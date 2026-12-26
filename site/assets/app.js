@@ -1362,14 +1362,14 @@ async function bindArtFx() {
   const data = await get("cat-fx").catch(() => null); const items = data?.items || [];
   const row = (prov, c) => items.find(r => r.provider === prov && r.corridor === c);
   const when = data?.updated ? ` · ${afx("upd")} ${new Date(data.updated).toLocaleString(LOCALE[lang], {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"})}` : "";
-  const bp = x => nf(x * 100, 0) + " bps";
+  const bp = x => nf(x * 10000, 0) + " bps";
   const wiseGet = (A, w) => { const fee = w.fee_pct != null ? w.fee_fixed + A * w.fee_pct / 100 : w.fee * A / 1000; return {fee, got: Math.max(0, A - fee) * w.fx_rate}; };
   boxes.forEach(box => {
     const kind = box.dataset.afx, out = $(`#afx_${kind}_out`), src = $(`#afx_${kind}_src`);
     const csel = $(`#afx_${kind}_c`);
     if (csel && !csel.options.length) {
       const prov = kind === "wise" ? "Wise" : "wamo";
-      const ccys = (data?.corridors || []).filter(c => row(prov, c) || (kind === "wamo" && row("Wise", c)));
+      const ccys = (data?.corridors || []).filter(c => row(prov, c));
       csel.innerHTML = ccys.map(c => `<option${c === csel.dataset.ccy ? " selected" : ""}>${c}</option>`).join("");
     }
     const draw = () => {
