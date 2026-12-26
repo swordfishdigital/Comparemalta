@@ -2810,5 +2810,14 @@
   },
   "v": 3,
   "crop": null
+ },
+ "most-expensive-homes-for-sale-malta/06": {
+  "query": "https://focus.belair.com.mt/Files/Property/P81/P8156/P815683/815683_20260106174117481344.jpeg",
+  "credit": {
+   "site": "belair.com.mt",
+   "url": "https://belair.com.mt/property/815683/"
+  },
+  "v": 3,
+  "crop": null
  }
 }
