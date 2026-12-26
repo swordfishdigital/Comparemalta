@@ -1,0 +1,622 @@
+{
+ "slug": "buy-a-car-online-malta-platforms-car-loans",
+ "date": "2026-12-30T10:30:00+00:00",
+ "publish_at": "2026-12-30T10:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Cars",
+  "mt": "Karozzi",
+  "it": "Auto"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Buying a car in Malta online: the platforms, the apps and the cheapest car loans",
+  "mt": "Tixtri karozza f'Malta online: il-pjattaformi, l-apps u l-irħas self għall-karozzi",
+  "it": "Comprare un'auto a Malta online: piattaforme, app e i prestiti auto più convenienti"
+ },
+ "summary": {
+  "en": "MaltaPark has almost 2,000 cars listed, cars.com.mt gathers 100 dealers, CarSpotter puts it all in an app, and importers now sell from online showrooms. What each is good for, how to avoid the classic scams, and what a €15,000 car loan costs at BOV, APS and HSBC, with a calculator.",
+  "mt": "MaltaPark għandu kważi 2,000 karozza, cars.com.mt jiġbor 100 negozjant, CarSpotter idaħħal kollox f'app, u l-importaturi issa jbigħu minn showrooms online. Għal xiex inhu tajjeb kull wieħed, kif tevita l-iscams klassiċi, u kemm jiswa self ta' €15,000 għal karozza f'BOV, APS u HSBC, b'kalkolatur.",
+  "it": "MaltaPark ha quasi 2.000 auto in vendita, cars.com.mt riunisce 100 concessionari, CarSpotter mette tutto in un'app e gli importatori vendono ormai da showroom online. A cosa serve ciascuno, come evitare le truffe classiche e quanto costa un prestito auto da 15.000 € presso BOV, APS e HSBC, con calcolatore."
+ },
+ "intro": {
+  "en": "Hardly anyone in Malta walks into a showroom cold any more. The search for a car, new or used, starts on a phone: scrolling classifieds, comparing dealer stock and checking what the same model sells for elsewhere.\nBelow are the platforms worth using, what each one is good for and what to watch out for, followed by the part most buyers leave until last: how to pay for it. We compare the car loans the main banks publish, show what they cost on a typical €15,000 car and explain how to apply.",
+  "mt": "Kważi ħadd f'Malta ma jidħol f'showroom mingħajr ma jkun fittex l-ewwel. It-tfittxija għal karozza, ġdida jew użata, tibda mill-mowbajl: tiskrollja klassifikati, tqabbel l-istokk tan-negozjanti u tiċċekkja kemm jinbiegħ l-istess mudell x'imkien ieħor.\nHawn taħt hemm il-pjattaformi li jiswew, għal xiex inhu tajjeb kull wieħed u minn xiex toqgħod attent, u mbagħad il-parti li ħafna jħallu għall-aħħar: kif tħallas. Inqabblu s-self għall-karozzi li jippubblikaw il-banek ewlenin, nuru kemm jiswew fuq karozza tipika ta' €15,000 u nispjegaw kif tapplika.",
+  "it": "Quasi nessuno a Malta entra più in un salone senza aver cercato prima. La ricerca di un'auto, nuova o usata, parte dal telefono: annunci, stock dei concessionari e quanto costa lo stesso modello altrove.\nEcco le piattaforme che vale la pena usare, a cosa serve ciascuna e a cosa fare attenzione, seguite dalla parte che molti lasciano per ultima: come pagare. Confrontiamo i prestiti auto pubblicati dalle principali banche, mostriamo quanto costano su un'auto tipica da 15.000 € e spieghiamo come fare domanda."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "Where to look",
+    "mt": "Fejn tfittex",
+    "it": "Dove cercare"
+   },
+   "items": [
+    {
+     "name": "MaltaPark",
+     "locality": "Malta",
+     "badge": {
+      "en": "The biggest choice",
+      "mt": "L-akbar għażla",
+      "it": "La scelta più ampia"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Classifieds · private and dealer cars · iPhone and Android app",
+      "mt": "Klassifikati · karozzi privati u ta' negozjanti · app għal iPhone u Android",
+      "it": "Annunci · auto da privati e concessionari · app iPhone e Android"
+     },
+     "text": {
+      "en": "Malta's best-known classifieds site is still where most used cars change hands. On 26 December its Cars section showed 1,992 listings, from €1,950 runabouts to dealer stock, and you can filter by make, price, year and fuel. Because anyone can post, quality varies: some ads are old, some prices are placeholders, and the seller is often a private person you will meet in a street.",
+      "mt": "L-aktar sit ta' klassifikati magħruf f'Malta għadu fejn jinbiegħu l-biċċa l-kbira tal-karozzi użati. Fis-26 ta' Diċembru s-sezzjoni tal-Karozzi kellha 1,992 reklam, minn karozzi żgħar ta' €1,950 sal-istokk tan-negozjanti, u tista' tiffiltra skont il-marka, il-prezz, is-sena u l-fjuwil. Peress li kulħadd jista' jirreklama, il-kwalità tvarja: xi reklami huma qodma, xi prezzijiet mhumiex veri, u l-bejjiegħ ħafna drabi huwa persuna privata li tiltaqa' magħha fit-triq.",
+      "it": "Il sito di annunci più noto di Malta resta il luogo dove passa di mano la maggior parte delle auto usate. Il 26 dicembre la sezione Auto contava 1.992 annunci, da utilitarie da 1.950 € allo stock dei concessionari, con filtri per marca, prezzo, anno e alimentazione. Poiché chiunque può pubblicare, la qualità varia: alcuni annunci sono vecchi, alcuni prezzi sono indicativi e spesso il venditore è un privato da incontrare per strada."
+     },
+     "points": [
+      {
+       "en": "Best for: the widest range and the lowest prices",
+       "mt": "L-aħjar għal: l-akbar varjetà u l-irħas prezzijiet",
+       "it": "Ideale per: la gamma più ampia e i prezzi più bassi"
+      },
+      {
+       "en": "Watch: check the logbook and see the car in person before paying anything",
+       "mt": "Oqgħod attent: iċċekkja l-logbook u ara l-karozza personalment qabel tħallas xejn",
+       "it": "Attenzione: controlla il libretto e vedi l'auto di persona prima di pagare"
+      }
+     ],
+     "url": "https://www.maltapark.com/listings/category/181",
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Visit the site",
+        "mt": "Żur is-sit",
+        "it": "Visita il sito"
+       },
+       "url": "https://www.maltapark.com/listings/category/181"
+      }
+     ],
+     "image": "article-img/buy-a-car-online-malta-platforms-car-loans/maltapark.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "MaltaPark",
+      "mt": "MaltaPark",
+      "it": "MaltaPark"
+     }
+    },
+    {
+     "name": "cars.com.mt",
+     "locality": "Malta",
+     "badge": {
+      "en": "Built only for cars",
+      "mt": "Mibni għall-karozzi biss",
+      "it": "Pensato solo per le auto"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Car marketplace · private and dealer cars · iPhone app",
+      "mt": "Suq tal-karozzi · privati u negozjanti · app għal iPhone",
+      "it": "Marketplace auto · privati e concessionari · app iPhone"
+     },
+     "text": {
+      "en": "A marketplace that does nothing but vehicles, with cleaner search than a general classifieds site: make, model and maximum price on the home page, then advanced filters. It lists both private sellers and dealers, and says it has 100 official importers and used car dealers on board. For dealers it is a paid showroom, free for three months and then from €99 a month for up to 30 cars, so dealer stock tends to come with full photo sets and finance details.",
+      "mt": "Suq li jittratta biss vetturi, b'tfittxija aktar nadifa minn sit ta' klassifikati ġenerali: marka, mudell u prezz massimu fuq il-paġna ewlenija, imbagħad filtri avvanzati. Fih kemm bejjiegħa privati kif ukoll negozjanti, u jgħid li għandu 100 importatur uffiċjali u negozjant ta' karozzi użati. Għan-negozjanti huwa showroom bi ħlas, b'xejn għal tliet xhur u mbagħad minn €99 fix-xahar għal sa 30 karozza, għalhekk l-istokk tan-negozjanti normalment jiġi b'ħafna ritratti u dettalji tal-finanzjament.",
+      "it": "Un marketplace dedicato solo ai veicoli, con una ricerca più pulita di un sito di annunci generico: marca, modello e prezzo massimo in home page, poi filtri avanzati. Ospita sia privati sia concessionari e dichiara 100 importatori ufficiali e rivenditori di usato. Per i concessionari è uno showroom a pagamento, gratuito per tre mesi e poi da 99 € al mese fino a 30 auto, quindi lo stock dei rivenditori arriva di solito con molte foto e dettagli sul finanziamento."
+     },
+     "points": [
+      {
+       "en": "Best for: comparing dealer stock side by side",
+       "mt": "L-aħjar għal: tqabbel l-istokk tan-negozjanti flimkien",
+       "it": "Ideale per: confrontare lo stock dei concessionari"
+      },
+      {
+       "en": "Free to browse; sellers can also list privately",
+       "mt": "B'xejn biex tfittex; il-bejjiegħa jistgħu jirreklamaw ukoll privatament",
+       "it": "Navigazione gratuita; si può vendere anche da privati"
+      }
+     ],
+     "url": "https://www.cars.com.mt/",
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Visit the site",
+        "mt": "Żur is-sit",
+        "it": "Visita il sito"
+       },
+       "url": "https://www.cars.com.mt/"
+      }
+     ],
+     "image": "article-img/buy-a-car-online-malta-platforms-car-loans/carscommt.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "cars.com.mt",
+      "mt": "cars.com.mt",
+      "it": "cars.com.mt"
+     }
+    },
+    {
+     "name": "CarSpotter",
+     "locality": "Malta",
+     "badge": {
+      "en": "App first",
+      "mt": "L-ewwel l-app",
+      "it": "Prima l'app"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "App for iPhone and iPad · buy, sell and compare",
+      "mt": "App għal iPhone u iPad · ixtri, biegħ u qabbel",
+      "it": "App per iPhone e iPad · compra, vendi e confronta"
+     },
+     "text": {
+      "en": "A newer, app-first marketplace made for the Maltese market. Listings show the essentials at a glance (mileage, fuel, year, price, locality) and flag whether the price is fixed and whether the seller offers direct finance. You can save favourites and call the seller straight from the listing. It is smaller than the two big sites, so use it alongside them rather than instead.",
+      "mt": "Suq aktar ġdid, l-ewwel u qabel kollox app, magħmul għas-suq Malti. Ir-reklami juru l-essenzjali f'daqqa t'għajn (kilometraġġ, fjuwil, sena, prezz, lokalità) u jindikaw jekk il-prezz huwiex fiss u jekk il-bejjiegħ joffrix finanzjament dirett. Tista' tissejvja l-favoriti u ċċempel lill-bejjiegħ direttament mir-reklam. Huwa iżgħar miż-żewġ siti l-kbar, għalhekk użah flimkien magħhom u mhux minflokhom.",
+      "it": "Un marketplace più recente, nato come app per il mercato maltese. Gli annunci mostrano l'essenziale a colpo d'occhio (chilometri, alimentazione, anno, prezzo, località) e indicano se il prezzo è fisso e se il venditore offre finanziamento diretto. Si possono salvare i preferiti e chiamare il venditore dall'annuncio. È più piccolo dei due grandi siti, quindi conviene usarlo insieme a loro."
+     },
+     "points": [
+      {
+       "en": "Best for: browsing on your phone",
+       "mt": "L-aħjar għal: tfittex mill-mowbajl",
+       "it": "Ideale per: cercare dal telefono"
+      },
+      {
+       "en": "Shows when a seller offers direct finance",
+       "mt": "Juri meta l-bejjiegħ joffri finanzjament dirett",
+       "it": "Indica quando il venditore offre finanziamento diretto"
+      }
+     ],
+     "url": "https://apps.apple.com/mt/app/id6743761711",
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "See it on the App Store",
+        "mt": "Arah fuq l-App Store",
+        "it": "Vedi sull'App Store"
+       },
+       "url": "https://apps.apple.com/mt/app/id6743761711"
+      }
+     ],
+     "image": "article-img/buy-a-car-online-malta-platforms-car-loans/carspotter.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "CarSpotter",
+      "mt": "CarSpotter",
+      "it": "CarSpotter"
+     }
+    },
+    {
+     "name": "Dealer showrooms online",
+     "locality": "Malta",
+     "badge": {
+      "en": "Warranty and finance",
+      "mt": "Garanzija u finanzjament",
+      "it": "Garanzia e finanziamento"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Official importers · new and approved used stock",
+      "mt": "Importaturi uffiċjali · stokk ġdid u użat approvat",
+      "it": "Importatori ufficiali · nuovo e usato garantito"
+     },
+     "text": {
+      "en": "Most official importers now publish their stock online, with a car selector, test drive requests and service booking. Kind's Auto Sales, the distributor for Mercedes-Benz, smart, Renault and Dacia, is a typical example: you can browse stock by make and body type and book a test drive without calling. Buying from a dealer usually costs more than a private sale, but you get a warranty, the registration paperwork handled for you and finance arranged in the showroom.",
+      "mt": "Il-biċċa l-kbira tal-importaturi uffiċjali issa jippubblikaw l-istokk tagħhom online, b'selettur tal-karozzi, talbiet għal test drive u booking tas-servis. Kind's Auto Sales, id-distributur ta' Mercedes-Benz, smart, Renault u Dacia, huwa eżempju tipiku: tista' tfittex l-istokk skont il-marka u t-tip u tibbukkja test drive mingħajr ma ċċempel. Ix-xiri minn negozjant normalment jiswa aktar minn bejgħ privat, imma tieħu garanzija, ix-xogħol tar-reġistrazzjoni jsir għalik u l-finanzjament jiġi rranġat fis-showroom.",
+      "it": "La maggior parte degli importatori ufficiali pubblica ormai lo stock online, con selettore auto, richiesta di test drive e prenotazione dell'assistenza. Kind's Auto Sales, distributore di Mercedes-Benz, smart, Renault e Dacia, è un esempio tipico: si sfoglia lo stock per marca e carrozzeria e si prenota un test drive senza telefonare. Comprare da un concessionario costa di solito più di un acquisto da privato, ma si ottengono garanzia, pratiche di immatricolazione gestite e finanziamento in salone."
+     },
+     "points": [
+      {
+       "en": "Best for: new cars and approved used cars with a warranty",
+       "mt": "L-aħjar għal: karozzi ġodda u użati approvati b'garanzija",
+       "it": "Ideale per: auto nuove e usato garantito"
+      },
+      {
+       "en": "Ask whether the dealer's finance beats your bank's rate",
+       "mt": "Staqsi jekk il-finanzjament tan-negozjant huwiex irħas mir-rata tal-bank tiegħek",
+       "it": "Chiedi se il finanziamento del concessionario batte il tasso della tua banca"
+      }
+     ],
+     "url": "https://www.autosales.com.mt/stock/",
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "See an example showroom",
+        "mt": "Ara showroom eżempju",
+        "it": "Vedi uno showroom di esempio"
+       },
+       "url": "https://www.autosales.com.mt/stock/"
+      }
+     ],
+     "image": "article-img/buy-a-car-online-malta-platforms-car-loans/kinds.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Dealer showrooms online",
+      "mt": "Dealer showrooms online",
+      "it": "Dealer showrooms online"
+     }
+    },
+    {
+     "name": "WeBuyCars.com.mt",
+     "locality": "Malta",
+     "badge": {
+      "en": "If you are selling first",
+      "mt": "Jekk l-ewwel trid tbigħ",
+      "it": "Se prima devi vendere"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Sell or part exchange · online valuation",
+      "mt": "Biegħ jew part exchange · valutazzjoni online",
+      "it": "Vendita o permuta · valutazione online"
+     },
+     "text": {
+      "en": "Many buyers first need to get rid of the car they have. WeBuyCars.com.mt offers an online valuation and buys the car outright, which is quicker than a private sale, though usually for less money. Get its figure, compare it with what similar cars ask on MaltaPark and cars.com.mt, and use it as your floor when a dealer offers you a part exchange.",
+      "mt": "Ħafna xerrejja l-ewwel iridu jeħilsu mill-karozza li għandhom. WeBuyCars.com.mt joffri valutazzjoni online u jixtri l-karozza direttament, li hija aktar malajr minn bejgħ privat, għalkemm normalment għal inqas flus. Ħu ċ-ċifra tagħhom, qabbilha ma' kemm jitolbu karozzi simili fuq MaltaPark u cars.com.mt, u użaha bħala l-minimu tiegħek meta negozjant joffrilek part exchange.",
+      "it": "Molti acquirenti devono prima liberarsi dell'auto che hanno. WeBuyCars.com.mt offre una valutazione online e compra l'auto direttamente, più in fretta di una vendita privata ma di solito per meno soldi. Prendi la sua cifra, confrontala con i prezzi di auto simili su MaltaPark e cars.com.mt e usala come base quando un concessionario ti propone una permuta."
+     },
+     "points": [
+      {
+       "en": "Best for: a quick, certain sale",
+       "mt": "L-aħjar għal: bejgħ malajr u ċert",
+       "it": "Ideale per: una vendita rapida e sicura"
+      }
+     ],
+     "url": "https://webuycars.com.mt/",
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Get a valuation",
+        "mt": "Ħu valutazzjoni",
+        "it": "Richiedi una valutazione"
+       },
+       "url": "https://webuycars.com.mt/"
+      }
+     ],
+     "no_photo": true
+    },
+    {
+     "name": "Facebook Marketplace and groups",
+     "locality": "Malta",
+     "badge": {
+      "en": "Bargains, with care",
+      "mt": "Offerti, b'attenzjoni",
+      "it": "Affari, con prudenza"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Private sellers · free",
+      "mt": "Bejjiegħa privati · b'xejn",
+      "it": "Privati · gratuito"
+     },
+     "text": {
+      "en": "Plenty of private sales in Malta now happen on Facebook Marketplace and local car groups. You can find bargains and message the seller instantly, but there are no checks on who is selling. Be most careful with cars pictured abroad: an ad for a car that is not yet in Malta and asks for a deposit to ship it is a classic scam.",
+      "mt": "Ħafna bejgħ privat f'Malta issa jsir fuq Facebook Marketplace u fi gruppi lokali tal-karozzi. Tista' ssib offerti u tibgħat messaġġ lill-bejjiegħ minnufih, imma m'hemm l-ebda kontroll fuq min qed ibigħ. Oqgħod l-aktar attent minn karozzi mpinġija barra: reklam għal karozza li għadha mhix Malta u li jitlob depożitu biex tinġarr huwa scam klassiku.",
+      "it": "Molte vendite private a Malta avvengono ormai su Facebook Marketplace e nei gruppi auto locali. Si trovano affari e si scrive subito al venditore, ma non c'è alcun controllo su chi vende. Massima prudenza con le auto fotografate all'estero: un annuncio per un'auto non ancora a Malta che chiede un acconto per la spedizione è una truffa classica."
+     },
+     "points": [
+      {
+       "en": "Never pay a deposit for a car you have not seen in Malta",
+       "mt": "Qatt tħallas depożitu għal karozza li ma rajtx f'Malta",
+       "it": "Mai pagare un acconto per un'auto che non hai visto a Malta"
+      }
+     ],
+     "url": "https://www.facebook.com/marketplace/category/vehicles",
+     "no_map": true,
+     "actions": [
+      {
+       "label": {
+        "en": "Open Marketplace",
+        "mt": "Iftaħ Marketplace",
+        "it": "Apri Marketplace"
+       },
+       "url": "https://www.facebook.com/marketplace/category/vehicles"
+      }
+     ],
+     "no_photo": true
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "What a car loan costs",
+    "mt": "Kemm jiswa self għall-karozza",
+    "it": "Quanto costa un prestito auto"
+   },
+   "intro": {
+    "en": "Malta's banks lend for cars through motor loans and ordinary personal loans. BOV and APS both publish 4.75%, HSBC 6.50% fixed. The gap looks small, but on €15,000 over seven years it is about €12 a month and more than €1,000 in interest. If the car is electric or a hybrid, BOV's green loan from 3.25% is the cheapest money on the list.",
+    "mt": "Il-banek ta' Malta jislfu għall-karozzi permezz ta' motor loans u self personali normali. BOV u APS it-tnejn jippubblikaw 4.75%, HSBC 6.50% fissa. Id-differenza tidher żgħira, imma fuq €15,000 f'seba' snin hija madwar €12 fix-xahar u aktar minn €1,000 imgħax. Jekk il-karozza hija elettrika jew hybrid, il-green loan ta' BOV minn 3.25% huwa l-irħas flus fil-lista.",
+    "it": "Le banche maltesi finanziano le auto con prestiti auto e normali prestiti personali. BOV e APS pubblicano entrambe il 4,75%, HSBC il 6,50% fisso. La differenza sembra piccola, ma su 15.000 € in sette anni sono circa 12 € al mese e oltre 1.000 € di interessi. Se l'auto è elettrica o ibrida, il prestito green di BOV dal 3,25% è il denaro più economico della lista."
+   },
+   "figure": {
+    "src": "article-img/buy-a-car-online-malta-platforms-car-loans/loans.jpg",
+    "alt": {
+     "en": "Monthly payment on a €15,000 car loan over 7 years by bank",
+     "mt": "Ħlas kull xahar fuq self ta' €15,000 għal karozza f'7 snin skont il-bank",
+     "it": "Rata mensile su un prestito auto da 15.000 € in 7 anni per banca"
+    }
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Rate",
+       "mt": "Rata",
+       "it": "Tasso"
+      }
+     },
+     {
+      "label": {
+       "en": "Monthly on €15,000 over 7 years",
+       "mt": "Kull xahar fuq €15,000 f'7 snin",
+       "it": "Rata su 15.000 € in 7 anni"
+      }
+     },
+     {
+      "label": {
+       "en": "Total interest",
+       "mt": "Imgħax totali",
+       "it": "Interessi totali"
+      }
+     },
+     {
+      "label": {
+       "en": "Worth knowing",
+       "mt": "Tajjeb tkun taf",
+       "it": "Da sapere"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "BOV Green Personal Loan",
+      "cells": [
+       {
+        "p": {
+         "en": "From 3.25%",
+         "mt": "Minn 3.25%",
+         "it": "Dal 3,25%"
+        }
+       },
+       {
+        "p": "€199.89"
+       },
+       {
+        "p": "€1,791"
+       },
+       {
+        "p": {
+         "en": "Electric, plug-in hybrid and hybrid cars",
+         "mt": "Karozzi elettriċi, plug-in hybrid u hybrid",
+         "it": "Auto elettriche, ibride plug-in e ibride"
+        }
+       }
+      ]
+     },
+     {
+      "name": "BOV Motor Loan",
+      "cells": [
+       {
+        "p": {
+         "en": "4.75% variable",
+         "mt": "4.75% varjabbli",
+         "it": "4,75% variabile"
+        }
+       },
+       {
+        "p": "€210.25"
+       },
+       {
+        "p": "€2,661"
+       },
+       {
+        "p": {
+         "en": "Free life cover up to €25,000; 3.50% if fully secured by your savings",
+         "mt": "Life cover b'xejn sa €25,000; 3.50% jekk garantit kollu bit-tfaddil tiegħek",
+         "it": "Assicurazione vita gratuita fino a 25.000 €; 3,50% se interamente garantito dai risparmi"
+        }
+       }
+      ]
+     },
+     {
+      "name": "APS Personal Loan",
+      "cells": [
+       {
+        "p": "4.75%"
+       },
+       {
+        "p": "€210.25"
+       },
+       {
+        "p": "€2,661"
+       },
+       {
+        "p": {
+         "en": "APRC 4.91%; APS also has an eco loan for greener cars",
+         "mt": "APRC 4.91%; APS għandha wkoll eco loan għal karozzi aktar ħodor",
+         "it": "TAEG 4,91%; APS ha anche un prestito eco per auto più green"
+        }
+       }
+      ]
+     },
+     {
+      "name": "HSBC Personal Loan",
+      "cells": [
+       {
+        "p": {
+         "en": "6.50% fixed",
+         "mt": "6.50% fissa",
+         "it": "6,50% fisso"
+        }
+       },
+       {
+        "p": "€222.74"
+       },
+       {
+        "p": "€3,710"
+       },
+       {
+        "p": {
+         "en": "APRC 6.70%; no processing fee, no early repayment fee, funds the same day if approved",
+         "mt": "APRC 6.70%; l-ebda miżata tal-ipproċessar jew għar-ripagament bikri, flus l-istess jum jekk approvat",
+         "it": "TAEG 6,70%; nessuna commissione di istruttoria né penale, fondi in giornata se approvato"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Our arithmetic on each bank's published rate, checked 26 December 2026. Fees and insurance are not included, BOV rates are variable, and every loan depends on the bank's assessment.",
+     "mt": "Il-kalkolu tagħna fuq ir-rata ppubblikata minn kull bank, iċċekkjata fis-26 ta' Diċembru 2026. Il-miżati u l-assigurazzjoni mhumiex inklużi, ir-rati ta' BOV huma varjabbli, u kull self jiddependi mill-valutazzjoni tal-bank.",
+     "it": "Nostro calcolo sui tassi pubblicati da ogni banca, verificati il 26 dicembre 2026. Spese e assicurazioni escluse, i tassi BOV sono variabili e ogni prestito dipende dalla valutazione della banca."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Work out your payment",
+    "mt": "Ikkalkula l-ħlas tiegħek",
+    "it": "Calcola la tua rata"
+   },
+   "intro": {
+    "en": "Put in the amount you need after your deposit or trade-in, a rate from the table and the term. Shorter terms cost more each month but much less in total.",
+    "mt": "Daħħal l-ammont li għandek bżonn wara d-depożitu jew il-part exchange, rata mit-tabella u t-terminu. Terminu iqsar jiswa aktar kull xahar imma ħafna inqas b'kollox.",
+    "it": "Inserisci l'importo necessario dopo anticipo o permuta, un tasso dalla tabella e la durata. Durate più brevi costano di più al mese ma molto meno in totale."
+   },
+   "calc": "loan",
+   "calc_defaults": {
+    "amount": 15000,
+    "rate": 4.75,
+    "years": 7,
+    "fee": 0
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Compare personal loans",
+      "mt": "Qabbel is-self personali",
+      "it": "Confronta i prestiti personali"
+     },
+     "href": "#personal-loans",
+     "url": "https://comparemalta.ai/en/personal-loans/"
+    },
+    {
+     "label": {
+      "en": "BOV Motor Loan",
+      "mt": "BOV Motor Loan",
+      "it": "BOV Motor Loan"
+     },
+     "url": "https://www.bov.com/motorloans"
+    },
+    {
+     "label": {
+      "en": "APS Personal Loan",
+      "mt": "APS Personal Loan",
+      "it": "APS Personal Loan"
+     },
+     "url": "https://www.apsbank.com.mt/personal-loans/"
+    },
+    {
+     "label": {
+      "en": "HSBC Personal Loan",
+      "mt": "HSBC Personal Loan",
+      "it": "HSBC Personal Loan"
+     },
+     "url": "https://www.hsbc.com.mt/loans/products/personal/"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "How to apply",
+    "mt": "Kif tapplika",
+    "it": "Come fare domanda"
+   },
+   "intro": {
+    "en": "1. Get a quote for the car first. The bank will want the price and, for a dealer car, a pro forma invoice.\n2. Gather your documents: ID card, your last payslips or FS3, three to six months of bank statements and details of any other loans.\n3. Apply online or in the app. BOV, APS and HSBC all take personal loan applications online, and HSBC says approved funds can arrive the same day.\n4. Compare the APRC, not only the rate. It includes fees and is the fairest number to put side by side.\n5. Ask about early repayment. HSBC charges no early repayment fee on its personal loan; if you expect a bonus or to sell the car early, that matters.\n6. Check the dealer's own finance offer against your bank's. Sometimes it is cheaper, often it is not.",
+    "mt": "1. L-ewwel ħu kwotazzjoni għall-karozza. Il-bank irid il-prezz u, għal karozza minn negozjant, fattura pro forma.\n2. Iġbor id-dokumenti: karta tal-identità, l-aħħar payslips jew FS3, tlieta sa sitt xhur ta' bank statements u dettalji ta' self ieħor.\n3. Applika online jew fl-app. BOV, APS u HSBC kollha jieħdu applikazzjonijiet għal self personali online, u HSBC tgħid li l-flus approvati jistgħu jaslu l-istess jum.\n4. Qabbel l-APRC, mhux ir-rata biss. Tinkludi l-miżati u hija l-aktar numru ġust biex tqabbel.\n5. Staqsi dwar ir-ripagament bikri. HSBC ma tiċċarġjax miżata għar-ripagament bikri fuq is-self personali tagħha; jekk tistenna bonus jew li tbigħ il-karozza kmieni, dan jgħodd.\n6. Qabbel l-offerta ta' finanzjament tan-negozjant ma' dik tal-bank tiegħek. Xi drabi hija irħas, ħafna drabi le.",
+    "it": "1. Prima ottieni un preventivo per l'auto. La banca vorrà il prezzo e, per un'auto da concessionario, una fattura pro forma.\n2. Prepara i documenti: carta d'identità, ultime buste paga o FS3, da tre a sei mesi di estratti conto e i dettagli di altri prestiti.\n3. Fai domanda online o in app. BOV, APS e HSBC accettano richieste di prestito personale online, e HSBC indica che i fondi approvati possono arrivare in giornata.\n4. Confronta il TAEG, non solo il tasso. Include le spese ed è il numero più onesto da confrontare.\n5. Chiedi dell'estinzione anticipata. HSBC non applica penali sul suo prestito personale; se prevedi un bonus o di rivendere presto l'auto, conta.\n6. Confronta il finanziamento del concessionario con quello della tua banca. A volte è più conveniente, spesso no."
+   }
+  },
+  {
+   "heading": {
+    "en": "Before you pay for a used car",
+    "mt": "Qabel tħallas għal karozza użata",
+    "it": "Prima di pagare un'auto usata"
+   },
+   "intro": {
+    "en": "Ask to see the logbook and check that the seller's name matches their ID. Check the car's history and registration details through Transport Malta, and that it has a valid VRT (roadworthiness test) certificate. Have a mechanic look at it, especially the steering and suspension, which work hard on Maltese roads. Transfer ownership through Transport Malta when you pay, and pay by bank transfer rather than cash so there is a record. If you are thinking about an electric car, check Transport Malta's current grant schemes before you buy: in 2026 there has been a grant of up to €4,000 for a used electric car, and the terms for 2027 may differ.",
+    "mt": "Itlob li tara l-logbook u ċċekkja li l-isem tal-bejjiegħ jaqbel mal-karta tal-identità. Iċċekkja l-istorja u d-dettalji tar-reġistrazzjoni permezz ta' Transport Malta, u li għandha ċertifikat VRT validu. Ħalli mekkaniku jarah, speċjalment l-isteering u s-suspension, li jaħdmu ħafna fit-toroq Maltin. Ittrasferixxi s-sjieda permezz ta' Transport Malta meta tħallas, u ħallas b'bank transfer u mhux bi flus kontanti biex ikun hemm rekord. Jekk qed taħseb f'karozza elettrika, iċċekkja l-iskemi ta' għotjiet ta' Transport Malta qabel tixtri: fl-2026 kien hemm għotja sa €4,000 għal karozza elettrika użata, u t-termini għall-2027 jistgħu jkunu differenti.",
+    "it": "Chiedi di vedere il libretto e verifica che il nome del venditore corrisponda al documento d'identità. Controlla storia e immatricolazione tramite Transport Malta e che l'auto abbia un certificato VRT (revisione) valido. Falla vedere a un meccanico, soprattutto sterzo e sospensioni, molto sollecitati sulle strade maltesi. Trasferisci la proprietà tramite Transport Malta al momento del pagamento e paga con bonifico, non in contanti, così resta una traccia. Se pensi a un'auto elettrica, verifica prima gli incentivi di Transport Malta: nel 2026 c'è stato un contributo fino a 4.000 € per un'elettrica usata, e le condizioni per il 2027 potrebbero cambiare."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Listing counts and screens were captured on 26 December 2026; loan rates are as published by each bank on that date and can change. This is information, not financial advice. CompareMalta.ai is not paid by any of the platforms or banks named.",
+  "mt": "L-għadd tar-reklami u l-iskrins inġabru fis-26 ta' Diċembru 2026; ir-rati tas-self huma kif ippubblikati minn kull bank f'dik id-data u jistgħu jinbidlu. Din hija informazzjoni, mhux parir finanzjarju. CompareMalta.ai mhux imħallas minn ebda pjattaforma jew bank imsemmi.",
+  "it": "Numero di annunci e schermate rilevati il 26 dicembre 2026; i tassi sono quelli pubblicati da ogni banca in quella data e possono cambiare. Questa è un'informazione, non una consulenza finanziaria. CompareMalta.ai non è pagato da nessuna delle piattaforme o banche citate."
+ },
+ "sources": [
+  {
+   "name": "MaltaPark: Cars",
+   "url": "https://www.maltapark.com/listings/category/181"
+  },
+  {
+   "name": "cars.com.mt",
+   "url": "https://www.cars.com.mt/"
+  },
+  {
+   "name": "CarSpotter on the App Store",
+   "url": "https://apps.apple.com/mt/app/id6743761711"
+  },
+  {
+   "name": "Kind's Auto Sales: stock",
+   "url": "https://www.autosales.com.mt/stock/"
+  },
+  {
+   "name": "Bank of Valletta: Motor Loans",
+   "url": "https://www.bov.com/motorloans"
+  },
+  {
+   "name": "Bank of Valletta: Green Personal Loan",
+   "url": "https://www.bov.com/bov-green-personal-loan"
+  },
+  {
+   "name": "APS Bank: personal loans",
+   "url": "https://www.apsbank.com.mt/personal-loans/"
+  },
+  {
+   "name": "HSBC Malta: personal loan",
+   "url": "https://www.hsbc.com.mt/loans/products/personal/"
+  },
+  {
+   "name": "Gov.mt: owning a vehicle",
+   "url": "https://www.gov.mt/en/Life%20Events/Pages/Owning%20a%20Vehicle/Land-Transport.aspx"
+  }
+ ],
+ "_preview": true,
+ "author": "Olivia Baron",
+ "hero_image": "article-img/buy-a-car-online-malta-platforms-car-loans/hero.jpg"
+}
