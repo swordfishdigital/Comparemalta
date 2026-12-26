@@ -4,7 +4,7 @@ _Updated 26 December 2026 · https://comparemalta.ai/en/fx/_
 
 ## Quick answer
 
-We compare 60 FX & currency exchange from 10 providers in Malta, checked 26 December 2026. Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Wise EUR → INR (0.67%); EUR → NPR: Remitly EUR → NPR (0.86%); EUR → PHP: Wise EUR → PHP (0.73%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%).
+We compare 60 FX & currency exchange from 10 providers in Malta, checked 26 December 2026. Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Wise EUR → INR (0.67%); EUR → NPR: Remitly EUR → NPR (0.85%); EUR → PHP: Wise EUR → PHP (0.73%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%).
 
 ## Full comparison
 
@@ -56,14 +56,14 @@ We compare 60 FX & currency exchange from 10 providers in Malta, checked 26 Dece
 | Xoom | EUR → INR | 98,217.30 | 1.38% | €0 | 98.2173 | 1.38% | - | 8.8 |
 | Western Union | EUR → INR | 95,524.91 | 4.08% | €2.99 | 95.8114 | 3.80% | - | 5.0 |
 | OFX | EUR → INR | 95,159.79 | 4.45% | €10.00 | 96.1210 | 3.48% | - | 4.5 |
-| Remitly | EUR → NPR | 158,125.79 | 0.86% | €2.99 | 158.6000 | 0.56% | - | 9.5 |
+| Remitly | EUR → NPR | 158,135.76 | 0.85% | €2.99 | 158.6100 | 0.55% | - | 9.6 |
 | Wise | EUR → NPR | 157,282.00 | 1.39% | €13.86 | 159.4930 | 0.00% | Minutes | 8.8 |
 | Skrill | EUR → NPR | 156,101.20 | 2.13% | €0 | 156.1012 | 2.13% | - | 7.7 |
 | Xoom | EUR → NPR | 155,591.00 | 2.45% | €0 | 155.5910 | 2.45% | - | 7.3 |
 | Western Union | EUR → NPR | 155,246.17 | 2.66% | €2.99 | 155.7118 | 2.37% | - | 7.0 |
 | Wise | EUR → AUD | 1,636.36 | 0.54% | €5.36 | 1.6452 | 0.00% | Minutes | 10.0 |
 | Skrill | EUR → AUD | 1,612.70 | 1.97% | €0 | 1.6127 | 1.97% | - | 8.0 |
-| Remitly | EUR → AUD | 1,611.47 | 2.05% | €2.99 | 1.6163 | 1.76% | - | 7.9 |
+| Remitly | EUR → AUD | 1,612.07 | 2.01% | €2.99 | 1.6169 | 1.72% | - | 7.9 |
 | Xoom | EUR → AUD | 1,609.99 | 2.14% | €1.99 | 1.6132 | 1.94% | - | 7.7 |
 | wamo | EUR → AUD (business) | 1,607.80 | 2.27% | €0 | 1.6078 | 2.27% | Instant (convert) | 7.5 |
 | MoneyGram | EUR → AUD | 1,606.00 | 2.38% | €0 | 1.6060 | 2.38% | - | 7.4 |
@@ -84,7 +84,7 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best FX & currency exchange in Malta right now?**
 
-Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Wise EUR → INR (0.67%); EUR → NPR: Remitly EUR → NPR (0.86%); EUR → PHP: Wise EUR → PHP (0.73%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%). On 26 December 2026, Wise EUR → USD has the highest Blue score in our comparison (9.9/10), with total cost of 0.62%.
+Top pick for each option: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.58%); EUR → INR: Wise EUR → INR (0.67%); EUR → NPR: Remitly EUR → NPR (0.85%); EUR → PHP: Wise EUR → PHP (0.73%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%). On 26 December 2026, Wise EUR → USD has the highest Blue score in our comparison (9.9/10), with total cost of 0.62%.
 
 **How does CompareMalta.ai rank FX & currency exchange?**
 

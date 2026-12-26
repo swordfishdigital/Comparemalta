@@ -2633,5 +2633,15 @@
   },
   "v": 3,
   "crop": null
+ },
+ "most-expensive-homes-for-sale-malta/01": {
+  "query": "File:St Julian's (Malta) - 53043023675.jpg",
+  "credit": {
+   "author": "Jose A",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:St_Julian%27s_(Malta)_-_53043023675.jpg",
+   "file": "File:St Julian's (Malta) - 53043023675.jpg"
+  },
+  "v": 2
  }
 }
