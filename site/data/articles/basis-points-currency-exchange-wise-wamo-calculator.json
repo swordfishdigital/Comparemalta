@@ -1,0 +1,466 @@
+{
+ "slug": "basis-points-currency-exchange-wise-wamo-calculator",
+ "date": "2026-12-29T06:30:00+00:00",
+ "publish_at": "2026-12-29T06:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Money",
+  "mt": "Flus",
+  "it": "Soldi"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Why 10 basis points matter when you change money, with live Wise and wamo calculators",
+  "mt": "Għaliex 10 basis points jgħoddu meta tbiddel il-flus, b'kalkolaturi live ta' Wise u wamo",
+  "it": "Perché 10 punti base contano quando cambi valuta, con i calcolatori live di Wise e wamo"
+ },
+ "summary": {
+  "en": "A basis point is 0.01%. Ten of them are €1 on every €1,000: nothing on a holiday, real money for a business paying invoices abroad. What changing money really costs in Malta, with Wise's converter for individuals and wamo's FX calculator for businesses built into the article.",
+  "mt": "Basis point huwa 0.01%. Għaxra minnhom huma €1 fuq kull €1,000: xejn fuq vaganza, flus veri għal negozju li jħallas fatturi barra. Kemm verament jiswa l-bdil tal-flus f'Malta, bil-konvertitur ta' Wise għall-individwi u l-kalkolatur FX ta' wamo għan-negozji mdaħħla fl-artiklu.",
+  "it": "Un punto base è lo 0,01%. Dieci valgono 1 € ogni 1.000 €: niente in vacanza, soldi veri per un'azienda che paga fatture all'estero. Quanto costa davvero cambiare valuta a Malta, con il convertitore Wise per i privati e il calcolatore cambi di wamo per le aziende inseriti nell'articolo."
+ },
+ "intro": {
+  "en": "When you change euro into dollars, pounds or lira, the price is rarely written as a fee alone. Part of it hides in the exchange rate. The clearest way to compare is the total cost against the mid-market rate, the rate banks trade at between themselves, and professionals measure that cost in basis points.\nOne basis point, or bp, is 0.01%. Ten basis points are 0.10%, which is €1 on every €1,000 you convert. That sounds like nothing, and for a weekend in London it is. But for a Maltese business paying suppliers in dollars every month, or a family sending money home, those small differences add up. Below you can test it yourself: Wise's converter for individuals, wamo's FX calculator for businesses and a basis-point calculator, all running on today's live prices.",
+  "mt": "Meta tbiddel l-ewro f'dollari, sterlini jew lira, il-prezz rarament jinkiteb bħala miżata biss. Parti minnu tinħeba fir-rata tal-kambju. L-aħjar mod biex tqabbel huwa l-ispiża totali kontra r-rata tan-nofs tas-suq, ir-rata li biha l-banek jinnegozjaw bejniethom, u l-professjonisti jkejlu din l-ispiża f'basis points.\nBasis point wieħed, jew bp, huwa 0.01%. Għaxar basis points huma 0.10%, jiġifieri €1 fuq kull €1,000 li tikkonverti. Jidher xejn, u għal weekend f'Londra hekk hu. Imma għal negozju Malti li jħallas il-fornituri f'dollari kull xahar, jew għal familja li tibgħat il-flus lura d-dar, dawn id-differenzi żgħar jgħoddu. Hawn taħt tista' tipprova int stess: il-konvertitur ta' Wise għall-individwi, il-kalkolatur FX ta' wamo għan-negozji u kalkolatur tal-basis points, kollha bil-prezzijiet live tal-lum.",
+  "it": "Quando cambi euro in dollari, sterline o lire, il prezzo raramente è scritto solo come commissione. Una parte si nasconde nel tasso di cambio. Il modo più chiaro per confrontare è il costo totale rispetto al tasso medio di mercato, quello a cui le banche scambiano tra loro, e i professionisti misurano questo costo in punti base.\nUn punto base, o bp, è lo 0,01%. Dieci punti base sono lo 0,10%, cioè 1 € ogni 1.000 € convertiti. Sembra niente, e per un weekend a Londra lo è. Ma per un'azienda maltese che paga fornitori in dollari ogni mese, o per una famiglia che manda soldi a casa, queste piccole differenze si sommano. Qui sotto puoi provarlo tu stesso: il convertitore Wise per i privati, il calcolatore cambi di wamo per le aziende e un calcolatore dei punti base, tutti con i prezzi live di oggi."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "What changing €1,000 really cost",
+    "mt": "Kemm verament swiet il-bidla ta' €1,000",
+    "it": "Quanto è costato davvero cambiare 1.000 €"
+   },
+   "intro": {
+    "en": "We took one ordinary weekday, Wednesday 23 December, and priced the same thing everywhere: changing €1,000 into US dollars from Malta. The cheapest options cost about 60 basis points, around €6. The dearest cost more than 470 basis points, over €47. That gap of more than 400 basis points is forty times the 10 bps in our headline, on a single €1,000.",
+    "mt": "Ħadna ġurnata tax-xogħol normali, l-Erbgħa 23 ta' Diċembru, u pprezzajna l-istess ħaġa kullimkien: il-bdil ta' €1,000 f'dollari Amerikani minn Malta. L-irħas għażliet swew madwar 60 basis point, madwar €6. L-ogħla swew aktar minn 470 basis point, aktar minn €47. Dik id-differenza ta' aktar minn 400 basis point hija erbgħin darba l-10 bps tat-titlu tagħna, fuq €1,000 biss.",
+    "it": "Abbiamo preso un normale giorno feriale, mercoledì 23 dicembre, e prezzato la stessa operazione ovunque: cambiare 1.000 € in dollari USA da Malta. Le opzioni più economiche costavano circa 60 punti base, circa 6 €. Le più care oltre 470 punti base, più di 47 €. Quel divario di oltre 400 punti base è quaranta volte i 10 bps del nostro titolo, su soli 1.000 €."
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Total cost",
+       "mt": "Spiża totali",
+       "it": "Costo totale"
+      }
+     },
+     {
+      "label": {
+       "en": "In basis points",
+       "mt": "F'basis points",
+       "it": "In punti base"
+      }
+     },
+     {
+      "label": {
+       "en": "Cost on €1,000",
+       "mt": "Spiża fuq €1,000",
+       "it": "Costo su 1.000 €"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "wamo (business)",
+      "cells": [
+       {
+        "p": "0.59%"
+       },
+       {
+        "p": "59 bps"
+       },
+       {
+        "p": "€5.90"
+       }
+      ]
+     },
+     {
+      "name": "Wise",
+      "cells": [
+       {
+        "p": "0.62%"
+       },
+       {
+        "p": "62 bps"
+       },
+       {
+        "p": "€6.20"
+       }
+      ]
+     },
+     {
+      "name": "Remitly",
+      "cells": [
+       {
+        "p": "0.91%"
+       },
+       {
+        "p": "91 bps"
+       },
+       {
+        "p": "€9.10"
+       }
+      ]
+     },
+     {
+      "name": "WorldRemit",
+      "cells": [
+       {
+        "p": "1.12%"
+       },
+       {
+        "p": "112 bps"
+       },
+       {
+        "p": "€11.20"
+       }
+      ]
+     },
+     {
+      "name": "Western Union",
+      "cells": [
+       {
+        "p": "1.24%"
+       },
+       {
+        "p": "124 bps"
+       },
+       {
+        "p": "€12.40"
+       }
+      ]
+     },
+     {
+      "name": "MoneyGram",
+      "cells": [
+       {
+        "p": "1.83%"
+       },
+       {
+        "p": "183 bps"
+       },
+       {
+        "p": "€18.30"
+       }
+      ]
+     },
+     {
+      "name": "OFX",
+      "cells": [
+       {
+        "p": "2.65%"
+       },
+       {
+        "p": "265 bps"
+       },
+       {
+        "p": "€26.50"
+       }
+      ]
+     },
+     {
+      "name": "PayPal",
+      "cells": [
+       {
+        "p": "4.19%"
+       },
+       {
+        "p": "419 bps"
+       },
+       {
+        "p": "€41.90"
+       }
+      ]
+     },
+     {
+      "name": "Xoom",
+      "cells": [
+       {
+        "p": "4.42%"
+       },
+       {
+        "p": "442 bps"
+       },
+       {
+        "p": "€44.20"
+       }
+      ]
+     },
+     {
+      "name": "Skrill",
+      "cells": [
+       {
+        "p": "4.72%"
+       },
+       {
+        "p": "472 bps"
+       },
+       {
+        "p": "€47.20"
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Changing €1,000 into US dollars from Malta on Wednesday 23 December 2026 at 13:36 UTC. Total cost is the fee plus the exchange-rate markup, measured against the mid-market rate. wamo is for business accounts only.",
+     "mt": "Il-bdil ta' €1,000 f'dollari Amerikani minn Malta nhar l-Erbgħa 23 ta' Diċembru 2026 fl-13:36 UTC. L-ispiża totali hija l-miżata flimkien mal-marġni fuq ir-rata tal-kambju, imkejla kontra r-rata tan-nofs tas-suq. wamo hija għal kontijiet tan-negozju biss.",
+     "it": "Cambio di 1.000 € in dollari USA da Malta mercoledì 23 dicembre 2026 alle 13:36 UTC. Il costo totale è la commissione più il ricarico sul tasso di cambio, misurato rispetto al tasso medio di mercato. wamo è solo per conti business."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "10 basis points, in euro",
+    "mt": "10 basis points, f'ewro",
+    "it": "10 punti base, in euro"
+   },
+   "intro": {
+    "en": "The bigger and more regular your conversions, the more a few basis points are worth. A business converting €20,000 a month saves or loses €240 a year for every 10 bps, and €2,400 a year if the gap is 100 bps, which is common between a specialist and a high-street option.",
+    "mt": "Iktar ma jkunu kbar u regolari l-konverżjonijiet tiegħek, iktar jiswew ftit basis points. Negozju li jikkonverti €20,000 fix-xahar jiffranka jew jitlef €240 fis-sena għal kull 10 bps, u €2,400 fis-sena jekk id-differenza hija 100 bps, ħaġa komuni bejn speċjalista u għażla tradizzjonali.",
+    "it": "Più le conversioni sono grandi e regolari, più valgono pochi punti base. Un'azienda che converte 20.000 € al mese risparmia o perde 240 € l'anno per ogni 10 bps, e 2.400 € l'anno se il divario è di 100 bps, cosa comune tra uno specialista e un'opzione tradizionale."
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "10 bps a year",
+       "mt": "10 bps fis-sena",
+       "it": "10 bps l'anno"
+      }
+     },
+     {
+      "label": {
+       "en": "50 bps a year",
+       "mt": "50 bps fis-sena",
+       "it": "50 bps l'anno"
+      }
+     },
+     {
+      "label": {
+       "en": "100 bps a year",
+       "mt": "100 bps fis-sena",
+       "it": "100 bps l'anno"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": {
+       "en": "€1,000 a month",
+       "mt": "€1,000 fix-xahar",
+       "it": "1.000 € al mese"
+      },
+      "cells": [
+       {
+        "p": "€12"
+       },
+       {
+        "p": "€60"
+       },
+       {
+        "p": "€120"
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€5,000 a month",
+       "mt": "€5,000 fix-xahar",
+       "it": "5.000 € al mese"
+      },
+      "cells": [
+       {
+        "p": "€60"
+       },
+       {
+        "p": "€300"
+       },
+       {
+        "p": "€600"
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€20,000 a month",
+       "mt": "€20,000 fix-xahar",
+       "it": "20.000 € al mese"
+      },
+      "cells": [
+       {
+        "p": "€240"
+       },
+       {
+        "p": "€1,200"
+       },
+       {
+        "p": "€2,400"
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€100,000 a month",
+       "mt": "€100,000 fix-xahar",
+       "it": "100.000 € al mese"
+      },
+      "cells": [
+       {
+        "p": "€1,200"
+       },
+       {
+        "p": "€6,000"
+       },
+       {
+        "p": "€12,000"
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "€1 million a month",
+       "mt": "€1 miljun fix-xahar",
+       "it": "1 milione € al mese"
+      },
+      "cells": [
+       {
+        "p": "€12,000"
+       },
+       {
+        "p": "€60,000"
+       },
+       {
+        "p": "€120,000"
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Our arithmetic: yearly amount converted times the difference in price. 100 bps is one percentage point.",
+     "mt": "Il-kalkolu tagħna: l-ammont ikkonvertit fis-sena immultiplikat bid-differenza fil-prezz. 100 bps huma punt perċentwali wieħed.",
+     "it": "Il nostro calcolo: importo convertito in un anno moltiplicato per la differenza di prezzo. 100 bps sono un punto percentuale."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "For individuals: Wise's converter",
+    "mt": "Għall-individwi: il-konvertitur ta' Wise",
+    "it": "Per i privati: il convertitore Wise"
+   },
+   "intro": {
+    "en": "Wise converts at the mid-market rate and shows its fee separately, so what you see is what you pay. Part of the fee is fixed, so in basis points small amounts cost a little more than large ones. Try your own amount and currency: the figures below are Wise's live prices for a transfer from Malta.",
+    "mt": "Wise tikkonverti bir-rata tan-nofs tas-suq u turi l-miżata tagħha separata, għalhekk dak li tara huwa dak li tħallas. Parti mill-miżata hija fissa, għalhekk f'basis points l-ammonti żgħar jiswew ftit aktar mill-kbar. Ipprova l-ammont u l-munita tiegħek: iċ-ċifri hawn taħt huma l-prezzijiet live ta' Wise għal trasferiment minn Malta.",
+    "it": "Wise converte al tasso medio di mercato e mostra la commissione a parte, quindi quello che vedi è quello che paghi. Una parte della commissione è fissa, quindi in punti base gli importi piccoli costano un po' di più di quelli grandi. Prova il tuo importo e la tua valuta: le cifre qui sotto sono i prezzi live di Wise per un trasferimento da Malta."
+   },
+   "calc": "wise",
+   "calc_defaults": {
+    "amount": 1000,
+    "ccy": "USD"
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Open Wise's converter",
+      "mt": "Iftaħ il-konvertitur ta' Wise",
+      "it": "Apri il convertitore Wise"
+     },
+     "url": "https://wise.com/gb/currency-converter/"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "For businesses: wamo's FX calculator",
+    "mt": "Għan-negozji: il-kalkolatur FX ta' wamo",
+    "it": "Per le aziende: il calcolatore cambi di wamo"
+   },
+   "intro": {
+    "en": "wamo is a business account, so this one is for companies registered in the EEA or Switzerland. Its margin is built into the rate and there is no separate FX fee, and converting between your wamo balances is instant. Enter a typical invoice amount: the calculator uses wamo's published rate right now and also shows how it compares with Wise for the same amount, in basis points.",
+    "mt": "wamo huwa kont tan-negozju, għalhekk dan huwa għal kumpaniji rreġistrati fiż-ŻEE jew fl-Iżvizzera. Il-marġni tagħha huwa inkluż fir-rata u m'hemmx miżata FX separata, u l-konverżjoni bejn il-bilanċi tiegħek f'wamo hija immedjata. Daħħal ammont tipiku ta' fattura: il-kalkolatur juża r-rata ppubblikata ta' wamo issa u juri wkoll kif tqabbel ma' Wise għall-istess ammont, f'basis points.",
+    "it": "wamo è un conto business, quindi questo è per aziende registrate nel SEE o in Svizzera. Il margine è incluso nel tasso, non c'è una commissione di cambio separata e la conversione tra i saldi wamo è immediata. Inserisci un importo tipico di fattura: il calcolatore usa il tasso pubblicato da wamo in questo momento e mostra anche il confronto con Wise per lo stesso importo, in punti base."
+   },
+   "calc": "wamo",
+   "calc_defaults": {
+    "amount": 25000,
+    "ccy": "USD"
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Open wamo's FX page",
+      "mt": "Iftaħ il-paġna FX ta' wamo",
+      "it": "Apri la pagina cambi wamo"
+     },
+     "url": "https://wamo.io/currency-exchange?utm_source=comparemalta&utm_medium=article&utm_campaign=bps"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "What 10 bps is worth to you",
+    "mt": "Kemm jiswewlek 10 bps",
+    "it": "Quanto valgono per te 10 bps"
+   },
+   "intro": {
+    "en": "Put in how much you convert in a typical month and the difference in price you are weighing, in basis points. The default is 10 bps on €20,000 a month.",
+    "mt": "Daħħal kemm tikkonverti f'xahar tipiku u d-differenza fil-prezz li qed tikkunsidra, f'basis points. Il-valur awtomatiku huwa 10 bps fuq €20,000 fix-xahar.",
+    "it": "Inserisci quanto converti in un mese tipico e la differenza di prezzo che stai valutando, in punti base. Il valore predefinito è 10 bps su 20.000 € al mese."
+   },
+   "calc": "bps",
+   "calc_defaults": {
+    "amount": 20000,
+    "months": 12,
+    "bps": 10
+   }
+  },
+  {
+   "heading": {
+    "en": "Five ways to keep basis points in your pocket",
+    "mt": "Ħames modi kif iżżomm il-basis points fil-but",
+    "it": "Cinque modi per tenerti i punti base in tasca"
+   },
+   "intro": {
+    "en": "1. Compare the total cost, not the fee. A zero fee often means a wider exchange rate; measure everything against the mid-market rate.\n2. Pay in the local currency abroad. When a card terminal or cash machine offers to charge you in euro, say no: that conversion is set by the terminal's provider and is usually far dearer than your own card's.\n3. Watch the clock. Some providers widen their rates when currency markets are closed, at weekends and on public holidays, so check the live price before a large conversion.\n4. Ask about volume. If your business converts every month, ask your provider about pricing for regular volumes; a few basis points off is worth asking for.\n5. Convert once. Holding a balance in the currency you pay in, instead of converting every invoice back and forth, avoids paying the spread twice.",
+    "mt": "1. Qabbel l-ispiża totali, mhux il-miżata. Miżata żero spiss tfisser rata tal-kambju agħar; kejjel kollox kontra r-rata tan-nofs tas-suq.\n2. Ħallas bil-munita lokali barra. Meta terminal tal-karti jew magna tal-flus toffri li tiċċarġjak f'ewro, għid le: dik il-konverżjoni tiġi stabbilita mill-fornitur tat-terminal u ġeneralment hija ħafna ogħla minn dik tal-karta tiegħek.\n3. Oqgħod attent għall-ħin. Xi fornituri jwessgħu r-rati tagħhom meta s-swieq tal-muniti jkunu magħluqa, fi tmiem il-ġimgħa u fil-btajjel pubbliċi, għalhekk iċċekkja l-prezz live qabel konverżjoni kbira.\n4. Staqsi dwar il-volum. Jekk in-negozju tiegħek jikkonverti kull xahar, staqsi lill-fornitur dwar prezzijiet għal volumi regolari; ftit basis points inqas jiswew li titlobhom.\n5. Ikkonverti darba. Iż-żamma ta' bilanċ fil-munita li tħallas biha, minflok tikkonverti kull fattura 'l hawn u 'l hemm, tevita li tħallas l-ispread darbtejn.",
+    "it": "1. Confronta il costo totale, non la commissione. Commissione zero spesso significa un tasso peggiore; misura tutto rispetto al tasso medio di mercato.\n2. All'estero paga in valuta locale. Quando un terminale o un bancomat ti propone di addebitarti in euro, rifiuta: quella conversione la decide il gestore del terminale ed è di solito molto più cara di quella della tua carta.\n3. Guarda l'orologio. Alcuni fornitori allargano i tassi quando i mercati valutari sono chiusi, nei weekend e nei festivi, quindi controlla il prezzo live prima di una conversione importante.\n4. Chiedi del volume. Se la tua azienda converte ogni mese, chiedi al fornitore prezzi per volumi regolari; qualche punto base in meno vale la domanda.\n5. Converti una volta sola. Tenere un saldo nella valuta in cui paghi, invece di convertire ogni fattura avanti e indietro, evita di pagare lo spread due volte."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Live prices come from Wise's public comparison data for senders in Malta and from the customer rates wamo publishes on wamo.io, refreshed every few hours; the 23 December table is a snapshot of the same data. Wise's fee for amounts other than €1,000 is worked out from its live quotes at €1,000 and €10,000, and Wise may charge less on large monthly volumes. Rates move all the time, so the price you get is the one shown by the provider when you confirm. This is information, not financial advice. CompareMalta.ai is independent and is not paid by Wise or the other providers named.",
+  "mt": "Il-prezzijiet live ġejjin mid-data pubblika ta' paragun ta' Wise għal min jibgħat minn Malta u mir-rati għall-klijenti li wamo tippubblika fuq wamo.io, aġġornati kull ftit sigħat; it-tabella tat-23 ta' Diċembru hija ritratt tal-istess data. Il-miżata ta' Wise għal ammonti oħra minbarra €1,000 hija kkalkulata mill-kwotazzjonijiet live tagħha għal €1,000 u €10,000, u Wise tista' tiċċarġja inqas fuq volumi kbar fix-xahar. Ir-rati jiċċaqilqu l-ħin kollu, għalhekk il-prezz li tieħu huwa dak muri mill-fornitur meta tikkonferma. Din hija informazzjoni, mhux parir finanzjarju. CompareMalta.ai huwa indipendenti u mhux imħallas minn Wise jew mill-fornituri l-oħra msemmija.",
+  "it": "I prezzi live provengono dai dati pubblici di confronto di Wise per chi invia da Malta e dai tassi per i clienti che wamo pubblica su wamo.io, aggiornati ogni poche ore; la tabella del 23 dicembre è un'istantanea degli stessi dati. La commissione Wise per importi diversi da 1.000 € è ricavata dalle sue quotazioni live a 1.000 € e 10.000 €, e Wise può applicare meno sui grandi volumi mensili. I tassi si muovono di continuo, quindi il prezzo che ottieni è quello mostrato dal fornitore quando confermi. Questa è un'informazione, non una consulenza finanziaria. CompareMalta.ai è indipendente e non è pagato da Wise né dagli altri fornitori citati."
+ },
+ "sources": [
+  {
+   "name": "Wise: compare money transfer providers",
+   "url": "https://wise.com/gb/compare/"
+  },
+  {
+   "name": "Wise currency converter",
+   "url": "https://wise.com/gb/currency-converter/"
+  },
+  {
+   "name": "wamo: currency exchange rates",
+   "url": "https://wamo.io/currency-exchange"
+  },
+  {
+   "name": "CompareMalta.ai: money transfer comparison",
+   "url": "https://comparemalta.ai/en/money-transfer/"
+  }
+ ],
+ "_preview": true,
+ "author": "Patricia Van Der Boer",
+ "hero_image": "article-img/basis-points-currency-exchange-wise-wamo-calculator/hero.jpg"
+}
