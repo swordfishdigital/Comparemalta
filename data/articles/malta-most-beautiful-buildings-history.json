@@ -1,0 +1,781 @@
+{
+ "slug": "malta-most-beautiful-buildings-history",
+ "date": "2026-12-28T14:30:00+00:00",
+ "publish_at": "2026-12-28T14:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Culture",
+  "mt": "Kultura",
+  "it": "Cultura"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Malta's 10 most beautiful buildings and the stories behind them",
+  "mt": "L-10 l-isbaħ binjiet ta' Malta u l-istejjer warajhom",
+  "it": "I 10 edifici più belli di Malta e le loro storie"
+ },
+ "summary": {
+  "en": "From the Ġgantija temples, older than the pyramids, to Caravaggio's St John's, the Auberge de Castille, the Mosta dome that survived a bomb and Renzo Piano's Parliament: 5,600 years of Maltese architecture in ten buildings, with a walking route through Valletta.",
+  "mt": "Mit-tempji tal-Ġgantija, eqdem mill-piramidi, sa San Ġwann ta' Caravaggio, il-Berġa ta' Kastilja, il-koppla tal-Mosta li salvat minn bomba u l-Parlament ta' Renzo Piano: 5,600 sena ta' arkitettura Maltija f'għaxar binjiet, b'rotta bil-mixi mal-Belt.",
+  "it": "Dai templi di Ġgantija, più antichi delle piramidi, alla San Giovanni di Caravaggio, all'Auberge de Castille, alla cupola di Mosta sopravvissuta a una bomba e al Parlamento di Renzo Piano: 5.600 anni di architettura maltese in dieci edifici, con un percorso a piedi per la Valletta."
+ },
+ "intro": {
+  "en": "Few places pack so much architecture into so little space. Malta and Gozo have Stone Age temples older than the pyramids, medieval palaces, a capital city built in a few decades by a military order of knights, village churches with domes that rival Rome's and a Parliament by one of the world's best known living architects.\nWe picked ten buildings that tell that story, from about 3600 BC to 2015, and for each one we explain when it was built, who designed it and what happened inside. They are listed in the order they were built. Five of them are in Valletta and can be seen in one easy walk.",
+  "mt": "Ftit postijiet għandhom daqshekk arkitettura f'daqshekk spazju żgħir. Malta u Għawdex għandhom tempji taż-Żmien tal-Ġebel eqdem mill-piramidi, palazzi medjevali, belt kapitali mibnija f'ftit għexieren ta' snin minn ordni militari ta' kavallieri, knejjes tal-irħula b'koppli li jikkompetu ma' dawk ta' Ruma u Parlament ta' wieħed mill-aktar periti magħrufa ħajjin fid-dinja.\nGħażilna għaxar binjiet li jirrakkontaw din l-istorja, minn madwar 3600 QK sal-2015, u għal kull wieħed nispjegaw meta nbena, min iddisinjah u x'ġara ġewwa. Huma mniżżla fl-ordni li nbnew. Ħamsa minnhom jinsabu l-Belt u tista' tarahom f'mixja waħda faċli.",
+  "it": "Pochi luoghi concentrano tanta architettura in così poco spazio. Malta e Gozo hanno templi dell'età della pietra più antichi delle piramidi, palazzi medievali, una capitale costruita in pochi decenni da un ordine militare di cavalieri, chiese di paese con cupole che rivaleggiano con Roma e un Parlamento firmato da uno degli architetti viventi più famosi al mondo.\nAbbiamo scelto dieci edifici che raccontano questa storia, dal 3600 a.C. circa al 2015, e per ognuno spieghiamo quando fu costruito, chi lo progettò e cosa vi accadde. Sono in ordine di costruzione. Cinque sono alla Valletta e si vedono in una facile passeggiata."
+ },
+ "sponsor": {
+  "name": "Kebab Factory",
+  "gold": true,
+  "card": false,
+  "url": "https://kebabfactory.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=architecture",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "See the menu",
+   "mt": "Ara l-menu",
+   "it": "Vedi il menu"
+  },
+  "text": {
+   "en": "This guide is supported by Kebab Factory: Turkish kebabs, falafel and baklava at seven branches across Malta, including Valletta.",
+   "mt": "Din il-gwida hija appoġġjata minn Kebab Factory: kebab, falafel u baklava Torok f'seba' fergħat madwar Malta, inkluż il-Belt.",
+   "it": "Questa guida è sostenuta da Kebab Factory: kebab, falafel e baklava turchi in sette locali a Malta, compresa La Valletta."
+  }
+ },
+ "hero_query": "File:Nave of St. John's Co-Cathedral.jpg",
+ "sections": [
+  {
+   "heading": {
+    "en": "5,600 years in ten buildings",
+    "mt": "5,600 sena f'għaxar binjiet",
+    "it": "5.600 anni in dieci edifici"
+   },
+   "intro": {
+    "en": "The list runs from the Neolithic to the 21st century. Seven of the ten were built while the Knights of St John ruled Malta or under British rule, and almost all are built from the same honey-coloured Globigerina limestone that gives Maltese towns their warm glow.",
+    "mt": "Il-lista tmur min-Neolitiku sas-seklu 21. Seba' mill-għaxra nbnew meta l-Kavallieri ta' San Ġwann kienu jmexxu lil Malta jew taħt il-ħakma Ingliża, u kważi kollha huma mibnija bl-istess franka Globigerina lewn l-għasel li tagħti lill-ibliet Maltin id-dija sħuna tagħhom.",
+    "it": "La lista va dal Neolitico al XXI secolo. Sette dei dieci furono costruiti sotto i Cavalieri di San Giovanni o sotto il dominio britannico, e quasi tutti sono fatti dello stesso calcare Globigerina color miele che dà alle città maltesi la loro luce calda."
+   },
+   "figure": {
+    "src": "article-img/malta-most-beautiful-buildings-history/timeline.jpg",
+    "alt": {
+     "en": "Timeline of the ten buildings from 3600 BC to 2015",
+     "mt": "Kronoloġija tal-għaxar binjiet mill-3600 QK sal-2015",
+     "it": "Cronologia dei dieci edifici dal 3600 a.C. al 2015"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "The ten buildings",
+    "mt": "L-għaxar binjiet",
+    "it": "I dieci edifici"
+   },
+   "items": [
+    {
+     "name": "Ġgantija Temples",
+     "locality": "Xagħra, Gozo",
+     "badge": {
+      "en": "c. 3600 BC",
+      "mt": "c. 3600 BC",
+      "it": "c. 3600 BC"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Neolithic temples · UNESCO World Heritage",
+      "mt": "Tempji Neolitiċi · Wirt Dinji tal-UNESCO",
+      "it": "Templi neolitici · Patrimonio UNESCO"
+     },
+     "text": {
+      "en": "Malta's story in stone starts here. The two temples on the Xagħra plateau were raised between about 3600 and 3200 BC, which makes them older than Stonehenge and the pyramids of Egypt and among the oldest free-standing buildings in the world. Some of the limestone blocks are more than five metres long and weigh over fifty tonnes, which is why later Gozitans believed giants had built them: Ġgantija means the place of the giantess. The temples joined the UNESCO World Heritage List in 1980 and are run today by Heritage Malta.",
+      "mt": "L-istorja ta' Malta fil-ġebel tibda hawn. Iż-żewġ tempji fuq il-plateau tax-Xagħra ttellgħu bejn madwar 3600 u 3200 QK, li jagħmilhom eqdem minn Stonehenge u l-piramidi tal-Eġittu u fost l-eqdem bini waqfien weħdu fid-dinja. Xi blokki tal-franka huma itwal minn ħames metri u jiżnu aktar minn ħamsin tunnellata, u għalhekk il-Għawdxin ta' wara emmnu li bnewhom il-ġganti: Ġgantija tfisser il-post tal-ġgantessa. It-tempji daħlu fil-Lista tal-Wirt Dinji tal-UNESCO fl-1980 u llum jitmexxew minn Heritage Malta.",
+      "it": "La storia di Malta nella pietra comincia qui. I due templi sull'altopiano di Xagħra furono innalzati tra il 3600 e il 3200 a.C. circa, quindi sono più antichi di Stonehenge e delle piramidi d'Egitto e tra le costruzioni indipendenti più antiche del mondo. Alcuni blocchi di calcare superano i cinque metri e pesano oltre cinquanta tonnellate, ed è per questo che i gozitani credevano li avessero costruiti dei giganti: Ġgantija significa il luogo della gigantessa. I templi sono nel Patrimonio UNESCO dal 1980 e oggi sono gestiti da Heritage Malta."
+     },
+     "points": [
+      {
+       "en": "Older than Stonehenge and the pyramids",
+       "mt": "Eqdem minn Stonehenge u l-piramidi",
+       "it": "Più antichi di Stonehenge e delle piramidi"
+      },
+      {
+       "en": "Run by Heritage Malta, with a visitor centre",
+       "mt": "Immexxija minn Heritage Malta, b'ċentru tal-viżitaturi",
+       "it": "Gestiti da Heritage Malta, con centro visitatori"
+      }
+     ],
+     "url": "https://digitaltwin.heritagemalta.mt/?p=19",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://digitaltwin.heritagemalta.mt/?p=19"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Templo de Ġgantija, isla de Gozo, Malta, 2021-08-23, DD 37.jpg",
+     "image_alt": "Ġgantija Temples, Xagħra, Gozo"
+    },
+    {
+     "name": "Palazzo Falson",
+     "locality": "Mdina",
+     "badge": {
+      "en": "13th century",
+      "mt": "13th century",
+      "it": "13th century"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Siculo-Norman palace · house museum",
+      "mt": "Palazz Sikulo-Normann · mużew tad-dar",
+      "it": "Palazzo siculo-normanno · casa museo"
+     },
+     "text": {
+      "en": "Mdina's second oldest building after Palazzo Santa Sofia. Its story begins with a single-storey house in the 13th century; the palace you see, with its delicate double windows on Villegaignon Street, took shape around 1495 and gained a piano nobile in the 16th century, when it belonged to the Falson family. In 1927 the artist, soldier and collector Captain Olof Frederick Gollcher bought it with his mother and filled it with art, arms, silver and books. Since 2007 it has been open as the Palazzo Falson Historic House Museum.",
+      "mt": "It-tieni l-eqdem bini tal-Imdina wara Palazzo Santa Sofia. L-istorja tiegħu tibda b'dar ta' sular wieħed fis-seklu 13; il-palazz li tara llum, bit-twieqi doppji delikati fi Triq Villegaignon, ħa l-għamla tiegħu madwar l-1495 u żdied piano nobile fis-seklu 16, meta kien tal-familja Falson. Fl-1927 l-artist, suldat u kollezzjonist il-Kaptan Olof Frederick Gollcher xtrah ma' ommu u mlieh bl-arti, l-armi, il-fidda u l-kotba. Mill-2007 huwa miftuħ bħala l-Palazzo Falson Historic House Museum.",
+      "it": "Il secondo edificio più antico di Mdina dopo Palazzo Santa Sofia. La sua storia inizia con una casa a un piano del XIII secolo; il palazzo che vedi, con le sue eleganti bifore su Villegaignon Street, prese forma intorno al 1495 e ricevette un piano nobile nel Cinquecento, quando apparteneva alla famiglia Falson. Nel 1927 l'artista, soldato e collezionista capitano Olof Frederick Gollcher lo acquistò con la madre e lo riempì di arte, armi, argenti e libri. Dal 2007 è aperto come Palazzo Falson Historic House Museum."
+     },
+     "points": [
+      {
+       "en": "Medieval courtyard house, rare in Malta",
+       "mt": "Dar medjevali b'bitħa, rari f'Malta",
+       "it": "Casa medievale a corte, rara a Malta"
+      },
+      {
+       "en": "Open as a museum with audio guides",
+       "mt": "Miftuħ bħala mużew b'gwidi bl-awdjo",
+       "it": "Aperto come museo con audioguide"
+      }
+     ],
+     "url": "https://palazzofalson.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://palazzofalson.com/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Palazzo Falson Mdina 1.jpg",
+     "image_alt": "Palazzo Falson, Mdina"
+    },
+    {
+     "name": "St John's Co-Cathedral",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1578",
+      "mt": "1578",
+      "it": "1578"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Mannerist outside, Baroque inside",
+      "mt": "Manjerista minn barra, Barokk minn ġewwa",
+      "it": "Manierista fuori, barocca dentro"
+     },
+     "text": {
+      "en": "From the square it looks almost like a fortress. Inside is one of the most dazzling interiors in Europe. The Knights' conventual church was designed by the Maltese architect Girolamo Cassar and built between 1573 and 1578. In the 1660s the Calabrian painter Mattia Preti covered the vault with scenes from the life of St John the Baptist and carved the walls into gilded stone, and the floor is a patchwork of marble tombstones of knights. The oratory holds Caravaggio's Beheading of Saint John the Baptist (1608), his largest painting and the only one he signed.",
+      "mt": "Mill-pjazza tidher kważi qisha fortizza. Ġewwa hemm wieħed mill-aktar interjuri sbieħ fl-Ewropa. Il-knisja konventwali tal-Kavallieri ġiet iddisinjata mill-perit Malti Girolamo Cassar u nbniet bejn l-1573 u l-1578. Fis-snin 1660 il-pittur Kalabriż Mattia Preti żejjen il-vawt b'xeni mill-ħajja ta' San Ġwann il-Battista u naqqax il-ħitan f'ġebel indurat, u l-art hija mużajk ta' twavel tal-irħam tal-oqbra tal-kavallieri. L-oratorju fih il-Qtugħ ir-Ras ta' San Ġwann il-Battista ta' Caravaggio (1608), l-akbar pittura tiegħu u l-unika li ffirma.",
+      "it": "Dalla piazza sembra quasi una fortezza. Dentro c'è uno degli interni più abbaglianti d'Europa. La chiesa conventuale dei Cavalieri fu progettata dall'architetto maltese Girolamo Cassar e costruita tra il 1573 e il 1578. Negli anni Sessanta del Seicento il pittore calabrese Mattia Preti dipinse la volta con scene della vita di San Giovanni Battista e scolpì le pareti in pietra dorata, mentre il pavimento è un mosaico di lapidi marmoree di cavalieri. L'oratorio custodisce la Decollazione di San Giovanni Battista di Caravaggio (1608), il suo dipinto più grande e l'unico firmato."
+     },
+     "points": [
+      {
+       "en": "Caravaggio's only signed painting",
+       "mt": "L-unika pittura ffirmata minn Caravaggio",
+       "it": "L'unico dipinto firmato da Caravaggio"
+      },
+      {
+       "en": "Visitor entrance on Triq San Ġwann",
+       "mt": "Id-daħla tal-viżitaturi fi Triq San Ġwann",
+       "it": "Ingresso visitatori in Triq San Ġwann"
+      }
+     ],
+     "url": "https://www.stjohnscocathedral.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://www.stjohnscocathedral.com/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Nave of St. John's Co-Cathedral.jpg",
+     "image_alt": "St John's Co-Cathedral, Valletta"
+    },
+    {
+     "name": "Grandmaster's Palace",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1570s",
+      "mt": "1570s",
+      "it": "1570s"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Seat of the Knights, the governors and the President",
+      "mt": "Is-sede tal-Kavallieri, tal-gvernaturi u tal-President",
+      "it": "Sede dei Cavalieri, dei governatori e del Presidente"
+     },
+     "text": {
+      "en": "Every ruler of Malta since the 1570s has governed from this palace on St George's Square, also designed by Girolamo Cassar. It was the residence of the Grand Masters of the Order of St John, then of the British governors, and it housed Malta's Parliament from the first constitutional parliament in 1921 until 2015. Today it is the Office of the President of Malta. Its long façade with two Baroque doorways and wooden balconies hides two courtyards, painted state rooms and the Knights' armoury.",
+      "mt": "Kull min mexxa lil Malta mis-snin 1570 mexxa minn dan il-palazz fi Pjazza San Ġorġ, iddisinjat ukoll minn Girolamo Cassar. Kien ir-residenza tal-Granmastri tal-Ordni ta' San Ġwann, imbagħad tal-gvernaturi Ingliżi, u laqa' l-Parlament ta' Malta mill-ewwel parlament kostituzzjonali tal-1921 sal-2015. Illum huwa l-Uffiċċju tal-President ta' Malta. Il-faċċata twila tiegħu b'żewġ bibien Barokki u gallariji tal-injam taħbi żewġ btieħi, kmamar tal-istat miżbugħa u l-armerija tal-Kavallieri.",
+      "it": "Chiunque abbia governato Malta dagli anni Settanta del Cinquecento lo ha fatto da questo palazzo in Piazza San Giorgio, progettato anch'esso da Girolamo Cassar. Fu la residenza dei Gran Maestri dell'Ordine di San Giovanni, poi dei governatori britannici, e ospitò il Parlamento maltese dal primo parlamento costituzionale del 1921 fino al 2015. Oggi è l'Ufficio del Presidente di Malta. La lunga facciata con due portali barocchi e balconi in legno nasconde due cortili, sale di rappresentanza dipinte e l'armeria dei Cavalieri."
+     },
+     "points": [
+      {
+       "en": "Malta's Parliament met here from 1921 to 2015",
+       "mt": "Il-Parlament ta' Malta ltaqa' hawn mill-1921 sal-2015",
+       "it": "Il Parlamento maltese si riunì qui dal 1921 al 2015"
+      },
+      {
+       "en": "State rooms and armoury open to visitors",
+       "mt": "Kmamar tal-istat u armerija miftuħa għall-viżitaturi",
+       "it": "Sale di rappresentanza e armeria aperte ai visitatori"
+      }
+     ],
+     "url": "https://president.gov.mt/?p=556",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://president.gov.mt/?p=556"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Grandmaster's palace, Valletta.jpg",
+     "image_alt": "Grandmaster's Palace, Valletta"
+    },
+    {
+     "name": "St Paul's Cathedral",
+     "locality": "Mdina",
+     "badge": {
+      "en": "1702",
+      "mt": "1702",
+      "it": "1702"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Lorenzo Gafà's Baroque masterpiece",
+      "mt": "Il-kapolavur Barokk ta' Lorenzo Gafà",
+      "it": "Il capolavoro barocco di Lorenzo Gafà"
+     },
+     "text": {
+      "en": "A cathedral has stood on this spot since the Middle Ages, by tradition where the Roman governor Publius welcomed St Paul. The 1693 Sicily earthquake badly damaged the old church, so it was taken down and rebuilt to designs of the Maltese architect Lorenzo Gafà, who had already added a new choir in 1679. The new cathedral was consecrated in 1702 and is regarded as Gafà's masterpiece. Its dome dominates the Mdina skyline, and inside Mattia Preti's Conversion of St Paul and his apse painting of the shipwreck survived the earthquake.",
+      "mt": "Fuq dan il-post ilha toqgħod katidral mill-Medju Evu, skont it-tradizzjoni fejn il-gvernatur Ruman Publju laqa' lil San Pawl. It-terremot ta' Sqallija tal-1693 għamel ħsara kbira lill-knisja l-qadima, għalhekk twaqqgħet u nbniet mill-ġdid fuq disinn tal-perit Malti Lorenzo Gafà, li kien diġà żied kor ġdid fl-1679. Il-katidral il-ġdid ġie kkonsagrat fl-1702 u huwa meqjus bħala l-kapolavur ta' Gafà. Il-koppla tiegħu tiddomina s-sema tal-Imdina, u ġewwa l-Konverżjoni ta' San Pawl ta' Mattia Preti u l-pittura tal-abside tan-nawfraġju salvaw mit-terremot.",
+      "it": "Su questo luogo sorge una cattedrale dal Medioevo, secondo la tradizione dove il governatore romano Publio accolse San Paolo. Il terremoto di Sicilia del 1693 danneggiò gravemente la vecchia chiesa, che fu demolita e ricostruita su progetto dell'architetto maltese Lorenzo Gafà, che nel 1679 aveva già aggiunto un nuovo coro. La nuova cattedrale fu consacrata nel 1702 ed è considerata il capolavoro di Gafà. La cupola domina il profilo di Mdina e all'interno la Conversione di San Paolo di Mattia Preti e il dipinto absidale del naufragio sopravvissero al terremoto."
+     },
+     "points": [
+      {
+       "en": "Rebuilt after the 1693 earthquake",
+       "mt": "Mibni mill-ġdid wara t-terremot tal-1693",
+       "it": "Ricostruita dopo il terremoto del 1693"
+      },
+      {
+       "en": "Marble tomb slabs echo St John's in Valletta",
+       "mt": "It-twavel tal-irħam jfakkru f'San Ġwann fil-Belt",
+       "it": "Le lapidi di marmo richiamano San Giovanni a La Valletta"
+      }
+     ],
+     "url": "https://metropolitanchapter.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://metropolitanchapter.com/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Mdina Metropolitankathedrale St. Paul Front 1.JPG",
+     "image_alt": "St Paul's Cathedral, Mdina"
+    },
+    {
+     "name": "Manoel Theatre",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1732",
+      "mt": "1732",
+      "it": "1732"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "One of Europe's oldest working theatres",
+      "mt": "Wieħed mill-eqdem teatri li għadhom jaħdmu fl-Ewropa",
+      "it": "Uno dei teatri in attività più antichi d'Europa"
+     },
+     "text": {
+      "en": "In 1731 the Portuguese Grand Master António Manoel de Vilhena ordered a public theatre for the honest recreation of the people, words still carved in Latin above the door, and paid for much of it himself. It opened on 9 January 1732 and is reputed to be the third oldest working theatre in Europe and the oldest in the Commonwealth. The oval auditorium with tiers of gilded boxes is Malta's national theatre and home to the Malta Philharmonic Orchestra.",
+      "mt": "Fl-1731 il-Granmastru Portugiż António Manoel de Vilhena ordna teatru pubbliku għar-rikreazzjoni onesta tal-poplu, kliem li għadu minquxa bil-Latin fuq il-bieb, u ħallas għal ħafna minnu minn butu. Fetaħ fid-9 ta' Jannar 1732 u huwa meqjus bħala t-tielet l-eqdem teatru li għadu jaħdem fl-Ewropa u l-eqdem fil-Commonwealth. L-awditorju ovali b'livelli ta' palkijiet indurati huwa t-teatru nazzjonali ta' Malta u d-dar tal-Orkestra Filarmonika ta' Malta.",
+      "it": "Nel 1731 il Gran Maestro portoghese António Manoel de Vilhena ordinò un teatro pubblico per l'onesto svago del popolo, parole ancora incise in latino sopra l'ingresso, e lo pagò in gran parte di tasca propria. Fu inaugurato il 9 gennaio 1732 ed è ritenuto il terzo teatro più antico d'Europa ancora in attività e il più antico del Commonwealth. La sala ovale con ordini di palchi dorati è il teatro nazionale di Malta e la sede della Malta Philharmonic Orchestra."
+     },
+     "points": [
+      {
+       "en": "See a show or join a guided tour",
+       "mt": "Ara spettaklu jew ingħaqad ma' tour iggwidat",
+       "it": "Assisti a uno spettacolo o fai una visita guidata"
+      },
+      {
+       "en": "On Old Theatre Street",
+       "mt": "Fi Triq it-Teatru l-Antik",
+       "it": "In Old Theatre Street"
+      }
+     ],
+     "url": "https://www.teatrumanoel.mt/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://www.teatrumanoel.mt/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Malta - Valletta - Manoel Theatre (monument 01140) 20220521.jpg",
+     "image_alt": "Manoel Theatre, Valletta"
+    },
+    {
+     "name": "Auberge de Castille",
+     "locality": "Valletta",
+     "badge": {
+      "en": "1745",
+      "mt": "1745",
+      "it": "1745"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Spanish Baroque palace · Office of the Prime Minister",
+      "mt": "Palazz Barokk Spanjol · Uffiċċju tal-Prim Ministru",
+      "it": "Palazzo barocco spagnolo · Ufficio del Primo Ministro"
+     },
+     "text": {
+      "en": "Often called the finest building in Malta. Girolamo Cassar built the first auberge for the knights of Castile, León and Portugal in 1574, but under Grand Master Manuel Pinto da Fonseca it was taken down and rebuilt between 1741 and 1745 to designs of Andrea Belli, with Pinto's bust above the richly carved central doorway. It later served as the headquarters of the British forces, and since 1972 it has been the Office of the Prime Minister, so much so that Castille is shorthand for the government. It sits on the highest point of Valletta, facing the Upper Barrakka.",
+      "mt": "Spiss jissejjaħ l-isbaħ bini f'Malta. Girolamo Cassar bena l-ewwel berġa għall-kavallieri ta' Kastilja, León u l-Portugall fl-1574, imma taħt il-Granmastru Manuel Pinto da Fonseca twaqqgħet u nbniet mill-ġdid bejn l-1741 u l-1745 fuq disinn ta' Andrea Belli, bil-bust ta' Pinto fuq il-bieb ċentrali mnaqqax b'mod għani. Aktar tard serviet bħala l-kwartieri ġenerali tal-forzi Ingliżi, u mill-1972 hija l-Uffiċċju tal-Prim Ministru, tant li Kastilja saret kelma għall-gvern. Tinsab fl-ogħla punt tal-Belt, quddiem il-Barrakka ta' Fuq.",
+      "it": "Spesso definito l'edificio più bello di Malta. Girolamo Cassar costruì la prima albergia per i cavalieri di Castiglia, León e Portogallo nel 1574, ma sotto il Gran Maestro Manuel Pinto da Fonseca fu demolita e ricostruita tra il 1741 e il 1745 su progetto di Andrea Belli, con il busto di Pinto sopra il ricco portale centrale. In seguito fu il quartier generale delle forze britanniche e dal 1972 è l'Ufficio del Primo Ministro, tanto che Castille è sinonimo di governo. Sorge nel punto più alto della Valletta, di fronte all'Upper Barrakka."
+     },
+     "points": [
+      {
+       "en": "Admire it from Castille Square; it is not open inside",
+       "mt": "Ammiraha minn Pjazza Kastilja; mhijiex miftuħa minn ġewwa",
+       "it": "Si ammira da Piazza Castiglia; l'interno non è visitabile"
+      },
+      {
+       "en": "Andrea Belli's masterpiece",
+       "mt": "Il-kapolavur ta' Andrea Belli",
+       "it": "Il capolavoro di Andrea Belli"
+      }
+     ],
+     "url": "https://primeminister.gov.mt/office-of-the-prime-minister-2/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://primeminister.gov.mt/office-of-the-prime-minister-2/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Auberge de Castille, Valletta 001.jpg",
+     "image_alt": "Auberge de Castille, Valletta"
+    },
+    {
+     "name": "Rotunda of Mosta",
+     "locality": "Mosta",
+     "badge": {
+      "en": "1860",
+      "mt": "1860",
+      "it": "1860"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "A Pantheon for a village · one of the world's largest domes",
+      "mt": "Pantheon għal raħal · waħda mill-akbar koppli fid-dinja",
+      "it": "Un Pantheon per un paese · una delle cupole più grandi del mondo"
+     },
+     "text": {
+      "en": "The people of Mosta built their parish church themselves, starting on 30 May 1833 and finishing in the early 1860s. Giorgio Grognet de Vassé based his neoclassical design on the Pantheon in Rome, and the unsupported dome, about 40 metres across, is among the largest in the world. On 9 April 1942, during the Siege of Malta, a German bomb pierced the dome and fell among some 300 people waiting for Mass, but it did not explode. A replica stands in the sacristy under the words Il-Miraklu tal-Bomba.",
+      "mt": "In-nies tal-Mosta bnew il-knisja parrokkjali tagħhom huma stess, bdew fit-30 ta' Mejju 1833 u spiċċaw fil-bidu tas-snin 1860. Giorgio Grognet de Vassé bbaża d-disinn neoklassiku tiegħu fuq il-Pantheon ta' Ruma, u l-koppla mingħajr sostenn, madwar 40 metru wiesgħa, hija fost l-akbar fid-dinja. Fid-9 ta' April 1942, waqt l-Assedju ta' Malta, bomba Ġermaniża nifdet il-koppla u waqgħet fost xi 300 persuna li kienu qed jistennew il-quddiesa, imma ma splodietx. Replika tinsab fis-sagristija taħt il-kliem Il-Miraklu tal-Bomba.",
+      "it": "Gli abitanti di Mosta costruirono da soli la loro chiesa parrocchiale, iniziando il 30 maggio 1833 e finendo all'inizio degli anni Sessanta dell'Ottocento. Giorgio Grognet de Vassé si ispirò al Pantheon di Roma per il suo progetto neoclassico, e la cupola senza sostegni, larga circa 40 metri, è tra le più grandi del mondo. Il 9 aprile 1942, durante l'assedio di Malta, una bomba tedesca perforò la cupola e cadde tra circa 300 persone in attesa della messa, ma non esplose. Una replica è esposta in sacrestia sotto la scritta Il-Miraklu tal-Bomba."
+     },
+     "points": [
+      {
+       "en": "The 1942 bomb that did not explode",
+       "mt": "Il-bomba tal-1942 li ma splodietx",
+       "it": "La bomba del 1942 che non esplose"
+      },
+      {
+       "en": "Built by the parishioners over 27 years",
+       "mt": "Mibnija mill-parruċċani fuq 27 sena",
+       "it": "Costruita dai parrocchiani in 27 anni"
+      }
+     ],
+     "url": "http://mostachurch.com/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "http://mostachurch.com/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Domen i Mosta.jpg",
+     "image_alt": "Rotunda of Mosta, Mosta"
+    },
+    {
+     "name": "Ta' Pinu Basilica",
+     "locality": "Għarb, Gozo",
+     "badge": {
+      "en": "1931",
+      "mt": "1931",
+      "it": "1931"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Neo-Romanesque national shrine",
+      "mt": "Santwarju nazzjonali Neo-Romanesk",
+      "it": "Santuario nazionale neoromanico"
+     },
+     "text": {
+      "en": "A huge lone church on a Gozitan hillside. A small chapel stood here from the 16th century, and after Karmni Grima reported hearing the voice of the Virgin there in 1883 it became a place of pilgrimage. Work on the new church began on 30 May 1920 to designs of Andrea Vassallo, then Malta's leading architect, and it was finished in 1931, with the old chapel kept as part of the new building. Built in honey-coloured Maltese stone in a neo-Romanesque style, it has a bell tower of 61 metres.",
+      "mt": "Knisja kbira u solitarja fuq għolja Għawdxija. Kappella żgħira kienet hawn mis-seklu 16, u wara li Karmni Grima qalet li semgħet il-vuċi tal-Madonna hemmhekk fl-1883 saret post ta' pellegrinaġġ. Ix-xogħol fuq il-knisja l-ġdida beda fit-30 ta' Mejju 1920 fuq disinn ta' Andrea Vassallo, dak iż-żmien l-aqwa perit ta' Malta, u tlesta fl-1931, bil-kappella l-qadima miżmuma bħala parti mill-bini l-ġdid. Mibnija b'ġebla Maltija lewn l-għasel fi stil Neo-Romanesk, għandha kampanar ta' 61 metru.",
+      "it": "Una grande chiesa solitaria su una collina di Gozo. Qui sorgeva una piccola cappella dal Cinquecento e, dopo che nel 1883 Karmni Grima raccontò di aver udito la voce della Vergine, divenne meta di pellegrinaggi. I lavori della nuova chiesa iniziarono il 30 maggio 1920 su progetto di Andrea Vassallo, allora il principale architetto maltese, e terminarono nel 1931, conservando la vecchia cappella come parte del nuovo edificio. Costruita in pietra maltese color miele in stile neoromanico, ha un campanile di 61 metri."
+     },
+     "points": [
+      {
+       "en": "A short walk from the village of Għarb",
+       "mt": "Mixja qasira mir-raħal tal-Għarb",
+       "it": "A pochi passi dal paese di Għarb"
+      },
+      {
+       "en": "Malta's national Marian shrine",
+       "mt": "Is-santwarju Marjan nazzjonali ta' Malta",
+       "it": "Il santuario mariano nazionale di Malta"
+      }
+     ],
+     "url": "https://www.tapinu.org/",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://www.tapinu.org/"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Ta Pinu Malta.jpg",
+     "image_alt": "Ta' Pinu Basilica, Għarb, Gozo"
+    },
+    {
+     "name": "Parliament House",
+     "locality": "Valletta",
+     "badge": {
+      "en": "2015",
+      "mt": "2015",
+      "it": "2015"
+     },
+     "badge_kind": "best",
+     "cuisine": {
+      "en": "Renzo Piano's stone and steel",
+      "mt": "Il-ġebel u l-azzar ta' Renzo Piano",
+      "it": "Pietra e acciaio di Renzo Piano"
+     },
+     "text": {
+      "en": "The newest building on our list, and the most debated. As part of the City Gate project, the Italian architect Renzo Piano rebuilt the entrance to Valletta, turned the ruins of the Royal Opera House (built in 1866 and bombed in 1942) into the open-air Pjazza Teatru Rjal, and designed a new home for Parliament on Freedom Square. Built between 2011 and 2015, it is two blocks of Maltese limestone raised on slender columns, with a façade cut like a honeycomb so the sun and breeze are controlled naturally. Parliament held its first sitting here on 4 May 2015.",
+      "mt": "L-aktar bini ġdid fil-lista tagħna, u l-aktar diskuss. Bħala parti mill-proġett ta' City Gate, il-perit Taljan Renzo Piano bena mill-ġdid id-daħla tal-Belt, biddel il-fdalijiet tar-Royal Opera House (mibnija fl-1866 u bbumbardjata fl-1942) fil-Pjazza Teatru Rjal fil-beraħ, u ddisinja dar ġdida għall-Parlament fi Pjazza Ħelsien. Mibni bejn l-2011 u l-2015, huwa żewġ blokki tal-franka Maltija merfugħa fuq kolonni rqaq, b'faċċata maqtugħa qisha xehda biex ix-xemx u r-riħ jiġu kkontrollati b'mod naturali. Il-Parlament għamel l-ewwel seduta tiegħu hawn fl-4 ta' Mejju 2015.",
+      "it": "L'edificio più recente della lista, e il più discusso. Con il progetto City Gate, l'architetto italiano Renzo Piano ha ridisegnato l'ingresso della Valletta, trasformato le rovine della Royal Opera House (costruita nel 1866 e bombardata nel 1942) nella Pjazza Teatru Rjal all'aperto e progettato una nuova sede per il Parlamento in Piazza della Libertà. Costruito tra il 2011 e il 2015, è formato da due blocchi di calcare maltese sollevati su esili colonne, con una facciata intagliata come un alveare per controllare sole e vento in modo naturale. Il Parlamento vi ha tenuto la prima seduta il 4 maggio 2015."
+     },
+     "points": [
+      {
+       "en": "Part of Renzo Piano's City Gate project",
+       "mt": "Parti mill-proġett City Gate ta' Renzo Piano",
+       "it": "Parte del progetto City Gate di Renzo Piano"
+      },
+      {
+       "en": "Next to the Royal Opera House ruins",
+       "mt": "Ħdejn il-fdalijiet tar-Royal Opera House",
+       "it": "Accanto alle rovine della Royal Opera House"
+      }
+     ],
+     "url": "https://www.rpbw.com/project/la-vallete-city-gate",
+     "actions": [
+      {
+       "label": {
+        "en": "Visit",
+        "mt": "Żur",
+        "it": "Visita"
+       },
+       "url": "https://www.rpbw.com/project/la-vallete-city-gate"
+      }
+     ],
+     "no_map": true,
+     "schema_type": "LandmarksOrHistoricalBuildings",
+     "image_query": "File:Valletta Parliament House, Malta.jpg",
+     "image_alt": "Parliament House, Valletta"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "A walk through Valletta's five",
+    "mt": "Mixja mal-ħamsa tal-Belt",
+    "it": "Una passeggiata tra i cinque della Valletta"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Built",
+       "mt": "Mibni",
+       "it": "Costruito"
+      }
+     },
+     {
+      "label": {
+       "en": "Architect",
+       "mt": "Perit",
+       "it": "Architetto"
+      }
+     },
+     {
+      "label": {
+       "en": "Can you go in?",
+       "mt": "Tista' tidħol?",
+       "it": "Si può entrare?"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "1. Parliament House",
+      "cells": [
+       {
+        "p": "2011 to 2015"
+       },
+       {
+        "p": "Renzo Piano"
+       },
+       {
+        "p": {
+         "en": "Entrance exhibition only",
+         "mt": "Wirja fid-daħla biss",
+         "it": "Solo la mostra all'ingresso"
+        }
+       }
+      ]
+     },
+     {
+      "name": "2. Auberge de Castille",
+      "cells": [
+       {
+        "p": "1741 to 1745"
+       },
+       {
+        "p": "Andrea Belli"
+       },
+       {
+        "p": {
+         "en": "No, outside only",
+         "mt": "Le, minn barra biss",
+         "it": "No, solo dall'esterno"
+        }
+       }
+      ]
+     },
+     {
+      "name": "3. St John's Co-Cathedral",
+      "cells": [
+       {
+        "p": "1573 to 1578"
+       },
+       {
+        "p": "Girolamo Cassar"
+       },
+       {
+        "p": {
+         "en": "Yes, with a ticket",
+         "mt": "Iva, bil-biljett",
+         "it": "Sì, con biglietto"
+        }
+       }
+      ]
+     },
+     {
+      "name": "4. Grandmaster's Palace",
+      "cells": [
+       {
+        "p": {
+         "en": "From the 1570s",
+         "mt": "Mis-snin 1570",
+         "it": "Dagli anni 1570"
+        }
+       },
+       {
+        "p": "Girolamo Cassar"
+       },
+       {
+        "p": {
+         "en": "Yes, state rooms and armoury",
+         "mt": "Iva, kmamar tal-istat u armerija",
+         "it": "Sì, sale e armeria"
+        }
+       }
+      ]
+     },
+     {
+      "name": "5. Manoel Theatre",
+      "cells": [
+       {
+        "p": "1731 to 1732"
+       },
+       {
+        "p": {
+         "en": "Commissioned by Grand Master de Vilhena",
+         "mt": "Ikkummissjonat mill-Granmastru de Vilhena",
+         "it": "Voluto dal Gran Maestro de Vilhena"
+        }
+       },
+       {
+        "p": {
+         "en": "Yes, shows and guided tours",
+         "mt": "Iva, spettakli u tours iggwidati",
+         "it": "Sì, spettacoli e visite guidate"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "Five of the ten are in Valletta, all within about ten minutes on foot of each other. Start at City Gate and finish at the Manoel. Opening times change through the year, so check each building's own site before you go.",
+     "mt": "Ħamsa mill-għaxra jinsabu l-Belt, kollha f'madwar għaxar minuti bil-mixi minn xulxin. Ibda minn City Gate u spiċċa fil-Manoel. Il-ħinijiet tal-ftuħ jinbidlu matul is-sena, għalhekk iċċekkja s-sit ta' kull bini qabel tmur.",
+     "it": "Cinque dei dieci sono alla Valletta, tutti a una decina di minuti a piedi l'uno dall'altro. Parti da City Gate e finisci al Manoel. Gli orari cambiano durante l'anno, quindi controlla il sito di ogni edificio prima di andare."
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Our Gold Supporter",
+    "mt": "Il-Gold Supporter tagħna",
+    "it": "Il nostro Gold Supporter"
+   },
+   "items": [
+    {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "Kebab Factory",
+     "url": "https://kebabfactory.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=architecture",
+     "image_site": "https://kebabfactory.com.mt/images/slides/hero-desktop.jpg",
+     "image_credit_url": "https://kebabfactory.com.mt/",
+     "image_min_w": 600,
+     "image_alt": {
+      "en": "Kebab Factory döner and Turkish dishes",
+      "mt": "Döner u platti Torok ta' Kebab Factory",
+      "it": "Döner e piatti turchi di Kebab Factory"
+     },
+     "text": {
+      "en": "This guide is supported by Kebab Factory. A walk through Valletta's five buildings works up an appetite, and Kebab Factory's Valletta branch, which opened in 2025 on South Street, is a few minutes from City Gate. Founded in 2019 by Ulas Utku Bozdogan, Kebab Factory now has seven branches across Malta, in Valletta, Msida, Mellieħa, Ħamrun, San Ġwann, Paceville and St Julian's, serving döner kebabs, golden falafel, Turkish pide and pizza, baklava and Turkish rice pudding, with delivery on Bolt Food when you would rather stay in.",
+      "mt": "Din il-gwida hija appoġġjata minn Kebab Factory. Mixja mal-ħames binjiet tal-Belt tiftaħ l-aptit, u l-fergħa ta' Kebab Factory fil-Belt, li fetħet fl-2025 fi Triq Nofsinhar, tinsab ftit minuti minn City Gate. Imwaqqfa fl-2019 minn Ulas Utku Bozdogan, Kebab Factory illum għandha seba' fergħat madwar Malta, fil-Belt, l-Imsida, il-Mellieħa, il-Ħamrun, San Ġwann, Paceville u San Ġiljan, u sservi döner kebab, falafel, pide u pizza Torka, baklava u ross bil-ħalib Tork, b'kunsinna fuq Bolt Food meta tippreferi tibqa' d-dar.",
+      "it": "Questa guida è sostenuta da Kebab Factory. Una passeggiata tra i cinque edifici della Valletta mette appetito, e la sede di Kebab Factory alla Valletta, aperta nel 2025 in South Street, è a pochi minuti da City Gate. Fondata nel 2019 da Ulas Utku Bozdogan, Kebab Factory ha oggi sette locali a Malta, alla Valletta, Msida, Mellieħa, Ħamrun, San Ġwann, Paceville e St Julian's, con döner kebab, falafel dorati, pide e pizza turca, baklava e budino di riso turco, e consegna con Bolt Food se preferisci restare a casa."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "See the Kebab Factory menu",
+        "mt": "Ara l-menu ta' Kebab Factory",
+        "it": "Vedi il menu di Kebab Factory"
+       },
+       "url": "https://kebabfactory.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=architecture"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Dates, architects and histories come from the buildings' own sites, Heritage Malta, the Office of the President, the Office of the Prime Minister, the Renzo Piano Building Workshop and published histories, checked in December 2026. Photos are from Wikimedia Commons under free licences, credited on each picture. Kebab Factory, our Gold Supporter, had no say in the choice of buildings.",
+  "mt": "Id-dati, il-periti u l-istejjer ġejjin mis-siti tal-binjiet stess, Heritage Malta, l-Uffiċċju tal-President, l-Uffiċċju tal-Prim Ministru, ir-Renzo Piano Building Workshop u storja ppubblikata, iċċekkjati f'Diċembru 2026. Ir-ritratti huma minn Wikimedia Commons b'liċenzji ħielsa, bil-kreditu fuq kull stampa. Kebab Factory, il-Gold Supporter tagħna, ma kellha l-ebda sehem fl-għażla tal-binjiet.",
+  "it": "Date, architetti e storie provengono dai siti degli edifici, da Heritage Malta, dall'Ufficio del Presidente, dall'Ufficio del Primo Ministro, dal Renzo Piano Building Workshop e da storie pubblicate, verificati a dicembre 2026. Le foto provengono da Wikimedia Commons con licenze libere, accreditate su ogni immagine. Kebab Factory, il nostro Gold Supporter, non ha avuto alcun ruolo nella scelta degli edifici."
+ },
+ "sources": [
+  {
+   "name": "Heritage Malta: Ġgantija Temples",
+   "url": "https://digitaltwin.heritagemalta.mt/?p=19"
+  },
+  {
+   "name": "Palazzo Falson Historic House Museum",
+   "url": "https://palazzofalson.com/"
+  },
+  {
+   "name": "St John's Co-Cathedral",
+   "url": "https://www.stjohnscocathedral.com/"
+  },
+  {
+   "name": "Office of the President: The Presidential Palaces",
+   "url": "https://president.gov.mt/?p=556"
+  },
+  {
+   "name": "Metropolitan Chapter: St Paul's Cathedral, Mdina",
+   "url": "https://metropolitanchapter.com/"
+  },
+  {
+   "name": "Teatru Manoel",
+   "url": "https://www.teatrumanoel.mt/"
+  },
+  {
+   "name": "Office of the Prime Minister: Auberge de Castille",
+   "url": "https://primeminister.gov.mt/office-of-the-prime-minister-2/"
+  },
+  {
+   "name": "Mosta Parish: the Rotunda",
+   "url": "http://mostachurch.com/"
+  },
+  {
+   "name": "Ta' Pinu National Shrine",
+   "url": "https://www.tapinu.org/"
+  },
+  {
+   "name": "Renzo Piano Building Workshop: Valletta City Gate",
+   "url": "https://www.rpbw.com/project/la-vallete-city-gate"
+  },
+  {
+   "name": "Newsfile: Kebab Factory opens in Valletta",
+   "url": "https://www.newsfilecorp.com/release/255204/Kebab-Factory-Valletta-Celebrates-7th-Anniversary-with-Expansion-into-Maltas-Capital"
+  }
+ ]
+}
