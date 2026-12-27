@@ -34,7 +34,7 @@ Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċ
 | Xoom | EUR → CHF | 903.79 | 2.38% | €2.99 | 0.9065 | 2.08% | - | 7.4 |
 | OFX | EUR → CHF | 889.42 | 3.93% | €10.00 | 0.8984 | 2.96% | - | 5.2 |
 | PayPal | EUR → CHF | 884.03 | 4.51% | €1.99 | 0.8858 | 4.32% | - | 4.4 |
-| MoneyGram | EUR → CHF | 862.76 | 6.81% | €4.99 | 0.8671 | 6.34% | - | 1.1 |
+| MoneyGram | EUR → CHF | 862.08 | 6.88% | €4.99 | 0.8664 | 6.41% | - | 1.0 |
 | Wise | EUR → TRY | 54,980.54 | 0.69% | €6.91 | 55.3631 | 0.00% | Minutes | 9.8 |
 | Remitly | EUR → TRY | 54,656.09 | 1.28% | €2.99 | 54.8200 | 0.98% | - | 9.0 |
 | MoneyGram | EUR → TRY | 54,099.00 | 2.28% | €0 | 54.0990 | 2.28% | - | 7.5 |
