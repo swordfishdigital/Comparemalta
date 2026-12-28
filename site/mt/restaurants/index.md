@@ -4,7 +4,7 @@ _Aġġornat 28 Diċembru 2026 · https://comparemalta.ai/mt/restaurants/_
 
 ## Tweġiba qasira
 
-Inqabblu 17 prodotti ta' Restoranti minn 17-il fornitur f'Malta, iċċekkjati 28 Diċembru 2026. L-assigurazzjoni m'għandhiex score ġenerali: il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk qabbel il-kundizzjonijiet tal-polza, mhux il-prezz tal-bidu biss.
+Inqabblu 21 prodotti ta' Restoranti minn 21-il fornitur f'Malta, iċċekkjati 28 Diċembru 2026. L-assigurazzjoni m'għandhiex score ġenerali: il-kopertura, l-eċċess u l-esklużjonijiet ivarjaw, għalhekk qabbel il-kundizzjonijiet tal-polza, mhux il-prezz tal-bidu biss.
 
 ## Paragun sħiħ
 
@@ -27,6 +27,10 @@ Inqabblu 17 prodotti ta' Restoranti minn 17-il fornitur f'Malta, iċċekkjati 28
 | 59 Republic | Valletta | Classic, international | €€€ | - | MICHELIN Guide selection (2026): terrace facing the Grandmaster's Palace |
 | Caviar & Bull | St Julian's | Beef, caviar | €€€ | - | MICHELIN Guide selection (2026): caviar and aged beef on St George's Bay |
 | Ta' Frenc | Xagħra, Gozo | Mediterranean | €€ | - | MICHELIN Guide selection (2026): restored farmhouse in the Gozo countryside |
+| Chophouse | Sliema | Grills, Classic | €€ | - | MICHELIN Guide selection (2026): grilled meat and fish with a terrace facing Valletta |
+| Marea | Kalkara | Asian, Mediterranean | €€ | - | MICHELIN Guide selection (2026): sushi and Mediterranean plates by the Kalkara marina |
+| La Pira | Valletta | Maltese, Traditional | €€ | - | MICHELIN Guide selection (2026): honest Maltese classics on Merchant Street |
+| Le Majoliche | St Julian's | Mediterranean, Sicilian | €€ | - | MICHELIN Guide selection (2026): a lively Sicilian trattoria at Pendergardens |
 
 
 ## Kif nikklassifikaw

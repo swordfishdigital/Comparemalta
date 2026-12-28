@@ -1,0 +1,674 @@
+{
+ "slug": "where-malta-eats-this-week-2026-12-28",
+ "date": "2026-12-28T10:30:00+00:00",
+ "publish_at": "2026-12-28T10:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Food",
+  "mt": "Ikel",
+  "it": "Cibo"
+ },
+ "kicker": {
+  "en": "Where Malta eats",
+  "mt": "Fejn tiekol Malta",
+  "it": "Dove mangia Malta"
+ },
+ "title": {
+  "en": "Where Malta eats this week: 4 new MICHELIN picks (28 December)",
+  "mt": "Fejn tiekol Malta din il-ġimgħa: 4 għażliet ġodda tal-MICHELIN (28 Diċembru)",
+  "it": "Dove mangia Malta questa settimana: 4 nuove scelte MICHELIN (28 dicembre)"
+ },
+ "summary": {
+  "en": "New on our restaurant list this week: Chophouse, Marea, La Pira and Le Majoliche. Plus the full list of MICHELIN starred, Bib Gourmand and recommended restaurants we cover.",
+  "mt": "Ġodda fil-lista tar-ristoranti tagħna din il-ġimgħa: Chophouse, Marea, La Pira u Le Majoliche. U l-lista sħiħa tar-ristoranti bi stilel MICHELIN, Bib Gourmand u rakkomandati li nkopru.",
+  "it": "Nuovi nella nostra lista questa settimana: Chophouse, Marea, La Pira e Le Majoliche. Più l'elenco completo dei ristoranti stellati MICHELIN, Bib Gourmand e consigliati che seguiamo."
+ },
+ "intro": {
+  "en": "Every Monday we add a few restaurants from the MICHELIN Guide Malta to our \"Where Malta eats this week\" list, so it slowly grows into a complete map of the islands' best tables. Here is what is new this week, followed by the full list.",
+  "mt": "Kull nhar ta' Tnejn inżidu ftit ristoranti mill-Gwida MICHELIN Malta mal-lista tagħna \"Fejn tiekol Malta din il-ġimgħa\", biex bil-mod issir mappa sħiħa tal-aqwa mwejjed tal-gżejjer. Hawn x'hemm ġdid din il-ġimgħa, u wara l-lista sħiħa.",
+  "it": "Ogni lunedì aggiungiamo alcuni ristoranti della Guida MICHELIN Malta alla nostra lista \"Dove mangia Malta questa settimana\", che così diventa a poco a poco una mappa completa delle migliori tavole delle isole. Ecco le novità della settimana, poi l'elenco completo."
+ },
+ "hero_photo": "cover.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "New this week",
+    "mt": "Ġodda din il-ġimgħa",
+    "it": "Novità della settimana"
+   },
+   "items": [
+    {
+     "name": "Chophouse",
+     "locality": "Sliema",
+     "cuisine": "Grills, Classic",
+     "badge": {
+      "en": "MICHELIN Guide selection",
+      "mt": "Magħżul mill-Gwida MICHELIN",
+      "it": "Selezione Guida MICHELIN"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Out on the tip of Tigné Point, Chophouse is all about the grill, with a long menu of meat and fish cooked over the flames. The real draw is the terrace, which looks straight across the water to Valletta and is closed in and heated when the weather turns.",
+      "mt": "Fit-tarf ta' Tigné Point, Chophouse huwa kollu dwar il-grill, b'menu twil ta' laħam u ħut mixwi fuq il-fjammi. L-akbar attrazzjoni hija t-terrazzin, li jħares dritt lejn il-Belt fuq il-baħar u jingħalaq u jissaħħan meta l-temp jikkesaħ.",
+      "it": "In punta a Tigné Point, Chophouse punta tutto sulla griglia, con una lunga carta di carne e pesce cotti alla brace. Il vero motivo per venire è la terrazza, affacciata sull'acqua proprio di fronte a La Valletta, chiusa e riscaldata quando il tempo cambia."
+     },
+     "points": [
+      {
+       "en": "Ask for a terrace table when you book",
+       "mt": "Itlob mejda fuq it-terrazzin meta tibbukkja",
+       "it": "Chiedete un tavolo in terrazza quando prenotate"
+      },
+      {
+       "en": "€€ · Dinner only · Tigné Point",
+       "mt": "€€ · Ikla ta' filgħaxija biss · Tigné Point",
+       "it": "€€ · Solo a cena · Tigné Point"
+      }
+     ],
+     "url": "https://chophouse.com.mt/",
+     "schema_type": "Restaurant",
+     "image_alt": "Chophouse, Sliema",
+     "image_site": "https://prod-pics.guide.michelin.com/api/public/content/162e6f74aa154035b3ebaba2b920799f.jpeg?format=jpeg&w=1000&h=1000",
+     "image_min_w": 600,
+     "image_credit_url": "https://guide.michelin.com/en/malta-northern-region/sliema/restaurant/chophouse",
+     "image_query": "Chophouse Sliema Malta",
+     "image": "article-img/where-malta-eats-this-week-2026-12-28/01.jpg",
+     "credit": {
+      "site": "guide.michelin.com",
+      "url": "https://guide.michelin.com/en/malta-northern-region/sliema/restaurant/chophouse"
+     }
+    },
+    {
+     "name": "Marea",
+     "locality": "Kalkara",
+     "cuisine": "Asian, Mediterranean",
+     "badge": {
+      "en": "MICHELIN Guide selection",
+      "mt": "Magħżul mill-Gwida MICHELIN",
+      "it": "Selezione Guida MICHELIN"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "A sleek lounge bar and restaurant on the Kalkara waterfront, with glass walls, a big outdoor area and views over the marina towards Valletta. The menu pairs Mediterranean dishes with Asian ones, including sushi, sashimi and nigiri, and there are good cocktails and plenty of sparkling wine.",
+      "mt": "Lounge bar u ristorant modern fuq ix-xatt tal-Kalkara, b'ħitan tal-ħġieġ, spazju kbir barra u veduta fuq il-marina lejn il-Belt. Il-menu jgħaqqad platti Mediterranji ma' oħrajn Asjatiċi, fosthom sushi, sashimi u nigiri, u hemm cocktails tajbin u għażla wiesgħa ta' nbid frizzanti.",
+      "it": "Lounge bar e ristorante dal design curato sul lungomare di Kalkara, con vetrate, un ampio spazio all'aperto e vista sul porticciolo verso La Valletta. In carta piatti mediterranei accanto a proposte asiatiche come sushi, sashimi e nigiri, con buoni cocktail e molte bollicine."
+     },
+     "points": [
+      {
+       "en": "Good for a relaxed evening by the water",
+       "mt": "Tajjeb għal serata rilassata ħdejn il-baħar",
+       "it": "Ideale per una serata tranquilla in riva al mare"
+      },
+      {
+       "en": "€€ · Marina Street, Kalkara",
+       "mt": "€€ · Triq il-Marina, Kalkara",
+       "it": "€€ · Marina Street, Kalkara"
+      }
+     ],
+     "url": "https://guide.michelin.com/en/malta-south-eastern-region/kalkara_2109009/restaurant/marea-1199132",
+     "schema_type": "Restaurant",
+     "image_alt": "Marea, Kalkara",
+     "image_query": "Marea Kalkara Malta"
+    },
+    {
+     "name": "La Pira",
+     "locality": "Valletta",
+     "cuisine": "Maltese, Traditional",
+     "badge": {
+      "en": "MICHELIN Guide selection",
+      "mt": "Magħżul mill-Gwida MICHELIN",
+      "it": "Selezione Guida MICHELIN"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "La Pira Maltese Kitchen is a simple, casual place on Merchant Street, a short walk from Valletta's main sights. It sticks to Maltese cooking: think rigatoni with pulled rabbit, stuffed marrows, pan fried octopus, homemade filled pasta and aljotta, the island's garlicky fish soup.",
+      "mt": "La Pira Maltese Kitchen huwa post sempliċi u kazwali fi Triq il-Merkanti, ftit passi 'l bogħod mill-aqwa postijiet tal-Belt. Iżomm mat-tisjir Malti: rigatoni bil-fenek, qarabagħli mimli, qarnita moqlija, għaġin mimli magħmul id-dar u aljotta, is-soppa tal-ħut bit-tewm.",
+      "it": "La Pira Maltese Kitchen è un locale semplice e informale in Merchant Street, a pochi passi dai luoghi più visitati della capitale. La cucina è maltese senza deviazioni: rigatoni con coniglio sfilacciato, zucchine ripiene, polpo in padella, pasta ripiena fatta in casa e aljotta, la zuppa di pesce all'aglio."
+     },
+     "points": [
+      {
+       "en": "Try the rabbit rigatoni",
+       "mt": "Ipprova r-rigatoni bil-fenek",
+       "it": "Assaggiate i rigatoni al coniglio"
+      },
+      {
+       "en": "€€ · 35 Merchant Street",
+       "mt": "€€ · 35 Triq il-Merkanti",
+       "it": "€€ · 35 Merchant Street"
+      }
+     ],
+     "url": "https://lapiramaltesekitchen.com/",
+     "schema_type": "Restaurant",
+     "image_alt": "La Pira, Valletta",
+     "image_site": "https://prod-pics.guide.michelin.com/api/public/content/40c02f29be694d9a8ddae5c4e28cdfaf.jpg?format=jpeg&w=1000&h=1000",
+     "image_min_w": 600,
+     "image_credit_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/la-pira",
+     "image_query": "La Pira Valletta Malta",
+     "image": "article-img/where-malta-eats-this-week-2026-12-28/03.jpg",
+     "credit": {
+      "site": "guide.michelin.com",
+      "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/la-pira"
+     }
+    },
+    {
+     "name": "Le Majoliche",
+     "locality": "St Julian's",
+     "cuisine": "Mediterranean, Sicilian",
+     "badge": {
+      "en": "MICHELIN Guide selection",
+      "mt": "Magħżul mill-Gwida MICHELIN",
+      "it": "Selezione Guida MICHELIN"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "A cheerful Italian trattoria with a Sicilian soul, at street level in the Pendergardens business area. The day's fish is laid out by the door, the pasta is made in house and portions are generous, and it fills up fast with the lunchtime office crowd.",
+      "mt": "Trattoria Taljana ferħana b'ruħ Sqallija, fil-livell tat-triq fiż-żona tan-negozju ta' Pendergardens. Il-ħut tal-ġurnata jintwera ħdejn il-bieb, l-għaġin isir id-dar u l-porzjonijiet huma ġenerużi, u nofsinhar jimtela malajr bin-nies tal-uffiċini.",
+      "it": "Una trattoria italiana allegra dall'anima siciliana, al piano strada di un centro direzionale a Pendergardens. Il pescato del giorno è esposto all'ingresso, la pasta è fatta in casa e le porzioni sono abbondanti; a pranzo si riempie presto di gente degli uffici."
+     },
+     "points": [
+      {
+       "en": "Book for lunch, it gets busy",
+       "mt": "Ibbukkja għal nofsinhar, jimtela",
+       "it": "Prenotate a pranzo, c'è sempre gente"
+      },
+      {
+       "en": "€€ · Triq Sant'Andrija, Pendergardens",
+       "mt": "€€ · Triq Sant'Andrija, Pendergardens",
+       "it": "€€ · Triq Sant'Andrija, Pendergardens"
+      }
+     ],
+     "url": "https://lemajolichegroup.com/le-majoliche",
+     "schema_type": "Restaurant",
+     "image_alt": "Le Majoliche, St Julian's",
+     "image_site": "https://prod-pics.guide.michelin.com/api/public/content/77fec949d690475db47acfc3af720988.jpg?format=jpeg&w=1000&h=1000",
+     "image_min_w": 600,
+     "image_credit_url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/le-majoliche",
+     "image_query": "Le Majoliche St Julian's Malta",
+     "image": "article-img/where-malta-eats-this-week-2026-12-28/04.jpg",
+     "credit": {
+      "site": "guide.michelin.com",
+      "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/le-majoliche"
+     }
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "The full list",
+    "mt": "Il-lista sħiħa",
+    "it": "L'elenco completo"
+   },
+   "table": {
+    "columns": [
+     {
+      "label": {
+       "en": "Where",
+       "mt": "Fejn",
+       "it": "Dove"
+      }
+     },
+     {
+      "label": {
+       "en": "Cuisine",
+       "mt": "Kċina",
+       "it": "Cucina"
+      }
+     },
+     {
+      "label": {
+       "en": "MICHELIN Guide 2026",
+       "mt": "Gwida MICHELIN 2026",
+       "it": "Guida MICHELIN 2026"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "name": "ION Harbour by Simon Rogan",
+      "url": "https://ionharbour.com/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Two MICHELIN stars",
+         "mt": "Żewġ stilel MICHELIN",
+         "it": "Due stelle MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "De Mondion",
+      "url": "https://demondion.xaracollection.com/",
+      "cells": [
+       {
+        "p": "Mdina"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Fernandõ Gastrotheque",
+      "url": "https://www.fernando.com.mt/",
+      "cells": [
+       {
+        "p": "Sliema"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Le GV",
+      "url": "https://legv.mt",
+      "cells": [
+       {
+        "p": "Sliema"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Noni",
+      "url": "https://noni.com.mt/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Rosamì",
+      "url": "https://rosami.xaracollection.com/",
+      "cells": [
+       {
+        "p": "St Julian's"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Under Grain",
+      "url": "https://grain.mt/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "One MICHELIN star",
+         "mt": "Stilla MICHELIN waħda",
+         "it": "Una stella MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "AYU",
+      "url": "https://ayu.mt",
+      "cells": [
+       {
+        "p": "Gżira"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Commando",
+      "url": "https://www.commandorestaurant.com/",
+      "cells": [
+       {
+        "p": "Mellieħa"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Grain Street",
+      "url": "https://grain.mt/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Rubino",
+      "url": "https://www.rubinomalta.com",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Verbena",
+      "url": "https://verbenamalta.com/",
+      "cells": [
+       {
+        "p": "Mġarr"
+       },
+       {
+        "p": ""
+       },
+       {
+        "p": {
+         "en": "Bib Gourmand",
+         "mt": "Bib Gourmand",
+         "it": "Bib Gourmand"
+        }
+       }
+      ]
+     },
+     {
+      "name": "59 Republic",
+      "url": "https://www.fiftyninerepublic.com/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Classic, international"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Caviar & Bull",
+      "url": "https://caviarandbull.com.mt/",
+      "cells": [
+       {
+        "p": "St Julian's"
+       },
+       {
+        "p": "Beef, caviar"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Chophouse · new",
+       "mt": "Chophouse · ġdid",
+       "it": "Chophouse · nuovo"
+      },
+      "url": "https://chophouse.com.mt/",
+      "cells": [
+       {
+        "p": "Sliema"
+       },
+       {
+        "p": "Grills, Classic"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "La Pira · new",
+       "mt": "La Pira · ġdid",
+       "it": "La Pira · nuovo"
+      },
+      "url": "https://lapiramaltesekitchen.com/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Maltese, Traditional"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Le Majoliche · new",
+       "mt": "Le Majoliche · ġdid",
+       "it": "Le Majoliche · nuovo"
+      },
+      "url": "https://lemajolichegroup.com/le-majoliche",
+      "cells": [
+       {
+        "p": "St Julian's"
+       },
+       {
+        "p": "Mediterranean, Sicilian"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Legligin",
+      "url": "https://legliginmalta.com/",
+      "cells": [
+       {
+        "p": "Valletta"
+       },
+       {
+        "p": "Maltese, Mediterranean"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "Marea · new",
+       "mt": "Marea · ġdid",
+       "it": "Marea · nuovo"
+      },
+      "url": "https://guide.michelin.com/en/malta-south-eastern-region/kalkara_2109009/restaurant/marea-1199132",
+      "cells": [
+       {
+        "p": "Kalkara"
+       },
+       {
+        "p": "Asian, Mediterranean"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Ta' Frenc",
+      "url": "https://www.tafrenc.mt/",
+      "cells": [
+       {
+        "p": "Xagħra, Gozo"
+       },
+       {
+        "p": "Mediterranean"
+       },
+       {
+        "p": {
+         "en": "MICHELIN Guide selection",
+         "mt": "Magħżul mill-Gwida MICHELIN",
+         "it": "Selezione Guida MICHELIN"
+        }
+       }
+      ]
+     }
+    ],
+    "note": {
+     "en": "20 restaurants on our list so far, the new ones marked as new. We add a few more from the MICHELIN Guide Malta every Monday.",
+     "mt": "20 ristorant fil-lista tagħna s'issa, il-ġodda mmarkati bħala ġodda. Inżidu ftit oħra mill-Gwida MICHELIN Malta kull nhar ta' Tnejn.",
+     "it": "20 ristoranti nella nostra lista finora, i nuovi segnati come nuovi. Ne aggiungiamo alcuni dalla Guida MICHELIN Malta ogni lunedì."
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Browse all restaurants",
+      "mt": "Ara r-ristoranti kollha",
+      "it": "Vedi tutti i ristoranti"
+     },
+     "href": "#dining",
+     "url": "https://comparemalta.ai/en/restaurants/"
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "Distinctions are from the MICHELIN Guide Malta 2026. Opening hours and menus change, so check with the restaurant before you go. No restaurant paid to be on this list.",
+  "mt": "Id-distinzjonijiet huma mill-Gwida MICHELIN Malta 2026. Il-ħinijiet u l-menus jinbidlu, allura iċċekkja mar-ristorant qabel tmur. L-ebda ristorant ma ħallas biex ikun f'din il-lista.",
+  "it": "Le distinzioni sono della Guida MICHELIN Malta 2026. Orari e menu cambiano, quindi verificate con il ristorante prima di andare. Nessun ristorante ha pagato per essere in questa lista."
+ },
+ "sources": [
+  {
+   "name": "Malta Tourism Authority: MICHELIN Guide Malta 2026",
+   "url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/"
+  },
+  {
+   "name": "MICHELIN Guide: Chophouse",
+   "url": "https://guide.michelin.com/en/malta-northern-region/sliema/restaurant/chophouse"
+  },
+  {
+   "name": "MICHELIN Guide: Marea",
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/kalkara_2109009/restaurant/marea-1199132"
+  },
+  {
+   "name": "MICHELIN Guide: La Pira",
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/la-pira"
+  },
+  {
+   "name": "MICHELIN Guide: Le Majoliche",
+   "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/le-majoliche"
+  }
+ ],
+ "author": "Kevin Falzon",
+ "hero_image": "article-img/where-malta-eats-this-week-2026-12-28/cover.jpg"
+}

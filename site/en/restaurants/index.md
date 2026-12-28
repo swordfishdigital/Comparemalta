@@ -4,7 +4,7 @@ _Updated 28 December 2026 · https://comparemalta.ai/en/restaurants/_
 
 ## Quick answer
 
-We compare 17 restaurants from 17 providers in Malta, checked 28 December 2026. Insurance has no overall score: cover, excess and exclusions differ, so compare the policy wording, not only the starting price.
+We compare 21 restaurants from 21 providers in Malta, checked 28 December 2026. Insurance has no overall score: cover, excess and exclusions differ, so compare the policy wording, not only the starting price.
 
 ## Full comparison
 
@@ -27,6 +27,10 @@ We compare 17 restaurants from 17 providers in Malta, checked 28 December 2026. 
 | 59 Republic | Valletta | Classic, international | €€€ | - | MICHELIN Guide selection (2026): terrace facing the Grandmaster's Palace |
 | Caviar & Bull | St Julian's | Beef, caviar | €€€ | - | MICHELIN Guide selection (2026): caviar and aged beef on St George's Bay |
 | Ta' Frenc | Xagħra, Gozo | Mediterranean | €€ | - | MICHELIN Guide selection (2026): restored farmhouse in the Gozo countryside |
+| Chophouse | Sliema | Grills, Classic | €€ | - | MICHELIN Guide selection (2026): grilled meat and fish with a terrace facing Valletta |
+| Marea | Kalkara | Asian, Mediterranean | €€ | - | MICHELIN Guide selection (2026): sushi and Mediterranean plates by the Kalkara marina |
+| La Pira | Valletta | Maltese, Traditional | €€ | - | MICHELIN Guide selection (2026): honest Maltese classics on Merchant Street |
+| Le Majoliche | St Julian's | Mediterranean, Sicilian | €€ | - | MICHELIN Guide selection (2026): a lively Sicilian trattoria at Pendergardens |
 
 
 ## How we rank

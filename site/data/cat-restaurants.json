@@ -1,6 +1,6 @@
 {
  "slug": "restaurants",
- "updated": "2026-12-28T06:28:04+00:00",
+ "updated": "2026-12-28T10:23:49+00:00",
  "items": [
   {
    "provider": "Kebab Factory",
@@ -403,6 +403,156 @@
    "logo": null,
    "logo_light": false,
    "photo": "rest-img/e105eb4e6c19.jpg"
+  },
+  {
+   "provider": "Chophouse",
+   "area": "Sliema",
+   "cuisine": "Grills, Classic",
+   "price_level": 2,
+   "url": "https://chophouse.com.mt/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Chophouse+Sliema",
+   "highlight": "MICHELIN Guide selection (2026): grilled meat and fish with a terrace facing Valletta",
+   "blurb": {
+    "en": "Out on the tip of Tigné Point, Chophouse is all about the grill, with a long menu of meat and fish cooked over the flames. The real draw is the terrace, which looks straight across the water to Valletta and is closed in and heated when the weather turns.",
+    "mt": "Fit-tarf ta' Tigné Point, Chophouse huwa kollu dwar il-grill, b'menu twil ta' laħam u ħut mixwi fuq il-fjammi. L-akbar attrazzjoni hija t-terrazzin, li jħares dritt lejn il-Belt fuq il-baħar u jingħalaq u jissaħħan meta l-temp jikkesaħ.",
+    "it": "In punta a Tigné Point, Chophouse punta tutto sulla griglia, con una lunga carta di carne e pesce cotti alla brace. Il vero motivo per venire è la terrazza, affacciata sull'acqua proprio di fronte a La Valletta, chiusa e riscaldata quando il tempo cambia."
+   },
+   "points": [
+    {
+     "en": "Ask for a terrace table when you book",
+     "mt": "Itlob mejda fuq it-terrazzin meta tibbukkja",
+     "it": "Chiedete un tavolo in terrazza quando prenotate"
+    },
+    {
+     "en": "€€ · Dinner only · Tigné Point",
+     "mt": "€€ · Ikla ta' filgħaxija biss · Tigné Point",
+     "it": "€€ · Solo a cena · Tigné Point"
+    }
+   ],
+   "rating": null,
+   "reviews": null,
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-28T10:04:22+00:00",
+   "michelin": "selected",
+   "added": "2026-12-28",
+   "michelin_url": "https://guide.michelin.com/en/malta-northern-region/sliema/restaurant/chophouse",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/162e6f74aa154035b3ebaba2b920799f.jpeg?format=jpeg&w=1000&h=1000",
+   "demo": false,
+   "logo": null,
+   "logo_light": false,
+   "photo": "rest-img/6108ea356a0e.jpg"
+  },
+  {
+   "provider": "Marea",
+   "area": "Kalkara",
+   "cuisine": "Asian, Mediterranean",
+   "price_level": 2,
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/kalkara_2109009/restaurant/marea-1199132",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Marea+Kalkara",
+   "highlight": "MICHELIN Guide selection (2026): sushi and Mediterranean plates by the Kalkara marina",
+   "blurb": {
+    "en": "A sleek lounge bar and restaurant on the Kalkara waterfront, with glass walls, a big outdoor area and views over the marina towards Valletta. The menu pairs Mediterranean dishes with Asian ones, including sushi, sashimi and nigiri, and there are good cocktails and plenty of sparkling wine.",
+    "mt": "Lounge bar u ristorant modern fuq ix-xatt tal-Kalkara, b'ħitan tal-ħġieġ, spazju kbir barra u veduta fuq il-marina lejn il-Belt. Il-menu jgħaqqad platti Mediterranji ma' oħrajn Asjatiċi, fosthom sushi, sashimi u nigiri, u hemm cocktails tajbin u għażla wiesgħa ta' nbid frizzanti.",
+    "it": "Lounge bar e ristorante dal design curato sul lungomare di Kalkara, con vetrate, un ampio spazio all'aperto e vista sul porticciolo verso La Valletta. In carta piatti mediterranei accanto a proposte asiatiche come sushi, sashimi e nigiri, con buoni cocktail e molte bollicine."
+   },
+   "points": [
+    {
+     "en": "Good for a relaxed evening by the water",
+     "mt": "Tajjeb għal serata rilassata ħdejn il-baħar",
+     "it": "Ideale per una serata tranquilla in riva al mare"
+    },
+    {
+     "en": "€€ · Marina Street, Kalkara",
+     "mt": "€€ · Triq il-Marina, Kalkara",
+     "it": "€€ · Marina Street, Kalkara"
+    }
+   ],
+   "rating": null,
+   "reviews": null,
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-28T10:04:22+00:00",
+   "michelin": "selected",
+   "added": "2026-12-28",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/kalkara_2109009/restaurant/marea-1199132",
+   "demo": false,
+   "logo": null,
+   "logo_light": false
+  },
+  {
+   "provider": "La Pira",
+   "area": "Valletta",
+   "cuisine": "Maltese, Traditional",
+   "price_level": 2,
+   "url": "https://lapiramaltesekitchen.com/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=La+Pira+Valletta",
+   "highlight": "MICHELIN Guide selection (2026): honest Maltese classics on Merchant Street",
+   "blurb": {
+    "en": "La Pira Maltese Kitchen is a simple, casual place on Merchant Street, a short walk from Valletta's main sights. It sticks to Maltese cooking: think rigatoni with pulled rabbit, stuffed marrows, pan fried octopus, homemade filled pasta and aljotta, the island's garlicky fish soup.",
+    "mt": "La Pira Maltese Kitchen huwa post sempliċi u kazwali fi Triq il-Merkanti, ftit passi 'l bogħod mill-aqwa postijiet tal-Belt. Iżomm mat-tisjir Malti: rigatoni bil-fenek, qarabagħli mimli, qarnita moqlija, għaġin mimli magħmul id-dar u aljotta, is-soppa tal-ħut bit-tewm.",
+    "it": "La Pira Maltese Kitchen è un locale semplice e informale in Merchant Street, a pochi passi dai luoghi più visitati della capitale. La cucina è maltese senza deviazioni: rigatoni con coniglio sfilacciato, zucchine ripiene, polpo in padella, pasta ripiena fatta in casa e aljotta, la zuppa di pesce all'aglio."
+   },
+   "points": [
+    {
+     "en": "Try the rabbit rigatoni",
+     "mt": "Ipprova r-rigatoni bil-fenek",
+     "it": "Assaggiate i rigatoni al coniglio"
+    },
+    {
+     "en": "€€ · 35 Merchant Street",
+     "mt": "€€ · 35 Triq il-Merkanti",
+     "it": "€€ · 35 Merchant Street"
+    }
+   ],
+   "rating": null,
+   "reviews": null,
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-28T10:04:22+00:00",
+   "michelin": "selected",
+   "added": "2026-12-28",
+   "michelin_url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/la-pira",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/40c02f29be694d9a8ddae5c4e28cdfaf.jpg?format=jpeg&w=1000&h=1000",
+   "demo": false,
+   "logo": null,
+   "logo_light": false,
+   "photo": "rest-img/c71304d957bc.jpg"
+  },
+  {
+   "provider": "Le Majoliche",
+   "area": "St Julian's",
+   "cuisine": "Mediterranean, Sicilian",
+   "price_level": 2,
+   "url": "https://lemajolichegroup.com/le-majoliche",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Le+Majoliche+St+Julian's",
+   "highlight": "MICHELIN Guide selection (2026): a lively Sicilian trattoria at Pendergardens",
+   "blurb": {
+    "en": "A cheerful Italian trattoria with a Sicilian soul, at street level in the Pendergardens business area. The day's fish is laid out by the door, the pasta is made in house and portions are generous, and it fills up fast with the lunchtime office crowd.",
+    "mt": "Trattoria Taljana ferħana b'ruħ Sqallija, fil-livell tat-triq fiż-żona tan-negozju ta' Pendergardens. Il-ħut tal-ġurnata jintwera ħdejn il-bieb, l-għaġin isir id-dar u l-porzjonijiet huma ġenerużi, u nofsinhar jimtela malajr bin-nies tal-uffiċini.",
+    "it": "Una trattoria italiana allegra dall'anima siciliana, al piano strada di un centro direzionale a Pendergardens. Il pescato del giorno è esposto all'ingresso, la pasta è fatta in casa e le porzioni sono abbondanti; a pranzo si riempie presto di gente degli uffici."
+   },
+   "points": [
+    {
+     "en": "Book for lunch, it gets busy",
+     "mt": "Ibbukkja għal nofsinhar, jimtela",
+     "it": "Prenotate a pranzo, c'è sempre gente"
+    },
+    {
+     "en": "€€ · Triq Sant'Andrija, Pendergardens",
+     "mt": "€€ · Triq Sant'Andrija, Pendergardens",
+     "it": "€€ · Triq Sant'Andrija, Pendergardens"
+    }
+   ],
+   "rating": null,
+   "reviews": null,
+   "source_url": "https://mta.com.mt/news/michelin-guide-2026-destination-high-quality-gastronomic-experiences/",
+   "checked": "2026-12-28T10:04:22+00:00",
+   "michelin": "selected",
+   "added": "2026-12-28",
+   "michelin_url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/le-majoliche",
+   "photo_src": "https://prod-pics.guide.michelin.com/api/public/content/77fec949d690475db47acfc3af720988.jpg?format=jpeg&w=1000&h=1000",
+   "demo": false,
+   "logo": null,
+   "logo_light": false,
+   "photo": "rest-img/5eebe582fe73.jpg"
   }
  ]
 }

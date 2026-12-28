@@ -2819,5 +2819,32 @@
   },
   "v": 3,
   "crop": null
+ },
+ "where-malta-eats-this-week-2026-12-28/01": {
+  "query": "https://prod-pics.guide.michelin.com/api/public/content/162e6f74aa154035b3ebaba2b920799f.jpeg?format=jpeg&w=1000&h=1000",
+  "credit": {
+   "site": "guide.michelin.com",
+   "url": "https://guide.michelin.com/en/malta-northern-region/sliema/restaurant/chophouse"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-malta-eats-this-week-2026-12-28/03": {
+  "query": "https://prod-pics.guide.michelin.com/api/public/content/40c02f29be694d9a8ddae5c4e28cdfaf.jpg?format=jpeg&w=1000&h=1000",
+  "credit": {
+   "site": "guide.michelin.com",
+   "url": "https://guide.michelin.com/en/malta-south-eastern-region/valletta/restaurant/la-pira"
+  },
+  "v": 3,
+  "crop": null
+ },
+ "where-malta-eats-this-week-2026-12-28/04": {
+  "query": "https://prod-pics.guide.michelin.com/api/public/content/77fec949d690475db47acfc3af720988.jpg?format=jpeg&w=1000&h=1000",
+  "credit": {
+   "site": "guide.michelin.com",
+   "url": "https://guide.michelin.com/en/malta-central-region/st-julian-s/restaurant/le-majoliche"
+  },
+  "v": 3,
+  "crop": null
  }
 }

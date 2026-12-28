@@ -1,16 +1,258 @@
 {
- "updated": "2026-12-28T06:27:36+00:00",
+ "updated": "2026-12-28T10:22:06+00:00",
  "items": [
+  {
+   "id": "b726b20c7b58",
+   "title": "Drone show, entertainment and fireworks to usher in New Year in Cottonera",
+   "url": "https://timesofmalta.com/article/drone-show-entertainment-fireworks-usher-new-year-cottonera.1139139",
+   "source": "Times of Malta",
+   "published": "2026-12-28T10:09:00+00:00",
+   "summary": "Cottonera will usher in the new year in grand style.",
+   "image": "news-img/b726b20c7b58.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/ed3a377d0a38c2c99eb8aeeecc587324035c83d9-1798452786-18e61f52-1920x1280.jpeg"
+  },
+  {
+   "id": "6fc260a01956",
+   "title": "French Riviera Calling As KM Malta Airlines Launches Direct Flights To Nice Next Summer | Lovin Malta",
+   "url": "https://lovinmalta.com/news/local/french-riviera-calling-as-km-malta-airlines-launches-direct-flights-to-nice-next-summer/",
+   "source": "Lovin Malta",
+   "published": "2026-12-28T10:04:33+00:00",
+   "summary": "Malta is getting another direct connection to France next summer, with KM Malta Airlines announcing a new route to Nice. Starting on 31st May 2027, the airline will operate twice-weekly flights between Malta and Nice eve",
+   "image": "news-img/6fc260a01956.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-28T105618.207-1024x536.jpg"
+  },
+  {
+   "id": "9079f1bd65c4",
+   "title": "Making socket cut-outs in masonry safer",
+   "url": "https://timesofmalta.com/article/socketmill-advanced-masonry-recess-cutter.1139024",
+   "source": "Times of Malta",
+   "published": "2026-12-28T10:00:00+00:00",
+   "summary": "Illustration by the SocketMill™ Research Team, University of Malta, adapted through generative AI from video stills by CharlieShooters KnowHow, available at https://www.youtube.com/watch?v=g_spnVPsJ4I",
+   "image": "news-img/9079f1bd65c4.jpg",
+   "topic": "Tech",
+   "image_src": "https://cdn-attachments.timesofmalta.com/5732ad292dc9cbe38a563be8f8afb06d7c51aff7-1798105513-45d62d63-1920x1280.jpg"
+  },
+  {
+   "id": "7aaf4e4aacf1",
+   "title": "‘A Lifetime With You’: Stella Cini Announces Her Engagement | Lovin Malta",
+   "url": "https://lovinmalta.com/news/news-human-interest/a-lifetime-with-you-stella-cini-announces-her-engagement/",
+   "source": "Lovin Malta",
+   "published": "2026-12-28T09:53:09+00:00",
+   "summary": "Congratulations are in order for Maltese content creator Stella Cini, who has announced her engagement to Daniel David McLean. Cini shared the happy news on Instagram, posting a photo of her engagement ring alongside a s",
+   "image": "news-img/7aaf4e4aacf1.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-3-9-1024x536.jpg"
+  },
+  {
+   "id": "7baf630a7cd3",
+   "title": "David Bonello and Joseph Grech to run for president of PN general council",
+   "url": "https://timesofmalta.com/article/david-bonello-joseph-grech-run-president-pn-general-council.1139127",
+   "source": "Times of Malta",
+   "published": "2026-12-28T09:48:00+00:00",
+   "summary": "Lawyers David Bonello (left) and Joseph Grech have both confirmed they intend to run. Photos: Facebook/David Bonello, PN",
+   "image": "news-img/7baf630a7cd3.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/fc52fb803646fdb83b3eee665deebbb2d3ff184e-1798398702-8da5b080-1920x1280.png"
+  },
+  {
+   "id": "cea47775a723",
+   "title": "Political newcomer Saičić wins Serbia’s presidential election",
+   "url": "https://timesofmalta.com/article/political-newcomer-saicic-wins-serbia-presidential-election.1139138",
+   "source": "Times of Malta",
+   "published": "2026-12-28T09:46:00+00:00",
+   "summary": "Radomir Saičić, a 65-year-old chemistry professor, was backed by the student-led Student List movement. Photo: AFP",
+   "image": "news-img/cea47775a723.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/25255ac79d14a40fda67373a845ee549b11f4139-1798451152-9f30c068-1920x1280.jpg"
+  },
+  {
+   "id": "cb4367bc8bc6",
+   "title": "KM Malta Airlines adds another French destination for summer 2027",
+   "url": "https://timesofmalta.com/article/km-malta-airlines-adds-another-french-destination-summer-2027.1139137",
+   "source": "Times of Malta",
+   "published": "2026-12-28T09:27:00+00:00",
+   "summary": "Postcard beautiful Nice, KM Malta Airlines' latest destination. (KM Malta Airlinesphoto)",
+   "image": "news-img/cb4367bc8bc6.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/56c4518c26cd305f248b0a0648452ae72c8e1503-1798450596-30c534aa-1920x1280.jpg"
+  },
+  {
+   "id": "9eecb2341967",
+   "title": "’49 Years Since The Cowards Took You Away From Us’: Bernard Grech Remembers Cousin Karin",
+   "url": "https://lovinmalta.com/news/49-years-since-the-cowards-took-you-away-from-us-bernard-grech-remembers-cousin-karin/",
+   "source": "Lovin Malta",
+   "published": "2026-12-28T09:21:07+00:00",
+   "summary": "PN MP Bernard Grech paid an emotional tribute to his late cousin Karin Grech today, marking 49 years since her murder. Karin was just 15 years old when she was killed by a letter bomb on 28th December 1977, in a case tha",
+   "image": "news-img/9eecb2341967.jpg",
+   "topic": "Politics",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-2-8-1024x536.jpg"
+  },
+  {
+   "id": "2a51e8953e59",
+   "title": "Rubio: Cuba drone programme threatened US security",
+   "url": "https://timesofmalta.com/article/rubio-says-cuba-drone-programme-threatened-us-security.1139136",
+   "source": "Times of Malta",
+   "published": "2026-12-28T09:07:00+00:00",
+   "summary": "A girl dressed as Santa Claus walks along a street in Havana on Thursday. Missiles rained on parts of the Cuban capital on Monday.  AFP",
+   "image": "news-img/2a51e8953e59.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a0d7feef23a336a52c1eb9e2e95eb682c21191b4-1798449367-0265e9a8-1920x1280.jpg"
+  },
+  {
+   "id": "b8e76a800718",
+   "title": "Iran says it received 'message' from US on direct talks",
+   "url": "https://timesofmalta.com/article/iran-says-received-message-us-direct-talks.1139135",
+   "source": "Times of Malta",
+   "published": "2026-12-28T08:52:00+00:00",
+   "summary": "Vice President Vance is pushing for direct talks with Iran. AFP",
+   "image": "news-img/b8e76a800718.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0a756e21195d99e966af0632b5c75ef1f216dd0e-1798448172-6f77d29d-1920x1280.jpg"
+  },
+  {
+   "id": "cc612ccd9207",
+   "title": "Dione Borg presents new evidence to Raymond Caruana murder inquiry",
+   "url": "https://timesofmalta.com/article/dione-borg-presents-new-evidence-raymond-caruana-murder-inquiry.1139134",
+   "source": "Times of Malta",
+   "published": "2026-12-28T08:50:00+00:00",
+   "summary": "Dione Borg (left) and Mario de Marco (right) head to court. Photo: Matthew Mirabelli.",
+   "image": "news-img/cc612ccd9207.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/33c0ad0f7881a2814626ca90a9ef5d485265fabe-1798448835-da22324f-1920x1280.jpeg"
+  },
+  {
+   "id": "9ea7d420f333",
+   "title": "Labour’s fourth-term test and the question of Robert Abela’s future",
+   "url": "https://timesofmalta.com/article/labour-fourthterm-test-question-robert-abela-future.1139114",
+   "source": "Times of Malta",
+   "published": "2026-12-28T08:48:00+00:00",
+   "summary": "Robert Abela celebrated Labour’s fourth consecutive election win in 2026. Graphic: Matthew Mirabelli/Kristina Vella",
+   "image": "news-img/9ea7d420f333.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/2d2c54645c960789bfaa533202f7d77b59033663-1798389718-7cdffc17-1920x1280.png"
+  },
+  {
+   "id": "cc71074c9cad",
+   "title": "Malta Set For Cloudy New Year’s Eve With Possible Showers To Kick Off 2027",
+   "url": "https://lovinmalta.com/news/local/malta-set-for-cloudy-new-years-eve-with-possible-showers-to-kick-off-2027/",
+   "source": "Lovin Malta",
+   "published": "2026-12-28T08:46:22+00:00",
+   "summary": "Malta is set to wave goodbye to 2026 and welcome 2027 with a mixture of sunshine, cloudy skies and showers. According to the Malta Airport Met Office’s seven-day forecast, isolated showers are expected today, Monday, fol",
+   "image": "news-img/cc71074c9cad.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-28T094416.252-1024x536.jpg"
+  },
+  {
+   "id": "3634fb2f4e34",
+   "title": "How saints inspire everyday Maltese expressions",
+   "url": "https://timesofmalta.com/article/saints-inspire-everyday-maltese-expressions.1138973",
+   "source": "Times of Malta",
+   "published": "2026-12-28T08:42:00+00:00",
+   "summary": "This week, Times of Malta and Dizzjunarju.mt teamed up for a feature on 'qaddis'. Photo: Kristina Vella",
+   "image": "news-img/3634fb2f4e34.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/3bd545beafb815a3c7f26c519025ea19fd97d5db-1798099944-56c00065-1920x1280.jpg"
+  },
+  {
+   "id": "e9b743a7351b",
+   "title": "34 brave the cold sea in annual drug awareness dip",
+   "url": "https://timesofmalta.com/article/34-brave-cold-sea-annual-drug-awareness-dip.1139133",
+   "source": "Times of Malta",
+   "published": "2026-12-28T08:34:00+00:00",
+   "summary": "Volunteers jump into the sea at Xlendi Bay on Sunday.",
+   "image": "news-img/e9b743a7351b.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/86843af569decfa2e407a28a533c180013235017-1798447125-901a342b-1920x1280.jpeg"
+  },
+  {
+   "id": "5394d8520f82",
+   "title": "Watch: 49 Years On – PL Pays Tribute To Karin Grech On Anniversary Of Her Murder",
+   "url": "https://lovinmalta.com/news/news-politics/watch-49-years-on-pl-pays-tribute-to-karin-grech-on-anniversary-of-her-murder/",
+   "source": "Lovin Malta",
+   "published": "2026-12-28T08:27:51+00:00",
+   "summary": "The Labour Party paid tribute to Karin Grech today, marking 49 years since her tragic murder, which remains unsolved to this day. Prime Minister Robert Abela, accompanied by members of the Labour Party administration and",
+   "image": "news-img/5394d8520f82.jpg",
+   "topic": "Politics",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-1-10-1024x536.jpg"
+  },
+  {
+   "id": "382ff6462ea1",
+   "title": "US launches precision strike against Cuba, Trump says",
+   "url": "https://businessnow.mt/us-launches-precision-strike-against-cuba-trump-says/",
+   "source": "Business Now",
+   "published": "2026-12-28T08:26:22+00:00",
+   "summary": "'We have destroyed the Military Facility and Naval Shipyard in the Port of Havana,' President Trump says\nThe post US launches precision strike against Cuba, Trump says appeared first on BusinessNow.mt.",
+   "image": "news-img/382ff6462ea1.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/trump-2-scaled.jpg"
+  },
+  {
+   "id": "aa5f973041ca",
+   "title": "BOV Shuts Down Online Banking Services After Detecting Suspicious Activity | Lovin Malta",
+   "url": "https://lovinmalta.com/news/local/bov-shuts-down-online-banking-services-after-detecting-suspicious-activity/",
+   "source": "Lovin Malta",
+   "published": "2026-12-28T08:14:24+00:00",
+   "summary": "Bank of Valletta has temporarily suspended its internet and mobile banking services after its security systems detected suspicious activity. In a statement shared on social media, BOV said the decision was taken as a pre",
+   "image": "news-img/aa5f973041ca.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-28T091203.195-1024x536.jpg"
+  },
+  {
+   "id": "9c27c07c459c",
+   "title": "Publish names of inquiring magistrates in Grech, Caruana murder cases - Momentum",
+   "url": "https://timesofmalta.com/article/publish-names-inquiring-magistrates-grech-caruana-murder-cases.1139132",
+   "source": "Times of Malta",
+   "published": "2026-12-28T07:58:00+00:00",
+   "summary": "Karin Grech was killed by a letter bomb addressed to her father 49 years ago.",
+   "image": "news-img/9c27c07c459c.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a3c359ff9b440c92e2e84c68602c61bcbe76e2b1-1798445220-9bfb7f33-1920x1280.jpg"
+  },
+  {
+   "id": "1ea4b8fe7526",
+   "title": "Trump says the US warned Cuba ahead of 'precision strikes'",
+   "url": "https://timesofmalta.com/article/trump-confirms-us-precision-strike-cuba.1139131",
+   "source": "Times of Malta",
+   "published": "2026-12-28T07:21:00+00:00",
+   "summary": "Smoke billows from a warehouse of a Cuban navy base in Havana after the strikes. Photo: AFP",
+   "image": "news-img/1ea4b8fe7526.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/dbbadf49e16e572e1a7c6a3239f0896ccd46bb8e-1798447685-62945617-1920x1280.jpg"
+  },
+  {
+   "id": "2bb26bc30b80",
+   "title": "December 28: The front page of Times of Malta 10, 25 and 50 years ago",
+   "url": "https://timesofmalta.com/article/december-28-front-page-times-malta-10-25-50-years-ago.1138692",
+   "source": "Times of Malta",
+   "published": "2026-12-28T07:02:00+00:00",
+   "summary": "Times of Malta through the years.",
+   "image": "news-img/2bb26bc30b80.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0dc0953c7120d42fc741e0c1c94e4486270b48b1-1797500849-c68f8e53-1920x1280.jpg"
+  },
   {
    "id": "08f9ce069614",
    "title": "‘L-Istrina can go on without me’: Peppi Azzopardi hands over the reins",
    "url": "https://timesofmalta.com/article/listrina-go-me-peppi-azzopardi-hands-reins.1139123",
    "source": "Times of Malta",
-   "published": "2026-12-28T05:48:00+00:00",
+   "published": "2026-12-28T06:48:00+00:00",
    "summary": "Peppi Azzopardi during an early intervention on L-Istrina on Saturday. Fabian Demicoli and Mark Lawrence Zammit look on.",
    "image": "news-img/08f9ce069614.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/67f6751ce67e6f05b40214e6e203e432367d64e6-1798394034-2ef4ea00-1920x1280.jpeg"
+  },
+  {
+   "id": "7fcb33b9f844",
+   "title": "Today's front pages - December 28, 2026",
+   "url": "https://timesofmalta.com/article/today-front-pages-december-28-2026.1139130",
+   "source": "Times of Malta",
+   "published": "2026-12-28T06:33:00+00:00",
+   "summary": "Malta's newspapers. File.",
+   "image": "news-img/7fcb33b9f844.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/5988de5f688c44873d5708b8bc562f0501c653fb-1798440212-7e473f3c-1920x1280.jpg"
   },
   {
    "id": "4581e9ae35cc",
@@ -47,7 +289,7 @@
   },
   {
    "id": "2b1a3330b86f",
-   "title": "Pay €40k more to keep property deals alive, Msida buyers told",
+   "title": "Pay €40,000 more to keep property deals alive, Msida buyers told",
    "url": "https://timesofmalta.com/article/pay-40k-keep-property-deals-alive-msida-buyers-told.1139117",
    "source": "Times of Malta",
    "published": "2026-12-28T05:30:00+00:00",
@@ -55,105 +297,6 @@
    "image": "news-img/2b1a3330b86f.jpg",
    "topic": "Property",
    "image_src": "https://cdn-attachments.timesofmalta.com/db98043f88fba79271952db89f2aa763efe42b97-1798392738-1b390f11-1920x1280.jpg"
-  },
-  {
-   "id": "2b998e0a7f8f",
-   "title": "Original art, extraordinary generosity: an invitation to make a difference",
-   "url": "https://timesofmalta.com/article/original-art-extraordinary-generosity-invitation-make-difference.1139112",
-   "source": "Times of Malta",
-   "published": "2026-12-28T05:30:00+00:00",
-   "summary": "Guests at the opening of the 'Art meets Generosity Exhibition'. Photo: Facebook/ Id-Dar tal-Providenza Fine Arts Auction",
-   "image": "news-img/2b998e0a7f8f.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/3bb475cc54cea62b46742bf5941afcba81ffefc2-1798388827-1c8ba57c-1920x1280.jpg"
-  },
-  {
-   "id": "b898e92c2441",
-   "title": "Announcements – December 28, 2026",
-   "url": "https://timesofmalta.com/article/announcements-december-28-2026.1139109",
-   "source": "Times of Malta",
-   "published": "2026-12-28T05:30:00+00:00",
-   "summary": "Image: Times of Malta",
-   "image": "news-img/b898e92c2441.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a17a30fe8eace9ca7b5d44511c139af49434abeb-1798384571-8248ff79-1920x1280.jpg"
-  },
-  {
-   "id": "b1c4058fb72d",
-   "title": "Editorial: We are citizens, not supplicants",
-   "url": "https://timesofmalta.com/article/editorial-citizens-supplicants.1139087",
-   "source": "Times of Malta",
-   "published": "2026-12-28T05:30:00+00:00",
-   "summary": "In 2001, local government was recognised in the constitution. File photo",
-   "image": "news-img/b1c4058fb72d.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/73d70c866d39f2ea112dfbf0a91fd103578181b2-1798300695-e83c8862-1920x1280.jpeg"
-  },
-  {
-   "id": "9a4c576030fd",
-   "title": "The mummy from Malta",
-   "url": "https://timesofmalta.com/article/mummy-malta.1139057",
-   "source": "Times of Malta",
-   "published": "2026-12-28T05:30:00+00:00",
-   "summary": "Bakenren’s painted inner coffin: (from left) the front of the lid, the underside of the coffin base and the inside of the lid. The sky goddess Nut holds a red sun disc above her head. Photos: Ove Kaneberg",
-   "image": "news-img/9a4c576030fd.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/e70d1a305d196f21f91ffe9feff8a7298866a811-1798125967-089b8fd0-1920x1280.jpg"
-  },
-  {
-   "id": "97023b350058",
-   "title": "All I want for the New Year is childhood",
-   "url": "https://timesofmalta.com/article/want-new-year-childhood.1139047",
-   "source": "Times of Malta",
-   "published": "2026-12-28T05:30:00+00:00",
-   "summary": "From a young age, children’s lives can become tightly scheduled, carefully monitored and driven by adult-defined expectations. File photo: Shutterstock.com",
-   "image": "news-img/97023b350058.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ca668c188a5235ca623a08fe473cd4d43ab96821-1798115476-3182699d-1920x1280.jpg"
-  },
-  {
-   "id": "12caaae381f3",
-   "title": "Of warmongers and peacebuilders",
-   "url": "https://timesofmalta.com/article/warmongers-peacebuilders.1139043",
-   "source": "Times of Malta",
-   "published": "2026-12-28T05:30:00+00:00",
-   "summary": "A Ukrainian soldier stands in front of a bombed-out building in Kyiv. File photo: Shutterstock.com",
-   "image": "news-img/12caaae381f3.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ec1066f81c62519f95f4f059ee78876ba94ce73f-1798114454-68a37b0f-1920x1280.jpg"
-  },
-  {
-   "id": "4730a9e3220f",
-   "title": "Publication raises €3,000 for Maltese charities",
-   "url": "https://timesofmalta.com/article/publication-raises-3000-maltese-charities.1139115",
-   "source": "Times of Malta",
-   "published": "2026-12-28T05:29:00+00:00",
-   "summary": "Joseph Spiteri presenting the donations to Rennie Zerafa, CEO of the Puttinu Cares Foundation.",
-   "image": "news-img/4730a9e3220f.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/da26d78aeb618b477b6df7d4f2bc0f68b6d87f4c-1798389968-70ae5e5c-1920x1280.jpeg"
-  },
-  {
-   "id": "66c9071d0d96",
-   "title": "Finland confirms downed object was Russian cruise missile",
-   "url": "https://timesofmalta.com/article/finland-confirms-downed-object-russian-cruise-missile.1139128",
-   "source": "Times of Malta",
-   "published": "2026-12-27T20:04:00+00:00",
-   "summary": "Vehicles from the Finnish Defence Forces and the police arrive via Suezintie at the Havukkamäki area in Pyhäjärvi, central Finland, an area cordoned off by the Defence Forces.",
-   "image": "news-img/66c9071d0d96.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/f36013bbae641437cfc80cf9a934fe4d45531022-1798402022-5d5e1259-1920x1280.jpg"
-  },
-  {
-   "id": "8581e9f3c2db",
-   "title": "US lawmakers warn against launching Cuba military action",
-   "url": "https://timesofmalta.com/article/us-lawmakers-warn-launching-cuba-military-action.1139126",
-   "source": "Times of Malta",
-   "published": "2026-12-27T19:07:00+00:00",
-   "summary": "A US military warship off Cuba's northern coast.",
-   "image": "news-img/8581e9f3c2db.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/cb1564fb068b47d198babc66b545c0bcca705cf3-1798398608-0f384da9-1920x1280.jpg"
   },
   {
    "id": "51f35fda90e9",
@@ -222,50 +365,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-26-1024x536.jpg"
   },
   {
-   "id": "db32ff803a45",
-   "title": "BOV Foundation launches ‘Moving with the Wind, Like Waves’ publication",
-   "url": "https://timesofmalta.com/article/bov-foundation-launches-moving-wind-like-waves-publication.1139122",
-   "source": "Times of Malta",
-   "published": "2026-12-27T14:45:00+00:00",
-   "summary": "The publication 'Moving with the Wind, Like Waves', is an extension of a contemporary art project.",
-   "image": "news-img/db32ff803a45.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/f2ffb398e26ab3a934d4927030137e54f4adae9e-1798393058-17b2f4cf-1920x1280.jpg"
-  },
-  {
-   "id": "7ce986a80fe6",
-   "title": "AI actress Tilly Norwood awaits film debut",
-   "url": "https://timesofmalta.com/article/ai-actress-tilly-norwood-awaits-film-debut.1139121",
-   "source": "Times of Malta",
-   "published": "2026-12-27T14:33:00+00:00",
-   "summary": "AI actress Tilly Norwood (right), created by AI production company Particle 6, “speaking” during an interview with AFP in central London. Photo: Richard A. Brooks/AFP",
-   "image": "news-img/7ce986a80fe6.jpg",
-   "topic": "Tech",
-   "image_src": "https://cdn-attachments.timesofmalta.com/8d961b6860c95d633eb2f7baac8f8fa04fd95432-1798392886-72869136-1920x1280.jpg"
-  },
-  {
-   "id": "f2fa7d0fdcbe",
-   "title": "Small fire at Dingli parish church",
-   "url": "https://timesofmalta.com/article/fire-breaks-dingli-parish-church.1139108",
-   "source": "Times of Malta",
-   "published": "2026-12-27T14:20:00+00:00",
-   "summary": "Mass was celebrated outside Dingli parish church after smoke filled the building Photo: Shutterstock",
-   "image": "news-img/f2fa7d0fdcbe.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/6ee0fe1387d20afaddf84c5f5d46fd4de527fec2-1798381864-c7d499f2-1920x1280.png"
-  },
-  {
-   "id": "5d0000d457b2",
-   "title": "Father and son, 9, airlifted from rugged terrain",
-   "url": "https://timesofmalta.com/article/father-son-9-airlifted-rugged-terrain.1139107",
-   "source": "Times of Malta",
-   "published": "2026-12-27T14:16:00+00:00",
-   "summary": "A father and his young son were airlifted to safety on Sunday. CPD.",
-   "image": "news-img/5d0000d457b2.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/171ec3b9fa57918c33b047698d224e9f443cdc85-1798381309-2b69f089-1920x1280.jpeg"
-  },
-  {
    "id": "368e4cf6132f",
    "title": "One person evacuated following residential fire in Qormi",
    "url": "https://newsbook.com.mt/en/one-person-evacuated-following-residential-fire-in-qormi/",
@@ -288,17 +387,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-4-6-1024x536.jpg"
   },
   {
-   "id": "3bc67b180277",
-   "title": "On the timeless ritual of seeing – a conversation with Richard Saliba",
-   "url": "https://timesofmalta.com/article/timeless-ritual-seeing-conversation-richard-saliba.1139120",
-   "source": "Times of Malta",
-   "published": "2026-12-27T14:00:00+00:00",
-   "summary": "‘Selected Works’ constitutes a cross-section of the major phases of Richard Saliba’s rich 50-year career.",
-   "image": "news-img/3bc67b180277.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/f8d1c7bf712df0e3001d6b36ab808a1d12a6d8c6-1798392727-f9adf3a3-1920x1280.jpg"
-  },
-  {
    "id": "d46f7476edd2",
    "title": "Watch: Gozitan Chef Giovann Attard Pops The Question In Romantic New York Proposal",
    "url": "https://lovinmalta.com/news/news-human-interest/watch-gozitan-chef-giovann-attard-pops-the-question-in-romantic-new-york-proposal/",
@@ -308,17 +396,6 @@
    "image": "news-img/d46f7476edd2.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-9-3-1024x536.jpg"
-  },
-  {
-   "id": "028af49b6402",
-   "title": "ISS astronauts make second spacewalk to replace cooling pump",
-   "url": "https://timesofmalta.com/article/iss-astronauts-undertake-second-spacewalk-replace-cooling-pump.1139106",
-   "source": "Times of Malta",
-   "published": "2026-12-27T13:27:00+00:00",
-   "summary": "NASA astronaut Anil Menon (L) and Canadian Space Agency (CSA) astronaut Joshua Kutryk (R) working outside the International Space Station (ISS) during a spacewalk. (NASA/AFP))",
-   "image": "news-img/028af49b6402.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/c39c83da8b18e40227c52f610a8b4b4edcb9a9ca-1798378317-b4d97fcc-1920x1280.jpg"
   },
   {
    "id": "7d34f33686fd",
@@ -376,17 +453,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/27111707/swimming-for-charity-aws-2.jpg"
   },
   {
-   "id": "d0edc70e96d9",
-   "title": "Watch: Zach Vella Takes On 85km Running Challenge Today In Aid Of Fondazzjoni Suret Il-Bniedem | Lovin Malta",
-   "url": "https://lovinmalta.com/news/watch-zach-vella-takes-on-85km-running-challenge-today-in-aid-of-fondazzjoni-suret-il-bniedem/",
-   "source": "Lovin Malta",
-   "published": "2026-12-27T11:29:12+00:00",
-   "summary": "Maltese endurance athlete Zach Vella is taking on another incredible challenge today, attempting to complete the 85km Ultra Malta Trail route in a single day. Dubbed PROJECT 85, the challenge will see Vella tackle over 2",
-   "image": "news-img/d0edc70e96d9.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-6-6-1024x536.jpg"
-  },
-  {
    "id": "69d505493672",
    "title": "Massgoers extinguish fire inside Dingli church",
    "url": "https://newsbook.com.mt/en/massgoers-extinguish-fire-inside-dingli-church/",
@@ -407,61 +473,6 @@
    "image": "news-img/aa693ffca836.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/27113634/Incident_Zebbug2-1024x867.jpeg"
-  },
-  {
-   "id": "951b7c99e96b",
-   "title": "Glenn Bedingfield Condemns Vandalism After Person Rips Off Car Door Handle In Gżira",
-   "url": "https://lovinmalta.com/news/glenn-bedingfield-condemns-vandalism-after-person-rips-off-car-door-handle-in-gzira/",
-   "source": "Lovin Malta",
-   "published": "2026-12-27T10:00:15+00:00",
-   "summary": "Home Affairs and Security Minister Glenn Bedingfield has condemned an apparent act of vandalism in Gżira, urging the public to help identify those responsible. Sharing a CCTV image on Facebook, Bedingfield explained that",
-   "image": "news-img/951b7c99e96b.jpg",
-   "topic": "Politics",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-5-6-1024x536.jpg"
-  },
-  {
-   "id": "27c3bce19616",
-   "title": "In Photos: CPD Shares Details Of Rescue Operation Following Qormi Crash",
-   "url": "https://lovinmalta.com/news/in-photos-cpd-shares-details-of-rescue-operation-following-qormi-crash/",
-   "source": "Lovin Malta",
-   "published": "2026-12-27T09:04:46+00:00",
-   "summary": "The Civil Protection Department (CPD) has shared details of the rescue operation following a crash in Qormi early this morning, which left a 31-year-old man fighting for his life. Rescuers from Fire Station 4 responded t",
-   "image": "news-img/27c3bce19616.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-4-10-1024x536.jpg"
-  },
-  {
-   "id": "5b5b3f709bd7",
-   "title": "Interconnector To Be Temporarily Switched Off On Monday As Works On Second Link Progress | Lovin Malta",
-   "url": "https://lovinmalta.com/news/interconnector-to-be-temporarily-switched-off-on-monday-as-works-on-second-link-progress/",
-   "source": "Lovin Malta",
-   "published": "2026-12-27T08:40:38+00:00",
-   "summary": "Malta’s existing electricity interconnector with Sicily will temporarily be taken out of service on Monday, 28th December, as works on the second interconnector continue. In a joint statement, Enemalta and Interconnect M",
-   "image": "news-img/5b5b3f709bd7.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-3-8-1024x536.jpg"
-  },
-  {
-   "id": "7eb08a59dfd2",
-   "title": "President Myriam Spiteri Debono Thanks Maltese And Gozitan People For Their Generosity During L-istrina",
-   "url": "https://lovinmalta.com/news/president-myriam-spiteri-debono-thanks-maltese-and-gozitan-people-for-their-generosity-during-l-istrina/",
-   "source": "Lovin Malta",
-   "published": "2026-12-27T08:10:39+00:00",
-   "summary": "President Myriam Spiteri Debono has expressed her gratitude to the Maltese and Gozitan people for once again showing their generosity during this year’s edition of L-Istrina. In a message of appreciation, the President h",
-   "image": "news-img/7eb08a59dfd2.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-2-7-1024x536.jpg"
-  },
-  {
-   "id": "5b19df140beb",
-   "title": "31-Year-Old Man Fighting For His Life Following Crash In Qormi",
-   "url": "https://lovinmalta.com/news/31-year-old-man-fighting-for-his-life-following-crash-in-qormi/",
-   "source": "Lovin Malta",
-   "published": "2026-12-27T07:36:16+00:00",
-   "summary": "A 31-year-old man is fighting for his life following a traffic accident in Qormi early this morning. The accident took place at around 3.30am in Triq is-Sebħ, Qormi.     View this post on Instagram   A post shared by Lov",
-   "image": "news-img/5b19df140beb.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-1-8-1024x536.jpg"
   },
   {
    "id": "3ff3c5d370fb",
@@ -561,17 +572,6 @@
    "image": "news-img/0b6cf754da0b.jpg",
    "topic": "Property",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/pexels-polina-kovaleva-7691813.jpg"
-  },
-  {
-   "id": "468715592308",
-   "title": "Gozo’s GDP surpasses €1 billion",
-   "url": "https://businessnow.mt/gozos-gdp-surpasses-e1-billion/",
-   "source": "Business Now",
-   "published": "2026-12-22T15:51:01+00:00",
-   "summary": "GDP at market prices in the region of Malta was estimated at €23.6 billion\nThe post Gozo’s GDP surpasses €1 billion appeared first on BusinessNow.mt.",
-   "image": "news-img/468715592308.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2025/11/gozo-property-house-pexels-pho-tomass-883344227-31585906.jpg"
   },
   {
    "id": "262494262789",

@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-28T06:28:00+00:00",
+ "updated": "2026-12-28T10:22:31+00:00",
  "items": [
+  {
+   "slug": "where-malta-eats-this-week-2026-12-28",
+   "date": "2026-12-28T10:30:00+00:00",
+   "topic": {
+    "en": "Food",
+    "mt": "Ikel",
+    "it": "Cibo"
+   },
+   "title": {
+    "en": "Where Malta eats this week: 4 new MICHELIN picks (28 December)",
+    "mt": "Fejn tiekol Malta din il-ġimgħa: 4 għażliet ġodda tal-MICHELIN (28 Diċembru)",
+    "it": "Dove mangia Malta questa settimana: 4 nuove scelte MICHELIN (28 dicembre)"
+   },
+   "summary": {
+    "en": "New on our restaurant list this week: Chophouse, Marea, La Pira and Le Majoliche. Plus the full list of MICHELIN starred, Bib Gourmand and recommended restaurants we cover.",
+    "mt": "Ġodda fil-lista tar-ristoranti tagħna din il-ġimgħa: Chophouse, Marea, La Pira u Le Majoliche. U l-lista sħiħa tar-ristoranti bi stilel MICHELIN, Bib Gourmand u rakkomandati li nkopru.",
+    "it": "Nuovi nella nostra lista questa settimana: Chophouse, Marea, La Pira e Le Majoliche. Più l'elenco completo dei ristoranti stellati MICHELIN, Bib Gourmand e consigliati che seguiamo."
+   },
+   "hero_image": "article-img/where-malta-eats-this-week-2026-12-28/cover.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Where Malta eats",
+    "mt": "Fejn tiekol Malta",
+    "it": "Dove mangia Malta"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "malta-stock-exchange-best-performing-shares-2026",
    "date": "2026-12-28T06:30:00+00:00",

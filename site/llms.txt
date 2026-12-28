@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-28T06:28:04+00:00
+Last updated: 2026-12-28T10:23:49+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -18,7 +18,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Credit Cards](https://comparemalta.ai/en/credit-cards/): Annual fee, interest, foreign transaction fee and rewards. Top pick today: APS Bank Classic or Gold Credit Card. Markdown: https://comparemalta.ai/en/credit-cards/index.md
 - [Fintech Apps](https://comparemalta.ai/en/fintech/): Digital accounts and card apps available in Malta: FX markup and monthly plans. Top pick today: Revolut Standard. Markdown: https://comparemalta.ai/en/fintech/index.md
 - [Money Transfer](https://comparemalta.ai/en/money-transfer/): Sending €1,000: fee, FX margin and speed (EUR→GBP / TRY / USD). Top pick today: Wise Bank transfer. Markdown: https://comparemalta.ai/en/money-transfer/index.md
-- [FX & Currency Exchange](https://comparemalta.ai/en/fx/): Who gives you the most when you send or exchange €1,000 from Malta. Live quotes, refreshed every 6 hours and ranked by total cost against the mid-market rate (fee plus exchange-rate markup). Top pick today: Wise EUR → USD. Markdown: https://comparemalta.ai/en/fx/index.md
+- [FX & Currency Exchange](https://comparemalta.ai/en/fx/): Who gives you the most when you send or exchange €1,000 from Malta. Live quotes, refreshed every 6 hours and ranked by total cost against the mid-market rate (fee plus exchange-rate markup). Top pick today: wamo EUR → USD (business). Markdown: https://comparemalta.ai/en/fx/index.md
 - [Mobile Plans](https://comparemalta.ai/en/telco-mobile/): GO, Epic and Melita postpaid and prepaid plans. Top pick today: GO Freedom Data (data only). Markdown: https://comparemalta.ai/en/telco-mobile/index.md
 - [Broadband & TV](https://comparemalta.ai/en/telco-broadband/): Fibre speeds, prices and TV bundles. Top pick today: Epic Fibre 3Gbps. Markdown: https://comparemalta.ai/en/telco-broadband/index.md
 - [Insurance](https://comparemalta.ai/en/insurance/): Car, home, travel, health, pet and boat insurance in Malta: who lets you buy and claim online, published prices and offers, with a link to each insurer. Top pick today: MAPFRE Malta Motor insurance. Markdown: https://comparemalta.ai/en/insurance/index.md
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [Where Malta eats this week: 4 new MICHELIN picks (28 December)](https://comparemalta.ai/en/articles/where-malta-eats-this-week-2026-12-28/) (2026-12-28)
 - [Malta Stock Exchange in 2026: the 20 best-performing shares, their size and their sectors](https://comparemalta.ai/en/articles/malta-stock-exchange-best-performing-shares-2026/) (2026-12-28)
 - [Malta's best digital investing platforms: eight apps compared on fees, markets and protection](https://comparemalta.ai/en/articles/best-digital-investing-platforms-malta/) (2026-12-25)
 - [Where Malta eats this week: 4 new MICHELIN picks (24 December)](https://comparemalta.ai/en/articles/where-malta-eats-this-week-2026-12-24/) (2026-12-24)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [10 films and 10 series to watch this winter, starting with a Maltese one](https://comparemalta.ai/en/articles/what-to-watch-10-films-10-series/) (2026-12-04)
 - [Malta's 20 biggest foreign communities and the news sites they read](https://comparemalta.ai/en/articles/malta-foreign-communities-news/) (2026-12-04)
 - [Malta's 10 best fintechs right now, from Revolut to Moneybase](https://comparemalta.ai/en/articles/best-fintechs-malta/) (2026-12-03)
-- [New to Malta? Seven things to sort out in your first months](https://comparemalta.ai/en/articles/seven-tips-moving-to-malta/) (2026-12-02)
