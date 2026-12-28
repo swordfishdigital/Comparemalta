@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-28T13:53:52+00:00",
+ "updated": "2026-12-28T14:27:30+00:00",
  "items": [
+  {
+   "slug": "malta-most-beautiful-buildings-history",
+   "date": "2026-12-28T14:30:00+00:00",
+   "topic": {
+    "en": "Culture",
+    "mt": "Kultura",
+    "it": "Cultura"
+   },
+   "title": {
+    "en": "Malta's 10 most beautiful buildings and the stories behind them",
+    "mt": "L-10 l-isbaħ binjiet ta' Malta u l-istejjer warajhom",
+    "it": "I 10 edifici più belli di Malta e le loro storie"
+   },
+   "summary": {
+    "en": "From the Ġgantija temples, older than the pyramids, to Caravaggio's St John's, the Auberge de Castille, the Mosta dome that survived a bomb and Renzo Piano's Parliament: 5,600 years of Maltese architecture in ten buildings, with a walking route through Valletta.",
+    "mt": "Mit-tempji tal-Ġgantija, eqdem mill-piramidi, sa San Ġwann ta' Caravaggio, il-Berġa ta' Kastilja, il-koppla tal-Mosta li salvat minn bomba u l-Parlament ta' Renzo Piano: 5,600 sena ta' arkitettura Maltija f'għaxar binjiet, b'rotta bil-mixi mal-Belt.",
+    "it": "Dai templi di Ġgantija, più antichi delle piramidi, alla San Giovanni di Caravaggio, all'Auberge de Castille, alla cupola di Mosta sopravvissuta a una bomba e al Parlamento di Renzo Piano: 5.600 anni di architettura maltese in dieci edifici, con un percorso a piedi per la Valletta."
+   },
+   "hero_image": "article-img/malta-most-beautiful-buildings-history/hero.jpg?v=f46467ae",
+   "hero_credit": {
+    "author": "Julian Lupyan",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nave_of_St._John%27s_Co-Cathedral.jpg",
+    "file": "File:Nave of St. John's Co-Cathedral.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "Kebab Factory",
+    "gold": true,
+    "card": false,
+    "url": "https://kebabfactory.com.mt/?utm_source=comparemalta&utm_medium=article&utm_campaign=architecture",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "See the menu",
+     "mt": "Ara l-menu",
+     "it": "Vedi il menu"
+    },
+    "text": {
+     "en": "This guide is supported by Kebab Factory: Turkish kebabs, falafel and baklava at seven branches across Malta, including Valletta.",
+     "mt": "Din il-gwida hija appoġġjata minn Kebab Factory: kebab, falafel u baklava Torok f'seba' fergħat madwar Malta, inkluż il-Belt.",
+     "it": "Questa guida è sostenuta da Kebab Factory: kebab, falafel e baklava turchi in sette locali a Malta, compresa La Valletta."
+    }
+   },
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "where-malta-eats-this-week-2026-12-28",
    "date": "2026-12-28T10:30:00+00:00",
