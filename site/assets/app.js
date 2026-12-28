@@ -608,13 +608,15 @@ function heroSlides(items, arts) {
   // the banner carries light news only: no politics, war or crime
   const heavy = /\b(politic\w*|PN|PL|Labour|Nationalist|Abela|Delia|Borg|minist\w*|parliament\w*|MPs?|PM|elect\w*|government|opposition|president|party|democra\w*|Meloni|Le Pen|Trump|Putin|Israel\w*|Hamas|Gaza|Ukrain\w*|Russia\w*|war|militar\w*|army|kill\w*|murder\w*|dead|death|died|court|police|arrest\w*|charged|crime|attack\w*|shoot\w*|stab\w*)\b/i;
   const N = items.filter(n => n.kind !== "article" && n.image && n.topic !== "Politics" && !heavy.test(n.title + " " + (n.summary || "")));
-  const seq = [["blue"], ["ad", ads[0]], ["news", N[0]], ["pick", A[0]], ["ad", ads[1]], ["news", N[1]], ["pick", A[1]], ["ad", ads[2]], ["pick", A[2]]].filter(([k, x]) => k === "blue" || x);
+  const own = VIDEOS.find(v => v.id === "malta-2027-dream" && Date.now() >= Date.parse(v.from));
+  const seq = [["blue"], ["own", own], ["ad", ads[0]], ["news", N[0]], ["pick", A[0]], ["ad", ads[1]], ["news", N[1]], ["pick", A[1]], ["ad", ads[2]], ["pick", A[2]]].filter(([k, x]) => k === "blue" || x);
   const box = (eb, title) => `<div class="says"><p class="eyebrow">${eb}</p><p>${esc(title)}</p></div>`;
   const img = src => `<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`;
   const slides = seq.map(([k, x], i) => {
     const on = i === 0 ? " on" : "";
     if (k === "blue") return `<div class="hs hs-blue${on}">${V.hero().replace("<svg ", '<svg preserveAspectRatio="xMidYMid slice" ')}<div class="says"><p class="eyebrow">${t("says")}</p><p>“${t("quote")}”</p></div></div>`;
     if (k === "ad") return `<div class="hs hs-ad${on}" data-yt="${esc(x.yt)}" data-tr="hero_ad_${esc(x.id)}"><img src="https://i.ytimg.com/vi/${esc(x.yt)}/hq720.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(!/hqdefault/.test(this.src))this.src=this.src.replace('hq720','hqdefault')"><button class="hs-play" type="button" aria-label="${esc(h.play)}: ${esc(tx(x.title))}">▶</button>${box(`<span class="hs-tag">${h.ad}</span> · ${esc(x.brand)}`, tx(x.title))}</div>`;
+    if (k === "own") return `<div class="hs hs-own${on}" data-vid="${esc(x.id)}" data-tr="hero_own_${esc(x.id)}"><img src="media/video/${esc(x.id)}.jpg" alt="" loading="lazy"><span class="hs-play">▶</span><div class="says"><p class="eyebrow">CompareMalta.ai · ${esc(x.len)}</p><p>${esc(tx(x.t))}</p></div></div>`;
     if (k === "news") return `<a class="hs${on}" ${nLink(x)} data-tr="hero_news">${img(x.image)}${box(`${h.news} · ${esc(x.source || "")}`, x.title)}</a>`;
     return `<a class="hs${on}" href="${esc(x.url)}" data-tr="hero_pick">${img(x.image)}${box(h.pick, x.title)}</a>`;
   });
@@ -628,7 +630,7 @@ function heroRotate(tries = 0) {
   const S = [...root.querySelectorAll(".hs")], dots = [...root.querySelectorAll(".hs-dots button")];
   if (S.length < 2) return;
   let i = 0, hold = false, stop = false;
-  const show = n => { i = (n + S.length) % S.length; root.querySelectorAll(".hs-ad.playing").forEach(sl => { sl.querySelector("iframe")?.remove(); sl.querySelector(".hs-close")?.remove(); sl.classList.remove("playing"); }); stop = false; S.forEach((s, j) => s.classList.toggle("on", j === i)); dots.forEach((d, j) => d.classList.toggle("on", j === i)); };
+  const show = n => { i = (n + S.length) % S.length; root.querySelectorAll(".hs-own.playing").forEach(sl => { sl.querySelector("video")?.remove(); sl.querySelector(".hs-close")?.remove(); sl.classList.remove("playing"); }); root.querySelectorAll(".hs-ad.playing").forEach(sl => { sl.querySelector("iframe")?.remove(); sl.querySelector(".hs-close")?.remove(); sl.classList.remove("playing"); }); stop = false; S.forEach((s, j) => s.classList.toggle("on", j === i)); dots.forEach((d, j) => d.classList.toggle("on", j === i)); };
   let last = Date.now();
   const timer = setInterval(() => { if (!document.body.contains(root)) return clearInterval(timer); if (hold || stop || document.hidden) { last = Date.now(); return; } if (Date.now() - last >= 8000) { show(i + 1); last = Date.now(); } }, 500);
   root.addEventListener("mouseenter", () => hold = true); root.addEventListener("mouseleave", () => hold = false);
@@ -637,6 +639,13 @@ function heroRotate(tries = 0) {
   const step = d => e => { e.preventDefault(); e.stopPropagation(); show(i + d); last = Date.now(); };
   root.querySelector(".hs-arr.prev").onclick = step(-1); root.querySelector(".hs-arr.next").onclick = step(1);
   root.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1)(e); if (e.key === "ArrowRight") step(1)(e); });
+  root.querySelectorAll(".hs-own").forEach(sl => sl.onclick = () => {
+    if (sl.querySelector("video")) return;
+    stop = true;
+    sl.insertAdjacentHTML("afterbegin", `<video src="media/video/${sl.dataset.vid}.mp4" poster="media/video/${sl.dataset.vid}.jpg" controls autoplay playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;z-index:3"></video><button type="button" class="hs-close" aria-label="Close video" style="z-index:4">✕ ${esc(t("vidBack"))}</button>`);
+    sl.classList.add("playing");
+    sl.querySelector(".hs-close").onclick = e => { e.stopPropagation(); sl.querySelector("video")?.remove(); sl.querySelector(".hs-close")?.remove(); sl.classList.remove("playing"); stop = false; last = Date.now(); };
+  });
   root.querySelectorAll(".hs-ad").forEach(sl => sl.onclick = () => {
     if (sl.querySelector("iframe")) return;
     stop = true;
@@ -1066,6 +1075,10 @@ const artDate = d => new Date(d).toLocaleDateString(lang === "en" ? "en-GB" : la
 async function pageMoneyHealth() { return window.CMMoneyHealth ? window.CMMoneyHealth.page(lang, {esc, V}) : ""; }
 /* ---------- Blue's videos: embedded in Blue's picks, and shown once before Money Health and Check my bill ---------- */
 const VIDEOS = [
+  {id: "malta-2027-dream", len: "0:45", href: "#article/malta-2027-dream-happy-new-year", from: "2026-12-31T08:20:00Z",
+    t: {en: "Malta 2027 Dream", mt: "Il-Ħolma ta' Malta 2027", it: "Il sogno di Malta 2027"},
+    s: {en: "A day in Malta, from a harbour café to Mdina by night. Happy new year from all of us at CompareMalta.ai.", mt: "Ġurnata f'Malta, minn kafè ħdejn il-port sal-Imdina bil-lejl. Sena ġdida mimlija ġid minna lkoll f'CompareMalta.ai.", it: "Una giornata a Malta, da un caffè sul porto a Mdina di notte. Buon anno da tutti noi di CompareMalta.ai."},
+    cta: {en: "Watch and read", mt: "Ara u aqra", it: "Guarda e leggi"}},
   {id: "launch", len: "0:45", href: "",
     t: {en: "Meet CompareMalta.ai", mt: "Iltaqa' ma' CompareMalta.ai", it: "Ecco CompareMalta.ai"},
     s: {en: "45 seconds on what Blue can do for you: banks, loans, cards, POS, FX and mobile, side by side.", mt: "45 sekonda fuq x'jista' jagħmel Blue għalik: banek, self, kards, POS, FX u mowbajl, ħdejn xulxin.", it: "45 secondi su cosa può fare Blue per te: banche, prestiti, carte, POS, cambi e mobile, fianco a fianco."}},
@@ -1105,7 +1118,7 @@ async function pageBlog() {
     <div class="bc-body"><p class="eyebrow">${esc(a.topic)} · ${artDate(a.published)}${a.author ? " · " + esc(a.author) : ""}</p><h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p><span class="bp-cta">${t("readArt")} →</span>${sponChip(a.sponsor)}</div></a>`;
   setTimeout(() => {
     let tp = "";
-    const vids = [...VIDEOS].sort(() => Math.random() - .5); // a different order on every visit, always near the top
+    const vids = VIDEOS.filter(v => !v.from || Date.now() >= Date.parse(v.from)).sort(() => Math.random() - .5); // a different order on every visit, always near the top
     const draw = () => {
       const list = all.filter(a => !tp || a.topic === tp);
       const [lead, ...rest] = list;
