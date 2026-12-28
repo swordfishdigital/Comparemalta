@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:08:38+00:00",
+ "updated": "2026-12-28T06:28:04+00:00",
  "config": {
   "open-account": {
    "title": "Online Hesap Aç",
@@ -1434,7 +1434,7 @@
    "count": 9,
    "best": "GO",
    "providers": 3,
-   "live": 6
+   "live": 9
   },
   {
    "slug": "telco-broadband",
@@ -1476,6 +1476,6 @@
   "products": 111,
   "providers": 36,
   "categories": 16,
-  "live": 91
+  "live": 94
  }
 }
