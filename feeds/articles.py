@@ -483,6 +483,13 @@ def static_pages(seo):
                    **({"image": f"{seo.BASE}/{hero}"} if hero else {})},
                   {"@context": "https://schema.org", "@type": "ItemList", "name": title, "itemListElement": items_ld},
                   {"@context": "https://schema.org", **seo.crumbs([(s["home"], seo.url(lang)), (s["today"], seo.url(lang)), (title, canonical)])}]
+            kw = _txt(a.get("keywords"), lang) if a.get("keywords") else ""
+            if kw:
+                ld[0]["keywords"] = kw
+            faq = [(_txt(x["q"], lang), _txt(x["a"], lang)) for x in (a.get("faq") or [])]
+            if faq:
+                ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+                           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in faq]})
             page = seo.head(lang, f"{title} | CompareMalta.ai", summary, canonical, alternates, 3, ld, md_href=canonical + "index.md",
                             image=(hero if "?" in hero else f"{hero}?v=" + hashlib.md5(str(a.get("hero_query") or a.get("hero_photo")).encode()).hexdigest()[:8]) if hero else f"og/{lang}/articles.png", wh=(960, 600) if hero else (1200, 630), og_type="article")
             page = page.replace("</style>", CSS + "</style>", 1)

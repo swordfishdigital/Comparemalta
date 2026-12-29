@@ -14,17 +14,17 @@
   "it": "Blue Pick"
  },
  "title": {
-  "en": "Your money's Plan B: 5 moves for you and 5 for your business before the next bank outage",
-  "mt": "Il-Pjan B ta' flusek: 5 passi għalik u 5 għan-negozju tiegħek qabel il-qtugħ bankarju li jmiss",
-  "it": "Il piano B dei tuoi soldi: 5 mosse per te e 5 per la tua impresa prima del prossimo blocco bancario"
+  "en": "Online banking outage or cyber attack on banks? Your money's Plan B: 5 moves for you, 5 for your business",
+  "mt": "Qtugħ tal-online banking jew attakk ċibernetiku fuq il-banek? Il-Pjan B ta' flusek: 5 passi għalik, 5 għan-negozju",
+  "it": "Online banking bloccato o attacco informatico alle banche? Il piano B dei tuoi soldi: 5 mosse per te, 5 per la tua impresa"
  },
  "summary": {
-  "en": "Cyberattacks on financial institutions are rising, in Europe and in Malta, and online banking can be paused at short notice. No panic needed, but a Plan B is cheap: a second account, two cards, a little cash and gold at home, and for merchants a second POS from a different provider.",
+  "en": "Online banking down? Card payments or POS not working? Cyberattacks on banks are rising, in Europe and in Malta, and a bank outage can come at short notice. No panic needed, but a Plan B is cheap: a second account, two cards, a little cash and gold at home, and for merchants a second POS from a different provider.",
   "mt": "L-attakki ċibernetiċi fuq istituzzjonijiet finanzjarji qed jiżdiedu, fl-Ewropa u f'Malta, u l-online banking jista' jitwaqqaf mingħajr wisq avviż. M'hemmx bżonn paniku, imma Pjan B jiswa ftit: kont ieħor, żewġ karti, ftit kontanti u deheb id-dar, u għan-negozjanti POS ieħor minn fornitur differenti.",
   "it": "Gli attacchi informatici contro le istituzioni finanziarie sono in aumento, in Europa e a Malta, e l'online banking può essere sospeso con poco preavviso. Niente panico, ma un piano B costa poco: un secondo conto, due carte, un po' di contanti e oro in casa e, per i commercianti, un secondo POS di un altro fornitore."
  },
  "intro": {
-  "en": "Cyberattacks on banks and other financial institutions have been in the news across Europe this month, and Malta has not been spared: several online banking and digital services have been paused at short notice as a precaution while engineers checked their systems. Malta's financial regulator says it expected more threats over the festive season and that it is on heightened alert.\nNone of this is a reason to panic or to empty your account. It is a good reason to do what pilots call a pre-flight check: make sure that if one system stops, you have another. Here is a Plan B in ten moves, five for you and five for anyone who runs a business or takes card payments.",
+  "en": "Cyberattacks on banks and other financial institutions have been in the news across Europe this month, and Malta has not been spared: several online banking and digital services have been paused at short notice as a precaution while engineers checked their systems. Malta's financial regulator says it expected more threats over the festive season and that it is on heightened alert.\nIf your online banking is down, card payments fail or your POS stops working, none of this is a reason to panic or to empty your account. It is a good reason to do what pilots call a pre-flight check: make sure that if one system stops, you have another. Here is a Plan B in ten moves, five for you and five for anyone who runs a business or takes card payments.",
   "mt": "L-attakki ċibernetiċi fuq banek u istituzzjonijiet finanzjarji oħra kienu fl-aħbarijiet madwar l-Ewropa dan ix-xahar, u Malta ma ġietx meħlusa: diversi servizzi tal-online banking u diġitali twaqqfu f'qasir żmien bi prekawzjoni waqt li l-inġiniera ċċekkjaw is-sistemi tagħhom. Ir-regolatur finanzjarju ta' Malta jgħid li kien qed jistenna aktar theddid matul il-festi u li qiegħed f'allert għoli.\nXejn minn dan mhu raġuni għall-paniku jew biex tbattal il-kont. Hija raġuni tajba biex tagħmel dak li l-piloti jsejħulu pre-flight check: kun ċert li jekk sistema waħda tieqaf, għandek oħra. Hawn Pjan B f'għaxar passi, ħamsa għalik u ħamsa għal kull min imexxi negozju jew jaċċetta ħlasijiet bil-karta.",
   "it": "Gli attacchi informatici contro banche e altre istituzioni finanziarie sono stati nelle notizie in tutta Europa questo mese, e Malta non è stata risparmiata: diversi servizi di online banking e digitali sono stati sospesi con poco preavviso, per precauzione, mentre i tecnici controllavano i sistemi. L'autorità finanziaria maltese dice di aver previsto più minacce durante le feste e di essere in stato di massima allerta.\nNiente di tutto questo è un motivo per farsi prendere dal panico o svuotare il conto. È un buon motivo per fare ciò che i piloti chiamano controllo pre-volo: assicurarsi che, se un sistema si ferma, ce ne sia un altro. Ecco un piano B in dieci mosse, cinque per te e cinque per chi gestisce un'impresa o accetta carte."
  },
@@ -32,6 +32,73 @@
  "hero_credit": {
   "own": true,
   "author": "CompareMalta.ai"
+ },
+ "faq": [
+  {
+   "q": {
+    "en": "What should I do if my online banking is down?",
+    "mt": "X'għandi nagħmel jekk l-online banking tiegħi ma jaħdimx?",
+    "it": "Cosa devo fare se l'online banking non funziona?"
+   },
+   "a": {
+    "en": "Check your bank's official website or verified social pages, use cards, ATMs and branches if they still work, and pay from a second account at another bank if you have one. Do not reset passwords or install anything because a message tells you to.",
+    "mt": "Iċċekkja l-websajt uffiċjali tal-bank jew il-paġni soċjali vverifikati, uża l-karti, l-ATMs u l-fergħat jekk għadhom jaħdmu, u ħallas minn kont ieħor f'bank ieħor jekk għandek. La tbiddilx passwords u la tinstalla xejn għax messaġġ jgħidlek.",
+    "it": "Controlla il sito ufficiale della banca o le pagine social verificate, usa carte, bancomat e filiali se funzionano e paga da un secondo conto in un'altra banca se ce l'hai. Non cambiare password né installare nulla perché te lo chiede un messaggio."
+   }
+  },
+  {
+   "q": {
+    "en": "Is my money safe after a cyber attack on a bank?",
+    "mt": "Flusi huma sikuri wara attakk ċibernetiku fuq bank?",
+    "it": "I miei soldi sono al sicuro dopo un attacco informatico a una banca?"
+   },
+   "a": {
+    "en": "A bank pausing online services is usually a precaution to protect accounts. Deposits in Malta are protected up to €100,000 per person per bank by the Depositor Compensation Scheme. Watch your statements and report anything you do not recognise.",
+    "mt": "Meta bank iwaqqaf is-servizzi online normalment ikun prekawzjoni biex jipproteġi l-kontijiet. Id-depożiti f'Malta huma protetti sa €100,000 għal kull persuna f'kull bank mid-Depositor Compensation Scheme. Oqgħod attent għall-istatements u rrapporta kull ħaġa li ma tagħrafx.",
+    "it": "Quando una banca sospende i servizi online di solito è una precauzione per proteggere i conti. A Malta i depositi sono protetti fino a 100.000 € per persona e per banca dal Depositor Compensation Scheme. Controlla gli estratti conto e segnala ciò che non riconosci."
+   }
+  },
+  {
+   "q": {
+    "en": "Can I still pay by card during a bank outage?",
+    "mt": "Xorta nista' nħallas bil-karta waqt qtugħ bankarju?",
+    "it": "Posso pagare con la carta durante un blocco bancario?"
+   },
+   "a": {
+    "en": "Often yes: many outages hit only the app and website. In more serious incidents cards can stop too, which is why a second card from a different issuer and a little cash are worth having.",
+    "mt": "Spiss iva: ħafna qtugħ jolqot biss l-app u l-websajt. F'inċidenti aktar serji jistgħu jieqfu wkoll il-karti, u għalhekk tiswa karta oħra minn emittent differenti u ftit kontanti.",
+    "it": "Spesso sì: molti blocchi colpiscono solo app e sito. Negli incidenti più seri possono fermarsi anche le carte, per questo conviene una seconda carta di un altro emittente e un po' di contanti."
+   }
+  },
+  {
+   "q": {
+    "en": "My POS is not working. How do I take payments?",
+    "mt": "Il-POS tiegħi ma jaħdimx. Kif nieħu l-ħlasijiet?",
+    "it": "Il mio POS non funziona. Come incasso?"
+   },
+   "a": {
+    "en": "Switch to a second POS from a different provider, send a payment link or show a QR code, give customers an IBAN at another institution, and take cash. Set these up before you need them.",
+    "mt": "Aqleb għal POS ieħor minn fornitur differenti, ibgħat payment link jew uri kodiċi QR, agħti lill-klijenti IBAN f'istituzzjoni oħra, u ħu l-kontanti. Issettja dawn qabel ikollok bżonnhom.",
+    "it": "Passa a un secondo POS di un altro fornitore, invia un link di pagamento o mostra un QR, dai ai clienti un IBAN di un altro istituto e accetta contanti. Prepara tutto prima che serva."
+   }
+  },
+  {
+   "q": {
+    "en": "How do I spot bank scam calls and texts during an outage?",
+    "mt": "Kif nagħraf telefonati u messaġġi qarrieqa waqt qtugħ?",
+    "it": "Come riconosco chiamate e SMS truffa durante un blocco?"
+   },
+   "a": {
+    "en": "No bank will ask for your password, PIN or one-time code, or ask you to move money to a 'safe account'. Hang up and call the number printed on your card.",
+    "mt": "L-ebda bank ma jitolbok il-password, il-PIN jew il-kodiċi ta' darba, jew jgħidlek tittrasferixxi flus f''kont sigur'. Aqta' u ċempel in-numru stampat fuq il-karta.",
+    "it": "Nessuna banca ti chiederà password, PIN o codice monouso, né di spostare soldi su un 'conto sicuro'. Riattacca e chiama il numero stampato sulla carta."
+   }
+  }
+ ],
+ "keywords": {
+  "en": "online banking outage, bank outage Malta, online banking down, cyber attack on banks, bank cyber attack Malta, card payments not working, POS not working, bank scam calls, second bank account Malta, backup POS",
+  "mt": "qtugħ tal-online banking, qtugħ bankarju Malta, attakk ċibernetiku fuq il-banek, POS ma jaħdimx, kont bankarju ieħor",
+  "it": "online banking bloccato, blocco bancario Malta, attacco informatico alle banche, POS non funziona, secondo conto bancario"
  },
  "sponsor": {
   "name": "wamo",
@@ -462,6 +529,85 @@
     "mt": "Iċċekkja l-websajt uffiċjali tal-bank jew il-paġni soċjali vverifikati tiegħu għall-aġġornamenti, mhux messaġġi mgħoddija. Uża l-fergħat, l-ATMs u l-karti jekk għadhom jaħdmu. La tbiddilx passwords u la tinstalla xejn għax messaġġ jgħidlek; il-banek m'għandhomx bżonn li tagħmel xi ħaġa speċjali biex terġa' tidħol. Jekk taħseb li qsamt kodiċi ma' frodist, ċempel lill-bank minnufih fuq in-numru stampat fuq il-karta.",
     "it": "Per gli aggiornamenti controlla il sito ufficiale della banca o le sue pagine social verificate, non i messaggi inoltrati. Usa filiali, bancomat e carte se funzionano. Non cambiare password né installare nulla perché te lo dice un messaggio; le banche non ti chiedono procedure speciali per riaccedere. Se pensi di aver condiviso un codice con un truffatore, chiama subito la banca al numero stampato sulla carta."
    }
+  },
+  {
+   "heading": {
+    "en": "Questions people are asking",
+    "mt": "Mistoqsijiet li qed isiru",
+    "it": "Le domande più frequenti"
+   },
+   "items": [
+    {
+     "name": {
+      "en": "What should I do if my online banking is down?",
+      "mt": "X'għandi nagħmel jekk l-online banking tiegħi ma jaħdimx?",
+      "it": "Cosa devo fare se l'online banking non funziona?"
+     },
+     "text": {
+      "en": "Check your bank's official website or verified social pages, use cards, ATMs and branches if they still work, and pay from a second account at another bank if you have one. Do not reset passwords or install anything because a message tells you to.",
+      "mt": "Iċċekkja l-websajt uffiċjali tal-bank jew il-paġni soċjali vverifikati, uża l-karti, l-ATMs u l-fergħat jekk għadhom jaħdmu, u ħallas minn kont ieħor f'bank ieħor jekk għandek. La tbiddilx passwords u la tinstalla xejn għax messaġġ jgħidlek.",
+      "it": "Controlla il sito ufficiale della banca o le pagine social verificate, usa carte, bancomat e filiali se funzionano e paga da un secondo conto in un'altra banca se ce l'hai. Non cambiare password né installare nulla perché te lo chiede un messaggio."
+     },
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "Is my money safe after a cyber attack on a bank?",
+      "mt": "Flusi huma sikuri wara attakk ċibernetiku fuq bank?",
+      "it": "I miei soldi sono al sicuro dopo un attacco informatico a una banca?"
+     },
+     "text": {
+      "en": "A bank pausing online services is usually a precaution to protect accounts. Deposits in Malta are protected up to €100,000 per person per bank by the Depositor Compensation Scheme. Watch your statements and report anything you do not recognise.",
+      "mt": "Meta bank iwaqqaf is-servizzi online normalment ikun prekawzjoni biex jipproteġi l-kontijiet. Id-depożiti f'Malta huma protetti sa €100,000 għal kull persuna f'kull bank mid-Depositor Compensation Scheme. Oqgħod attent għall-istatements u rrapporta kull ħaġa li ma tagħrafx.",
+      "it": "Quando una banca sospende i servizi online di solito è una precauzione per proteggere i conti. A Malta i depositi sono protetti fino a 100.000 € per persona e per banca dal Depositor Compensation Scheme. Controlla gli estratti conto e segnala ciò che non riconosci."
+     },
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "Can I still pay by card during a bank outage?",
+      "mt": "Xorta nista' nħallas bil-karta waqt qtugħ bankarju?",
+      "it": "Posso pagare con la carta durante un blocco bancario?"
+     },
+     "text": {
+      "en": "Often yes: many outages hit only the app and website. In more serious incidents cards can stop too, which is why a second card from a different issuer and a little cash are worth having.",
+      "mt": "Spiss iva: ħafna qtugħ jolqot biss l-app u l-websajt. F'inċidenti aktar serji jistgħu jieqfu wkoll il-karti, u għalhekk tiswa karta oħra minn emittent differenti u ftit kontanti.",
+      "it": "Spesso sì: molti blocchi colpiscono solo app e sito. Negli incidenti più seri possono fermarsi anche le carte, per questo conviene una seconda carta di un altro emittente e un po' di contanti."
+     },
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "My POS is not working. How do I take payments?",
+      "mt": "Il-POS tiegħi ma jaħdimx. Kif nieħu l-ħlasijiet?",
+      "it": "Il mio POS non funziona. Come incasso?"
+     },
+     "text": {
+      "en": "Switch to a second POS from a different provider, send a payment link or show a QR code, give customers an IBAN at another institution, and take cash. Set these up before you need them.",
+      "mt": "Aqleb għal POS ieħor minn fornitur differenti, ibgħat payment link jew uri kodiċi QR, agħti lill-klijenti IBAN f'istituzzjoni oħra, u ħu l-kontanti. Issettja dawn qabel ikollok bżonnhom.",
+      "it": "Passa a un secondo POS di un altro fornitore, invia un link di pagamento o mostra un QR, dai ai clienti un IBAN di un altro istituto e accetta contanti. Prepara tutto prima che serva."
+     },
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "How do I spot bank scam calls and texts during an outage?",
+      "mt": "Kif nagħraf telefonati u messaġġi qarrieqa waqt qtugħ?",
+      "it": "Come riconosco chiamate e SMS truffa durante un blocco?"
+     },
+     "text": {
+      "en": "No bank will ask for your password, PIN or one-time code, or ask you to move money to a 'safe account'. Hang up and call the number printed on your card.",
+      "mt": "L-ebda bank ma jitolbok il-password, il-PIN jew il-kodiċi ta' darba, jew jgħidlek tittrasferixxi flus f''kont sigur'. Aqta' u ċempel in-numru stampat fuq il-karta.",
+      "it": "Nessuna banca ti chiederà password, PIN o codice monouso, né di spostare soldi su un 'conto sicuro'. Riattacca e chiama il numero stampato sulla carta."
+     },
+     "no_photo": true,
+     "no_map": true
+    }
+   ]
   }
  ],
  "outro": {
