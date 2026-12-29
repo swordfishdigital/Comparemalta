@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-29T06:28:09+00:00",
+ "updated": "2026-12-29T10:27:54+00:00",
  "items": [
+  {
+   "slug": "most-expensive-homes-for-sale-malta",
+   "date": "2026-12-29T10:30:00+00:00",
+   "topic": {
+    "en": "Property",
+    "mt": "Proprjetà",
+    "it": "Immobili"
+   },
+   "title": {
+    "en": "The 20 most expensive homes for sale in Malta right now",
+    "mt": "L-20 l-iktar dar għalja għall-bejgħ f'Malta bħalissa",
+    "it": "Le 20 case più care in vendita a Malta in questo momento"
+   },
+   "summary": {
+    "en": "From an €18 million full floor in Zaha Hadid's Mercury Tower to Wardija palazzos, Mellieħa villas and a 1589 palazzo in Qormi: the 20 priciest homes on Property Market, with photos, asking prices and the agencies selling them. Together they ask €222 million.",
+    "mt": "Minn sular sħiħ ta' €18-il miljun fil-Mercury Tower ta' Zaha Hadid sa palazzi fil-Wardija, villel fil-Mellieħa u palazz tal-1589 f'Ħal Qormi: l-20 l-iktar dar għalja fuq Property Market, b'ritratti, prezzijiet mitluba u l-aġenziji li qed ibigħuhom. Flimkien jitolbu €222 miljun.",
+    "it": "Da un intero piano da 18 milioni nella Mercury Tower di Zaha Hadid ai palazzi di Wardija, alle ville di Mellieħa e a un palazzo del 1589 a Qormi: le 20 case più care su Property Market, con foto, prezzi richiesti e agenzie. Insieme chiedono 222 milioni di euro."
+   },
+   "hero_image": "article-img/most-expensive-homes-for-sale-malta/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Hiero Sanchez"
+  },
   {
    "slug": "basis-points-currency-exchange-wise-wamo-calculator",
    "date": "2026-12-29T06:30:00+00:00",
