@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:27:21+00:00",
+ "updated": "2026-12-29T12:27:07+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -22,124 +22,124 @@
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 26465.14,
+   "price": 26464.8,
    "change_pct": 3.93
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10935.83,
-   "change_pct": 2.35
+   "price": 10939.71,
+   "change_pct": 2.39
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8396.21,
-   "change_pct": 1.56
+   "price": 8397.05,
+   "change_pct": 1.57
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6293.53,
-   "change_pct": 2.16
+   "price": 6292.56,
+   "change_pct": 2.15
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 11375.37,
-   "change_pct": 3.89
+   "price": 11356.95,
+   "change_pct": 3.72
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3619.7,
-   "change_pct": 0.03
+   "price": 3603.0,
+   "change_pct": -0.43
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 89.0,
-   "change_pct": -1.82
+   "price": 88.21,
+   "change_pct": -2.69
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0679,
-   "change_pct": -0.22
+   "price": 1.0676,
+   "change_pct": -0.25
   },
   {
    "name": "FTSE MIB",
    "symbol": "FTSEMIB.MI",
-   "price": 51473.98,
-   "change_pct": 3.42
+   "price": 51381.35,
+   "change_pct": 3.23
   },
   {
    "name": "IBEX 35",
    "symbol": "^IBEX",
-   "price": 19531.0,
+   "price": 19531.9,
    "change_pct": 1.2
   },
   {
    "name": "AEX",
    "symbol": "^AEX",
-   "price": 1145.97,
-   "change_pct": 1.78
+   "price": 1145.35,
+   "change_pct": 1.72
   },
   {
    "name": "SMI",
    "symbol": "^SSMI",
-   "price": 15093.18,
-   "change_pct": 1.87
+   "price": 15103.06,
+   "change_pct": 1.94
   },
   {
    "name": "Silver (USD/oz)",
    "symbol": "SI=F",
-   "price": 42.835,
-   "change_pct": 3.31
+   "price": 42.62,
+   "change_pct": 2.8
   },
   {
    "name": "WTI",
    "symbol": "CL=F",
-   "price": 81.04,
-   "change_pct": -0.31
+   "price": 80.08,
+   "change_pct": -1.49
   },
   {
    "name": "EU gas TTF (EUR/MWh)",
    "symbol": "TTF=F",
-   "price": 65.345,
-   "change_pct": -1.75
+   "price": 67.0,
+   "change_pct": 0.74
   },
   {
    "name": "Copper (USD/lb)",
    "symbol": "HG=F",
-   "price": 5.493,
-   "change_pct": 1.52
+   "price": 5.4835,
+   "change_pct": 1.34
   },
   {
    "name": "Wheat (USc/bu)",
    "symbol": "ZW=F",
-   "price": 543.25,
-   "change_pct": -1.81
+   "price": 545.5,
+   "change_pct": -1.4
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 45477,
-   "change_pct": 0.78
+   "price": 45258,
+   "change_pct": 0.35
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1457.89,
-   "change_pct": 1.56
+   "price": 1449.97,
+   "change_pct": 1.15
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 55.93,
-   "change_pct": 2.01
+   "price": 55.67,
+   "change_pct": 1.51
   }
  ],
  "mse": [
@@ -218,8 +218,8 @@
   {
    "symbol": "LOM",
    "name": "Lombard Bank Malta plc",
-   "price": 0.745,
-   "change_pct": 0.0
+   "price": 0.74,
+   "change_pct": -0.67
   },
   {
    "symbol": "LQS",
@@ -260,8 +260,8 @@
   {
    "symbol": "MIA",
    "name": "Malta International Airport plc",
-   "price": 6.65,
-   "change_pct": 0.76
+   "price": 6.7,
+   "change_pct": 1.52
   },
   {
    "symbol": "MLT",
