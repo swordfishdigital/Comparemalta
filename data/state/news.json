@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-29T15:15:56+00:00",
+ "updated": "2026-12-29T19:18:18+00:00",
  "items": [
+  {
+   "id": "fd56cca4848f",
+   "title": "US takes heat at UN Security Council over strikes on Cuba",
+   "url": "https://timesofmalta.com/article/us-takes-heat-un-security-council-strikes-cuba.1139222",
+   "source": "Times of Malta",
+   "published": "2026-12-29T19:10:00+00:00",
+   "summary": "The United Nations Security Council holds an emergency meeting requested by Russia and China about US strikes on Cuba, at the UN Headquarters in New York on December 29, 2026. Photo: AFP",
+   "image": "news-img/fd56cca4848f.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/ff319c698df5b726c1b29b520e0cd3054ef3022d-1798571516-9e7fb881-1920x1280.jpg"
+  },
+  {
+   "id": "39f61b859b47",
+   "title": "BOV strongly rebuts ransomware claim, says no customer accounts compromised",
+   "url": "https://timesofmalta.com/article/bov-strongly-rebuts-ransomware-claim-says-no-customer-accounts.1139219",
+   "source": "Times of Malta",
+   "published": "2026-12-29T18:05:00+00:00",
+   "summary": "Bank of Valletta is under siege from a cyberattack. Photo: Matthew Mirabelli",
+   "image": "news-img/39f61b859b47.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/c614cd1868bcbde6a4c20df8e160aa612d744dd1-1798568295-e5f6cd74-1920x1280.jpg"
+  },
+  {
+   "id": "81aea4d22cee",
+   "title": "No significant cyber incidents detected on government systems, MITA says",
+   "url": "https://timesofmalta.com/article/no-significant-cyber-incidents-detected-government-systems-mita-says.1139213",
+   "source": "Times of Malta",
+   "published": "2026-12-29T17:40:00+00:00",
+   "summary": "MITA said it is conducting targeted threat hunting and coordinating with relevant authorities. Photo: Shutterstock",
+   "image": "news-img/81aea4d22cee.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/84c6535334249b8a88913afacc939bd911466318-1798566053-9003feca-1920x1280.jpg"
+  },
+  {
+   "id": "8778d3e66115",
+   "title": "BOV extends open hours, prioritises salaries as cybersecurity incident continues",
+   "url": "https://timesofmalta.com/article/bov-extends-open-hours-prioritises-salaries-cybersecurity-incident.1139216",
+   "source": "Times of Malta",
+   "published": "2026-12-29T17:06:00+00:00",
+   "summary": "Branches will stay open for longer on Wednesday as some online banking services continue to be unavailable. Photo: Jonathan Borg.",
+   "image": "news-img/8778d3e66115.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/0aaaa69d847a33efc7a798400809986518dd7cae-1798563981-b469f022-1920x1280.jpg"
+  },
+  {
+   "id": "809d6c0261fa",
+   "title": "Identità extends deadline for current residence permit fees amid disruptions",
+   "url": "https://timesofmalta.com/article/identita-extends-deadline-residence-permit-fees-amid-disruptions.1139214",
+   "source": "Times of Malta",
+   "published": "2026-12-29T16:50:00+00:00",
+   "summary": "Applicants given additional time to settle payments at current rates Photo: Matthew Mirabelli",
+   "image": "news-img/809d6c0261fa.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/409c32bffcef03cb1412f982fb545a3dd2f3ed4b-1798562841-93303a56-1920x1280.jpg"
+  },
+  {
+   "id": "c3bc63cedd17",
+   "title": "BOV suspends new fees, extends opening hours after data breach",
+   "url": "https://newsbook.com.mt/en/bov-suspends-new-fees-extends-opening-hours-after-data-breach/",
+   "source": "Newsbook",
+   "published": "2026-12-29T16:47:05+00:00",
+   "summary": "Bank of Valletta announced that 15 of its branches will be open until 6pm tomorrow and that payments of salaries and pensions are being prioritised in the wake of a data breach and the suspension of its internet and mobi",
+   "image": "news-img/c3bc63cedd17.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/03180811/cekk-218x150.jpg"
+  },
+  {
+   "id": "12e971ecdf59",
+   "title": "Maltese Artist Showcases Late Father’s Hand-Drawn Logos In Tribute To Human Creativity",
+   "url": "https://lovinmalta.com/news/local/maltese-artist-showcases-late-fathers-hand-drawn-logos-in-tribute-to-human-creativity/",
+   "source": "Lovin Malta",
+   "published": "2026-12-29T16:15:11+00:00",
+   "summary": "Long before artificial intelligence entered the world of graphic design, creativity, skill and a steady hand were behind some of Malta’s familiar logos. Maltese artist Johann Agius has shared a collection of logos design",
+   "image": "news-img/12e971ecdf59.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-5-1024x536.png"
+  },
+  {
+   "id": "a9678c902f79",
+   "title": "Gozo ferry fees: good news for resident passengers, bad news for young tourists",
+   "url": "https://timesofmalta.com/article/free-gozo-ferry-travel-residents-adult-fares-11yearold-tourists.1139212",
+   "source": "Times of Malta",
+   "published": "2026-12-29T16:12:00+00:00",
+   "summary": "A legal notice has been published, with new Gozo Channel fares coming into effect on January 1. Photo: Times of Malta",
+   "image": "news-img/a9678c902f79.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/6a225665cd1063d66faada3f6c9f86787e49cd06-1798562124-2a8e505e-1920x1280.jpeg"
+  },
+  {
+   "id": "68dea9519213",
+   "title": "Salary payments for public service workers will be paid on schedule, despite bank service disruptions",
+   "url": "https://businessnow.mt/salary-payments-for-public-service-workers-will-be-paid-on-schedule-despite-bank-service-disruptions/",
+   "source": "Business Now",
+   "published": "2026-12-29T16:08:13+00:00",
+   "summary": "'We would like to reassure everyone that we are in constant contact with all the banks,' the Public Service said.\nThe post Salary payments for public service workers will be paid on schedule, despite bank service disrupt",
+   "image": "news-img/68dea9519213.jpg",
+   "topic": "Business",
+   "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/jakub-zerdzicki-LtsCX4MBKpU-unsplash-scaled.jpg"
+  },
+  {
+   "id": "3e61b851efa8",
+   "title": "SME Chamber calls for suspension of new cheque rules and fees",
+   "url": "https://newsbook.com.mt/en/sme-chamber-calls-for-suspension-of-new-cheque-rules-and-fees/",
+   "source": "Newsbook",
+   "published": "2026-12-29T16:08:07+00:00",
+   "summary": "The Malta Chamber of SMEs is calling on banks to suspend new tariffs and fees related to the processing of cheques and for the Central Bank of Malta to suspend the implementation of a new directive governing their use as",
+   "image": "news-img/3e61b851efa8.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/03180811/cekk.jpg"
+  },
+  {
+   "id": "7f16fef4c078",
+   "title": "Suffered a security incident? Where do you start?",
+   "url": "https://timesofmalta.com/article/suffered-security-incident-start.1139210",
+   "source": "Times of Malta",
+   "published": "2026-12-29T15:29:00+00:00",
+   "summary": "Photo: Shutterstock",
+   "image": "news-img/7f16fef4c078.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/98d68bc45162f4fc8131f5579c36459b34119234-1798559749-cb2d115b-1920x1280.png"
+  },
+  {
+   "id": "3222b5d83806",
+   "title": "Greece to enforce social media ban for children from January 1",
+   "url": "https://timesofmalta.com/article/greece-enforce-social-media-ban-children-january-1.1139209",
+   "source": "Times of Malta",
+   "published": "2026-12-29T15:28:00+00:00",
+   "summary": "As of January 1, social media companies will be required to identify and deactivate accounts belonging to children under 15. Photo: Shutterstock",
+   "image": "news-img/3222b5d83806.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/f9fda84fc74c3cb65e7f69b2666527ae57775ae4-1798558561-76c75662-1920x1280.jpg"
+  },
+  {
+   "id": "0ece8fa64d1d",
+   "title": "Vatican shares photos of new papal puppy Max",
+   "url": "https://newsbook.com.mt/en/vatican-shares-photos-of-new-papal-puppy-max/",
+   "source": "Newsbook",
+   "published": "2026-12-29T15:26:00+00:00",
+   "summary": "The Vatican has confirmed that the papal household is caring for a puppy called Max, days after photos showing a dog travelling in the papal motorcade attracted considerable attention and sparked various rumours.\nThe pos",
+   "image": "news-img/0ece8fa64d1d.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/29162523/vatican-max-2-746x420.jpeg"
+  },
+  {
+   "id": "7429b3e7fa52",
+   "title": "EV chargers, retailers, Identità hit by payment issues as cyber woes continue",
+   "url": "https://timesofmalta.com/article/ev-chargers-retailers-identita-hit-payment-issues-cyber-woes-continue.1139208",
+   "source": "Times of Malta",
+   "published": "2026-12-29T15:13:00+00:00",
+   "summary": "Retailers across various sectors faced payment disruptions. Photos: Jonathan Borg (main)/Facebook/Maypole (inset, left), file photos (insets centre, right).",
+   "image": "news-img/7429b3e7fa52.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/a7eb25624c848205e8412d5b216fe864fbf1c8b8-1798557482-ca61a1d4-1920x1280.jpg"
+  },
   {
    "id": "6dc4175050b4",
    "title": "Banking service downtimes ‘directly impacting business operations,’ SME Chamber says",
@@ -244,17 +398,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/85656aef2044c86241be1be7ab7f9caabb38b0b7-1798544266-d5ea0623-1920x1280.jpg"
   },
   {
-   "id": "c940423c5049",
-   "title": "Gaulitanus Choir to hold annual ‘A New Year’s Toast’",
-   "url": "https://timesofmalta.com/article/gaulitanus-choir-hold-annual-a-new-year-toast.1139193",
-   "source": "Times of Malta",
-   "published": "2026-12-29T11:34:00+00:00",
-   "summary": "The Gaulitanus Choir in a recent performance. Photo: Facebook/Gaulitanus Choir",
-   "image": "news-img/c940423c5049.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/92b15c47d18e2a6d035e9efe2521446cf3b6977d-1798544309-7f30dc2c-1920x1280.jpg"
-  },
-  {
    "id": "c4ef75c106e4",
    "title": "Watch: Gordon Ramsay Gives Taryn Mamo Cefai’s Dad His Seal Of Approval Over Viral Beef Wellington",
    "url": "https://lovinmalta.com/news/local/watch-gordon-ramsay-gives-taryn-mamo-cefais-dad-his-seal-of-approval-over-viral-beef-wellington/",
@@ -266,17 +409,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-29T114952.443-1024x536.jpg"
   },
   {
-   "id": "5f408fc124f9",
-   "title": "Where to ring in 2027 in Malta and Gozo",
-   "url": "https://timesofmalta.com/article/ring-2027-malta-gozo.1139188",
-   "source": "Times of Malta",
-   "published": "2026-12-29T11:29:00+00:00",
-   "summary": "A couple welcoming 2026 in Valletta. Photo: Facebook/Valletta NYE Celebrations",
-   "image": "news-img/5f408fc124f9.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/3ae6061aec446e71a565c25204a4195ed018e9c1-1798541264-01b4207e-1920x1280.jpg"
-  },
-  {
    "id": "38cbb1bf2136",
    "title": "Frank Fabri reappointed permanent secretary, 5 years after resigning",
    "url": "https://newsbook.com.mt/en/fabri-reappointed-permanent-secretary-5-years-after-resigning/",
@@ -286,28 +418,6 @@
    "image": "news-img/38cbb1bf2136.jpg",
    "topic": "Politics",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/09/25155049/Frank-Fabri-3-218x150.jpg"
-  },
-  {
-   "id": "5bfab7e60bd7",
-   "title": "Italy slaps €218 million fine on 25-year electricity cable cartel",
-   "url": "https://timesofmalta.com/article/italy-slaps-218-million-fine-25year-electricity-cable-cartel.1139191",
-   "source": "Times of Malta",
-   "published": "2026-12-29T11:22:00+00:00",
-   "summary": "The investigation opened in late 2024 after one of the biggest firms turned whistleblower. File photo: Shutterstock",
-   "image": "news-img/5bfab7e60bd7.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a330023373a9ab9e7229510505733f8724645fe3-1798543393-0eae26ae-1920x1280.jpg"
-  },
-  {
-   "id": "bc29482b3827",
-   "title": "Momentum condemns US attack on Cuba, calls on government to speak out",
-   "url": "https://timesofmalta.com/article/momentum-condemns-us-attack-cuba-calls-government-speak.1139190",
-   "source": "Times of Malta",
-   "published": "2026-12-29T11:11:00+00:00",
-   "summary": "A man holds a portrait of late Cuban leader Fidel Castro as people wave Cuban flags and march after a rally at Anti-Imperialist Square, in front of the US Embassy in Havana. Photo: AFP",
-   "image": "news-img/bc29482b3827.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/979b2f8586520da3142631ea8a76f185b4742cea-1798542760-ae35caff-1920x1280.jpg"
   },
   {
    "id": "08049410ac95",
@@ -343,28 +453,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/29062041/14545368.jpg"
   },
   {
-   "id": "fae815bcb09a",
-   "title": "Protecting the brain: the importance of carotid artery health",
-   "url": "https://timesofmalta.com/article/protecting-brain-importance-carotid-artery-health.1139187",
-   "source": "Times of Malta",
-   "published": "2026-12-29T10:36:00+00:00",
-   "summary": "Photo: Shutterstock.com",
-   "image": "news-img/fae815bcb09a.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ba14a7a8df30a1b1bc1cc41a2c2185b54b69f8f1-1798540859-d908b87b-1920x1280.jpg"
-  },
-  {
-   "id": "61cd89fece06",
-   "title": "Too tired for sex, too busy scrolling: A therapist warns of an intimacy crisis",
-   "url": "https://timesofmalta.com/article/losing-interest-sex-ability-intimate.1139111",
-   "source": "Times of Malta",
-   "published": "2026-12-29T10:36:00+00:00",
-   "summary": "As countries grapple with declining sexual activity, a Maltese psychotherapist suggests the bigger concern may be a growing inability to be vulnerable and intimate with another person. Photo: Shutterstock.com. Inset: Mat",
-   "image": "news-img/61cd89fece06.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/168bbe837195b8d82f2337957f6ff3834ed09d77-1798388215-466d5881-1920x1280.jpg"
-  },
-  {
    "id": "b3ec630653b1",
    "title": "Roberta Metsola Named Among Italian Newspaper’s Women Of The Year For Third Time",
    "url": "https://lovinmalta.com/news/local/roberta-metsola-named-among-italian-newspapers-women-of-the-year-for-third-time/",
@@ -374,17 +462,6 @@
    "image": "news-img/b3ec630653b1.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T112147.572-1024x536.jpg"
-  },
-  {
-   "id": "111d902198d7",
-   "title": "Frank Fabri back as permanent secretary five years after resigning",
-   "url": "https://timesofmalta.com/article/frank-fabri-appointed-perm-secretary-sustainable-mobility-ministry.1139186",
-   "source": "Times of Malta",
-   "published": "2026-12-29T10:30:00+00:00",
-   "summary": "Frank Fabri is back to serve as a permanent secretary, this time at the Ministry for Sustainable Mobility. File photo: Jonathan Borg",
-   "image": "news-img/111d902198d7.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/71ce1885ea0a0bd731124226eb0326de5b2f63c9-1798540139-ff223883-1920x1280.jpeg"
   },
   {
    "id": "e691fbb8bfee",
@@ -431,17 +508,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-29T105646.468-1024x536.jpg"
   },
   {
-   "id": "255f23ed3a7b",
-   "title": "VRT fees for passenger cars to rise by almost 22% from January 1",
-   "url": "https://timesofmalta.com/article/vrt-fees-increase-january-1.1139183",
-   "source": "Times of Malta",
-   "published": "2026-12-29T09:56:00+00:00",
-   "summary": "VRT fees for light passenger vehicles will increase by €6.55 from January. File photo: Times of Malta",
-   "image": "news-img/255f23ed3a7b.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/a28ea70bd1aafc6878a4af06fc0d629ef21b9500-1798537188-f56a3fc6-1920x1280.png"
-  },
-  {
    "id": "44cb9a6187d2",
    "title": "Fast ferry operations suspended in Sliema",
    "url": "https://newsbook.com.mt/en/fast-ferry-operations-suspended-in-sliema/",
@@ -451,61 +517,6 @@
    "image": "news-img/44cb9a6187d2.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26141505/budget-2027-ghawdex-trasport-fast-ferry-gozo-1.jpg"
-  },
-  {
-   "id": "c0f6a4496aeb",
-   "title": "‘Contingency plans’ in place to make sure wages through, employers told",
-   "url": "https://timesofmalta.com/article/contingency-plans-place-make-sure-wages-through-employers-told.1139185",
-   "source": "Times of Malta",
-   "published": "2026-12-29T09:53:00+00:00",
-   "summary": "Wages should go through as planned, employers told. Photo: Shutterstock.",
-   "image": "news-img/c0f6a4496aeb.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/521aa0572088f76df09051938badc3ccec746202-1798537997-ec9d3e64-1920x1280.jpg"
-  },
-  {
-   "id": "e3dac995654d",
-   "title": "Transport Malta announces VRT price hike",
-   "url": "https://newsbook.com.mt/en/transport-malta-announces-vrt-price-hike/",
-   "source": "Newsbook",
-   "published": "2026-12-29T09:28:20+00:00",
-   "summary": "The cost of a vehicle roadworthiness test (VRT) for ordinary private cars is going up by over a fifth as from 2027 – next Friday – Transport Malta has announced.\nThe post Transport Malta announces VRT price hike appeared",
-   "image": "news-img/e3dac995654d.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/11/02114843/WhatsApp-Image-2020-11-02-at-11.46.00.jpeg"
-  },
-  {
-   "id": "f823f19cd10e",
-   "title": "Oriental Hornet Finds Its Way Back To San Ġwann From Xemxija In Remarkable Maltese Study | Lovin Malta",
-   "url": "https://lovinmalta.com/news/local/oriental-hornet-finds-its-way-back-to-san-gwann-from-xemxija-in-remarkable-maltese-study/",
-   "source": "Lovin Malta",
-   "published": "2026-12-29T09:28:11+00:00",
-   "summary": "Just how far can an Oriental hornet travel and still find its way back home? New research by Maltese naturalist, researcher and pest management specialist Arnold Sciberras has revealed the extraordinary navigational abil",
-   "image": "news-img/f823f19cd10e.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T093458.585-1024x536.jpg"
-  },
-  {
-   "id": "1eb9cca4d9c3",
-   "title": "Man denies assaulting former partner and her nine-year-old son during Sicily trip",
-   "url": "https://newsbook.com.mt/en/man-denies-assaulting-former-partner-and-her-nine-year-old-son-during-sicily-trip/",
-   "source": "Newsbook",
-   "published": "2026-12-28T16:21:25+00:00",
-   "summary": "A 31-year-old man from Tarxien has denied causing his former partner to fear violence and slightly injuring her and her nine-year-old child during a holiday in Sicily. A magistrate granted him bail on Monday and issued a",
-   "image": "news-img/1eb9cca4d9c3.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/30121128/Court-Qorti-Malta-3.jpg"
-  },
-  {
-   "id": "95f96fb71e91",
-   "title": "Free app targets Maltese language barrier for third-country nationals",
-   "url": "https://newsbook.com.mt/en/free-app-targets-maltese-language-barrier-for-third-country-nationals/",
-   "source": "Newsbook",
-   "published": "2026-12-28T14:37:20+00:00",
-   "summary": "A Russian resident in Malta has launched a free mobile app to help foreigners prepare for mandatory Maltese language exams. \nThe post Free app targets Maltese language barrier for third-country nationals appeared first o",
-   "image": "news-img/95f96fb71e91.jpg",
-   "topic": "Tech",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/28143634/Ftit-Malti-App.jpg"
   },
   {
    "id": "844ef854e54c",
@@ -561,17 +572,6 @@
    "image": "news-img/3ff3c5d370fb.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/stephen-montefort-charles-e1798111379686.jpg"
-  },
-  {
-   "id": "c0d4b13522c9",
-   "title": "Malta’s inflation below eurozone average as food and dining costs rise before Christmas",
-   "url": "https://businessnow.mt/maltas-inflation-below-eurozone-average-as-food-and-dining-costs-rise-before-christmas/",
-   "source": "Business Now",
-   "published": "2026-12-24T10:50:43+00:00",
-   "summary": "Malta nevertheless remained among the eurozone countries with the lowest inflation rates\nThe post Malta’s inflation below eurozone average as food and dining costs rise before Christmas appeared first on BusinessNow.mt.",
-   "image": "news-img/c0d4b13522c9.jpg",
-   "topic": "Business",
-   "image_src": "https://businessnow.mt/wp-content/uploads/2025/12/pexels-nicole-michalou-5778892.jpg"
   },
   {
    "id": "262494262789",
