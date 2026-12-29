@@ -45,6 +45,14 @@
     "mt": "Fuq nett tal-lista hemm Superstar, logħba tal-Ġimgħa li Maltco nediet fl-2018: il-jackpot tagħha intrebaħ għall-ewwel darba f'għeluq l-ewwel sena tal-logħba f'Settembru 2019, b'valur ta' €1.62 miljun, minn biljett mixtri f'Ħal Swieqi. Eżatt warajha hemm il-jackpot ta' €1.57 miljun tal-Grand Lottery li rebaħ plejer mill-Mosta fit-3 ta' Jannar 2014, li Maltco qalet kien l-ewwel premju ta' dak id-daqs li mar għand rebbieħ wieħed f'għaxar snin. Super5, il-logħba li ħafna Maltin jaħsbu fiha meta jgħidu lotterija, resqet qrib €1.5 miljun diversi drabi, u tlieta minn dawk ir-rebħiet kważi rekord inqasmu bejn żewġ jew tliet biljetti.",
     "it": "In cima alla lista c'è Superstar, gioco del venerdì lanciato da Maltco nel 2018: il suo jackpot è stato vinto per la prima volta al primo compleanno del gioco, nel settembre 2019, per 1,62 milioni, con un biglietto comprato a Swieqi. Subito dietro c'è il jackpot da 1,57 milioni della Grand Lottery vinto da un giocatore di Mosta il 3 gennaio 2014, che secondo Maltco era il primo premio di quelle dimensioni andato a un solo vincitore in dieci anni. Il Super5, il gioco che per molti maltesi è la lotteria, si è avvicinato a 1,5 milioni più volte, e tre di queste vincite quasi record sono state divise tra due o tre biglietti."
    },
+   "figure": {
+    "src": "article-img/malta-biggest-lottery-prizes-ever-2026-winners/ranking.jpg",
+    "alt": {
+     "en": "Bar chart of the biggest lottery prizes ever won in Malta",
+     "mt": "Grafika tal-akbar premjijiet tal-lotterija li qatt intrebħu f'Malta",
+     "it": "Grafico dei premi della lotteria più alti mai vinti a Malta"
+    }
+   },
    "table": {
     "columns": [
      {
@@ -377,11 +385,41 @@
    "links": [
     {
      "label": {
+      "en": "Play online at lottery.mt",
+      "mt": "Ilgħab online fuq lottery.mt",
+      "it": "Gioca online su lottery.mt"
+     },
+     "url": "https://lottery.mt/"
+    },
+    {
+     "label": {
       "en": "National Lottery results",
       "mt": "Riżultati tal-National Lottery",
       "it": "Risultati della National Lottery"
      },
      "url": "https://lottery.mt/lottery-results"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Can you play online?",
+    "mt": "Tista' tilgħab online?",
+    "it": "Si può giocare online?"
+   },
+   "intro": {
+    "en": "Yes. Besides the 240 or so National Lottery stores in Malta and Gozo, you can play Super5, Lotto and the other national games online through the National Lottery's official portal, lottery.mt, once you register an account. You must be 18 or over, and the national lottery is meant for players in Malta. Use only the official site or app: international lottery sites that sell bets on other countries' draws are a different product, not Malta's national lottery.",
+    "mt": "Iva. Minbarra l-madwar 240 ħanut tal-National Lottery f'Malta u Għawdex, tista' tilgħab is-Super5, il-Lotto u l-logħob nazzjonali l-ieħor online permezz tal-portal uffiċjali tal-National Lottery, lottery.mt, ladarba tirreġistra kont. Trid tkun ta' 18-il sena jew aktar, u l-lotterija nazzjonali hija maħsuba għal plejers f'Malta. Uża biss is-sit jew l-app uffiċjali: siti internazzjonali li jbigħu imħatri fuq ġbid ta' pajjiżi oħra huma prodott differenti, mhux il-lotterija nazzjonali ta' Malta.",
+    "it": "Sì. Oltre ai circa 240 punti vendita della National Lottery a Malta e Gozo, si può giocare a Super5, Lotto e agli altri giochi nazionali online tramite il portale ufficiale della National Lottery, lottery.mt, dopo aver registrato un account. Bisogna avere almeno 18 anni e la lotteria nazionale è pensata per chi gioca da Malta. Usa solo il sito o l'app ufficiali: i siti internazionali che vendono scommesse sulle estrazioni di altri paesi sono un prodotto diverso, non la lotteria nazionale maltese."
+   },
+   "links": [
+    {
+     "label": {
+      "en": "lottery.mt: the official National Lottery portal",
+      "mt": "lottery.mt: il-portal uffiċjali tal-National Lottery",
+      "it": "lottery.mt: il portale ufficiale della National Lottery"
+     },
+     "url": "https://lottery.mt/"
     }
    ]
   },
@@ -455,6 +493,10 @@
   {
    "name": "National Lottery: news",
    "url": "https://instore.lottery.mt/news/"
+  },
+  {
+   "name": "The Malta Independent: National Lottery unveils new Super5 game format (2025)",
+   "url": "https://www.independent.com.mt/articles/2025-07-03/business-news/National-Lottery-unveils-new-Super5-game-format-6736271375"
   },
   {
    "name": "MaltaToday: 77 players share €350,000 Super 5 jackpot",
