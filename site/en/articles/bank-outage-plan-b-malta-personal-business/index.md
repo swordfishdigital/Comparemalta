@@ -1,6 +1,6 @@
-# Your money's Plan B: 5 moves for you and 5 for your business before the next bank outage
+# Online banking outage or cyber attack on banks? Your money's Plan B: 5 moves for you, 5 for your business
 
-Cyberattacks on financial institutions are rising, in Europe and in Malta, and online banking can be paused at short notice. No panic needed, but a Plan B is cheap: a second account, two cards, a little cash and gold at home, and for merchants a second POS from a different provider.
+Online banking down? Card payments or POS not working? Cyberattacks on banks are rising, in Europe and in Malta, and a bank outage can come at short notice. No panic needed, but a Plan B is cheap: a second account, two cards, a little cash and gold at home, and for merchants a second POS from a different provider.
 
 ## For you: five moves
 
@@ -31,6 +31,18 @@ Cyberattacks on financial institutions are rising, in Europe and in Malta, and o
 10. **5. A one-page outage plan for the team** (Stay safe), : One page, printed and saved offline: which terminal to switch to, who posts the customer message, who can approve payments from the second account, and the official numbers of your bank and POS provider. Add two rules. Any request to change a supplier's bank details is confirmed by phone on a number you already have. And nobody shares a password or code with a caller, however urgent they sound: fraudsters use outages as cover.
 
 ## If your bank goes down today
+
+## Questions people are asking
+
+11. **What should I do if my online banking is down?** (), : Check your bank's official website or verified social pages, use cards, ATMs and branches if they still work, and pay from a second account at another bank if you have one. Do not reset passwords or install anything because a message tells you to.
+
+12. **Is my money safe after a cyber attack on a bank?** (), : A bank pausing online services is usually a precaution to protect accounts. Deposits in Malta are protected up to €100,000 per person per bank by the Depositor Compensation Scheme. Watch your statements and report anything you do not recognise.
+
+13. **Can I still pay by card during a bank outage?** (), : Often yes: many outages hit only the app and website. In more serious incidents cards can stop too, which is why a second card from a different issuer and a little cash are worth having.
+
+14. **My POS is not working. How do I take payments?** (), : Switch to a second POS from a different provider, send a payment link or show a QR code, give customers an IBAN at another institution, and take cash. Set these up before you need them.
+
+15. **How do I spot bank scam calls and texts during an outage?** (), : No bank will ask for your password, PIN or one-time code, or ask you to move money to a 'safe account'. Hang up and call the number printed on your card.
 
 Based on statements by the MFSA and reports in the Maltese press up to 29 December 2026. This is general information, not financial advice. wamo supported this guide and had no say in its content.
 

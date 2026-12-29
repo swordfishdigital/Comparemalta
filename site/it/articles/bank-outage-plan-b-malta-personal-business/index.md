@@ -1,4 +1,4 @@
-# Il piano B dei tuoi soldi: 5 mosse per te e 5 per la tua impresa prima del prossimo blocco bancario
+# Online banking bloccato o attacco informatico alle banche? Il piano B dei tuoi soldi: 5 mosse per te, 5 per la tua impresa
 
 Gli attacchi informatici contro le istituzioni finanziarie sono in aumento, in Europa e a Malta, e l'online banking può essere sospeso con poco preavviso. Niente panico, ma un piano B costa poco: un secondo conto, due carte, un po' di contanti e oro in casa e, per i commercianti, un secondo POS di un altro fornitore.
 
@@ -31,6 +31,18 @@ Gli attacchi informatici contro le istituzioni finanziarie sono in aumento, in E
 10. **5. Un piano di una pagina per il team** (Stai al sicuro), : Una pagina, stampata e salvata offline: a quale terminale passare, chi pubblica il messaggio per i clienti, chi può approvare pagamenti dal secondo conto e i numeri ufficiali della banca e del fornitore POS. Aggiungi due regole. Ogni richiesta di cambiare le coordinate bancarie di un fornitore si conferma per telefono a un numero che hai già. E nessuno condivide password o codici con chi chiama, per quanto urgente sembri: i truffatori usano i blocchi come copertura.
 
 ## Se la tua banca si ferma oggi
+
+## Le domande più frequenti
+
+11. **Cosa devo fare se l'online banking non funziona?** (), : Controlla il sito ufficiale della banca o le pagine social verificate, usa carte, bancomat e filiali se funzionano e paga da un secondo conto in un'altra banca se ce l'hai. Non cambiare password né installare nulla perché te lo chiede un messaggio.
+
+12. **I miei soldi sono al sicuro dopo un attacco informatico a una banca?** (), : Quando una banca sospende i servizi online di solito è una precauzione per proteggere i conti. A Malta i depositi sono protetti fino a 100.000 € per persona e per banca dal Depositor Compensation Scheme. Controlla gli estratti conto e segnala ciò che non riconosci.
+
+13. **Posso pagare con la carta durante un blocco bancario?** (), : Spesso sì: molti blocchi colpiscono solo app e sito. Negli incidenti più seri possono fermarsi anche le carte, per questo conviene una seconda carta di un altro emittente e un po' di contanti.
+
+14. **Il mio POS non funziona. Come incasso?** (), : Passa a un secondo POS di un altro fornitore, invia un link di pagamento o mostra un QR, dai ai clienti un IBAN di un altro istituto e accetta contanti. Prepara tutto prima che serva.
+
+15. **Come riconosco chiamate e SMS truffa durante un blocco?** (), : Nessuna banca ti chiederà password, PIN o codice monouso, né di spostare soldi su un 'conto sicuro'. Riattacca e chiama il numero stampato sulla carta.
 
 Basato su dichiarazioni della MFSA e notizie della stampa maltese fino al 29 dicembre 2026. Informazione generale, non consulenza finanziaria. wamo ha sostenuto questa guida senza intervenire sui contenuti.
 

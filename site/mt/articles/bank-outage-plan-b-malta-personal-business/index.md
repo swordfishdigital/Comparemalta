@@ -1,4 +1,4 @@
-# Il-Pjan B ta' flusek: 5 passi għalik u 5 għan-negozju tiegħek qabel il-qtugħ bankarju li jmiss
+# Qtugħ tal-online banking jew attakk ċibernetiku fuq il-banek? Il-Pjan B ta' flusek: 5 passi għalik, 5 għan-negozju
 
 L-attakki ċibernetiċi fuq istituzzjonijiet finanzjarji qed jiżdiedu, fl-Ewropa u f'Malta, u l-online banking jista' jitwaqqaf mingħajr wisq avviż. M'hemmx bżonn paniku, imma Pjan B jiswa ftit: kont ieħor, żewġ karti, ftit kontanti u deheb id-dar, u għan-negozjanti POS ieħor minn fornitur differenti.
 
@@ -31,6 +31,18 @@ L-attakki ċibernetiċi fuq istituzzjonijiet finanzjarji qed jiżdiedu, fl-Ewrop
 10. **5. Pjan ta' paġna waħda għat-tim** (Ibqa' sigur), : Paġna waħda, stampata u ssejvjata offline: għal liema terminal taqleb, min jippubblika l-messaġġ lill-klijenti, min jista' japprova ħlasijiet mill-kont l-ieħor, u n-numri uffiċjali tal-bank u tal-fornitur tal-POS. Żid żewġ regoli. Kull talba biex jinbidlu d-dettalji bankarji ta' fornitur tiġi kkonfermata bit-telefon fuq numru li diġà għandek. U ħadd ma jaqsam password jew kodiċi ma' min iċempel, ikun kemm ikun urġenti: il-frodisti jużaw il-qtugħ bħala kopertura.
 
 ## Jekk il-bank tiegħek jieqaf illum
+
+## Mistoqsijiet li qed isiru
+
+11. **X'għandi nagħmel jekk l-online banking tiegħi ma jaħdimx?** (), : Iċċekkja l-websajt uffiċjali tal-bank jew il-paġni soċjali vverifikati, uża l-karti, l-ATMs u l-fergħat jekk għadhom jaħdmu, u ħallas minn kont ieħor f'bank ieħor jekk għandek. La tbiddilx passwords u la tinstalla xejn għax messaġġ jgħidlek.
+
+12. **Flusi huma sikuri wara attakk ċibernetiku fuq bank?** (), : Meta bank iwaqqaf is-servizzi online normalment ikun prekawzjoni biex jipproteġi l-kontijiet. Id-depożiti f'Malta huma protetti sa €100,000 għal kull persuna f'kull bank mid-Depositor Compensation Scheme. Oqgħod attent għall-istatements u rrapporta kull ħaġa li ma tagħrafx.
+
+13. **Xorta nista' nħallas bil-karta waqt qtugħ bankarju?** (), : Spiss iva: ħafna qtugħ jolqot biss l-app u l-websajt. F'inċidenti aktar serji jistgħu jieqfu wkoll il-karti, u għalhekk tiswa karta oħra minn emittent differenti u ftit kontanti.
+
+14. **Il-POS tiegħi ma jaħdimx. Kif nieħu l-ħlasijiet?** (), : Aqleb għal POS ieħor minn fornitur differenti, ibgħat payment link jew uri kodiċi QR, agħti lill-klijenti IBAN f'istituzzjoni oħra, u ħu l-kontanti. Issettja dawn qabel ikollok bżonnhom.
+
+15. **Kif nagħraf telefonati u messaġġi qarrieqa waqt qtugħ?** (), : L-ebda bank ma jitolbok il-password, il-PIN jew il-kodiċi ta' darba, jew jgħidlek tittrasferixxi flus f''kont sigur'. Aqta' u ċempel in-numru stampat fuq il-karta.
 
 Ibbażat fuq stqarrijiet tal-MFSA u rapporti fl-istampa Maltija sad-29 ta' Diċembru 2026. Din hija informazzjoni ġenerali, mhux parir finanzjarju. wamo appoġġjat din il-gwida u ma kellha l-ebda sehem fil-kontenut tagħha.
 
