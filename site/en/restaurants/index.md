@@ -1,10 +1,10 @@
 # Best Restaurants in Malta
 
-_Updated 28 December 2026 · https://comparemalta.ai/en/restaurants/_
+_Updated 29 December 2026 · https://comparemalta.ai/en/restaurants/_
 
 ## Quick answer
 
-We compare 21 restaurants from 21 providers in Malta, checked 28 December 2026. Insurance has no overall score: cover, excess and exclusions differ, so compare the policy wording, not only the starting price.
+We compare 21 restaurants from 21 providers in Malta, checked 29 December 2026. Insurance has no overall score: cover, excess and exclusions differ, so compare the policy wording, not only the starting price.
 
 ## Full comparison
 
@@ -45,7 +45,7 @@ Insurance has no overall score: cover, excess and exclusions differ, so compare 
 
 **How often are these restaurants updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 28 December 2026.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 29 December 2026.
 
 ## Sources
 
