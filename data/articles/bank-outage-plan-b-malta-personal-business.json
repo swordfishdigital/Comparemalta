@@ -1,0 +1,486 @@
+{
+ "slug": "bank-outage-plan-b-malta-personal-business",
+ "date": "2026-12-30T08:30:00+00:00",
+ "publish_at": "2026-12-30T08:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Banking",
+  "mt": "Banek",
+  "it": "Banche"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Your money's Plan B: 5 moves for you and 5 for your business before the next bank outage",
+  "mt": "Il-Pjan B ta' flusek: 5 passi għalik u 5 għan-negozju tiegħek qabel il-qtugħ bankarju li jmiss",
+  "it": "Il piano B dei tuoi soldi: 5 mosse per te e 5 per la tua impresa prima del prossimo blocco bancario"
+ },
+ "summary": {
+  "en": "BOV took its app and website offline three times in five days, and APS paused services too. No panic needed, but a Plan B is cheap: a second account, two cards, a little cash and gold at home, and for merchants a second POS from a different provider.",
+  "mt": "BOV tefgħet l-app u l-websajt barra tliet darbiet f'ħamest ijiem, u APS waqqfet ukoll xi servizzi. M'hemmx bżonn paniku, imma Pjan B jiswa ftit: kont ieħor, żewġ karti, ftit kontanti u deheb id-dar, u għan-negozjanti POS ieħor minn fornitur differenti.",
+  "it": "BOV ha messo offline app e sito tre volte in cinque giorni, e anche APS ha sospeso alcuni servizi. Niente panico, ma un piano B costa poco: un secondo conto, due carte, un po' di contanti e oro in casa e, per i commercianti, un secondo POS di un altro fornitore."
+ },
+ "intro": {
+  "en": "It has been a long week for Maltese banking. Bank of Valletta took its internet and mobile banking offline three times in five days after detecting suspicious activity, and said some customer information was affected, though it found no unauthorised payments. APS Bank paused its online services as a precaution. Through it all, BOV's branches, ATMs, cards and shop terminals kept working, and the regulator says it is on heightened alert.\nNone of this is a reason to panic or to empty your account. It is a good reason to do what pilots call a pre-flight check: make sure that if one system stops, you have another. Here is a Plan B in ten moves, five for you and five for anyone who runs a business or takes card payments.",
+  "mt": "Kienet ġimgħa twila għall-banek Maltin. Bank of Valletta tefa' l-internet u l-mobile banking barra tliet darbiet f'ħamest ijiem wara li induna b'attività suspettuża, u qal li xi informazzjoni tal-klijenti ġiet affettwata, għalkemm ma sab l-ebda ħlas mhux awtorizzat. APS Bank waqqfet is-servizzi online tagħha bi prekawzjoni. Matul dan kollu, il-fergħat, l-ATMs, il-karti u t-terminals tal-ħwienet ta' BOV baqgħu jaħdmu, u r-regolatur jgħid li qiegħed f'allert għoli.\nXejn minn dan mhu raġuni għall-paniku jew biex tbattal il-kont. Hija raġuni tajba biex tagħmel dak li l-piloti jsejħulu pre-flight check: kun ċert li jekk sistema waħda tieqaf, għandek oħra. Hawn Pjan B f'għaxar passi, ħamsa għalik u ħamsa għal kull min imexxi negozju jew jaċċetta ħlasijiet bil-karta.",
+  "it": "È stata una lunga settimana per le banche maltesi. Bank of Valletta ha messo offline internet e mobile banking tre volte in cinque giorni dopo aver rilevato attività sospette, e ha detto che alcune informazioni dei clienti sono state coinvolte, pur senza pagamenti non autorizzati. APS Bank ha sospeso i servizi online per precauzione. Nel frattempo filiali, bancomat, carte e terminali BOV hanno continuato a funzionare, e l'autorità di vigilanza si dice in stato di massima allerta.\nNiente di tutto questo è un motivo per farsi prendere dal panico o svuotare il conto. È un buon motivo per fare ciò che i piloti chiamano controllo pre-volo: assicurarsi che, se un sistema si ferma, ce ne sia un altro. Ecco un piano B in dieci mosse, cinque per te e cinque per chi gestisce un'impresa o accetta carte."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "sponsor": {
+  "name": "wamo",
+  "gold": true,
+  "card": false,
+  "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=plan-b",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "Apply for a wamo POS",
+   "mt": "Applika għal POS ta' wamo",
+   "it": "Richiedi un POS wamo"
+  },
+  "text": {
+   "en": "This guide is supported by wamo: the business account and POS for Malta's small businesses.",
+   "mt": "Din il-gwida hija appoġġjata minn wamo: il-kont tan-negozju u l-POS għan-negozji żgħar ta' Malta.",
+   "it": "Questa guida è sostenuta da wamo: il conto business e il POS per le piccole imprese maltesi."
+  }
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "For you: five moves",
+    "mt": "Għalik: ħames passi",
+    "it": "Per te: cinque mosse"
+   },
+   "items": [
+    {
+     "name": {
+      "en": "1. A second account somewhere else",
+      "mt": "1. Kont ieħor f'post ieħor",
+      "it": "1. Un secondo conto altrove"
+     },
+     "cuisine": {
+      "en": "The single most useful backup",
+      "mt": "L-iktar backup utli",
+      "it": "Il backup più utile"
+     },
+     "badge": {
+      "en": "Do this first",
+      "mt": "Agħmel dan l-ewwel",
+      "it": "Fallo per primo"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "If your salary, savings and bills all sit in one bank, a shutdown there switches off your whole financial life. Open a second account at a different bank or a licensed app, keep a few weeks of spending in it, and set your phone up to pay with its card. Opening one online takes minutes now, and most of the apps are free. Our account guide compares Malta's banks and the apps that work here.",
+      "mt": "Jekk is-salarju, it-tfaddil u l-kontijiet kollha tiegħek huma f'bank wieħed, għeluq hemmhekk jitfi l-ħajja finanzjarja kollha tiegħek. Iftaħ kont ieħor f'bank differenti jew f'app liċenzjata, żomm fih ftit ġimgħat ta' nfiq, u ssettja l-mowbajl biex iħallas bil-karta tiegħu. Illum tiftaħ wieħed online f'ftit minuti, u l-biċċa l-kbira tal-apps huma b'xejn. Il-gwida tagħna tal-kontijiet tqabbel il-banek ta' Malta u l-apps li jaħdmu hawn.",
+      "it": "Se stipendio, risparmi e bollette sono tutti nella stessa banca, un blocco lì spegne tutta la tua vita finanziaria. Apri un secondo conto in una banca diversa o in un'app autorizzata, tienici qualche settimana di spese e imposta il telefono per pagare con la sua carta. Oggi si apre online in pochi minuti e molte app sono gratuite. La nostra guida confronta le banche maltesi e le app che funzionano qui."
+     },
+     "points": [
+      {
+       "en": "Different provider, not just a different account at the same bank",
+       "mt": "Fornitur differenti, mhux biss kont ieħor fl-istess bank",
+       "it": "Fornitore diverso, non solo un altro conto nella stessa banca"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "2. Two cards, two issuers",
+      "mt": "2. Żewġ karti, żewġ emittenti",
+      "it": "2. Due carte, due emittenti"
+     },
+     "cuisine": {
+      "en": "In your wallet and on your phone",
+      "mt": "Fil-portmoni u fuq il-mowbajl",
+      "it": "Nel portafoglio e sul telefono"
+     },
+     "badge": {
+      "en": "Takes a minute",
+      "mt": "Tieħu minuta",
+      "it": "Basta un minuto"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "During the latest shutdown BOV's cards kept working while its app and website were down, but in February 2019 a cyberattack took the bank's cards, ATMs and shop terminals offline too. Carry at least one card from a different issuer, ideally on a different network (one Visa, one Mastercard), and add both to Apple Pay or Google Pay so a lost wallet is not a second crisis.",
+      "mt": "Matul l-aħħar għeluq il-karti ta' BOV baqgħu jaħdmu waqt li l-app u l-websajt kienu barra, imma fi Frar 2019 attakk ċibernetiku tefa' barra wkoll il-karti, l-ATMs u t-terminals tal-ħwienet tal-bank. Erfa' mill-inqas karta waħda minn emittent ieħor, preferibbilment fuq netwerk differenti (Visa waħda, Mastercard waħda), u żid it-tnejn ma' Apple Pay jew Google Pay biex portmoni mitluf ma jsirx kriżi oħra.",
+      "it": "Durante l'ultimo blocco le carte BOV hanno continuato a funzionare mentre app e sito erano fermi, ma nel febbraio 2019 un attacco informatico mise fuori uso anche carte, bancomat e terminali nei negozi. Porta almeno una carta di un altro emittente, meglio se su un circuito diverso (una Visa, una Mastercard), e aggiungile entrambe ad Apple Pay o Google Pay, così un portafoglio perso non diventa una seconda crisi."
+     },
+     "points": [
+      {
+       "en": "Check that both cards are active before you need them",
+       "mt": "Iċċekkja li ż-żewġ karti huma attivi qabel ikollok bżonnhom",
+       "it": "Verifica che entrambe le carte siano attive prima di averne bisogno"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "3. A few days of cash",
+      "mt": "3. Ftit jiem flus kontanti",
+      "it": "3. Qualche giorno di contanti"
+     },
+     "cuisine": {
+      "en": "Boring, and it works",
+      "mt": "Ta' dwejjaq, u jaħdem",
+      "it": "Noioso, e funziona"
+     },
+     "badge": {
+      "en": "Low tech",
+      "mt": "Teknoloġija baxxa",
+      "it": "Bassa tecnologia"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Keep enough cash at home for a few days of food, fuel and a pharmacy run, in small notes. Cash is the one payment method that does not depend on a data centre, and small businesses that cannot take cards will still take it. Do not keep large sums at home: a few days is the point, not a bank in a drawer.",
+      "mt": "Żomm biżżejjed flus kontanti d-dar għal ftit jiem ta' ikel, fjuwil u żjara għand l-ispiżjar, f'karti żgħar. Il-kontanti huma l-uniku mod ta' ħlas li ma jiddependix minn data centre, u n-negozji żgħar li ma jistgħux jieħdu karti xorta jaċċettawhom. Iżda la żżommx somom kbar id-dar: il-punt huwa ftit jiem, mhux bank f'kexxun.",
+      "it": "Tieni in casa abbastanza contanti per qualche giorno di spesa, carburante e farmacia, in banconote piccole. Il contante è l'unico metodo di pagamento che non dipende da un data center, e i piccoli negozi che non possono accettare carte lo accettano comunque. Ma niente grandi somme in casa: l'idea è qualche giorno, non una banca nel cassetto."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "4. A small slice in physical gold",
+      "mt": "4. Biċċa żgħira f'deheb fiżiku",
+      "it": "4. Una piccola parte in oro fisico"
+     },
+     "cuisine": {
+      "en": "Outside the banking system",
+      "mt": "Barra mis-sistema bankarja",
+      "it": "Fuori dal sistema bancario"
+     },
+     "badge": {
+      "en": "Long term",
+      "mt": "Fit-tul",
+      "it": "Lungo periodo"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "A coin or a small bar from a reputable dealer is wealth that no outage, app or password can touch. It is not a way to pay for groceries next week, and its price moves up and down, so think of it as a small slice of long-term savings, not your emergency fund. Buy from established dealers, keep the receipt, and store it somewhere safe. Our guide lists where to buy gold and silver in Malta, in person and online.",
+      "mt": "Munita jew virga żgħira mingħand negozjant affidabbli hija ġid li l-ebda qtugħ, app jew password ma jistgħu jmissu. Mhijiex mod kif tħallas l-ikel il-ġimgħa d-dieħla, u l-prezz tagħha jitla' u jinżel, għalhekk ikkunsidraha biċċa żgħira mit-tfaddil fit-tul, mhux il-fond tal-emerġenza. Ixtri mingħand negozjanti stabbiliti, żomm l-irċevuta, u aħżinha f'post sigur. Il-gwida tagħna telenka fejn tixtri d-deheb u l-fidda f'Malta, personalment u online.",
+      "it": "Una moneta o un piccolo lingotto da un commerciante affidabile è una ricchezza che nessun blocco, app o password può toccare. Non serve a pagare la spesa la settimana prossima e il prezzo sale e scende, quindi consideralo una piccola parte dei risparmi a lungo termine, non il fondo d'emergenza. Compra da commercianti affermati, conserva la ricevuta e custodiscilo in un posto sicuro. La nostra guida indica dove comprare oro e argento a Malta, di persona e online."
+     },
+     "points": [
+      {
+       "en": "Not financial advice: gold can fall as well as rise",
+       "mt": "Mhux parir finanzjarju: id-deheb jista' jinżel kif ukoll jitla'",
+       "it": "Non è un consiglio finanziario: l'oro può scendere oltre che salire"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "5. An offline list, and zero trust in callers",
+      "mt": "5. Lista offline, u l-ebda fiduċja f'min iċempel",
+      "it": "5. Una lista offline, e zero fiducia in chi chiama"
+     },
+     "cuisine": {
+      "en": "Outages bring out fraudsters",
+      "mt": "Il-qtugħ iġib il-frodisti",
+      "it": "I blocchi attirano i truffatori"
+     },
+     "badge": {
+      "en": "Stay safe",
+      "mt": "Ibqa' sigur",
+      "it": "Stai al sicuro"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Write down, on paper, your bank's official phone number, your IBANs, and the bills and direct debits due this month, and download your latest statements. Then remember the rule BOV repeated this week: no bank will ever ask for your password, PIN or one-time code. Outages are when fake 'bank staff' call or text offering to restore your access. Hang up and call the number on your card.",
+      "mt": "Ikteb fuq karta n-numru uffiċjali tal-bank, l-IBANs tiegħek, u l-kontijiet u d-direct debits li jaqgħu dan ix-xahar, u niżżel l-aħħar statements. Imbagħad ftakar ir-regola li BOV tenniet din il-ġimgħa: l-ebda bank qatt mhu se jitolbok il-password, il-PIN jew il-kodiċi ta' darba. Waqt il-qtugħ jiġu 'impjegati tal-bank' foloz iċemplu jew jibagħtu messaġġi biex jerġgħu jagħtuk l-aċċess. Aqta' u ċempel in-numru fuq il-karta tiegħek.",
+      "it": "Scrivi su carta il numero ufficiale della tua banca, i tuoi IBAN, le bollette e gli addebiti diretti del mese, e scarica gli ultimi estratti conto. Poi ricorda la regola ripetuta da BOV questa settimana: nessuna banca ti chiederà mai password, PIN o codice monouso. Durante i blocchi spuntano finti 'impiegati della banca' che chiamano o scrivono per ripristinare l'accesso. Riattacca e chiama il numero sulla carta."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "en": "Open a second account",
+      "mt": "Iftaħ kont ieħor",
+      "it": "Apri un secondo conto"
+     },
+     "href": "#open-account",
+     "url": "https://comparemalta.ai/en/open-account/"
+    },
+    {
+     "label": {
+      "en": "Where to buy gold and silver in Malta",
+      "mt": "Fejn tixtri deheb u fidda f'Malta",
+      "it": "Dove comprare oro e argento a Malta"
+     },
+     "href": "#article/where-to-buy-currency-gold-silver-malta",
+     "url": "https://comparemalta.ai/en/articles/where-to-buy-currency-gold-silver-malta/"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "For your business: five moves",
+    "mt": "Għan-negozju tiegħek: ħames passi",
+    "it": "Per la tua impresa: cinque mosse"
+   },
+   "items": [
+    {
+     "name": {
+      "en": "1. A second POS, from a different provider",
+      "mt": "1. POS ieħor, minn fornitur differenti",
+      "it": "1. Un secondo POS, di un altro fornitore"
+     },
+     "cuisine": {
+      "en": "Apply now, not on the day",
+      "mt": "Applika issa, mhux dakinhar",
+      "it": "Fai richiesta ora, non quel giorno"
+     },
+     "badge": {
+      "en": "Most important",
+      "mt": "L-iktar importanti",
+      "it": "Il più importante"
+     },
+     "badge_kind": "gold",
+     "text": {
+      "en": "If you take cards, this is the one to do before New Year. A second terminal from a different provider, ideally one that settles to a different account, means a problem at your main acquirer does not stop the till. Apply now: approval, delivery and setup take days, which is exactly what you do not have during an outage. Keep it charged, test it once a month with a small payment, and make sure staff know where it is.",
+      "mt": "Jekk taċċetta l-karti, din hija dik li għandek tagħmel qabel l-Ewwel tas-Sena. Terminal ieħor minn fornitur differenti, idealment wieħed li jiddepożita f'kont differenti, ifisser li problema mal-akkwirent ewlieni tiegħek ma twaqqafx it-till. Applika issa: l-approvazzjoni, il-konsenja u s-setup jieħdu jiem, eżatt dak li m'għandekx waqt qtugħ. Żommu ċċarġjat, ittestjah darba fix-xahar bi ħlas żgħir, u kun ċert li l-istaff jaf fejn hu.",
+      "it": "Se accetti carte, è la cosa da fare prima di Capodanno. Un secondo terminale di un altro fornitore, idealmente con accredito su un conto diverso, fa sì che un problema dell'acquirer principale non fermi la cassa. Fai richiesta ora: approvazione, consegna e configurazione richiedono giorni, proprio ciò che non hai durante un blocco. Tienilo carico, provalo una volta al mese con un piccolo pagamento e assicurati che lo staff sappia dov'è."
+     },
+     "points": [
+      {
+       "en": "Compare POS providers on CompareMalta.ai",
+       "mt": "Qabbel il-fornituri tal-POS fuq CompareMalta.ai",
+       "it": "Confronta i fornitori POS su CompareMalta.ai"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "wamo",
+     "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=plan-b",
+     "image": "article-img/history-of-banking-and-money-in-malta/wamo-pos.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Paying by phone on a wamo POS terminal at a café counter",
+      "mt": "Ħlas bil-mowbajl fuq terminal POS ta' wamo f'kafè",
+      "it": "Pagamento con il telefono su un terminale POS wamo al banco di un caffè"
+     },
+     "text": {
+      "en": "This guide is supported by wamo, a business account and POS built for small businesses in Malta. A wamo POS takes card and phone payments at the counter or the table and settles into a wamo business account, which is opened online and comes with multi-currency IBANs and cards for the team: a second POS and a second account from a provider outside the traditional banks. According to wamo, two in every five restaurants in Malta now take payments on a wamo POS. Its Christmas offer: businesses that start a POS volume plan by 31 December take EU consumer card payments commission-free, up to €100,000 a month (terms apply).",
+      "mt": "Din il-gwida hija appoġġjata minn wamo, kont tan-negozju u POS mibnija għan-negozji żgħar f'Malta. POS ta' wamo jaċċetta ħlasijiet bil-karta u bil-mowbajl fil-kontatur jew fil-mejda u jiddepożita f'kont tan-negozju ta' wamo, li jinfetaħ online u jiġi b'IBANs f'diversi muniti u karti għat-tim: POS ieħor u kont ieħor minn fornitur barra mill-banek tradizzjonali. Skont wamo, żewġ ristoranti minn kull ħamsa f'Malta issa jaċċettaw ħlasijiet fuq POS ta' wamo. L-offerta tal-Milied: negozji li jibdew pjan tal-volum tal-POS sal-31 ta' Diċembru jieħdu ħlasijiet b'kards tal-konsumaturi tal-UE mingħajr kummissjoni, sa €100,000 fix-xahar (japplikaw it-termini).",
+      "it": "Questa guida è sostenuta da wamo, conto business e POS pensati per le piccole imprese a Malta. Il POS wamo accetta carte e telefono al banco o al tavolo e accredita su un conto business wamo, aperto online, con IBAN multivaluta e carte per il team: un secondo POS e un secondo conto da un fornitore esterno alle banche tradizionali. Secondo wamo, due ristoranti su cinque a Malta oggi incassano con un POS wamo. L'offerta di Natale: le imprese che attivano un piano volume POS entro il 31 dicembre incassano senza commissioni i pagamenti con carte consumer UE, fino a 100.000 € al mese (si applicano condizioni)."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Apply for a wamo POS",
+        "mt": "Applika għal POS ta' wamo",
+        "it": "Richiedi un POS wamo"
+       },
+       "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=plan-b"
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "2. A second business account for pay-outs",
+      "mt": "2. Kont tan-negozju ieħor għall-ħlasijiet",
+      "it": "2. Un secondo conto business per i pagamenti"
+     },
+     "cuisine": {
+      "en": "Salaries and suppliers on time",
+      "mt": "Salarji u fornituri fil-ħin",
+      "it": "Stipendi e fornitori puntuali"
+     },
+     "badge": {
+      "en": "Keep paying",
+      "mt": "Kompli ħallas",
+      "it": "Continua a pagare"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "When online banking goes down, the payment that hurts is the one you cannot send: wages before the weekend, rent, a supplier who ships only when paid. Keep a funded second business account with another provider, with its own IBAN, so you can run payroll and pay suppliers from there. Add that IBAN to your invoices too, so customers have another way to pay you.",
+      "mt": "Meta l-online banking jieqaf, il-ħlas li jweġġa' huwa dak li ma tistax tibgħat: il-pagi qabel il-weekend, il-kera, fornitur li jibgħat biss meta jitħallas. Żomm kont tan-negozju ieħor b'fondi ma' fornitur ieħor, bl-IBAN tiegħu, biex tkun tista' tħallas il-pagi u l-fornituri minn hemm. Żid dak l-IBAN ukoll mal-fatturi tiegħek, biex il-klijenti jkollhom mod ieħor kif iħallsuk.",
+      "it": "Quando l'online banking si ferma, il pagamento che fa male è quello che non puoi inviare: stipendi prima del weekend, affitto, un fornitore che spedisce solo a pagamento ricevuto. Tieni un secondo conto business alimentato presso un altro fornitore, con il suo IBAN, per pagare stipendi e fornitori da lì. Aggiungi quell'IBAN anche alle fatture, così i clienti hanno un altro modo per pagarti."
+     },
+     "points": [
+      {
+       "en": "Compare business accounts on CompareMalta.ai",
+       "mt": "Qabbel il-kontijiet tan-negozju fuq CompareMalta.ai",
+       "it": "Confronta i conti business su CompareMalta.ai"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "3. Payment links and QR as a third lane",
+      "mt": "3. Payment links u QR bħala t-tielet triq",
+      "it": "3. Link di pagamento e QR come terza corsia"
+     },
+     "cuisine": {
+      "en": "For deliveries, deposits and bookings",
+      "mt": "Għal konsenji, depożiti u bookings",
+      "it": "Per consegne, acconti e prenotazioni"
+     },
+     "badge": {
+      "en": "Easy win",
+      "mt": "Rebħa faċli",
+      "it": "Facile"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Many POS and business account providers let you create a payment link or a QR code from the app. It costs nothing to set up and is handy anyway for deposits, deliveries and table bookings. On an outage day it becomes a third way to get paid, as long as it runs through a different provider from your main terminal.",
+      "mt": "Ħafna fornituri tal-POS u tal-kontijiet tan-negozju jħalluk toħloq payment link jew kodiċi QR mill-app. Ma jiswa xejn biex tissettjah u huwa utli xorta waħda għal depożiti, konsenji u bookings tal-imwejjed. F'jum ta' qtugħ isir it-tielet mod kif titħallas, sakemm jgħaddi minn fornitur differenti mit-terminal ewlieni tiegħek.",
+      "it": "Molti fornitori di POS e conti business permettono di creare un link di pagamento o un codice QR dall'app. Non costa nulla configurarlo ed è comodo comunque per acconti, consegne e prenotazioni. In un giorno di blocco diventa un terzo modo per farsi pagare, purché passi da un fornitore diverso dal terminale principale."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "4. A cash float and a ready-made sign",
+      "mt": "4. Float ta' flus u tabella lesta",
+      "it": "4. Un fondo cassa e un cartello pronto"
+     },
+     "cuisine": {
+      "en": "Tell customers before they reach the till",
+      "mt": "Għid lill-klijenti qabel jaslu fit-till",
+      "it": "Avvisa i clienti prima della cassa"
+     },
+     "badge": {
+      "en": "Low tech",
+      "mt": "Teknoloġija baxxa",
+      "it": "Bassa tecnologia"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Keep a float with enough change for a busy day, and print a sign now that says which payments you can take today, with your payment QR on it. Post the same message on your social pages in the first ten minutes. Customers forgive a broken card machine; they do not forgive finding out after the meal.",
+      "mt": "Żomm float b'biżżejjed bqija għal ġurnata impenjata, u stampa issa tabella li tgħid liema ħlasijiet tista' tieħu llum, bil-QR tal-ħlas fuqha. Poġġi l-istess messaġġ fuq il-paġni soċjali tiegħek fl-ewwel għaxar minuti. Il-klijenti jaħfru magna tal-karti miksura; ma jaħfrux li jsiru jafu wara l-ikla.",
+      "it": "Tieni un fondo cassa con abbastanza resto per una giornata piena e stampa subito un cartello che dica quali pagamenti accetti oggi, con il tuo QR di pagamento. Pubblica lo stesso messaggio sui social nei primi dieci minuti. I clienti perdonano un POS guasto; non perdonano di scoprirlo dopo aver mangiato."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "5. A one-page outage plan for the team",
+      "mt": "5. Pjan ta' paġna waħda għat-tim",
+      "it": "5. Un piano di una pagina per il team"
+     },
+     "cuisine": {
+      "en": "Who does what, and what never to do",
+      "mt": "Min jagħmel xiex, u x'qatt m'għandek tagħmel",
+      "it": "Chi fa cosa, e cosa non fare mai"
+     },
+     "badge": {
+      "en": "Stay safe",
+      "mt": "Ibqa' sigur",
+      "it": "Stai al sicuro"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "One page, printed and saved offline: which terminal to switch to, who posts the customer message, who can approve payments from the second account, and the official numbers of your bank and POS provider. Add two rules. Any request to change a supplier's bank details is confirmed by phone on a number you already have. And nobody shares a password or code with a caller, however urgent they sound: fraudsters use outages as cover.",
+      "mt": "Paġna waħda, stampata u ssejvjata offline: għal liema terminal taqleb, min jippubblika l-messaġġ lill-klijenti, min jista' japprova ħlasijiet mill-kont l-ieħor, u n-numri uffiċjali tal-bank u tal-fornitur tal-POS. Żid żewġ regoli. Kull talba biex jinbidlu d-dettalji bankarji ta' fornitur tiġi kkonfermata bit-telefon fuq numru li diġà għandek. U ħadd ma jaqsam password jew kodiċi ma' min iċempel, ikun kemm ikun urġenti: il-frodisti jużaw il-qtugħ bħala kopertura.",
+      "it": "Una pagina, stampata e salvata offline: a quale terminale passare, chi pubblica il messaggio per i clienti, chi può approvare pagamenti dal secondo conto e i numeri ufficiali della banca e del fornitore POS. Aggiungi due regole. Ogni richiesta di cambiare le coordinate bancarie di un fornitore si conferma per telefono a un numero che hai già. E nessuno condivide password o codici con chi chiama, per quanto urgente sembri: i truffatori usano i blocchi come copertura."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    }
+   ],
+   "figure": {
+    "src": "article-img/bank-outage-plan-b-malta-personal-business/ladder.jpg",
+    "alt": {
+     "en": "Five ways for a merchant to still get paid: main POS, second POS, payment link or QR, bank transfer, cash",
+     "mt": "Ħames modi kif negozjant xorta jitħallas: POS ewlieni, POS ieħor, payment link jew QR, trasferiment bankarju, kontanti",
+     "it": "Cinque modi per farsi pagare: POS principale, secondo POS, link o QR, bonifico, contanti"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Compare POS providers",
+      "mt": "Qabbel il-fornituri tal-POS",
+      "it": "Confronta i fornitori POS"
+     },
+     "href": "#pos",
+     "url": "https://comparemalta.ai/en/pos/"
+    },
+    {
+     "label": {
+      "en": "Compare business accounts",
+      "mt": "Qabbel il-kontijiet tan-negozju",
+      "it": "Confronta i conti business"
+     },
+     "href": "#article/best-business-account-malta",
+     "url": "https://comparemalta.ai/en/articles/best-business-account-malta/"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "If your bank goes down today",
+    "mt": "Jekk il-bank tiegħek jieqaf illum",
+    "it": "Se la tua banca si ferma oggi"
+   },
+   "intro": {
+    "en": "Check your bank's official website or verified social pages for updates rather than forwarded messages. Use branches, ATMs and cards if they are still working. Do not reset passwords or install anything because a message tells you to; BOV said customers need no special procedure to regain access. If you think you shared a code with a fraudster, call your bank on the number printed on your card straight away.",
+    "mt": "Iċċekkja l-websajt uffiċjali tal-bank jew il-paġni soċjali vverifikati tiegħu għall-aġġornamenti, mhux messaġġi mgħoddija. Uża l-fergħat, l-ATMs u l-karti jekk għadhom jaħdmu. La tbiddilx passwords u la tinstalla xejn għax messaġġ jgħidlek; BOV qal li l-klijenti m'għandhom bżonn l-ebda proċedura speċjali biex jerġgħu jidħlu. Jekk taħseb li qsamt kodiċi ma' frodist, ċempel lill-bank minnufih fuq in-numru stampat fuq il-karta.",
+    "it": "Per gli aggiornamenti controlla il sito ufficiale della banca o le sue pagine social verificate, non i messaggi inoltrati. Usa filiali, bancomat e carte se funzionano. Non cambiare password né installare nulla perché te lo dice un messaggio; BOV ha detto che non serve alcuna procedura per riaccedere. Se pensi di aver condiviso un codice con un truffatore, chiama subito la banca al numero stampato sulla carta."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Based on announcements by Bank of Valletta, APS Bank and the MFSA as reported by the Maltese press up to 29 December 2026. This is general information, not financial advice. wamo supported this guide and had no say in its content.",
+  "mt": "Ibbażat fuq stqarrijiet ta' Bank of Valletta, APS Bank u l-MFSA kif irrappurtati mill-istampa Maltija sad-29 ta' Diċembru 2026. Din hija informazzjoni ġenerali, mhux parir finanzjarju. wamo appoġġjat din il-gwida u ma kellha l-ebda sehem fil-kontenut tagħha.",
+  "it": "Basato su comunicazioni di Bank of Valletta, APS Bank e MFSA riportate dalla stampa maltese fino al 29 dicembre 2026. Informazione generale, non consulenza finanziaria. wamo ha sostenuto questa guida senza intervenire sui contenuti."
+ },
+ "sources": [
+  {
+   "name": "The Shift News: BOV suspends online banking for third time in five days",
+   "url": "https://theshiftnews.com/2026/12/28/bov-suspends-online-banking-for-third-time-in-five-days/"
+  },
+  {
+   "name": "Malta News Agency: Malta banks on high alert after cyberattacks disrupt services",
+   "url": "https://www.maltanewsagency.com/2026/12/malta-banks-on-high-alert-after-cyberattacks-disrupt-services/"
+  },
+  {
+   "name": "The Malta Independent: APS Bank and BOV hit by outages amid cyber threats",
+   "url": "https://www.independent.com.mt/articles/2026-12-24/local/APS-Bank-and-BOV-hit-by-outages-amid-cyber-threats-6736295746"
+  },
+  {
+   "name": "TVM News: MFSA had warned banks about the threat",
+   "url": "https://tvmnews.mt/en/news/cyberattacks-this-month-mfsa-had-warned-banks-about-the-threat/"
+  },
+  {
+   "name": "MaltaToday: BOV shuts down operations following cyber attack (2019)",
+   "url": "https://www.maltatoday.com.mt/news/national/92964/bank_of_valletta_shuts_down_operations_following_cyber_attack"
+  }
+ ]
+}
