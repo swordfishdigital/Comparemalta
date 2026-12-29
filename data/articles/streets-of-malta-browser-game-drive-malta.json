@@ -1,0 +1,139 @@
+{
+ "slug": "streets-of-malta-browser-game-drive-malta",
+ "date": "2026-12-30T06:30:00+00:00",
+ "publish_at": "2026-12-30T06:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Fun",
+  "mt": "Divertiment",
+  "it": "Svago"
+ },
+ "kicker": {
+  "en": "Blue Pick",
+  "mt": "Blue Pick",
+  "it": "Blue Pick"
+ },
+ "title": {
+  "en": "Streets of Malta: drive the whole island in your browser, Porsche included",
+  "mt": "Streets of Malta: issuq il-gżira kollha mill-browser, Porsche inkluż",
+  "it": "Streets of Malta: guida tutta l'isola dal browser, Porsche compresa"
+ },
+ "summary": {
+  "en": "A free open-world game that rebuilds Malta at 1:1 scale, from Dingli's radar dome to village festas with bells and processions. Nothing to install: open the site, pick a name and drive. Hats off to its maker, Joey van Koningsbruggen.",
+  "mt": "Logħba open-world b'xejn li terġa' tibni lil Malta f'daqs 1:1, mill-koppla tar-radar tad-Dingli sal-festi tar-raħal bil-qniepen u l-purċissjonijiet. M'hemm xejn x'tinstalla: iftaħ is-sit, agħżel isem u suq. Prosit lil min għamilha, Joey van Koningsbruggen.",
+  "it": "Un gioco open world gratuito che ricostruisce Malta in scala 1:1, dalla cupola radar di Dingli alle feste di paese con campane e processioni. Niente da installare: apri il sito, scegli un nome e guida. Complimenti al suo autore, Joey van Koningsbruggen."
+ },
+ "intro": {
+  "en": "Looking for something to do between the last lunch of the year and midnight? Try driving a red Porsche past the Dingli radar dome, down to a village square and across to the coast, without leaving the sofa.\nStreets of Malta is a free open-world driving game that rebuilds the island at full 1:1 scale, and it runs in your browser: no download, no console, no account needed. Type a name, press Play, and Malta loads around you.",
+  "mt": "Qed tfittex x'tagħmel bejn l-aħħar ikla tas-sena u nofsillejl? Ipprova sewqa b'Porsche aħmar ħdejn il-koppla tar-radar tad-Dingli, 'l isfel għal pjazza tar-raħal u lejn il-kosta, mingħajr ma titlaq mis-sufan.\nStreets of Malta hija logħba tas-sewqan open-world b'xejn li terġa' tibni l-gżira f'daqs sħiħ 1:1, u taħdem fil-browser: l-ebda download, l-ebda console, l-ebda kont meħtieġ. Ikteb isem, agħfas Play, u Malta titla' madwarek.",
+  "it": "Cerchi qualcosa da fare tra l'ultimo pranzo dell'anno e la mezzanotte? Prova a guidare una Porsche rossa oltre la cupola radar di Dingli, giù fino a una piazza di paese e poi verso la costa, senza alzarti dal divano.\nStreets of Malta è un gioco di guida open world gratuito che ricostruisce l'isola in scala 1:1 e gira nel browser: niente download, niente console, nessun account obbligatorio. Scrivi un nome, premi Play e Malta si carica intorno a te."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "author": "Streets of Malta",
+  "url": "https://streetsofmalta.com/"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "What you can do",
+    "mt": "X'tista' tagħmel",
+    "it": "Cosa si può fare"
+   },
+   "intro": {
+    "en": "Drive anywhere on the island with W, A, S and D, boost with Shift and drift with Space. Press E to get out and take any car on the street, R if you get stuck, and M to open the map and fast travel anywhere, including to any church or chapel on the islands. You can smash through most things, and the game cheerfully admits it breaks sometimes too.\nIt is full of small Maltese details: a car radio with ONE Radio, Calypso and 89.7 Bay, village festas that follow the Church's 2026 calendar complete with bells and processions, and police radio chatter in Maltese. Play as a guest straight away, or make a free account to unlock more cars, the Porsche among them, and keep them in your garage.",
+    "mt": "Suq kullimkien fil-gżira b'W, A, S u D, għaġġel b'Shift u agħmel drift b'Space. Agħfas E biex toħroġ u tieħu kwalunkwe karozza fit-triq, R jekk teħel, u M biex tiftaħ il-mappa u tivvjaġġa malajr kullimkien, inkluż għal kull knisja jew kappella fil-gżejjer. Tista' tkisser ħafna affarijiet, u l-logħba tammetti bil-ferħ li xi drabi tinkiser hi wkoll.\nHija mimlija dettalji Maltin żgħar: radju tal-karozza b'ONE Radio, Calypso u 89.7 Bay, festi tar-raħal li jimxu mal-kalendarju tal-Knisja tal-2026 bil-qniepen u l-purċissjonijiet, u l-kliem tar-radju tal-pulizija bil-Malti. Ilgħab bħala mistieden minnufih, jew agħmel kont b'xejn biex tiftaħ aktar karozzi, fosthom il-Porsche, u żżommhom fil-garaxx tiegħek.",
+    "it": "Guidi ovunque sull'isola con W, A, S e D, acceleri con Shift e fai drift con Space. E per scendere e prendere qualsiasi auto per strada, R se resti bloccato e M per aprire la mappa e viaggiare istantaneamente ovunque, anche verso qualsiasi chiesa o cappella delle isole. Si può distruggere quasi tutto, e il gioco ammette allegramente che a volte si rompe anche lui.\nÈ pieno di piccoli dettagli maltesi: l'autoradio con ONE Radio, Calypso e 89.7 Bay, le feste di paese che seguono il calendario 2026 della Chiesa con campane e processioni, e le comunicazioni radio della polizia in maltese. Gioca subito come ospite, oppure crea un account gratuito per sbloccare altre auto, tra cui la Porsche, e tenerle nel tuo garage."
+   },
+   "figure": {
+    "src": "article-img/streets-of-malta-browser-game-drive-malta/village.jpg",
+    "alt": {
+     "en": "A Maltese village street in Streets of Malta, with a parish church, a gallarija and parked cars",
+     "mt": "Triq ta' raħal Malti fi Streets of Malta, b'knisja parrokkjali, gallarija u karozzi pparkjati",
+     "it": "Una strada di paese maltese in Streets of Malta, con chiesa parrocchiale, gallarija e auto parcheggiate"
+    },
+    "credit": {
+     "author": "Streets of Malta",
+     "url": "https://streetsofmalta.com/"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Credit where it is due",
+    "mt": "Kreditu lil min jistħoqqlu",
+    "it": "Merito a chi lo merita"
+   },
+   "intro": {
+    "en": "Streets of Malta is the work of Joey van Koningsbruggen, who shared it with Malta's Reddit community under the title \"Vibe coding Malta as an open world game\", meaning he builds much of it by describing what he wants to AI tools. The map comes from OpenStreetMap and the hills and valleys from the Planning Authority's 2018 terrain model, and he has been adding Maltese balconies, doors, shopfronts and street furniture one piece at a time. He says it is only about 45% done.\nWhat makes it special is that he builds it with players. There is a public feedback board where anyone can report a bug, correct a road, suggest a building or a car and vote on ideas, and recent ones include making traffic feel more like Malta and fixing a roundabout on the way to Rabat. If you spot your own street, tell him. It is a lovely gift to the island, made for fun and free for everyone.",
+    "mt": "Streets of Malta hija xogħol Joey van Koningsbruggen, li qasamha mal-komunità ta' Malta fuq Reddit bit-titlu \"Vibe coding Malta as an open world game\", jiġifieri jibni ħafna minnha billi jiddeskrivi lil għodod tal-AI x'irid. Il-mappa ġejja minn OpenStreetMap u l-għoljiet u l-widien mill-mudell tat-terren tal-2018 tal-Awtorità tal-Ippjanar, u qed iżid gallariji, bibien, ħwienet u għamara tat-triq Maltin biċċa biċċa. Jgħid li għadha madwar 45% biss lesta.\nDak li jagħmilha speċjali huwa li jibniha mal-plejers. Hemm bord pubbliku tal-feedback fejn kulħadd jista' jirrapporta bug, jikkoreġi triq, jissuġġerixxi bini jew karozza u jivvota fuq ideat, u fost l-aħħar wieħed hemm li t-traffiku jħossu aktar bħal ta' Malta u li jissewwa roundabout fit-triq lejn ir-Rabat. Jekk tara t-triq tiegħek, għidlu. Huwa rigal sabiħ għall-gżira, magħmul għall-pjaċir u b'xejn għal kulħadd.",
+    "it": "Streets of Malta è opera di Joey van Koningsbruggen, che l'ha condiviso con la comunità maltese su Reddit con il titolo \"Vibe coding Malta as an open world game\": gran parte del gioco nasce descrivendo agli strumenti di IA ciò che vuole. La mappa viene da OpenStreetMap, colline e valli dal modello del terreno 2018 della Planning Authority, e lui aggiunge gallarija, porte, vetrine e arredo urbano maltesi un pezzo alla volta. Dice di essere solo al 45% circa.\nCiò che lo rende speciale è che lo costruisce insieme ai giocatori. C'è una bacheca pubblica dove chiunque può segnalare un bug, correggere una strada, proporre un edificio o un'auto e votare le idee, e tra le ultime ci sono un traffico più simile a quello maltese e una rotonda da sistemare sulla strada per Rabat. Se riconosci la tua via, diglielo. È un bel regalo all'isola, fatto per divertimento e gratuito per tutti."
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Play Streets of Malta",
+      "mt": "Ilgħab Streets of Malta",
+      "it": "Gioca a Streets of Malta"
+     },
+     "url": "https://streetsofmalta.com/"
+    },
+    {
+     "label": {
+      "en": "Feedback board and roadmap",
+      "mt": "Bord tal-feedback u roadmap",
+      "it": "Bacheca feedback e roadmap"
+     },
+     "url": "https://github.com/Koningsbruggen/Streets-of-Malta"
+    },
+    {
+     "label": {
+      "en": "Instagram",
+      "mt": "Instagram",
+      "it": "Instagram"
+     },
+     "url": "https://www.instagram.com/streetsofmaltagame"
+    },
+    {
+     "label": {
+      "en": "Discord",
+      "mt": "Discord",
+      "it": "Discord"
+     },
+     "url": "https://discord.gg/UJsGZQKXuB"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Before you go for a spin",
+    "mt": "Qabel ma toħroġ għal sewqa",
+    "it": "Prima di partire"
+   },
+   "intro": {
+    "en": "It runs best on a laptop or desktop with a keyboard; phone controls are still being improved. Turn the sound on for the radio and the church bells. And if you drive like the game lets you, remember the real roads on New Year's Eve are a different matter: leave the drifting to the browser and get home safely.",
+    "mt": "Taħdem l-aħjar fuq laptop jew desktop b'keyboard; il-kontrolli tal-mowbajl għadhom qed jitjiebu. Ixgħel il-ħoss għar-radju u l-qniepen. U jekk issuq kif tħallik il-logħba, ftakar li t-toroq veri lejlet l-Ewwel tas-Sena huma ħaġa oħra: ħalli d-drifting għall-browser u wasal id-dar sigur.",
+    "it": "Funziona meglio su portatile o desktop con tastiera; i controlli da telefono sono ancora in miglioramento. Accendi l'audio per la radio e le campane. E se guidi come ti permette il gioco, ricorda che le strade vere a Capodanno sono un'altra cosa: lascia il drifting al browser e torna a casa sano e salvo."
+   }
+  }
+ ],
+ "outro": {
+  "en": "Screens from Streets of Malta, captured on 29 December 2026. CompareMalta.ai has no connection with the game and was not paid to write about it; we just liked it a lot.",
+  "mt": "Skrins minn Streets of Malta, meħuda fid-29 ta' Diċembru 2026. CompareMalta.ai m'għandu l-ebda rabta mal-logħba u ma tħallasx biex jikteb dwarha; sempliċement għoġbitna ħafna.",
+  "it": "Schermate da Streets of Malta, catturate il 29 dicembre 2026. CompareMalta.ai non ha legami con il gioco e non è stato pagato per scriverne; ci è semplicemente piaciuto molto."
+ },
+ "sources": [
+  {
+   "name": "Streets of Malta",
+   "url": "https://streetsofmalta.com/"
+  },
+  {
+   "name": "Streets of Malta feedback board on GitHub",
+   "url": "https://github.com/Koningsbruggen/Streets-of-Malta"
+  },
+  {
+   "name": "Malta Haber: Malta sokak sokak bilgisayar oyunu oluyor",
+   "url": "https://www.maltahaber.com/teknoloji/malta-sokak-sokak-bilgisayar-oyunu-oluyor-adanin-her-yerinde-sanal-araba-surulebiliyor/"
+  }
+ ]
+}
