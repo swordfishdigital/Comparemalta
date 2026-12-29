@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:37:33+00:00",
+ "updated": "2026-12-29T20:59:40+00:00",
  "items": [
   {
    "id": "fd56cca4848f",
@@ -57,17 +57,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/409c32bffcef03cb1412f982fb545a3dd2f3ed4b-1798562841-93303a56-1920x1280.jpg"
   },
   {
-   "id": "c3bc63cedd17",
-   "title": "BOV suspends new fees, extends opening hours after data breach",
-   "url": "https://newsbook.com.mt/en/bov-suspends-new-fees-extends-opening-hours-after-data-breach/",
-   "source": "Newsbook",
-   "published": "2026-12-29T16:47:05+00:00",
-   "summary": "Bank of Valletta announced that 15 of its branches will be open until 6pm tomorrow and that payments of salaries and pensions are being prioritised in the wake of a data breach and the suspension of its internet and mobi",
-   "image": "news-img/c3bc63cedd17.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/03180811/cekk-218x150.jpg"
-  },
-  {
    "id": "12e971ecdf59",
    "title": "Maltese Artist Showcases Late Father’s Hand-Drawn Logos In Tribute To Human Creativity",
    "url": "https://lovinmalta.com/news/local/maltese-artist-showcases-late-fathers-hand-drawn-logos-in-tribute-to-human-creativity/",
@@ -101,17 +90,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/jakub-zerdzicki-LtsCX4MBKpU-unsplash-scaled.jpg"
   },
   {
-   "id": "3e61b851efa8",
-   "title": "SME Chamber calls for suspension of new cheque rules and fees",
-   "url": "https://newsbook.com.mt/en/sme-chamber-calls-for-suspension-of-new-cheque-rules-and-fees/",
-   "source": "Newsbook",
-   "published": "2026-12-29T16:08:07+00:00",
-   "summary": "The Malta Chamber of SMEs is calling on banks to suspend new tariffs and fees related to the processing of cheques and for the Central Bank of Malta to suspend the implementation of a new directive governing their use as",
-   "image": "news-img/3e61b851efa8.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/03180811/cekk.jpg"
-  },
-  {
    "id": "7f16fef4c078",
    "title": "Suffered a security incident? Where do you start?",
    "url": "https://timesofmalta.com/article/suffered-security-incident-start.1139210",
@@ -132,17 +110,6 @@
    "image": "news-img/3222b5d83806.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/f9fda84fc74c3cb65e7f69b2666527ae57775ae4-1798558561-76c75662-1920x1280.jpg"
-  },
-  {
-   "id": "0ece8fa64d1d",
-   "title": "Vatican shares photos of new papal puppy Max",
-   "url": "https://newsbook.com.mt/en/vatican-shares-photos-of-new-papal-puppy-max/",
-   "source": "Newsbook",
-   "published": "2026-12-29T15:26:00+00:00",
-   "summary": "The Vatican has confirmed that the papal household is caring for a puppy called Max, days after photos showing a dog travelling in the papal motorcade attracted considerable attention and sparked various rumours.\nThe pos",
-   "image": "news-img/0ece8fa64d1d.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/29162523/vatican-max-2-746x420.jpeg"
   },
   {
    "id": "7429b3e7fa52",
@@ -222,17 +189,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/110867ee75f30627527580522ec8ad3e589d21d3-1798554459-f8c95fe9-1920x1280.jpg"
   },
   {
-   "id": "be6b536cba9a",
-   "title": "Il-Kollettiv welcomes growing number of resident associations",
-   "url": "https://newsbook.com.mt/en/il-kollettiv-welcomes-growing-number-of-resident-associations/",
-   "source": "Newsbook",
-   "published": "2026-12-29T14:21:54+00:00",
-   "summary": "Il-Kollettiv has welcomed the growing number of residents’ associations in Malta in recent years, stressing that their efforts were already bearing fruit.\nThe post Il-Kollettiv welcomes growing number of resident associa",
-   "image": "news-img/be6b536cba9a.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/29151927/2026-04-11-14-14-39.jpg"
-  },
-  {
    "id": "457f2b843943",
    "title": "Malta funds heart surgery equipment in Syria and crisis centres in Ukraine",
    "url": "https://timesofmalta.com/article/malta-funds-heart-surgery-equipment-syria-crisis-centres-ukraine.1139200",
@@ -253,17 +209,6 @@
    "image": "news-img/c98185f0ce72.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T142321.281-1024x536.jpg"
-  },
-  {
-   "id": "224dc9f465fd",
-   "title": "Pensions and social benefits to be paid as scheduled",
-   "url": "https://newsbook.com.mt/en/pensions-and-social-benefits-to-be-paid-as-scheduled/",
-   "source": "Newsbook",
-   "published": "2026-12-29T13:08:57+00:00",
-   "summary": "The government confirmed that pensions and social benefit payments will go ahead as scheduled in the wake of an escalation of cyber threats targeting the financial sector and the ensuing disruptions to services offered b",
-   "image": "news-img/224dc9f465fd.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2019/10/14161302/Budget2020_BankCentrali-218x150.jpg"
   },
   {
    "id": "c04a197e288a",
@@ -319,17 +264,6 @@
    "image": "news-img/527e32d194da.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-29T121230.396-1024x536.jpg"
-  },
-  {
-   "id": "2f0f49fadc6e",
-   "title": "President appoints two new magistrates",
-   "url": "https://newsbook.com.mt/en/president-appoints-two-new-magistrates-2/",
-   "source": "Newsbook",
-   "published": "2026-12-29T11:59:11+00:00",
-   "summary": "Lawyers Claire Caruana and Nadia Attard Friggieri will be sworn in as magistrates after they were chosen among shortlisted candidates by president Myriam Spiteri Debono.\nThe post President appoints two new magistrates ap",
-   "image": "news-img/2f0f49fadc6e.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/30121159/Court-Qorti-Malta.jpg"
   },
   {
    "id": "6ec02024d4ce",
@@ -409,17 +343,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-29T114952.443-1024x536.jpg"
   },
   {
-   "id": "38cbb1bf2136",
-   "title": "Frank Fabri reappointed permanent secretary, 5 years after resigning",
-   "url": "https://newsbook.com.mt/en/fabri-reappointed-permanent-secretary-5-years-after-resigning/",
-   "source": "Newsbook",
-   "published": "2026-12-29T11:23:02+00:00",
-   "summary": "Frank Fabri has been reappointed as a permanent secretary, five years after resigning over his role in a scandal that forced the resignation of the minister he reported to, Justyne Caruana.\nThe post Frank Fabri reappoint",
-   "image": "news-img/38cbb1bf2136.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/09/25155049/Frank-Fabri-3-218x150.jpg"
-  },
-  {
    "id": "08049410ac95",
    "title": "Malta Among 26 EU Countries Calling For De-Escalation In Cuba",
    "url": "https://lovinmalta.com/news/news-international/malta-among-26-eu-countries-calling-for-de-escalation-in-cuba/",
@@ -442,17 +365,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/sasun-bughdaryan-9gB7APNSquE-unsplash-scaled.jpg"
   },
   {
-   "id": "08a8747eea4c",
-   "title": "Momentum urges Malta to condemn US attack on Cuba",
-   "url": "https://newsbook.com.mt/en/momentum-urges-malta-to-condemn-us-attack-on-cuba/",
-   "source": "Newsbook",
-   "published": "2026-12-29T10:50:32+00:00",
-   "summary": "Momentum urged Malta to explicitly condemn the unilateral military attack by the United States on Cuba, stressing that it was in violation of international law.\nThe post Momentum urges Malta to condemn US attack on Cuba ",
-   "image": "news-img/08a8747eea4c.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/29062041/14545368.jpg"
-  },
-  {
    "id": "b3ec630653b1",
    "title": "Roberta Metsola Named Among Italian Newspaper’s Women Of The Year For Third Time",
    "url": "https://lovinmalta.com/news/local/roberta-metsola-named-among-italian-newspapers-women-of-the-year-for-third-time/",
@@ -462,17 +374,6 @@
    "image": "news-img/b3ec630653b1.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T112147.572-1024x536.jpg"
-  },
-  {
-   "id": "e691fbb8bfee",
-   "title": "Central Bank steps in to help banks amid rising cyber threats",
-   "url": "https://newsbook.com.mt/en/central-bank-steps-in-to-help-banks-amid-rising-cyber-threats/",
-   "source": "Newsbook",
-   "published": "2026-12-29T10:29:36+00:00",
-   "summary": "The Central Bank of Malta (CBM) confirmed on Tuesday that it was assisting Malta’s banking system in effecting critical payments like salaries and pensions in the face of the recent escalation of cybersecurity threats en",
-   "image": "news-img/e691fbb8bfee.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2019/10/14161302/Budget2020_BankCentrali.jpg"
   },
   {
    "id": "556a592c3ce6",
@@ -506,17 +407,6 @@
    "image": "news-img/e3cd41df4105.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-29T105646.468-1024x536.jpg"
-  },
-  {
-   "id": "44cb9a6187d2",
-   "title": "Fast ferry operations suspended in Sliema",
-   "url": "https://newsbook.com.mt/en/fast-ferry-operations-suspended-in-sliema/",
-   "source": "Newsbook",
-   "published": "2026-12-29T09:53:58+00:00",
-   "summary": "Fast ferry services have been suspended in Sliema due to unfavourable sea conditions, Gozo Highspeed announced.\nThe post Fast ferry operations suspended in Sliema appeared first on Newsbook.",
-   "image": "news-img/44cb9a6187d2.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26141505/budget-2027-ghawdex-trasport-fast-ferry-gozo-1.jpg"
   },
   {
    "id": "844ef854e54c",
@@ -572,116 +462,6 @@
    "image": "news-img/3ff3c5d370fb.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/stephen-montefort-charles-e1798111379686.jpg"
-  },
-  {
-   "id": "262494262789",
-   "title": "L-Istrina bov piggy bank campaign enters its final stage",
-   "url": "https://newsbook.com.mt/en/l-istrina-bov-piggy-bank-campaign-enters-its-final-stage/",
-   "source": "Newsbook Business",
-   "published": "2026-12-16T11:35:57+00:00",
-   "summary": "President of Malta visits BOV Centre as employees volunteer to count donations\nThe post L-Istrina bov piggy bank campaign enters its final stage appeared first on Newsbook.",
-   "image": "news-img/262494262789.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/16122052/BOV-IMG-3-603x420.jpg"
-  },
-  {
-   "id": "8a9afc63e561",
-   "title": "BOV puts customer dignity at the heart of dementia support",
-   "url": "https://newsbook.com.mt/en/bov-puts-customer-dignity-at-the-heart-of-dementia-support/",
-   "source": "Newsbook Business",
-   "published": "2026-12-14T17:32:09+00:00",
-   "summary": "Forty-two Bank of Valletta (BOV) employees took part in two dementia awareness sessions delivered in partnership with the Malta Dementia Society.\nThe post BOV puts customer dignity at the heart of dementia support appear",
-   "image": "news-img/8a9afc63e561.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14182241/PR-Image-04-1-747x420.jpg"
-  },
-  {
-   "id": "fc87b5158292",
-   "title": "Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headquarters",
-   "url": "https://newsbook.com.mt/en/atlas-insurance-supports-refurbishment-of-din-l-art-helwas-valletta-headquarters/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T14:18:35+00:00",
-   "summary": "Atlas Insurance directors recently joined Din l-Art Ħelwa in marking the completion of refurbishment works at its premises in Valletta.\nThe post Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headqu",
-   "image": "news-img/fc87b5158292.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09151249/PR-Atlas-Insurance.jpg"
-  },
-  {
-   "id": "e87284d8a84e",
-   "title": "APS highlights strength of relationship banking for Maltese businesses",
-   "url": "https://newsbook.com.mt/en/aps-highlights-strength-of-relationship-banking-for-maltese-businesses/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T10:03:16+00:00",
-   "summary": "APS Bank has reported significant growth across its commercial banking business, with business lending and business deposits\nThe post APS highlights strength of relationship banking for Maltese businesses appeared first ",
-   "image": "news-img/e87284d8a84e.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09110212/20260616-MAR-PR-69-APS-highlights-strength-of-relationship-banking-for-Maltese-businesses.jpg"
-  },
-  {
-   "id": "16ef2d029993",
-   "title": "Fenech & Fenech and Fenlex launch the Innovation Lab to build the future of Maltese legal and professional services",
-   "url": "https://newsbook.com.mt/en/fenech-fenech-and-fenlex-launch-the-innovation-lab-to-build-the-future-of-maltese-legal-and-professional-services/",
-   "source": "Newsbook Business",
-   "published": "2026-12-09T08:55:31+00:00",
-   "summary": "Fenech & Fenech Advocates and Fenlex have launched the Innovation Lab, a dedicated team of lawyers, professionals, software engineers and technologists that manages, designs and builds operational and legal technology de",
-   "image": "news-img/16ef2d029993.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09095444/sasun-bughdaryan-zbQ5UaREHx4-unsplash-scaled.jpg"
-  },
-  {
-   "id": "d6a7a929c736",
-   "title": "SiGMA Group lays off around 200 employees worldwide, including in Malta",
-   "url": "https://newsbook.com.mt/en/sigma-group-lays-off-around-200-employees-worldwide-including-in-malta/",
-   "source": "Newsbook Business",
-   "published": "2026-12-07T16:06:06+00:00",
-   "summary": "SiGMA Group has laid off around 200 employees worldwide, including a number of staff in Malta, in a global restructuring announced just weeks before Christmas, Newsbook Malta is informed. \nThe post SiGMA Group lays off a",
-   "image": "news-img/d6a7a929c736.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/01123008/SiGMA-Euro-Med-MMH-6-scaled.jpg"
-  },
-  {
-   "id": "45febfb470f5",
-   "title": "BOV named The Banker’s Bank of the Year 2026 for Malta",
-   "url": "https://newsbook.com.mt/en/bov-named-the-bankers-bank-of-the-year-2026-for-malta/",
-   "source": "Newsbook Business",
-   "published": "2026-12-04T15:51:54+00:00",
-   "summary": "Bank of Valletta has been named Bank of The Year 2026 for Malta by The Banker, the international banking publication of the Financial Times Group.\nThe post BOV named The Banker’s Bank of the Year 2026 for Malta appeared ",
-   "image": "news-img/45febfb470f5.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04164348/Pr-BOV-Bank-of-the-year-awards.jpg"
-  },
-  {
-   "id": "ab2cbc59bb38",
-   "title": "Farsons announces Chairman’s planned retirement and succession",
-   "url": "https://newsbook.com.mt/en/farsons-announces-chairmans-planned-retirement-and-succession/",
-   "source": "Newsbook Business",
-   "published": "2026-12-03T07:02:35+00:00",
-   "summary": "The Board has appointed Mr David Valenzia as Chairman-designate. \nThe post Farsons announces Chairman’s planned retirement and succession appeared first on Newsbook.",
-   "image": "news-img/ab2cbc59bb38.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/03075955/Simonds-Farsons-Chairman.jpg"
-  },
-  {
-   "id": "6f20567905d8",
-   "title": "IOM Malta trains 141 fleet operators, couriers and drivers",
-   "url": "https://newsbook.com.mt/en/iom-malta-trains-141-fleet-operators-couriers-and-drivers/",
-   "source": "Newsbook Business",
-   "published": "2026-12-02T09:23:29+00:00",
-   "summary": "The International Organisation for Migration (IOM), the UN Migration Agency, has completed a year-long programme supported by the Bolt Urban Fund to improve the integration of migrant workers in Malta’s ride-hailing and ",
-   "image": "news-img/6f20567905d8.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02102045/20261116_105512.jpg"
-  },
-  {
-   "id": "9d5608c60ae7",
-   "title": "Silvio Debono receives Lifetime Achievement Award for contribution to Malta’s tourism industry",
-   "url": "https://newsbook.com.mt/en/silvio-debono-receives-lifetime-achievement-award-for-contribution-to-maltas-tourism-industry/",
-   "source": "Newsbook Business",
-   "published": "2026-11-27T09:19:21+00:00",
-   "summary": "db Group Founder and Chairman Silvio Debono has received the MARE NOSTRUM Lifetime Achievement Award at the Mediterranean Tourism Awards 2026, in recognition of more than four decades of entrepreneurship and investment i",
-   "image": "news-img/9d5608c60ae7.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/27095040/Silvio-Debono-award.jpeg"
   }
  ]
 }
