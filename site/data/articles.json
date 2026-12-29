@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-29T00:51:41+00:00",
+ "updated": "2026-12-29T06:28:09+00:00",
  "items": [
+  {
+   "slug": "basis-points-currency-exchange-wise-wamo-calculator",
+   "date": "2026-12-29T06:30:00+00:00",
+   "topic": {
+    "en": "Money",
+    "mt": "Flus",
+    "it": "Soldi"
+   },
+   "title": {
+    "en": "Why 10 basis points matter when you change money, with live Wise and wamo calculators",
+    "mt": "Għaliex 10 basis points jgħoddu meta tbiddel il-flus, b'kalkolaturi live ta' Wise u wamo",
+    "it": "Perché 10 punti base contano quando cambi valuta, con i calcolatori live di Wise e wamo"
+   },
+   "summary": {
+    "en": "A basis point is 0.01%. Ten of them are €1 on every €1,000: nothing on a holiday, real money for a business paying invoices abroad. What changing money really costs in Malta, with Wise's converter for individuals and wamo's FX calculator for businesses built into the article.",
+    "mt": "Basis point huwa 0.01%. Għaxra minnhom huma €1 fuq kull €1,000: xejn fuq vaganza, flus veri għal negozju li jħallas fatturi barra. Kemm verament jiswa l-bdil tal-flus f'Malta, bil-konvertitur ta' Wise għall-individwi u l-kalkolatur FX ta' wamo għan-negozji mdaħħla fl-artiklu.",
+    "it": "Un punto base è lo 0,01%. Dieci valgono 1 € ogni 1.000 €: niente in vacanza, soldi veri per un'azienda che paga fatture all'estero. Quanto costa davvero cambiare valuta a Malta, con il convertitore Wise per i privati e il calcolatore cambi di wamo per le aziende inseriti nell'articolo."
+   },
+   "hero_image": "article-img/basis-points-currency-exchange-wise-wamo-calculator/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Patricia Van Der Boer"
+  },
   {
    "slug": "malta-most-beautiful-buildings-history",
    "date": "2026-12-28T14:30:00+00:00",

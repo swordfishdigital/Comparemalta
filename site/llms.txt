@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-29T00:16:32+00:00
+Last updated: 2026-12-29T06:28:38+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [Why 10 basis points matter when you change money, with live Wise and wamo calculators](https://comparemalta.ai/en/articles/basis-points-currency-exchange-wise-wamo-calculator/) (2026-12-29)
 - [Malta's 10 most beautiful buildings and the stories behind them](https://comparemalta.ai/en/articles/malta-most-beautiful-buildings-history/) (2026-12-28)
 - [Where Malta eats this week: 4 new MICHELIN picks (28 December)](https://comparemalta.ai/en/articles/where-malta-eats-this-week-2026-12-28/) (2026-12-28)
 - [Malta Stock Exchange in 2026: the 20 best-performing shares, their size and their sectors](https://comparemalta.ai/en/articles/malta-stock-exchange-best-performing-shares-2026/) (2026-12-28)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Rice, mince, beef, chicken, eggs: Malta's 7 big supermarkets compared on price and quality](https://comparemalta.ai/en/articles/malta-supermarket-staples-price-check/) (2026-12-07)
 - [Malta's 8 best insurers to buy from online, compared](https://comparemalta.ai/en/articles/malta-digital-insurance-compared/) (2026-12-06)
 - [10 films and 10 series to watch this winter, starting with a Maltese one](https://comparemalta.ai/en/articles/what-to-watch-10-films-10-series/) (2026-12-04)
-- [Malta's 20 biggest foreign communities and the news sites they read](https://comparemalta.ai/en/articles/malta-foreign-communities-news/) (2026-12-04)
