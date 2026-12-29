@@ -4,6 +4,8 @@ Gli attacchi informatici contro le istituzioni finanziarie sono in aumento, in E
 
 ## Per te: cinque mosse
 
+![Lista del piano B: cinque mosse per te e cinque per la tua impresa](https://comparemalta.ai/article-img/bank-outage-plan-b-malta-personal-business/checklist.jpg)
+
 1. **1. Un secondo conto altrove** (Fallo per primo), : Se stipendio, risparmi e bollette sono tutti nella stessa banca, un blocco lì spegne tutta la tua vita finanziaria. Apri un secondo conto in una banca diversa o in un'app autorizzata, tienici qualche settimana di spese e imposta il telefono per pagare con la sua carta. Oggi si apre online in pochi minuti e molte app sono gratuite. La nostra guida confronta le banche maltesi e le app che funzionano qui.
 
 2. **2. Due carte, due emittenti** (Basta un minuto), : In alcuni blocchi si fermano solo app e sito e le carte funzionano; negli incidenti più seri possono fermarsi anche carte, bancomat e terminali nei negozi. Porta almeno una carta di un altro emittente, meglio se su un circuito diverso (una Visa, una Mastercard), e aggiungile entrambe ad Apple Pay o Google Pay, così un portafoglio perso non diventa una seconda crisi.

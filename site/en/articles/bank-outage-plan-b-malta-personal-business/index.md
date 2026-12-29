@@ -4,6 +4,8 @@ Cyberattacks on financial institutions are rising, in Europe and in Malta, and o
 
 ## For you: five moves
 
+![Plan B checklist: five moves for you and five for your business](https://comparemalta.ai/article-img/bank-outage-plan-b-malta-personal-business/checklist.jpg)
+
 1. **1. A second account somewhere else** (Do this first), : If your salary, savings and bills all sit in one bank, a shutdown there switches off your whole financial life. Open a second account at a different bank or a licensed app, keep a few weeks of spending in it, and set your phone up to pay with its card. Opening one online takes minutes now, and most of the apps are free. Our account guide compares Malta's banks and the apps that work here.
 
 2. **2. Two cards, two issuers** (Takes a minute), : In some outages only the app and website go down and cards keep working; in more serious incidents, cards, ATMs and shop terminals can stop too. Carry at least one card from a different issuer, ideally on a different network (one Visa, one Mastercard), and add both to Apple Pay or Google Pay so a lost wallet is not a second crisis.

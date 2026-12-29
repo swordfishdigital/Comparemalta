@@ -4,6 +4,8 @@ L-attakki ċibernetiċi fuq istituzzjonijiet finanzjarji qed jiżdiedu, fl-Ewrop
 
 ## Għalik: ħames passi
 
+![Lista tal-Pjan B: ħames passi għalik u ħamsa għan-negozju](https://comparemalta.ai/article-img/bank-outage-plan-b-malta-personal-business/checklist.jpg)
+
 1. **1. Kont ieħor f'post ieħor** (Agħmel dan l-ewwel), : Jekk is-salarju, it-tfaddil u l-kontijiet kollha tiegħek huma f'bank wieħed, għeluq hemmhekk jitfi l-ħajja finanzjarja kollha tiegħek. Iftaħ kont ieħor f'bank differenti jew f'app liċenzjata, żomm fih ftit ġimgħat ta' nfiq, u ssettja l-mowbajl biex iħallas bil-karta tiegħu. Illum tiftaħ wieħed online f'ftit minuti, u l-biċċa l-kbira tal-apps huma b'xejn. Il-gwida tagħna tal-kontijiet tqabbel il-banek ta' Malta u l-apps li jaħdmu hawn.
 
 2. **2. Żewġ karti, żewġ emittenti** (Tieħu minuta), : F'xi qtugħ jaqgħu biss l-app u l-websajt u l-karti jibqgħu jaħdmu; f'inċidenti aktar serji, jistgħu jieqfu wkoll il-karti, l-ATMs u t-terminals tal-ħwienet. Erfa' mill-inqas karta waħda minn emittent ieħor, preferibbilment fuq netwerk differenti (Visa waħda, Mastercard waħda), u żid it-tnejn ma' Apple Pay jew Google Pay biex portmoni mitluf ma jsirx kriżi oħra.
