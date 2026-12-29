@@ -1,18 +1,18 @@
 # Your money's Plan B: 5 moves for you and 5 for your business before the next bank outage
 
-BOV took its app and website offline three times in five days, and APS paused services too. No panic needed, but a Plan B is cheap: a second account, two cards, a little cash and gold at home, and for merchants a second POS from a different provider.
+Cyberattacks on financial institutions are rising, in Europe and in Malta, and online banking can be paused at short notice. No panic needed, but a Plan B is cheap: a second account, two cards, a little cash and gold at home, and for merchants a second POS from a different provider.
 
 ## For you: five moves
 
 1. **1. A second account somewhere else** (Do this first), : If your salary, savings and bills all sit in one bank, a shutdown there switches off your whole financial life. Open a second account at a different bank or a licensed app, keep a few weeks of spending in it, and set your phone up to pay with its card. Opening one online takes minutes now, and most of the apps are free. Our account guide compares Malta's banks and the apps that work here.
 
-2. **2. Two cards, two issuers** (Takes a minute), : During the latest shutdown BOV's cards kept working while its app and website were down, but in February 2019 a cyberattack took the bank's cards, ATMs and shop terminals offline too. Carry at least one card from a different issuer, ideally on a different network (one Visa, one Mastercard), and add both to Apple Pay or Google Pay so a lost wallet is not a second crisis.
+2. **2. Two cards, two issuers** (Takes a minute), : In some outages only the app and website go down and cards keep working; in more serious incidents, cards, ATMs and shop terminals can stop too. Carry at least one card from a different issuer, ideally on a different network (one Visa, one Mastercard), and add both to Apple Pay or Google Pay so a lost wallet is not a second crisis.
 
 3. **3. A few days of cash** (Low tech), : Keep enough cash at home for a few days of food, fuel and a pharmacy run, in small notes. Cash is the one payment method that does not depend on a data centre, and small businesses that cannot take cards will still take it. Do not keep large sums at home: a few days is the point, not a bank in a drawer.
 
 4. **4. A small slice in physical gold** (Long term), : A coin or a small bar from a reputable dealer is wealth that no outage, app or password can touch. It is not a way to pay for groceries next week, and its price moves up and down, so think of it as a small slice of long-term savings, not your emergency fund. Buy from established dealers, keep the receipt, and store it somewhere safe. Our guide lists where to buy gold and silver in Malta, in person and online.
 
-5. **5. An offline list, and zero trust in callers** (Stay safe), : Write down, on paper, your bank's official phone number, your IBANs, and the bills and direct debits due this month, and download your latest statements. Then remember the rule BOV repeated this week: no bank will ever ask for your password, PIN or one-time code. Outages are when fake 'bank staff' call or text offering to restore your access. Hang up and call the number on your card.
+5. **5. An offline list, and zero trust in callers** (Stay safe), : Write down, on paper, your bank's official phone number, your IBANs, and the bills and direct debits due this month, and download your latest statements. Then remember the rule every bank repeats: no bank will ever ask for your password, PIN or one-time code. Outages are when fake 'bank staff' call or text offering to restore your access. Hang up and call the number on your card.
 
 ## For your business: five moves
 
@@ -30,6 +30,6 @@ BOV took its app and website offline three times in five days, and APS paused se
 
 ## If your bank goes down today
 
-Based on announcements by Bank of Valletta, APS Bank and the MFSA as reported by the Maltese press up to 29 December 2026. This is general information, not financial advice. wamo supported this guide and had no say in its content.
+Based on statements by the MFSA and reports in the Maltese press up to 29 December 2026. This is general information, not financial advice. wamo supported this guide and had no say in its content.
 
-Sources: [The Shift News: BOV suspends online banking for third time in five days](https://theshiftnews.com/2026/12/28/bov-suspends-online-banking-for-third-time-in-five-days/), [Malta News Agency: Malta banks on high alert after cyberattacks disrupt services](https://www.maltanewsagency.com/2026/12/malta-banks-on-high-alert-after-cyberattacks-disrupt-services/), [The Malta Independent: APS Bank and BOV hit by outages amid cyber threats](https://www.independent.com.mt/articles/2026-12-24/local/APS-Bank-and-BOV-hit-by-outages-amid-cyber-threats-6736295746), [TVM News: MFSA had warned banks about the threat](https://tvmnews.mt/en/news/cyberattacks-this-month-mfsa-had-warned-banks-about-the-threat/), [MaltaToday: BOV shuts down operations following cyber attack (2019)](https://www.maltatoday.com.mt/news/national/92964/bank_of_valletta_shuts_down_operations_following_cyber_attack)
+Sources: [TVM News: cyberattacks this month, MFSA had warned banks about the threat](https://tvmnews.mt/en/news/cyberattacks-this-month-mfsa-had-warned-banks-about-the-threat/), [Malta News Agency: Malta banks on high alert after cyberattacks](https://www.maltanewsagency.com/2026/12/malta-banks-on-high-alert-after-cyberattacks-disrupt-services/)
