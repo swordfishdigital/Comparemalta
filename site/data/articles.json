@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-30T06:28:05+00:00",
+ "updated": "2026-12-30T08:27:48+00:00",
  "items": [
+  {
+   "slug": "bank-outage-plan-b-malta-personal-business",
+   "date": "2026-12-30T08:30:00+00:00",
+   "topic": {
+    "en": "Banking",
+    "mt": "Banek",
+    "it": "Banche"
+   },
+   "title": {
+    "en": "Online banking outage or cyber attack on banks? Your money's Plan B: 5 moves for you, 5 for your business",
+    "mt": "Qtugħ tal-online banking jew attakk ċibernetiku fuq il-banek? Il-Pjan B ta' flusek: 5 passi għalik, 5 għan-negozju",
+    "it": "Online banking bloccato o attacco informatico alle banche? Il piano B dei tuoi soldi: 5 mosse per te, 5 per la tua impresa"
+   },
+   "summary": {
+    "en": "Online banking down? Card payments or POS not working? Cyberattacks on banks are rising, in Europe and in Malta, and a bank outage can come at short notice. No panic needed, but a Plan B is cheap: a second account, two cards, a little cash and gold at home, and for merchants a second POS from a different provider.",
+    "mt": "L-attakki ċibernetiċi fuq istituzzjonijiet finanzjarji qed jiżdiedu, fl-Ewropa u f'Malta, u l-online banking jista' jitwaqqaf mingħajr wisq avviż. M'hemmx bżonn paniku, imma Pjan B jiswa ftit: kont ieħor, żewġ karti, ftit kontanti u deheb id-dar, u għan-negozjanti POS ieħor minn fornitur differenti.",
+    "it": "Gli attacchi informatici contro le istituzioni finanziarie sono in aumento, in Europa e a Malta, e l'online banking può essere sospeso con poco preavviso. Niente panico, ma un piano B costa poco: un secondo conto, due carte, un po' di contanti e oro in casa e, per i commercianti, un secondo POS di un altro fornitore."
+   },
+   "hero_image": "article-img/bank-outage-plan-b-malta-personal-business/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "wamo",
+    "gold": true,
+    "card": false,
+    "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=plan-b",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Apply for a wamo POS",
+     "mt": "Applika għal POS ta' wamo",
+     "it": "Richiedi un POS wamo"
+    },
+    "text": {
+     "en": "This guide is supported by wamo: the business account and POS for Malta's small businesses.",
+     "mt": "Din il-gwida hija appoġġjata minn wamo: il-kont tan-negozju u l-POS għan-negozji żgħar ta' Malta.",
+     "it": "Questa guida è sostenuta da wamo: il conto business e il POS per le piccole imprese maltesi."
+    }
+   },
+   "author": "Patricia Van Der Boer"
+  },
   {
    "slug": "streets-of-malta-browser-game-drive-malta",
    "date": "2026-12-30T06:30:00+00:00",
