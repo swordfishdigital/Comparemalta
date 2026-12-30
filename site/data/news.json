@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-30T12:32:18+00:00",
+ "updated": "2026-12-30T14:34:18+00:00",
  "items": [
+  {
+   "id": "5ff1e683d1d2",
+   "title": "Lombard Bank denies reports it is coordinating third-party sale of NDSF stake",
+   "url": "https://newsbook.com.mt/en/lombard-bank-denies-reports-it-is-coordinating-third-party-sale-of-ndsf-stake/",
+   "source": "Newsbook",
+   "published": "2026-12-30T14:07:36+00:00",
+   "summary": "Lombard Bank Malta p.l.c. has dismissed recent media reports claiming that the bank or its chief executive officer are coordinating a third-party acquisition of the 49.01% shareholding held by the National Development an",
+   "image": "news-img/5ff1e683d1d2.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30150633/Lombard-Bank-MX.jpeg"
+  },
+  {
+   "id": "0a4caf9f3c8e",
+   "title": "Court upholds NGO claims on parking allocation, building heights in conservation areas",
+   "url": "https://newsbook.com.mt/en/court-upholds-ngo-claims-on-parking-allocation-building-heights-in-conservation-areas/",
+   "source": "Newsbook",
+   "published": "2026-12-30T14:06:46+00:00",
+   "summary": "In a significant victory for environmental and heritage protection, the Court of Appeal has overturned key elements of a Planning Appeals Tribunal decision concerning a four-storey block in Xagħra, Gozo, setting importan",
+   "image": "news-img/0a4caf9f3c8e.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30150523/xaghra-streetscape.jpeg"
+  },
+  {
+   "id": "8a28a6deb7ec",
+   "title": "APS Bank Reassures Customers Their Money And Data Are Safe Amid Ongoing Cyber Threats",
+   "url": "https://lovinmalta.com/news/local/aps-bank-reassures-customers-their-money-and-data-are-safe-amid-ongoing-cyber-threats/",
+   "source": "Lovin Malta",
+   "published": "2026-12-30T14:03:39+00:00",
+   "summary": "APS Bank has issued a fresh update reassuring customers that their money and data remain safe despite the ongoing wave of cyber threats affecting the banking sector. In a statement issued today, the bank confirmed that o",
+   "image": "news-img/8a28a6deb7ec.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-30T144505.531-1024x536.jpg"
+  },
+  {
+   "id": "5f00b34272e7",
+   "title": "Extended public transport for Valletta National NYE celebrations",
+   "url": "https://newsbook.com.mt/en/extended-public-transport-for-valletta-national-nye-celebrations/",
+   "source": "Newsbook",
+   "published": "2026-12-30T13:46:11+00:00",
+   "summary": "Special public transport services, extended ferry operating hours and Park & Ride facilities will be available on the night of 31 December 2026 and into the early hours of 1 January 2027 to facilitate travel to and from ",
+   "image": "news-img/5f00b34272e7.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30144444/Valletta-NYE-celebrations-2026-2-1024x683.jpeg"
+  },
+  {
+   "id": "1d24486a7654",
+   "title": "GWU Urges Public To Show Patience And Respect Towards BOV Employees Following Cybersecurity Incident",
+   "url": "https://lovinmalta.com/news/gwu-urges-public-to-show-patience-and-respect-towards-bov-employees-following-cybersecurity-incident/",
+   "source": "Lovin Malta",
+   "published": "2026-12-30T13:40:56+00:00",
+   "summary": "The General Workers’ Union (GWU) has expressed its full support for Bank of Valletta employees working tirelessly to restore normal banking services following the recent cybersecurity incident. The union praised employee",
+   "image": "news-img/1d24486a7654.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-15-1-1024x536.jpg"
+  },
+  {
+   "id": "560c10eacf2b",
+   "title": "Customer deposits and funds “perfectly safe,” APS Bank assures",
+   "url": "https://newsbook.com.mt/en/customer-deposits-and-funds-perfectly-safe-aps-bank-assures/",
+   "source": "Newsbook",
+   "published": "2026-12-30T13:33:11+00:00",
+   "summary": "APS Bank has assured its customers that their deposits and funds are “perfectly” safe amid the ongoing cyber incidents. The bank has also confirmed that some of its services remain unavailable as a precaution, including ",
+   "image": "news-img/560c10eacf2b.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26160657/20261022-MAR-PR-137-APS-Bank-to-hold-online-Market-Briefing-on-Q3-2026-results-this-Wednesday.jpg"
+  },
+  {
+   "id": "9bebda3c4c02",
+   "title": "Pharmacies open on Sunday 3 January",
+   "url": "https://newsbook.com.mt/en/pharmacies-open-on-sunday-3-january/",
+   "source": "Newsbook",
+   "published": "2026-12-30T13:20:12+00:00",
+   "summary": "On Sunday 3 January 2027, the mobile blood donation unit will be located at Iklin next to the parish church from 8:30am till 1:00pm. If you feel healthy, kindly get your ID card and donate blood.\nThe post Pharmacies open",
+   "image": "news-img/9bebda3c4c02.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2023/12/22140819/Spizeriji-Pharmacy-1024x683.jpg"
+  },
+  {
+   "id": "f7bc37fa3a74",
+   "title": "How Malta became the EU’s iGaming capital and what it means for players",
+   "url": "https://timesofmalta.com/article/malta-eu-igaming-capital-means-players-a2.1139240",
+   "source": "Times of Malta",
+   "published": "2026-12-30T12:51:00+00:00",
+   "summary": "As one of the EU’s defining gaming jurisdictions, the standards Malta sets ripple outward to players across the continent. Photo: Shutterstock",
+   "image": "news-img/f7bc37fa3a74.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/277febcf376774d7e9eaa7f28e633a64664c1cbf-1798635138-e4019c52-1920x1280.png"
+  },
   {
    "id": "190e4e756914",
    "title": "AAA Gives Nine-Year-Old Bubu A Much-Needed Makeover And Finds Him A Home | Lovin Malta",
@@ -145,17 +233,6 @@
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/02155436/gozo-channel-ferry-6.jpg"
   },
   {
-   "id": "7b17d5998990",
-   "title": "Over 50 kilos of cocaine intercepted at Malta Freeport",
-   "url": "https://newsbook.com.mt/en/over-50-kilos-of-cocaine-intercepted-at-malta-freeport/",
-   "source": "Newsbook",
-   "published": "2026-12-30T09:22:40+00:00",
-   "summary": "Fifty kilos of cocaine have been intercepted in a joint operation involving the Police, Customs, the Freeport and several other entities.\nThe post Over 50 kilos of cocaine intercepted at Malta Freeport appeared first on ",
-   "image": "news-img/7b17d5998990.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30092652/Image3-4-1024x540.jpeg"
-  },
-  {
    "id": "3aea3e167e91",
    "title": "Gozo Channel Travel To Become Free For Maltese And Gozitan Passengers From 1st January",
    "url": "https://lovinmalta.com/news/gozo-channel-travel-to-become-free-for-maltese-and-gozitan-passengers-from-1st-january/",
@@ -277,17 +354,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/fd50c8871e55e8b82002458763d2ccd8f47fd0a5-1798611174-45abe511-1920x1280.jpeg"
   },
   {
-   "id": "40cce9fc4f77",
-   "title": "Daily Mass and Rosary",
-   "url": "https://newsbook.com.mt/en/join-daily-online-prayer-here-mass-rosary/",
-   "source": "Newsbook",
-   "published": "2026-12-30T06:00:00+00:00",
-   "summary": "On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am. \nThe post Daily Mass and Rosary appeared first on Newsbook.",
-   "image": "news-img/40cce9fc4f77.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
-  },
-  {
    "id": "2f38fa520d13",
    "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
    "url": "https://timesofmalta.com/article/trump-hails-extremely-good-cuba-talks-world-warns-strikes.1139224",
@@ -376,28 +442,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/3a22dd4d39939d6f69c4b9216481c28183a117b9-1798609398-c693b9c3-1920x1280.jpg"
   },
   {
-   "id": "fd56cca4848f",
-   "title": "US takes heat at UN Security Council over strikes on Cuba",
-   "url": "https://timesofmalta.com/article/us-takes-heat-un-security-council-strikes-cuba.1139222",
-   "source": "Times of Malta",
-   "published": "2026-12-29T19:10:00+00:00",
-   "summary": "The United Nations Security Council holds an emergency meeting requested by Russia and China about US strikes on Cuba, at the UN Headquarters in New York on December 29, 2026. Photo: AFP",
-   "image": "news-img/fd56cca4848f.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ff319c698df5b726c1b29b520e0cd3054ef3022d-1798571516-9e7fb881-1920x1280.jpg"
-  },
-  {
-   "id": "c3bc63cedd17",
-   "title": "BOV suspends new fees, extends opening hours after data breach",
-   "url": "https://newsbook.com.mt/en/bov-suspends-new-fees-extends-opening-hours-after-data-breach/",
-   "source": "Newsbook",
-   "published": "2026-12-29T16:47:05+00:00",
-   "summary": "Bank of Valletta announced that 15 of its branches will be open until 6pm tomorrow and that payments of salaries and pensions are being prioritised in the wake of a data breach and the suspension of its internet and mobi",
-   "image": "news-img/c3bc63cedd17.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/03180811/cekk-218x150.jpg"
-  },
-  {
    "id": "12e971ecdf59",
    "title": "Maltese Artist Showcases Late Father’s Hand-Drawn Logos In Tribute To Human Creativity",
    "url": "https://lovinmalta.com/news/local/maltese-artist-showcases-late-fathers-hand-drawn-logos-in-tribute-to-human-creativity/",
@@ -418,28 +462,6 @@
    "image": "news-img/68dea9519213.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/jakub-zerdzicki-LtsCX4MBKpU-unsplash-scaled.jpg"
-  },
-  {
-   "id": "3e61b851efa8",
-   "title": "SME Chamber calls for suspension of new cheque rules and fees",
-   "url": "https://newsbook.com.mt/en/sme-chamber-calls-for-suspension-of-new-cheque-rules-and-fees/",
-   "source": "Newsbook",
-   "published": "2026-12-29T16:08:07+00:00",
-   "summary": "The Malta Chamber of SMEs is calling on banks to suspend new tariffs and fees related to the processing of cheques and for the Central Bank of Malta to suspend the implementation of a new directive governing their use as",
-   "image": "news-img/3e61b851efa8.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/03180811/cekk.jpg"
-  },
-  {
-   "id": "0ece8fa64d1d",
-   "title": "Vatican shares photos of new papal puppy Max",
-   "url": "https://newsbook.com.mt/en/vatican-shares-photos-of-new-papal-puppy-max/",
-   "source": "Newsbook",
-   "published": "2026-12-29T15:26:00+00:00",
-   "summary": "The Vatican has confirmed that the papal household is caring for a puppy called Max, days after photos showing a dog travelling in the papal motorcade attracted considerable attention and sparked various rumours.\nThe pos",
-   "image": "news-img/0ece8fa64d1d.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/29162523/vatican-max-2-746x420.jpeg"
   },
   {
    "id": "6dc4175050b4",
@@ -473,28 +495,6 @@
    "image": "news-img/cd6dd5b3a7ff.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T152831.586-1024x536.jpg"
-  },
-  {
-   "id": "c98185f0ce72",
-   "title": "Watch: Malta Funds Life-Saving Medical Equipment In Syria And Winter Shelters In Ukraine",
-   "url": "https://lovinmalta.com/news/local/watch-malta-funds-life-saving-medical-equipment-in-syria-and-winter-shelters-in-ukraine/",
-   "source": "Lovin Malta",
-   "published": "2026-12-29T13:37:15+00:00",
-   "summary": "Malta is providing humanitarian assistance to children and families affected by conflict in Syria and Ukraine, funding specialised medical equipment and mobile crisis centres. Through a €130,000 contribution to the Unite",
-   "image": "news-img/c98185f0ce72.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T142321.281-1024x536.jpg"
-  },
-  {
-   "id": "6cb022905646",
-   "title": "Watch: Robert Abela Urges Young People To Apply For Youth Advisory Forum Ahead Of Deadline",
-   "url": "https://lovinmalta.com/news/local/watch-robert-abela-urges-young-people-to-apply-for-youth-advisory-forum-ahead-of-deadline/",
-   "source": "Lovin Malta",
-   "published": "2026-12-29T12:25:08+00:00",
-   "summary": "Prime Minister Robert Abela has encouraged young people aged between 16 and 35 to apply for the Youth Advisory Forum, with applications set to close tomorrow, 30th December. In a video appeal, Abela highlighted the impor",
-   "image": "news-img/6cb022905646.jpg",
-   "topic": "Politics",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T130217.228-1024x536.jpg"
   },
   {
    "id": "a2c3098a359b",
@@ -671,17 +671,6 @@
    "image": "news-img/6f20567905d8.jpg",
    "topic": "Malta",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02102045/20261116_105512.jpg"
-  },
-  {
-   "id": "9d5608c60ae7",
-   "title": "Silvio Debono receives Lifetime Achievement Award for contribution to Malta’s tourism industry",
-   "url": "https://newsbook.com.mt/en/silvio-debono-receives-lifetime-achievement-award-for-contribution-to-maltas-tourism-industry/",
-   "source": "Newsbook Business",
-   "published": "2026-11-27T09:19:21+00:00",
-   "summary": "db Group Founder and Chairman Silvio Debono has received the MARE NOSTRUM Lifetime Achievement Award at the Mediterranean Tourism Awards 2026, in recognition of more than four decades of entrepreneurship and investment i",
-   "image": "news-img/9d5608c60ae7.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/11/27095040/Silvio-Debono-award.jpeg"
   }
  ]
 }
