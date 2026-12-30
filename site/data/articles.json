@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-30T03:15:42+00:00",
+ "updated": "2026-12-30T06:28:05+00:00",
  "items": [
+  {
+   "slug": "streets-of-malta-browser-game-drive-malta",
+   "date": "2026-12-30T06:30:00+00:00",
+   "topic": {
+    "en": "Fun",
+    "mt": "Divertiment",
+    "it": "Svago"
+   },
+   "title": {
+    "en": "Streets of Malta: drive the whole island in your browser, Porsche included",
+    "mt": "Streets of Malta: issuq il-gżira kollha mill-browser, Porsche inkluż",
+    "it": "Streets of Malta: guida tutta l'isola dal browser, Porsche compresa"
+   },
+   "summary": {
+    "en": "A free open-world game that rebuilds Malta at 1:1 scale, from Dingli's radar dome to village festas with bells and processions. Nothing to install: open the site, pick a name and drive. Hats off to its maker, Joey van Koningsbruggen.",
+    "mt": "Logħba open-world b'xejn li terġa' tibni lil Malta f'daqs 1:1, mill-koppla tar-radar tad-Dingli sal-festi tar-raħal bil-qniepen u l-purċissjonijiet. M'hemm xejn x'tinstalla: iftaħ is-sit, agħżel isem u suq. Prosit lil min għamilha, Joey van Koningsbruggen.",
+    "it": "Un gioco open world gratuito che ricostruisce Malta in scala 1:1, dalla cupola radar di Dingli alle feste di paese con campane e processioni. Niente da installare: apri il sito, scegli un nome e guida. Complimenti al suo autore, Joey van Koningsbruggen."
+   },
+   "hero_image": "article-img/streets-of-malta-browser-game-drive-malta/hero.jpg",
+   "hero_credit": {
+    "author": "Streets of Malta",
+    "url": "https://streetsofmalta.com/"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Olivia Baron"
+  },
   {
    "slug": "most-expensive-homes-for-sale-malta",
    "date": "2026-12-29T10:30:00+00:00",
