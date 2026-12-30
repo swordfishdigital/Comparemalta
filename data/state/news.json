@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-30T08:27:22+00:00",
+ "updated": "2026-12-30T10:27:32+00:00",
  "items": [
+  {
+   "id": "a259d853281c",
+   "title": "Number of Palestinians killed in Gaza passes 75,000 with girl,10, among victims",
+   "url": "https://timesofmalta.com/article/number-palestinians-killed-gaza-passes-75000-girl10-among-victims.1139232",
+   "source": "Times of Malta",
+   "published": "2026-12-30T09:56:00+00:00",
+   "summary": "People carry the body of a Palestinian who was killed in a reported Israeli drone strike targeting a location in Jabalia's Saftawy neighbourhood in the northern Gaza Strip on December 26. Photo: AFP",
+   "image": "news-img/a259d853281c.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/3b61c0f189ad61e2cb106a89f56e0f1eaeb64122-1798625079-806039dc-1920x1280.png"
+  },
+  {
+   "id": "47de9c5cb004",
+   "title": "BOV makes “further progress” in payment processing, card payments restored",
+   "url": "https://newsbook.com.mt/en/bov-makes-further-progress-payment-processing-online-services-restored/",
+   "source": "Newsbook",
+   "published": "2026-12-30T09:43:13+00:00",
+   "summary": "Bank of Valletta said it has made further progress in the processing of payments and continues to introduce measures to minimise disruption to customers following the recent cybersecurity incident.\nThe post BOV makes “fu",
+   "image": "news-img/47de9c5cb004.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/08/20120336/SHARE-BUYBACK-PROGRAMME-IMG.jpg"
+  },
+  {
+   "id": "0fa64e208d78",
+   "title": "Bank of Valletta processes payrolls, but internet banking services still down",
+   "url": "https://timesofmalta.com/article/bank-valletta-processes-payrolls-internet-banking-services-still.1139231",
+   "source": "Times of Malta",
+   "published": "2026-12-30T09:34:00+00:00",
+   "summary": "People queue outside a BOV branch in Sta Venera as online services remain down for a third day. Photo: Matthew Mirabelli",
+   "image": "news-img/0fa64e208d78.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/b0c5b83e4fe27e44a9ded6bb0c5060c1ca1411bc-1798624074-9e4b9d4f-1920x1280.jpeg"
+  },
+  {
+   "id": "0bc8e12af73c",
+   "title": "Gozo Channel: Free travel for local passengers, higher fares for tourists",
+   "url": "https://newsbook.com.mt/en/gozo-channel-free-travel-for-local-passengers-higher-fares-for-tourists/",
+   "source": "Newsbook",
+   "published": "2026-12-30T09:29:21+00:00",
+   "summary": "From 1 January, eligible residents will no longer have to pay the passenger fare when travelling on the Gozo Channel, even if they are travelling in a car. Meanwhile, certain tourists visiting Malta will face considerabl",
+   "image": "news-img/0bc8e12af73c.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/02155436/gozo-channel-ferry-6.jpg"
+  },
+  {
+   "id": "7b17d5998990",
+   "title": "Over 50 kilos of cocaine intercepted at Malta Freeport",
+   "url": "https://newsbook.com.mt/en/over-50-kilos-of-cocaine-intercepted-at-malta-freeport/",
+   "source": "Newsbook",
+   "published": "2026-12-30T09:22:40+00:00",
+   "summary": "Fifty kilos of cocaine have been intercepted in a joint operation involving the Police, Customs, the Freeport and several other entities.\nThe post Over 50 kilos of cocaine intercepted at Malta Freeport appeared first on ",
+   "image": "news-img/7b17d5998990.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30092652/Image3-4-1024x540.jpeg"
+  },
+  {
+   "id": "3aea3e167e91",
+   "title": "Gozo Channel Travel To Become Free For Maltese And Gozitan Passengers From 1st January",
+   "url": "https://lovinmalta.com/news/gozo-channel-travel-to-become-free-for-maltese-and-gozitan-passengers-from-1st-january/",
+   "source": "Lovin Malta",
+   "published": "2026-12-30T09:14:54+00:00",
+   "summary": "From 1st January 2027, eligible passengers travelling between Malta and Gozo on Gozo Channel ferries will be able to do so for free. The measure will apply to those travelling on foot, by bicycle or as passengers in a ca",
+   "image": "news-img/3aea3e167e91.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-12-1-1024x536.jpg"
+  },
+  {
+   "id": "e252fa8a24b3",
+   "title": "From ġuri to irmied u ġebel: The 10 Maltese words that defined 2026",
+   "url": "https://timesofmalta.com/article/guri-barja-10-words-defined-maltese-2026.1139172",
+   "source": "Times of Malta",
+   "published": "2026-12-30T09:00:00+00:00",
+   "summary": "From Digby's 'irmied u gebel' (left: YouTube) and Storm Harry (centre) to the trial of the century, 2026 gave Malta plenty to talk about. Photos (centre and right): Matthew Mirabelli",
+   "image": "news-img/e252fa8a24b3.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/5b8696a9a9e446b531a10b5a9077c9f15516e362-1798492835-31b84196-1920x1280.jpg"
+  },
+  {
+   "id": "acb9d9679deb",
+   "title": "Hundreds of Ukrainian miners trapped by blackout",
+   "url": "https://timesofmalta.com/article/hundreds-ukrainian-miners-trapped-blackout.1139230",
+   "source": "Times of Malta",
+   "published": "2026-12-30T08:48:00+00:00",
+   "summary": "A firefighter working to extinguish a fire at the site of a Russian aerial attack in Kyiv.",
+   "image": "news-img/acb9d9679deb.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/3ea0349b361e04654737d8c95779e3c14f8686a3-1798620733-ef4486f3-1920x1280.jpg"
+  },
+  {
+   "id": "71ae382a3821",
+   "title": "€7 Million Worth Of Cocaine Found Among Fruit Boxes At Malta Freeport",
+   "url": "https://lovinmalta.com/news/local/e7-million-worth-of-cocaine-found-among-fruit-boxes-at-malta-freeport/",
+   "source": "Lovin Malta",
+   "published": "2026-12-30T08:30:22+00:00",
+   "summary": "A major drug bust at Malta Freeport has led to the discovery of 50kg of cocaine with an estimated street value of between €5.5 million and €7 million. The drugs were discovered yesterday afternoon by the Malta Police For",
+   "image": "news-img/71ae382a3821.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-30T092600.311-1024x536.jpg"
+  },
   {
    "id": "2dfeb83b2310",
    "title": "‘I’d Give Everything To Hear You Say You’re Proud Of Me’ – Alex Borg Pays Emotional Tribute To Late Father",
@@ -77,6 +176,17 @@
    "image": "news-img/d5e51eb4584f.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/fd50c8871e55e8b82002458763d2ccd8f47fd0a5-1798611174-45abe511-1920x1280.jpeg"
+  },
+  {
+   "id": "40cce9fc4f77",
+   "title": "Daily Mass and Rosary",
+   "url": "https://newsbook.com.mt/en/join-daily-online-prayer-here-mass-rosary/",
+   "source": "Newsbook",
+   "published": "2026-12-30T06:00:00+00:00",
+   "summary": "On this page, Newsbook.com.mt is broadcasting daily mass at 9.30am. \nThe post Daily Mass and Rosary appeared first on Newsbook.",
+   "image": "news-img/40cce9fc4f77.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2022/01/15175254/maxresdefault17.jpg"
   },
   {
    "id": "2f38fa520d13",
@@ -211,17 +321,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/0aaaa69d847a33efc7a798400809986518dd7cae-1798563981-b469f022-1920x1280.jpg"
   },
   {
-   "id": "809d6c0261fa",
-   "title": "Identità extends deadline for current residence permit fees amid disruptions",
-   "url": "https://timesofmalta.com/article/identita-extends-deadline-residence-permit-fees-amid-disruptions.1139214",
-   "source": "Times of Malta",
-   "published": "2026-12-29T16:50:00+00:00",
-   "summary": "Applicants given additional time to settle payments at current rates Photo: Matthew Mirabelli",
-   "image": "news-img/809d6c0261fa.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/409c32bffcef03cb1412f982fb545a3dd2f3ed4b-1798562841-93303a56-1920x1280.jpg"
-  },
-  {
    "id": "c3bc63cedd17",
    "title": "BOV suspends new fees, extends opening hours after data breach",
    "url": "https://newsbook.com.mt/en/bov-suspends-new-fees-extends-opening-hours-after-data-breach/",
@@ -244,17 +343,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-5-1024x536.png"
   },
   {
-   "id": "a9678c902f79",
-   "title": "Gozo ferry fees: good news for resident passengers, bad news for young tourists",
-   "url": "https://timesofmalta.com/article/free-gozo-ferry-travel-residents-adult-fares-11yearold-tourists.1139212",
-   "source": "Times of Malta",
-   "published": "2026-12-29T16:12:00+00:00",
-   "summary": "A legal notice has been published, with new Gozo Channel fares coming into effect on January 1. Photo: Times of Malta",
-   "image": "news-img/a9678c902f79.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/6a225665cd1063d66faada3f6c9f86787e49cd06-1798562124-2a8e505e-1920x1280.jpeg"
-  },
-  {
    "id": "68dea9519213",
    "title": "Salary payments for public service workers will be paid on schedule, despite bank service disruptions",
    "url": "https://businessnow.mt/salary-payments-for-public-service-workers-will-be-paid-on-schedule-despite-bank-service-disruptions/",
@@ -275,28 +363,6 @@
    "image": "news-img/3e61b851efa8.jpg",
    "topic": "Business",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/03180811/cekk.jpg"
-  },
-  {
-   "id": "7f16fef4c078",
-   "title": "Suffered a security incident? Where do you start?",
-   "url": "https://timesofmalta.com/article/suffered-security-incident-start.1139210",
-   "source": "Times of Malta",
-   "published": "2026-12-29T15:29:00+00:00",
-   "summary": "Photo: Shutterstock",
-   "image": "news-img/7f16fef4c078.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/98d68bc45162f4fc8131f5579c36459b34119234-1798559749-cb2d115b-1920x1280.png"
-  },
-  {
-   "id": "3222b5d83806",
-   "title": "Greece to enforce social media ban for children from January 1",
-   "url": "https://timesofmalta.com/article/greece-enforce-social-media-ban-children-january-1.1139209",
-   "source": "Times of Malta",
-   "published": "2026-12-29T15:28:00+00:00",
-   "summary": "As of January 1, social media companies will be required to identify and deactivate accounts belonging to children under 15. Photo: Shutterstock",
-   "image": "news-img/3222b5d83806.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/f9fda84fc74c3cb65e7f69b2666527ae57775ae4-1798558561-76c75662-1920x1280.jpg"
   },
   {
    "id": "0ece8fa64d1d",
@@ -442,28 +508,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Dylan-Covers-3-2026-12-29T114952.443-1024x536.jpg"
   },
   {
-   "id": "38cbb1bf2136",
-   "title": "Frank Fabri reappointed permanent secretary, 5 years after resigning",
-   "url": "https://newsbook.com.mt/en/fabri-reappointed-permanent-secretary-5-years-after-resigning/",
-   "source": "Newsbook",
-   "published": "2026-12-29T11:23:02+00:00",
-   "summary": "Frank Fabri has been reappointed as a permanent secretary, five years after resigning over his role in a scandal that forced the resignation of the minister he reported to, Justyne Caruana.\nThe post Frank Fabri reappoint",
-   "image": "news-img/38cbb1bf2136.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/09/25155049/Frank-Fabri-3-218x150.jpg"
-  },
-  {
-   "id": "08049410ac95",
-   "title": "Malta Among 26 EU Countries Calling For De-Escalation In Cuba",
-   "url": "https://lovinmalta.com/news/news-international/malta-among-26-eu-countries-calling-for-de-escalation-in-cuba/",
-   "source": "Lovin Malta",
-   "published": "2026-12-29T11:04:49+00:00",
-   "summary": "Malta is among 26 European Union member states backing a statement expressing concern over military action against Cuba and calling for an immediate de-escalation of tensions. In a statement issued on 28th December, the ",
-   "image": "news-img/08049410ac95.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T115338.413-1024x536.jpg"
-  },
-  {
    "id": "9f03d06d239b",
    "title": "New VRT fees to come into effect from January",
    "url": "https://businessnow.mt/new-vrt-fees-to-come-into-effect-from-january/",
@@ -475,39 +519,6 @@
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/sasun-bughdaryan-9gB7APNSquE-unsplash-scaled.jpg"
   },
   {
-   "id": "08a8747eea4c",
-   "title": "Momentum urges Malta to condemn US attack on Cuba",
-   "url": "https://newsbook.com.mt/en/momentum-urges-malta-to-condemn-us-attack-on-cuba/",
-   "source": "Newsbook",
-   "published": "2026-12-29T10:50:32+00:00",
-   "summary": "Momentum urged Malta to explicitly condemn the unilateral military attack by the United States on Cuba, stressing that it was in violation of international law.\nThe post Momentum urges Malta to condemn US attack on Cuba ",
-   "image": "news-img/08a8747eea4c.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/29062041/14545368.jpg"
-  },
-  {
-   "id": "b3ec630653b1",
-   "title": "Roberta Metsola Named Among Italian Newspaper’s Women Of The Year For Third Time",
-   "url": "https://lovinmalta.com/news/local/roberta-metsola-named-among-italian-newspapers-women-of-the-year-for-third-time/",
-   "source": "Lovin Malta",
-   "published": "2026-12-29T10:31:53+00:00",
-   "summary": "European Parliament President Roberta Metsola has once again been named among the Women of the Year by leading Italian newspaper Corriere della Sera. This marks the third time the Maltese politician has featured in the n",
-   "image": "news-img/b3ec630653b1.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-29T112147.572-1024x536.jpg"
-  },
-  {
-   "id": "e691fbb8bfee",
-   "title": "Central Bank steps in to help banks amid rising cyber threats",
-   "url": "https://newsbook.com.mt/en/central-bank-steps-in-to-help-banks-amid-rising-cyber-threats/",
-   "source": "Newsbook",
-   "published": "2026-12-29T10:29:36+00:00",
-   "summary": "The Central Bank of Malta (CBM) confirmed on Tuesday that it was assisting Malta’s banking system in effecting critical payments like salaries and pensions in the face of the recent escalation of cybersecurity threats en",
-   "image": "news-img/e691fbb8bfee.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2019/10/14161302/Budget2020_BankCentrali.jpg"
-  },
-  {
    "id": "556a592c3ce6",
    "title": "Central Bank steps in to ensure salaries and pensions are paid amid banking service disruption",
    "url": "https://businessnow.mt/central-bank-steps-in-to-ensure-salaries-and-pensions-are-paid-amid-banking-service-disruption/",
@@ -517,17 +528,6 @@
    "image": "news-img/556a592c3ce6.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/04/central-bank-of-malta-845A5967-inigo-taylor.jpg"
-  },
-  {
-   "id": "44cb9a6187d2",
-   "title": "Fast ferry operations suspended in Sliema",
-   "url": "https://newsbook.com.mt/en/fast-ferry-operations-suspended-in-sliema/",
-   "source": "Newsbook",
-   "published": "2026-12-29T09:53:58+00:00",
-   "summary": "Fast ferry services have been suspended in Sliema due to unfavourable sea conditions, Gozo Highspeed announced.\nThe post Fast ferry operations suspended in Sliema appeared first on Newsbook.",
-   "image": "news-img/44cb9a6187d2.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26141505/budget-2027-ghawdex-trasport-fast-ferry-gozo-1.jpg"
   },
   {
    "id": "844ef854e54c",

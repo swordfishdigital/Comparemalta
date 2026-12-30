@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-30T08:27:51+00:00
+Last updated: 2026-12-30T10:28:01+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [Buying a car in Malta online: the platforms, the apps and the cheapest car loans](https://comparemalta.ai/en/articles/buy-a-car-online-malta-platforms-car-loans/) (2026-12-30)
 - [Online banking outage or cyber attack on banks? Your money's Plan B: 5 moves for you, 5 for your business](https://comparemalta.ai/en/articles/bank-outage-plan-b-malta-personal-business/) (2026-12-30)
 - [Streets of Malta: drive the whole island in your browser, Porsche included](https://comparemalta.ai/en/articles/streets-of-malta-browser-game-drive-malta/) (2026-12-30)
 - [The 20 most expensive homes for sale in Malta right now](https://comparemalta.ai/en/articles/most-expensive-homes-for-sale-malta/) (2026-12-29)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Malta's Christmas ads 2026: 8 films and the offers behind them](https://comparemalta.ai/en/articles/malta-christmas-ads-and-offers-2026/) (2026-12-11)
 - [Where to buy crypto safely in Malta: 9 MiCA-licensed platforms](https://comparemalta.ai/en/articles/buy-crypto-safely-malta-mica/) (2026-12-10)
 - [The 5 best eSIM apps for Malta](https://comparemalta.ai/en/articles/best-esim-apps-malta/) (2026-12-10)
-- [10 business books that will change how you think](https://comparemalta.ai/en/articles/10-business-books-that-change-how-you-think/) (2026-12-09)
