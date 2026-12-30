@@ -1,145 +1,145 @@
 {
- "updated": "2026-12-30T11:50:26+00:00",
+ "updated": "2026-12-30T23:43:52+00:00",
  "global": [
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7393.4,
-   "change_pct": 0.6
+   "price": 7331.44,
+   "change_pct": 0.18
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50455.94,
-   "change_pct": 1.32
+   "price": 49962.51,
+   "change_pct": 0.36
   },
   {
    "name": "Nasdaq 100",
    "symbol": "^NDX",
-   "price": 27755.77,
-   "change_pct": -0.51
+   "price": 27555.184,
+   "change_pct": 0.1
   },
   {
    "name": "DAX",
    "symbol": "^GDAXI",
-   "price": 26577.52,
-   "change_pct": 3.07
+   "price": 26585.06,
+   "change_pct": 3.09
   },
   {
    "name": "FTSE 100",
    "symbol": "^FTSE",
-   "price": 10962.56,
-   "change_pct": 1.94
+   "price": 10948.63,
+   "change_pct": 1.81
   },
   {
    "name": "CAC 40",
    "symbol": "^FCHI",
-   "price": 8401.22,
-   "change_pct": 0.55
+   "price": 8405.01,
+   "change_pct": 0.59
   },
   {
    "name": "Euro Stoxx 50",
    "symbol": "^STOXX50E",
-   "price": 6313.08,
-   "change_pct": 2.27
+   "price": 6311.32,
+   "change_pct": 2.24
   },
   {
    "name": "BIST 100",
    "symbol": "XU100.IS",
-   "price": 11524.91,
-   "change_pct": 3.88
+   "price": 11516.85,
+   "change_pct": 3.81
   },
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3551.2,
-   "change_pct": -1.86
+   "price": 3534.5,
+   "change_pct": -2.32
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 85.22,
-   "change_pct": -5.99
+   "price": 85.46,
+   "change_pct": -5.73
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.061,
-   "change_pct": -0.61
+   "price": 1.0601,
+   "change_pct": -0.69
   },
   {
    "name": "FTSE MIB",
    "symbol": "FTSEMIB.MI",
-   "price": 51632.74,
-   "change_pct": 2.58
+   "price": 51683.41,
+   "change_pct": 2.68
   },
   {
    "name": "IBEX 35",
    "symbol": "^IBEX",
-   "price": 19561.8,
-   "change_pct": 0.5
+   "price": 19568.1,
+   "change_pct": 0.53
   },
   {
    "name": "AEX",
    "symbol": "^AEX",
-   "price": 1148.76,
-   "change_pct": 1.37
+   "price": 1146.94,
+   "change_pct": 1.21
   },
   {
    "name": "SMI",
    "symbol": "^SSMI",
-   "price": 15135.84,
-   "change_pct": 1.37
+   "price": 15105.53,
+   "change_pct": 1.17
   },
   {
    "name": "Silver (USD/oz)",
    "symbol": "SI=F",
-   "price": 41.025,
-   "change_pct": -1.05
+   "price": 40.65,
+   "change_pct": -1.96
   },
   {
    "name": "WTI",
    "symbol": "CL=F",
-   "price": 76.91,
-   "change_pct": -5.39
+   "price": 77.42,
+   "change_pct": -4.76
   },
   {
    "name": "EU gas TTF (EUR/MWh)",
    "symbol": "TTF=F",
-   "price": 63.7,
-   "change_pct": -4.22
+   "price": 63.705,
+   "change_pct": -4.21
   },
   {
    "name": "Copper (USD/lb)",
    "symbol": "HG=F",
-   "price": 5.5055,
-   "change_pct": 1.75
+   "price": 5.509,
+   "change_pct": 1.81
   },
   {
    "name": "Wheat (USc/bu)",
    "symbol": "ZW=F",
-   "price": 550.0,
-   "change_pct": -0.59
+   "price": 552.25,
+   "change_pct": -0.18
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 45956,
-   "change_pct": 1.66
+   "price": 46961,
+   "change_pct": 3.91
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1493.72,
-   "change_pct": 3.02
+   "price": 1496.36,
+   "change_pct": 3.52
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 57.07,
-   "change_pct": 2.36
+   "price": 56.66,
+   "change_pct": 1.57
   }
  ],
  "mse": [
@@ -164,8 +164,8 @@
   {
    "symbol": "BOV",
    "name": "Bank of Valletta plc",
-   "price": 2.38,
-   "change_pct": 0.42
+   "price": 2.34,
+   "change_pct": -1.27
   },
   {
    "symbol": "CPT",
@@ -206,8 +206,8 @@
   {
    "symbol": "HSB",
    "name": "HSBC Bank Malta plc",
-   "price": 1.52,
-   "change_pct": 0.0
+   "price": 1.5,
+   "change_pct": -1.32
   },
   {
    "symbol": "IHI",
@@ -314,8 +314,8 @@
   {
    "symbol": "RS2",
    "name": "RS2 plc",
-   "price": 0.45,
-   "change_pct": 0.0
+   "price": 0.48,
+   "change_pct": 6.67
   },
   {
    "symbol": "RS2P",
@@ -350,7 +350,7 @@
  ],
  "mse_index": {
   "name": "MSE Equity Total Return Index",
-  "value": 10881.519,
+  "value": 10858.85,
   "change_pct": null
  }
 }
