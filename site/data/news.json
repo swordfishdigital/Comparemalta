@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-31T06:28:05+00:00",
+ "updated": "2026-12-31T07:27:25+00:00",
  "items": [
+  {
+   "id": "ba6cfe2c4813",
+   "title": "Xagħra council objects to 27-room hotel in village square",
+   "url": "https://timesofmalta.com/article/xaghra-council-objects-27room-hotel-village-square.1139084",
+   "source": "Times of Malta",
+   "published": "2026-12-31T07:15:00+00:00",
+   "summary": "Site notice photo of the three-star hotel in Xaghra. Photo: Planning Authority",
+   "image": "news-img/ba6cfe2c4813.jpg",
+   "topic": "Property",
+   "image_src": "https://cdn-attachments.timesofmalta.com/58f1b70b07c9ac772d60eb62a1574c196ca75d74-1798290246-08b62713-1920x1280.jpg"
+  },
+  {
+   "id": "d59425866a2c",
+   "title": "23 dead as tour bus plunges off road in eastern Turkey",
+   "url": "https://timesofmalta.com/article/23-dead-tour-bus-plunges-off-road-eastern-turkey.1139263",
+   "source": "Times of Malta",
+   "published": "2026-12-31T07:05:00+00:00",
+   "summary": "This handout photograph taken and released on December 31, 2026 by Turkish news agency DHA (Demiroren News Agency) shows Turkish gendarmerie and rescue officers working near a crashed bus after an accident in Erzurum. Ph",
+   "image": "news-img/d59425866a2c.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/de8ba31c8232534c906340e41485a33ac72bcf7a-1798700822-500fd5c1-1920x1280.jpg"
+  },
+  {
+   "id": "a9fba615bc45",
+   "title": "December 31: The front page of Times of Malta 10, 25 and 50 years ago",
+   "url": "https://timesofmalta.com/article/december-31-front-page-times-malta-10-25-50-years-ago.1138698",
+   "source": "Times of Malta",
+   "published": "2026-12-31T07:02:00+00:00",
+   "summary": "Times of Malta through the years.",
+   "image": "news-img/a9fba615bc45.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/e307818550bb8ba259f1802609a390d017acce28-1797500831-f0d2c971-1920x1280.jpg"
+  },
+  {
+   "id": "5e13d5dc6f94",
+   "title": "Fourth Christmas concert by Virgo Choir in Għajnsielem",
+   "url": "https://timesofmalta.com/article/fourth-christmas-concert-virgo-choir-ghajnsielem.1139234",
+   "source": "Times of Malta",
+   "published": "2026-12-31T06:30:00+00:00",
+   "summary": "The Virgo Choir performing at Għajnsielem’s old parish church. Photo: Charles Spiteri",
+   "image": "news-img/5e13d5dc6f94.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/283a89cd51f901c2b23d2dae81e607a3934af037-1798626810-6e46a8f5-1920x1280.jpg"
+  },
+  {
+   "id": "91331a550623",
+   "title": "Educator’s new book puts Malta at centre of bilingual schooling debate",
+   "url": "https://timesofmalta.com/article/educator-new-book-puts-malta-centre-bilingual-schooling-debate.1139241",
+   "source": "Times of Malta",
+   "published": "2026-12-31T06:00:00+00:00",
+   "summary": "ELT Council president Daniel Xerri (left) with the book’s author Fabrício Zavarise at the Folha Vitória studio in Brazil.",
+   "image": "news-img/91331a550623.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/70ce99053644588940f71dde7021323cda83c2d7-1798636282-aca225d2-1920x1280.jpg"
+  },
   {
    "id": "69baae1832f2",
    "title": "‘It was a moment I will never forget’: The stories that stayed with us in 2026",
@@ -178,28 +233,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/1c6d79405f802cd8d2ab1910763ab4a560f893f6-1798656474-18d0405d-1920x1280.jpg"
   },
   {
-   "id": "ead37e86e483",
-   "title": "Another bank suspends its online services",
-   "url": "https://timesofmalta.com/article/izola-bank-suspends-online-services-cyberattack.1139255",
-   "source": "Times of Malta",
-   "published": "2026-12-30T17:01:00+00:00",
-   "summary": "Izola Bank's Valletta offices. File photo.",
-   "image": "news-img/ead37e86e483.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/79fbd60cf4cc8a64fe608381f824b1f52a521204-1798649381-0b463897-1920x1280.jpg"
-  },
-  {
-   "id": "9bec363716de",
-   "title": "Pensions, social benefit payments deposited one day ahead of schedule",
-   "url": "https://timesofmalta.com/article/pensions-social-benefit-payments-deposited-one-day-ahead-schedule.1139254",
-   "source": "Times of Malta",
-   "published": "2026-12-30T16:55:00+00:00",
-   "summary": "The payments amounted to over €90 million. File photo: Times of Malta",
-   "image": "news-img/9bec363716de.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/1461d9efc461ca7925e0e5b67758b6cc1a44c16b-1798649750-cbc67403-1920x1280.jpeg"
-  },
-  {
    "id": "8e1de8dc0727",
    "title": "Your Five-Star January Bootcamp Just Dropped At Hard Rock Hotel Malta",
    "url": "https://lovinmalta.com/sponsored/your-five-star-january-bootcamp-just-dropped-at-hard-rock-hotel-malta/",
@@ -209,39 +242,6 @@
    "image": "news-img/8e1de8dc0727.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/esbo-11-1024x577.png"
-  },
-  {
-   "id": "44d87a0463e1",
-   "title": "Malta is dead bottom of the EU's renewable energy list",
-   "url": "https://timesofmalta.com/article/malta-lowest-share-electricity-produced-renewable-sources-eu.1139248",
-   "source": "Times of Malta",
-   "published": "2026-12-30T16:20:00+00:00",
-   "summary": "Momentum said the results of the government's subsidies for rooftop solar panels and initiatives involving offshore wind, floating solar and battery storage, were disappointing. File photo: Times of Malta",
-   "image": "news-img/44d87a0463e1.jpg",
-   "topic": "Politics",
-   "image_src": "https://cdn-attachments.timesofmalta.com/4df65374131eb42ababcae1b9ad53d57b773f1e2-1798647945-19f7aa8f-1920x1280.jpg"
-  },
-  {
-   "id": "e8f4a2c0c971",
-   "title": "Lombard Bank in talks over option to buy back state fund’s 49% stake",
-   "url": "https://timesofmalta.com/article/lombard-bank-talks-option-buy-back-state-fund-49-stake.1139251",
-   "source": "Times of Malta",
-   "published": "2026-12-30T15:55:00+00:00",
-   "summary": "The bank said it would continue talks with the fund in the hope of reaching a mutually acceptable agreement. Photo: Lombard Bank",
-   "image": "news-img/e8f4a2c0c971.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/fe045a64a6e0ac906d84420da1a307412365dfb5-1798646556-b49ed0c1-1920x1280.png"
-  },
-  {
-   "id": "4f0f31365aa6",
-   "title": "NGOs hail ruling on parking and building heights near heritage sites",
-   "url": "https://timesofmalta.com/article/ngos-hail-ruling-parking-building-heights-near-heritage-sites.1139252",
-   "source": "Times of Malta",
-   "published": "2026-12-30T15:40:00+00:00",
-   "summary": "The development is located just metres from the Grade 1 scheduled Ta’ Kola Windmill and within the buffer zone of the Ġgantija temples. Photo: FAA",
-   "image": "news-img/4f0f31365aa6.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/29889701b55cbcffe1623488a7a9dad6d9a3c598-1798648449-34ed3646-1920x1280.png"
   },
   {
    "id": "a17664b49da2",

@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2026-12-31T06:28:47+00:00
+Last updated: 2026-12-31T07:27:52+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -18,7 +18,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Credit Cards](https://comparemalta.ai/en/credit-cards/): Annual fee, interest, foreign transaction fee and rewards. Top pick today: APS Bank Classic or Gold Credit Card. Markdown: https://comparemalta.ai/en/credit-cards/index.md
 - [Fintech Apps](https://comparemalta.ai/en/fintech/): Digital accounts and card apps available in Malta: FX markup and monthly plans. Top pick today: Revolut Standard. Markdown: https://comparemalta.ai/en/fintech/index.md
 - [Money Transfer](https://comparemalta.ai/en/money-transfer/): Sending €1,000: fee, FX margin and speed (EUR→GBP / TRY / USD). Top pick today: Wise Bank transfer. Markdown: https://comparemalta.ai/en/money-transfer/index.md
-- [FX & Currency Exchange](https://comparemalta.ai/en/fx/): Who gives you the most when you send or exchange €1,000 from Malta. Live quotes, refreshed every 6 hours and ranked by total cost against the mid-market rate (fee plus exchange-rate markup). Top pick today: Wise EUR → USD. Markdown: https://comparemalta.ai/en/fx/index.md
+- [FX & Currency Exchange](https://comparemalta.ai/en/fx/): Who gives you the most when you send or exchange €1,000 from Malta. Live quotes, refreshed every 6 hours and ranked by total cost against the mid-market rate (fee plus exchange-rate markup). Top pick today: wamo EUR → USD (business). Markdown: https://comparemalta.ai/en/fx/index.md
 - [Mobile Plans](https://comparemalta.ai/en/telco-mobile/): GO, Epic and Melita postpaid and prepaid plans. Top pick today: GO Freedom Data (data only). Markdown: https://comparemalta.ai/en/telco-mobile/index.md
 - [Broadband & TV](https://comparemalta.ai/en/telco-broadband/): Fibre speeds, prices and TV bundles. Top pick today: Epic Fibre 3Gbps. Markdown: https://comparemalta.ai/en/telco-broadband/index.md
 - [Insurance](https://comparemalta.ai/en/insurance/): Car, home, travel, health, pet and boat insurance in Malta: who lets you buy and claim online, published prices and offers, with a link to each insurer. Top pick today: MAPFRE Malta Motor insurance. Markdown: https://comparemalta.ai/en/insurance/index.md
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [The biggest lottery prizes ever won in Malta, and the winners of 2026](https://comparemalta.ai/en/articles/malta-biggest-lottery-prizes-ever-2026-winners/) (2026-12-31)
 - [The best mortgages in Malta: rates, fixed periods and flexibility, bank by bank](https://comparemalta.ai/en/articles/best-mortgages-malta-rates-flexibility/) (2026-12-31)
 - [Buying a car in Malta online: the platforms, the apps and the cheapest car loans](https://comparemalta.ai/en/articles/buy-a-car-online-malta-platforms-car-loans/) (2026-12-30)
 - [Online banking outage or cyber attack on banks? Your money's Plan B: 5 moves for you, 5 for your business](https://comparemalta.ai/en/articles/bank-outage-plan-b-malta-personal-business/) (2026-12-30)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Opening a bank account in Malta: what each bank does best, and the best savings, loan, mortgage and credit card](https://comparemalta.ai/en/articles/open-personal-bank-account-malta-best-rates/) (2026-12-16)
 - [Rivers and birds: the new euro banknotes, and the story of the first ones](https://comparemalta.ai/en/articles/new-euro-banknotes-rivers-and-birds/) (2026-12-15)
 - [Malta's favourite sports and its historic clubs, plus the best yoga studios and gyms](https://comparemalta.ai/en/articles/malta-sports-and-historic-clubs/) (2026-12-14)
-- [Malta's Christmas ads 2026: 8 films and the offers behind them](https://comparemalta.ai/en/articles/malta-christmas-ads-and-offers-2026/) (2026-12-11)
