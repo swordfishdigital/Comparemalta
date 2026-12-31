@@ -2207,14 +2207,13 @@
   "crop": null
  },
  "10-most-beautiful-boutique-hotels-in-malta/02": {
-  "query": "Merchants Street Valletta",
+  "query": "https://axhotelsmalta.com/rosselli/boutique-luxury-rooms",
   "credit": {
-   "author": "Rhododendrites",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Merchants_Street_Valletta_(80646).jpg",
-   "file": "File:Merchants Street Valletta (80646).jpg"
+   "site": "axhotelsmalta.com",
+   "url": "https://axhotelsmalta.com/rosselli/boutique-luxury-rooms"
   },
-  "v": 2
+  "v": 3,
+  "crop": null
  },
  "10-most-beautiful-boutique-hotels-in-malta/03": {
   "query": "https://slh.com/hotels/casa-ellul",
