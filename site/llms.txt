@@ -52,6 +52,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Malta's 10 most beautiful buildings and the stories behind them](https://comparemalta.ai/en/articles/malta-most-beautiful-buildings-history/) (2026-12-28)
 - [Where Malta eats this week: 4 new MICHELIN picks (28 December)](https://comparemalta.ai/en/articles/where-malta-eats-this-week-2026-12-28/) (2026-12-28)
 - [Malta Stock Exchange in 2026: the 20 best-performing shares, their size and their sectors](https://comparemalta.ai/en/articles/malta-stock-exchange-best-performing-shares-2026/) (2026-12-28)
+- [Malta's 10 most beautiful places to celebrate Christmas, and what is still open](https://comparemalta.ai/en/articles/most-beautiful-christmas-celebrations-malta-gozo-2026/) (2026-12-25)
 - [Malta's best digital investing platforms: eight apps compared on fees, markets and protection](https://comparemalta.ai/en/articles/best-digital-investing-platforms-malta/) (2026-12-25)
 - [Where Malta eats this week: 4 new MICHELIN picks (24 December)](https://comparemalta.ai/en/articles/where-malta-eats-this-week-2026-12-24/) (2026-12-24)
 - [Money Health: a free 3-minute check that scores your budget from 1 to 100](https://comparemalta.ai/en/articles/money-health-free-money-score-malta/) (2026-12-24)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [Malta's favourite sports and its historic clubs, plus the best yoga studios and gyms](https://comparemalta.ai/en/articles/malta-sports-and-historic-clubs/) (2026-12-14)
 - [Malta's Christmas ads 2026: 8 films and the offers behind them](https://comparemalta.ai/en/articles/malta-christmas-ads-and-offers-2026/) (2026-12-11)
 - [Where to buy crypto safely in Malta: 9 MiCA-licensed platforms](https://comparemalta.ai/en/articles/buy-crypto-safely-malta-mica/) (2026-12-10)
-- [The 5 best eSIM apps for Malta](https://comparemalta.ai/en/articles/best-esim-apps-malta/) (2026-12-10)
