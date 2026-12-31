@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-31T07:27:49+00:00",
+ "updated": "2026-12-31T08:28:17+00:00",
  "items": [
+  {
+   "slug": "malta-2027-dream-happy-new-year",
+   "date": "2026-12-31T08:30:00+00:00",
+   "topic": {
+    "en": "CompareMalta",
+    "mt": "CompareMalta",
+    "it": "CompareMalta"
+   },
+   "title": {
+    "en": "Malta 2027 Dream: thank you, and happy new year",
+    "mt": "Il-Ħolma ta' Malta 2027: grazzi, u sena ġdida mimlija ġid",
+    "it": "Il sogno di Malta 2027: grazie, e buon anno"
+   },
+   "summary": {
+    "en": "More than 100,000 people read CompareMalta.ai in the last two months. Our new year film, Malta 2027 Dream, is our way of saying thank you, with the stories you read most this year and what comes next.",
+    "mt": "Aktar minn 100,000 persuna qraw CompareMalta.ai f'dawn l-aħħar xahrejn. Il-film tagħna tas-sena l-ġdida, Il-Ħolma ta' Malta 2027, huwa l-mod tagħna kif ngħidulkom grazzi, flimkien mal-istejjer li qrajtu l-aktar din is-sena u x'ġej.",
+    "it": "Più di 100.000 persone hanno letto CompareMalta.ai negli ultimi due mesi. Il nostro film di Capodanno, Il sogno di Malta 2027, è il nostro modo di dire grazie, con le storie più lette dell'anno e quello che arriva dopo."
+   },
+   "hero_image": "article-img/malta-2027-dream-happy-new-year/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "Happy new year",
+    "mt": "Sena ġdida mimlija ġid",
+    "it": "Buon anno"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "malta-biggest-lottery-prizes-ever-2026-winners",
    "date": "2026-12-31T07:30:00+00:00",
