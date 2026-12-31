@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:43:52+00:00",
+ "updated": "2026-12-31T06:27:56+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -52,20 +52,20 @@
   {
    "name": "Gold (USD/oz)",
    "symbol": "GC=F",
-   "price": 3534.5,
-   "change_pct": -2.32
+   "price": 3576.1,
+   "change_pct": -0.75
   },
   {
    "name": "Brent",
    "symbol": "BZ=F",
-   "price": 85.46,
-   "change_pct": -5.73
+   "price": 87.54,
+   "change_pct": -2.9
   },
   {
    "name": "EUR/USD",
    "symbol": "EURUSD=X",
-   "price": 1.0601,
-   "change_pct": -0.69
+   "price": 1.0594,
+   "change_pct": -0.97
   },
   {
    "name": "FTSE MIB",
@@ -94,52 +94,52 @@
   {
    "name": "Silver (USD/oz)",
    "symbol": "SI=F",
-   "price": 40.65,
-   "change_pct": -1.96
+   "price": 42.16,
+   "change_pct": 1.46
   },
   {
    "name": "WTI",
    "symbol": "CL=F",
-   "price": 77.42,
-   "change_pct": -4.76
+   "price": 79.39,
+   "change_pct": -0.63
   },
   {
    "name": "EU gas TTF (EUR/MWh)",
    "symbol": "TTF=F",
    "price": 63.705,
-   "change_pct": -4.21
+   "change_pct": -4.56
   },
   {
    "name": "Copper (USD/lb)",
    "symbol": "HG=F",
-   "price": 5.509,
-   "change_pct": 1.81
+   "price": 6.313,
+   "change_pct": 17.02
   },
   {
    "name": "Wheat (USc/bu)",
    "symbol": "ZW=F",
-   "price": 552.25,
-   "change_pct": -0.18
+   "price": 552.0,
+   "change_pct": 2.6
   }
  ],
  "crypto": [
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 46961,
-   "change_pct": 3.91
+   "price": 48302,
+   "change_pct": 5.4
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1496.36,
-   "change_pct": 3.52
+   "price": 1556.6,
+   "change_pct": 4.87
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 56.66,
-   "change_pct": 1.57
+   "price": 57.86,
+   "change_pct": 2.16
   }
  ],
  "mse": [

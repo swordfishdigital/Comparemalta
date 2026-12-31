@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-31T03:25:15+00:00",
+ "updated": "2026-12-31T06:28:19+00:00",
  "items": [
+  {
+   "slug": "best-mortgages-malta-rates-flexibility",
+   "date": "2026-12-31T06:30:00+00:00",
+   "topic": {
+    "en": "Mortgages",
+    "mt": "Self għad-dar",
+    "it": "Mutui"
+   },
+   "title": {
+    "en": "The best mortgages in Malta: rates, fixed periods and flexibility, bank by bank",
+    "mt": "L-aħjar self għad-dar f'Malta: rati, perjodi fissi u flessibbiltà, bank b'bank",
+    "it": "I migliori mutui a Malta: tassi, periodi fissi e flessibilità, banca per banca"
+   },
+   "summary": {
+    "en": "BOV starts lowest at 1.50% fixed for three years, APS locks 2.45% for five, BNF has the cheapest variable rate at 2.70% and Lombard charges no early repayment fees. What each home loan costs on €250,000, the rules on deposits, the help for first-time buyers and a calculator, just after the ECB raised rates.",
+    "mt": "BOV tibda l-aktar baxx b'1.50% fissa għal tliet snin, APS teħel 2.45% għal ħamsa, BNF għandha l-irħas rata varjabbli b'2.70% u Lombard ma tiċċarġjax miżati għar-ripagament bikri. Kemm jiswa kull self fuq €250,000, ir-regoli dwar id-depożitu, l-għajnuna għal min jixtri l-ewwel darba u kalkolatur, eżatt wara li l-BĊE għolla r-rati.",
+    "it": "BOV parte più in basso con l'1,50% fisso per tre anni, APS blocca il 2,45% per cinque, BNF ha il variabile più economico al 2,70% e Lombard non applica penali di estinzione. Quanto costa ogni mutuo su 250.000 €, le regole sull'anticipo, gli aiuti per la prima casa e un calcolatore, subito dopo il rialzo dei tassi della BCE."
+   },
+   "hero_image": "article-img/best-mortgages-malta-rates-flexibility/hero.jpg",
+   "hero_credit": {
+    "author": "Txllxt TxllxT (cropped)",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Malta_-_St._Julian%27s_-_Portomaso_Marina_03.jpg"
+   },
+   "kicker": {
+    "en": "Blue Pick",
+    "mt": "Blue Pick",
+    "it": "Blue Pick"
+   },
+   "home_pin_until": null,
+   "sponsor": null,
+   "author": "Hiero Sanchez"
+  },
   {
    "slug": "buy-a-car-online-malta-platforms-car-loans",
    "date": "2026-12-30T10:30:00+00:00",
