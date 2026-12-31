@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-31T12:15:38+00:00",
+ "updated": "2026-12-31T12:52:04+00:00",
  "items": [
+  {
+   "id": "35abc11cab4a",
+   "title": "Maltese Authorities Step Up Cybersecurity Efforts Following Recent Banking Incidents",
+   "url": "https://lovinmalta.com/news/local/maltese-authorities-step-up-cybersecurity-efforts-following-recent-banking-incidents/",
+   "source": "Lovin Malta",
+   "published": "2026-12-31T12:43:50+00:00",
+   "summary": "Malta’s National Cyber Security Steering Committee has sought to reassure the public following recent cybersecurity incidents affecting financial institutions across the island. In a statement, the committee said it cont",
+   "image": "news-img/35abc11cab4a.jpg",
+   "topic": "Business",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/GABE-FB-COVER-2026-12-31T134026.587-1024x536.jpg"
+  },
+  {
+   "id": "d2e71b7270af",
+   "title": "BOV sees cyberattacks as start of ‘digital pandemic’",
+   "url": "https://newsbook.com.mt/en/bov-sees-cyberattacks-as-start-of-digital-pandemic/",
+   "source": "Newsbook",
+   "published": "2026-12-31T12:40:59+00:00",
+   "summary": "Bank of Valletta chief executive Kenneth Farrugia described the cyberattacks that have disrupted the operations of various local banks as the beginning of a “digital pandemic” as he pledged that the bank was working day ",
+   "image": "news-img/d2e71b7270af.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30130551/BOV-Bank-ATM-2.jpeg"
+  },
+  {
+   "id": "29291a5229f6",
+   "title": "No timeline for restoration of BOV mobile and internet banking",
+   "url": "https://timesofmalta.com/article/no-timeline-restoration-bov-mobile-internet-banking.1139290",
+   "source": "Times of Malta",
+   "published": "2026-12-31T12:35:00+00:00",
+   "summary": "BOV CEO Kenneth Farrugia speaking at a press conference about the bank's data hack. Photo: Jonathan Borg",
+   "image": "news-img/29291a5229f6.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/8d5c27f7e9a54dfe9ebe847d1dc0981519754236-1798720520-6e22906d-1920x1280.jpeg"
+  },
+  {
+   "id": "33ac83057605",
+   "title": "Free bus travel for TCNs to continue into January as plans are ironed out",
+   "url": "https://timesofmalta.com/article/free-bus-travel-tcns-continue-january-plans-ironed.1139282",
+   "source": "Times of Malta",
+   "published": "2026-12-31T12:33:00+00:00",
+   "summary": "Free bus travel to continue as authorities prepare to implement new rules Photo: File",
+   "image": "news-img/33ac83057605.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn-attachments.timesofmalta.com/17ebe65e405f883ae6d502abd631156f2e7a48db-1798718931-939dc6fe-1920x1280.jpeg"
+  },
   {
    "id": "e8e3ab4c2e56",
    "title": "Gozo's theft rate falls to 25-year low, minister says",
@@ -11,6 +55,17 @@
    "image": "news-img/e8e3ab4c2e56.jpg",
    "topic": "Politics",
    "image_src": "https://cdn-attachments.timesofmalta.com/301cc8004d988c6fd0bd115b0f9567cdacabb07b-1798719244-246e098c-1920x1280.jpeg"
+  },
+  {
+   "id": "08cd48a6faf9",
+   "title": "Credit management association calls for national payment continuity plan",
+   "url": "https://newsbook.com.mt/en/credit-management-association-calls-for-national-payment-continuity-plan/",
+   "source": "Newsbook",
+   "published": "2026-12-31T12:08:13+00:00",
+   "summary": "The Malta Association of Credit Management (MACM) is calling for the implementation of a “National Payment Continuity Plan” in the wake of the disruptions to electronic banking services which have been occurring in recen",
+   "image": "news-img/08cd48a6faf9.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/03180811/cekk-218x150.jpg"
   },
   {
    "id": "7f9df32265d6",
@@ -332,28 +387,6 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/07ca7373120413946fad000dc220c39906d2b4be-1798641066-628e423e-1920x1280.jpg"
   },
   {
-   "id": "2ecdad920a14",
-   "title": "Editorial: The people behind the three letters",
-   "url": "https://timesofmalta.com/article/editorial-people-behind-three-letters.1139239",
-   "source": "Times of Malta",
-   "published": "2026-12-31T05:30:00+00:00",
-   "summary": "There is something profoundly unjust about actively encouraging tens of thousands of people to come to Malta to sustain an economic model and then making them bear the brunt of its shortcomings. File photo: Times of Malt",
-   "image": "news-img/2ecdad920a14.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn-attachments.timesofmalta.com/7d6a0671418d41cf41887732b4ade2527712c979-1798632739-06763f14-1920x1280.jpg"
-  },
-  {
-   "id": "38009d7dfea7",
-   "title": "Letters to the editor - December 31, 2026",
-   "url": "https://timesofmalta.com/article/letters-editor-december-31-2026.1139238",
-   "source": "Times of Malta",
-   "published": "2026-12-31T05:30:00+00:00",
-   "summary": "File photo: Times of Malta",
-   "image": "news-img/38009d7dfea7.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/926d91851d9ef1f69f5e6d8b64093376b8ddacaf-1798628885-a56ea02e-1920x1280.jpg"
-  },
-  {
    "id": "acd1f2abe097",
    "title": "Speculation and sensationalism hurt people, not banks – Malta Bankers’ Association",
    "url": "https://businessnow.mt/speculation-and-sensationalism-hurt-people-not-banks-malta-bankers-association/",
@@ -409,17 +442,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/Covers-by-Sbriii-30-1024x601.png"
   },
   {
-   "id": "a3122d7e64c6",
-   "title": "Watch: BOV Reassures Customers No Funds Have Been Lost as Online Banking Remains Unavailable | Lovin Malta",
-   "url": "https://lovinmalta.com/news/watch-bov-reassures-customers-no-funds-have-been-lost-as-online-banking-remains-unavailable/",
-   "source": "Lovin Malta",
-   "published": "2026-12-30T15:08:50+00:00",
-   "summary": "Bank of Valletta (BOV) chairman Gordon Cordina and Chief Executive Officer Kenneth Farrugia have issued a video update addressing the ongoing disruption to the bank’s services following a cybersecurity incident. With int",
-   "image": "news-img/a3122d7e64c6.jpg",
-   "topic": "Business",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-16-1-1024x536.jpg"
-  },
-  {
    "id": "5ff1e683d1d2",
    "title": "Lombard Bank denies reports it is coordinating third-party sale of NDSF stake",
    "url": "https://newsbook.com.mt/en/lombard-bank-denies-reports-it-is-coordinating-third-party-sale-of-ndsf-stake/",
@@ -462,28 +484,6 @@
    "image": "news-img/560c10eacf2b.jpg",
    "topic": "Business",
    "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26160657/20261022-MAR-PR-137-APS-Bank-to-hold-online-Market-Briefing-on-Q3-2026-results-this-Wednesday.jpg"
-  },
-  {
-   "id": "9bebda3c4c02",
-   "title": "Pharmacies open on Sunday 3 January",
-   "url": "https://newsbook.com.mt/en/pharmacies-open-on-sunday-3-january/",
-   "source": "Newsbook",
-   "published": "2026-12-30T13:20:12+00:00",
-   "summary": "On Sunday 3 January 2027, the mobile blood donation unit will be located at Iklin next to the parish church from 8:30am till 1:00pm. If you feel healthy, kindly get your ID card and donate blood.\nThe post Pharmacies open",
-   "image": "news-img/9bebda3c4c02.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2023/12/22140819/Spizeriji-Pharmacy-1024x683.jpg"
-  },
-  {
-   "id": "39128f6aa90a",
-   "title": "Lack of preparedness by booking platforms could lead to tourists being overcharged",
-   "url": "https://newsbook.com.mt/en/lack-of-preparedness-by-booking-platforms-could-lead-to-tourists-being-overcharged/",
-   "source": "Newsbook",
-   "published": "2026-12-30T12:08:55+00:00",
-   "summary": "A Malta-based short-let apartment operator has expressed concern over Booking.com and Airbnb’s lack of preparedness for the introduction of new eco-contribution rates, which are expected to come into force on 1 January 2",
-   "image": "news-img/39128f6aa90a.jpg",
-   "topic": "Property",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30130727/Booking-airbnb.jpg"
   },
   {
    "id": "22f404b292a2",
