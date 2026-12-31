@@ -1,6 +1,6 @@
 {
  "slug": "telco-broadband",
- "updated": "2026-12-31T12:16:04+00:00",
+ "updated": "2026-12-31T21:29:37+00:00",
  "items": [
   {
    "provider": "Epic",
@@ -31,7 +31,8 @@
    "demo": false,
    "score": 5.0,
    "logo": "logos/melita.com.png",
-   "logo_light": false
+   "logo_light": false,
+   "url_ok": false
   },
   {
    "provider": "Epic",
@@ -108,7 +109,8 @@
    "demo": false,
    "score": 3.3,
    "logo": "logos/melita.com.png",
-   "logo_light": false
+   "logo_light": false,
+   "url_ok": false
   },
   {
    "provider": "GO",
