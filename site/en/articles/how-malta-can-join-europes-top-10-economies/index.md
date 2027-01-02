@@ -4,7 +4,7 @@ Malta's €25 billion economy is the smallest in the EU, but it is already 15th 
 
 ## Europe today: one hexagon for Malta
 
-![Hexagon map of Europe's economies in 2025, sized by GDP and coloured by GDP per person; Malta is one hexagon](https://comparemalta.ai/article-img/how-malta-can-join-europes-top-10-economies/map_today.jpg)
+![Hexagon map of Europe's economies in 2025 in national flag colours, sized by GDP, with the top 10 per person outlined; Malta is one hexagon](https://comparemalta.ai/article-img/how-malta-can-join-europes-top-10-economies/map_today.jpg)
 
 ## Why size is the wrong target
 
@@ -42,7 +42,7 @@ Malta's €25 billion economy is the smallest in the EU, but it is already 15th 
 
 ## The new map: Europe in 2035
 
-![Hexagon map of Europe in 2035 on the new-economy scenario: Malta two hexagons, coloured in the top-10 band for GDP per person](https://comparemalta.ai/article-img/how-malta-can-join-europes-top-10-economies/map_2035.jpg)
+![Hexagon map of Europe in 2035 on the new-economy scenario in flag colours: Malta two hexagons, outlined among the top 10 for GDP per person](https://comparemalta.ai/article-img/how-malta-can-join-europes-top-10-economies/map_2035.jpg)
 
 ## Questions people are asking
 
@@ -52,6 +52,6 @@ Malta's €25 billion economy is the smallest in the EU, but it is already 15th 
 
 13. **Could Malta ever be one of Europe's ten biggest economies?** (), : Not by size: tenth place is about €600 billion, 24 times Malta's economy. But in value per person, top 10 is within reach by the mid-2030s if productivity grows much faster than today.
 
-GDP and GDP per person are IMF figures for 2025 in euros, as compiled by Visual Capitalist; maps and charts are drawn by CompareMalta.ai. The 2035 figures are a scenario, not a forecast: Malta's real GDP per person grows 3.5% a year (1.6% on today's path), other countries 1%, inflation 2% everywhere and Malta's population 1% a year. Nominal values are not adjusted for living costs.
+GDP and GDP per person are IMF figures for 2025 in euros, as compiled by Visual Capitalist; maps and charts are drawn by CompareMalta.ai. wamo supported this analysis and had no say in its content. The 2035 figures are a scenario, not a forecast: Malta's real GDP per person grows 3.5% a year (1.6% on today's path), other countries 1%, inflation 2% everywhere and Malta's population 1% a year. Nominal values are not adjusted for living costs.
 
 Sources: [Visual Capitalist / Yahoo Finance: Mapped, Europe's biggest economies and richest countries (IMF 2025)](https://finance.yahoo.com/economy/articles/mapped-europe-biggest-economies-richest-034950966.html), [IMF: Malta 2025 Article IV consultation](https://www.imf.org/en/news/articles/2026/02/06/pr26034-malta-imf-executive-board-concludes-2025-article-iv-consultation), [PwC Malta: growth eases in 2025 as productivity slows](https://www.pwc.com/mt/en/pwc-malta-press-room/malta-growth-eases-in-2025-as-productivity-slows-pwc-malta-most-recent-economic-update-reveals.html), [European Commission: economic forecast for Malta](https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/malta/economic-forecast-malta_en), [STMicroelectronics: Kirkop site](https://www.st.com/content/st_com/en/about/manufacturing-at-st/our-facilities/kirkop-st-site.html), [The Malta Independent: ST Malta becomes the EU's first advanced manufacturing backend plant](https://www.independent.com.mt/articles/2025-05-08/local-news/STMicroelectronics-Facility-becomes-EU-s-first-advanced-manufacturing-backend-plant-6736269926), [MDIA: artificial intelligence and the EU AI Act](https://mdia.gov.mt/services/artificial-intelligence/), [Lloyd's List: Marsaxlokk throughput 2025](https://www.lloydslist.com/LL1157760/76-Marsaxlokk-Malta), [PwC Malta: shipping, Europe's largest ship registry](https://www.pwc.com/mt/en/services/shipping.html), [Eurostat: healthy life years in the EU](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250808-1), [European Commission: Silver Economy study](https://digital-strategy.ec.europa.eu/hr/node/3116)

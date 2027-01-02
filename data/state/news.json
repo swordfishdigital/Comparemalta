@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T07:38:28+00:00",
+ "updated": "2027-01-02T07:48:03+00:00",
  "items": [
+  {
+   "id": "530e5521d26e",
+   "title": "'I used AI to check my dad's banking records and saw something I can't unsee'",
+   "url": "https://timesofmalta.com/article/i-used-ai-check-dad-banking-records-saw-something-cant-unsee.1139356",
+   "source": "Times of Malta",
+   "published": "2027-01-02T07:45:00+00:00",
+   "summary": "Send your personal finance questions to moneycoach@timesofmalta.com",
+   "image": "news-img/530e5521d26e.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn-attachments.timesofmalta.com/183a339b62310e8eb61c380bb3a9a52c47be2353-1798836774-da0290ed-1920x1280.png"
+  },
   {
    "id": "72dca3f1c165",
    "title": "Publisher defends using AI to alter photos of old Malta in €160 book",
@@ -145,6 +156,28 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/64d6bde0b9bb441330fb567205389d7b65e93f8a-1798826046-4963c955-1920x1280.jpg"
   },
   {
+   "id": "45c934817d16",
+   "title": "Police dismantle Gozo trapping site left unattended",
+   "url": "https://newsbook.com.mt/en/police-dismantle-gozo-trapping-site-left-unattended/",
+   "source": "Newsbook",
+   "published": "2027-01-01T17:10:19+00:00",
+   "summary": "Police dismantled a bird trapping site in the limits of Għarb and confiscated everything after it was spotted unattended – with live birds still in small cages – by one of the Malta Ranger Unit’s rangers on Thursday.\nThe",
+   "image": "news-img/45c934817d16.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2027/01/01180743/981984319_1202510482319125_3988595528064779917_n.jpg"
+  },
+  {
+   "id": "a084daf50486",
+   "title": "At least 25 dead as migrant boat strikes disused oil platform",
+   "url": "https://newsbook.com.mt/en/at-least-25-dead-as-migrant-boat-strikes-disused-oil-platform/",
+   "source": "Newsbook",
+   "published": "2027-01-01T16:44:02+00:00",
+   "summary": "At least 25 people, many of them children, lost their lives in the Mediterranean Sea off Tunisia after the vessel they were on struck a disused, unmanned oil platform earlier this week.\nThe post At least 25 dead as migra",
+   "image": "news-img/a084daf50486.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2027/01/01172148/shipwreck-Sea-Watch-International-New-Years-Eve.jpg"
+  },
+  {
    "id": "a044efe41056",
    "title": "'Sadness and anger': Switzerland marks anniversary of deadly fire",
    "url": "https://timesofmalta.com/article/sadness-anger-switzerland-marks-anniversary-deadly-fire.1139352",
@@ -154,6 +187,17 @@
    "image": "news-img/a044efe41056.jpg",
    "topic": "Malta",
    "image_src": "https://cdn-attachments.timesofmalta.com/c8a9543aca030635915e948e94368627a1ca98f8-1798821915-3b16ddc9-1920x1280.jpg"
+  },
+  {
+   "id": "d2576afe7f5b",
+   "title": "BOV confirms reversals of some card transactions",
+   "url": "https://newsbook.com.mt/en/bov-confirms-reversals-of-some-card-transactions/",
+   "source": "Newsbook",
+   "published": "2027-01-01T15:22:07+00:00",
+   "summary": "Bank of Valletta has confirmed that some of its customers’ card transactions are being reversed in its latest update on the disruptions to its digital banking services, stating that no action was required by the customer",
+   "image": "news-img/d2576afe7f5b.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30130559/BOV-Bank-ATM-3.jpeg"
   },
   {
    "id": "9c264b7c7ba2",
@@ -233,6 +277,17 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/6891f5b4dd92fd52955df1032c6121f1afb964b9-1798804876-8bf28706-1920x1280.png"
   },
   {
+   "id": "732487dfbfbf",
+   "title": "No major traffic accidents reported in first night of 2027",
+   "url": "https://newsbook.com.mt/en/no-major-traffic-accidents-reported-in-first-night-of-2027/",
+   "source": "Newsbook",
+   "published": "2027-01-01T11:49:22+00:00",
+   "summary": "The Malta Police Force hailed the lack of any major traffic incidents last night, crediting the public’s cooperation and the collective work of its officers for the result.\nThe post No major traffic accidents reported in",
+   "image": "news-img/732487dfbfbf.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2027/01/01124834/Ritratt-ta-Stqarrija-Stampa-PR-2-27-Nr.5-630x420.jpeg"
+  },
+  {
    "id": "64303b222eb0",
    "title": "10 Classic New Year’s Resolutions We All Know Too Well",
    "url": "https://lovinmalta.com/news/10-classic-new-years-resolutions-we-all-know-too-well/",
@@ -255,15 +310,15 @@
    "image_src": "https://cdn-attachments.timesofmalta.com/8288a19a71395c4ef1d8e36d0c2f3d6b7ec52d33-1798803884-d8c6276b-1920x1280.jpg"
   },
   {
-   "id": "895bb45160bb",
-   "title": "18 fines, four charges issued to motorists by police on New Year's Eve",
-   "url": "https://timesofmalta.com/article/18-fines-four-charges-issued-motorists-police-new-year-eve.1139336",
-   "source": "Times of Malta",
-   "published": "2027-01-01T11:15:00+00:00",
-   "summary": "Photo: Malta Police Force",
-   "image": "news-img/895bb45160bb.jpg",
+   "id": "bf864f0e86e7",
+   "title": "Archbishop appeals for mutual respect in his first mass for 2027",
+   "url": "https://newsbook.com.mt/en/archbishop-appeals-for-mutual-respect-in-his-first-mass-for-2027/",
+   "source": "Newsbook",
+   "published": "2027-01-01T11:25:02+00:00",
+   "summary": "Archbishop Charles Scicluna expressed his hope that everyone living in Malta respected one another and recognised that everyone – irrespective of who they were – was created in God’s image as he celebrated his first mass",
+   "image": "news-img/bf864f0e86e7.jpg",
    "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1920x1280.jpeg"
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2027/01/01115530/arcisqof-l-ewwel-tas-sena-1-630x420.jpeg"
   },
   {
    "id": "9f031fa4997d",
@@ -275,6 +330,17 @@
    "image": "news-img/9f031fa4997d.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2027/01/FB-COVER-CHAR-2-7-1024x536.jpg"
+  },
+  {
+   "id": "0f9bd6f496eb",
+   "title": "Fraudsters impersonate BOV in new SMS scam",
+   "url": "https://newsbook.com.mt/en/fraudsters-impersonate-bov-in-new-sms-scam/",
+   "source": "Newsbook",
+   "published": "2027-01-01T10:50:13+00:00",
+   "summary": "Fraudsters have been taking advantage of Bank of Valletta’s online banking issues in a new SMS scam, which urges recipients to activate a new security system to keep their bank accounts active.\nThe post Fraudsters impers",
+   "image": "news-img/0f9bd6f496eb.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/08/20165721/pexels-adrianna-calvo-17663-scaled.jpg"
   },
   {
    "id": "52c3f7b8a849",
@@ -299,6 +365,17 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2027/01/FB-COVER-CHAR-2-5-1024x536.jpg"
   },
   {
+   "id": "afa45935e574",
+   "title": "Suspended sentence for man who attempted to burgle sealed property",
+   "url": "https://newsbook.com.mt/en/suspended-sentence-for-man-who-attempted-to-burgle-sealed-property/",
+   "source": "Newsbook",
+   "published": "2027-01-01T09:26:41+00:00",
+   "summary": "A man received a suspended sentence after he admitted to attempting to burgle a Victoria residence which has been sealed by order of the court last month.\nThe post Suspended sentence for man who attempted to burgle seale",
+   "image": "news-img/afa45935e574.jpg",
+   "topic": "Property",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2021/02/19203600/Court-Gozo-5-scaled.jpg"
+  },
+  {
    "id": "722c80ac51e3",
    "title": "Puttinu Cares Starts 2027 With Generous €12,750 Donation | Lovin Malta",
    "url": "https://lovinmalta.com/news/puttinu-cares-starts-2027-with-generous-e12750-donation/",
@@ -310,6 +387,17 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2027/01/FB-COVER-CHAR-2-4-1024x536.jpg"
   },
   {
+   "id": "e9f6a7ae3f5c",
+   "title": "Watch: Dar tal-Providenza holds its annual ‘Festa ta’ Ġenerożità’",
+   "url": "https://newsbook.com.mt/en/dar-tal-providenza-holds-its-annual-festa-ta-generozita/",
+   "source": "Newsbook",
+   "published": "2027-01-01T08:22:11+00:00",
+   "summary": "The start of a new year once more sees Id-Dar tal-Providenza hold its main fundraising event, the “Festa ta’ Ġenerożità,” which will be held at its main premises in Siġġiewi.\nThe post Watch: Dar tal-Providenza holds its ",
+   "image": "news-img/e9f6a7ae3f5c.jpg",
+   "topic": "Lifestyle",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2027/01/01132130/WhatsApp-Image-2027-01-01-at-11.31.41-630x420.jpeg"
+  },
+  {
    "id": "1995f801f62b",
    "title": "Watch: Alex Borg Calls For National Unity And A Better Quality Of Life In New Year’s Address",
    "url": "https://lovinmalta.com/news/watch-alex-borg-calls-for-national-unity-and-a-better-quality-of-life-in-new-years-address/",
@@ -319,6 +407,28 @@
    "image": "news-img/1995f801f62b.jpg",
    "topic": "Politics",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2027/01/FB-COVER-CHAR-2-3-1024x536.jpg"
+  },
+  {
+   "id": "8e860b13a5aa",
+   "title": "Borg urges Malta to ‘put the national interest above all else’",
+   "url": "https://newsbook.com.mt/en/borg-urges-malta-to-put-the-national-interest-above-all-else/",
+   "source": "Newsbook",
+   "published": "2027-01-01T07:33:19+00:00",
+   "summary": "Nationalist Party leader Alex Borg urged the country to “put the national interest above all else and work together” in his message for the new year, as he pledged to support good ideas irrespective of where they came fr",
+   "image": "news-img/8e860b13a5aa.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/31202508/Alex-Borg_2027.jpg"
+  },
+  {
+   "id": "b220e0e557b3",
+   "title": "Let respect begin with us",
+   "url": "https://newsbook.com.mt/en/let-respect-begin-with-us/",
+   "source": "Newsbook",
+   "published": "2027-01-01T05:00:00+00:00",
+   "summary": "May 2027 be the year we give one another respect on all the others.\nThe post Let respect begin with us appeared first on Newsbook.",
+   "image": "news-img/b220e0e557b3.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30141622/800-x-533-px-5.jpg"
   },
   {
    "id": "b36363b56d54",
@@ -385,6 +495,17 @@
    "image": "news-img/acd1f2abe097.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/10/bov.jpeg"
+  },
+  {
+   "id": "5ff1e683d1d2",
+   "title": "Lombard Bank denies reports it is coordinating third-party sale of NDSF stake",
+   "url": "https://newsbook.com.mt/en/lombard-bank-denies-reports-it-is-coordinating-third-party-sale-of-ndsf-stake/",
+   "source": "Newsbook Business",
+   "published": "2026-12-30T14:07:36+00:00",
+   "summary": "Lombard Bank Malta p.l.c. has dismissed recent media reports claiming that the bank or its chief executive officer are coordinating a third-party acquisition of the 49.01% shareholding held by the National Development an",
+   "image": "news-img/5ff1e683d1d2.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/30150633/Lombard-Bank-MX.jpeg"
   },
   {
    "id": "22f404b292a2",
@@ -462,6 +583,105 @@
    "image": "news-img/844ef854e54c.jpg",
    "topic": "Business",
    "image_src": "https://businessnow.mt/wp-content/uploads/2026/12/indis-conference.jpg"
+  },
+  {
+   "id": "262494262789",
+   "title": "L-Istrina bov piggy bank campaign enters its final stage",
+   "url": "https://newsbook.com.mt/en/l-istrina-bov-piggy-bank-campaign-enters-its-final-stage/",
+   "source": "Newsbook Business",
+   "published": "2026-12-16T11:35:57+00:00",
+   "summary": "President of Malta visits BOV Centre as employees volunteer to count donations\nThe post L-Istrina bov piggy bank campaign enters its final stage appeared first on Newsbook.",
+   "image": "news-img/262494262789.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/16122052/BOV-IMG-3-603x420.jpg"
+  },
+  {
+   "id": "8a9afc63e561",
+   "title": "BOV puts customer dignity at the heart of dementia support",
+   "url": "https://newsbook.com.mt/en/bov-puts-customer-dignity-at-the-heart-of-dementia-support/",
+   "source": "Newsbook Business",
+   "published": "2026-12-14T17:32:09+00:00",
+   "summary": "Forty-two Bank of Valletta (BOV) employees took part in two dementia awareness sessions delivered in partnership with the Malta Dementia Society.\nThe post BOV puts customer dignity at the heart of dementia support appear",
+   "image": "news-img/8a9afc63e561.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/14182241/PR-Image-04-1-747x420.jpg"
+  },
+  {
+   "id": "fc87b5158292",
+   "title": "Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headquarters",
+   "url": "https://newsbook.com.mt/en/atlas-insurance-supports-refurbishment-of-din-l-art-helwas-valletta-headquarters/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T14:18:35+00:00",
+   "summary": "Atlas Insurance directors recently joined Din l-Art Ħelwa in marking the completion of refurbishment works at its premises in Valletta.\nThe post Atlas Insurance supports refurbishment of Din l-Art Ħelwa’s Valletta headqu",
+   "image": "news-img/fc87b5158292.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09151249/PR-Atlas-Insurance.jpg"
+  },
+  {
+   "id": "e87284d8a84e",
+   "title": "APS highlights strength of relationship banking for Maltese businesses",
+   "url": "https://newsbook.com.mt/en/aps-highlights-strength-of-relationship-banking-for-maltese-businesses/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T10:03:16+00:00",
+   "summary": "APS Bank has reported significant growth across its commercial banking business, with business lending and business deposits\nThe post APS highlights strength of relationship banking for Maltese businesses appeared first ",
+   "image": "news-img/e87284d8a84e.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09110212/20260616-MAR-PR-69-APS-highlights-strength-of-relationship-banking-for-Maltese-businesses.jpg"
+  },
+  {
+   "id": "16ef2d029993",
+   "title": "Fenech & Fenech and Fenlex launch the Innovation Lab to build the future of Maltese legal and professional services",
+   "url": "https://newsbook.com.mt/en/fenech-fenech-and-fenlex-launch-the-innovation-lab-to-build-the-future-of-maltese-legal-and-professional-services/",
+   "source": "Newsbook Business",
+   "published": "2026-12-09T08:55:31+00:00",
+   "summary": "Fenech & Fenech Advocates and Fenlex have launched the Innovation Lab, a dedicated team of lawyers, professionals, software engineers and technologists that manages, designs and builds operational and legal technology de",
+   "image": "news-img/16ef2d029993.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/09095444/sasun-bughdaryan-zbQ5UaREHx4-unsplash-scaled.jpg"
+  },
+  {
+   "id": "d6a7a929c736",
+   "title": "SiGMA Group lays off around 200 employees worldwide, including in Malta",
+   "url": "https://newsbook.com.mt/en/sigma-group-lays-off-around-200-employees-worldwide-including-in-malta/",
+   "source": "Newsbook Business",
+   "published": "2026-12-07T16:06:06+00:00",
+   "summary": "SiGMA Group has laid off around 200 employees worldwide, including a number of staff in Malta, in a global restructuring announced just weeks before Christmas, Newsbook Malta is informed. \nThe post SiGMA Group lays off a",
+   "image": "news-img/d6a7a929c736.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2025/09/01123008/SiGMA-Euro-Med-MMH-6-scaled.jpg"
+  },
+  {
+   "id": "45febfb470f5",
+   "title": "BOV named The Banker’s Bank of the Year 2026 for Malta",
+   "url": "https://newsbook.com.mt/en/bov-named-the-bankers-bank-of-the-year-2026-for-malta/",
+   "source": "Newsbook Business",
+   "published": "2026-12-04T15:51:54+00:00",
+   "summary": "Bank of Valletta has been named Bank of The Year 2026 for Malta by The Banker, the international banking publication of the Financial Times Group.\nThe post BOV named The Banker’s Bank of the Year 2026 for Malta appeared ",
+   "image": "news-img/45febfb470f5.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/04164348/Pr-BOV-Bank-of-the-year-awards.jpg"
+  },
+  {
+   "id": "ab2cbc59bb38",
+   "title": "Farsons announces Chairman’s planned retirement and succession",
+   "url": "https://newsbook.com.mt/en/farsons-announces-chairmans-planned-retirement-and-succession/",
+   "source": "Newsbook Business",
+   "published": "2026-12-03T07:02:35+00:00",
+   "summary": "The Board has appointed Mr David Valenzia as Chairman-designate. \nThe post Farsons announces Chairman’s planned retirement and succession appeared first on Newsbook.",
+   "image": "news-img/ab2cbc59bb38.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/03075955/Simonds-Farsons-Chairman.jpg"
+  },
+  {
+   "id": "6f20567905d8",
+   "title": "IOM Malta trains 141 fleet operators, couriers and drivers",
+   "url": "https://newsbook.com.mt/en/iom-malta-trains-141-fleet-operators-couriers-and-drivers/",
+   "source": "Newsbook Business",
+   "published": "2026-12-02T09:23:29+00:00",
+   "summary": "The International Organisation for Migration (IOM), the UN Migration Agency, has completed a year-long programme supported by the Bolt Urban Fund to improve the integration of migrant workers in Malta’s ride-hailing and ",
+   "image": "news-img/6f20567905d8.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/02102045/20261116_105512.jpg"
   }
  ]
 }

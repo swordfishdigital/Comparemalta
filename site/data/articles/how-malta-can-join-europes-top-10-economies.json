@@ -71,6 +71,27 @@
    }
   }
  ],
+ "sponsor": {
+  "name": "wamo",
+  "gold": true,
+  "card": false,
+  "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=malta-top10",
+  "label": {
+   "en": "Gold Supporter",
+   "mt": "Gold Supporter",
+   "it": "Gold Supporter"
+  },
+  "cta": {
+   "en": "Open a business account",
+   "mt": "Iftaħ kont tan-negozju",
+   "it": "Apri un conto business"
+  },
+  "text": {
+   "en": "This analysis is supported by wamo: the business account and POS for Malta's small businesses.",
+   "mt": "Din l-analiżi hija appoġġjata minn wamo: il-kont tan-negozju u l-POS għan-negozji żgħar ta' Malta.",
+   "it": "Questa analisi è sostenuta da wamo: il conto business e il POS per le piccole imprese maltesi."
+  }
+ },
  "keywords": {
   "en": "Malta economy, Malta GDP, Malta GDP per capita, Europe top 10 economies, Europe GDP map, Malta new economy, Malta AI hub, Malta smart manufacturing, Malta Freeport, silver economy Malta, longevity Malta, Malta Vision 2050",
   "mt": "ekonomija ta' Malta, PGD ta' Malta, PGD għal kull persuna, l-akbar ekonomiji tal-Ewropa, ekonomija ġdida, IA Malta, lonġevità",
@@ -84,14 +105,14 @@
     "it": "L'Europa oggi: un esagono per Malta"
    },
    "intro": {
-    "en": "We redrew the map with IMF figures for 2025 and coloured every country by GDP per person. The size tells you how big an economy is. The colour tells you how much each resident produces. Malta is the smallest economy in the EU, at about €25 billion, yet its colour already sits among the richer half of the continent: €42,925 per person, ahead of Italy, Spain and Portugal.",
-    "mt": "Fassalna l-mappa mill-ġdid b'ċifri tal-IMF għall-2025 u kkulurajna kull pajjiż skont il-PGD għal kull persuna. Id-daqs jgħidlek kemm hija kbira ekonomija. Il-kulur jgħidlek kemm jipproduċi kull resident. Malta hija l-iżgħar ekonomija fl-UE, b'madwar €25 biljun, iżda l-kulur tagħha diġà jinsab fin-nofs l-aktar sinjur tal-kontinent: €42,925 għal kull persuna, qabel l-Italja, Spanja u l-Portugall.",
-    "it": "Abbiamo ridisegnato la mappa con i dati FMI 2025 e colorato ogni paese per PIL pro capite. La dimensione dice quanto è grande un'economia, il colore quanto produce ogni residente. Malta è l'economia più piccola dell'UE, con circa 25 miliardi, ma il suo colore sta già nella metà più ricca del continente: 42.925 € a persona, davanti a Italia, Spagna e Portogallo."
+    "en": "We redrew the map with IMF figures for 2025, painting every country in its own flag. The size tells you how big an economy is. The dark outline marks Europe's ten richest countries per person. Malta is the smallest economy in the EU, at about €25 billion, yet it already produces €42,925 per person, ahead of Italy, Spain and Portugal and just outside that outlined club.",
+    "mt": "Fassalna l-mappa mill-ġdid b'ċifri tal-IMF għall-2025, u żebgħajna kull pajjiż bil-bandiera tiegħu. Id-daqs jgħidlek kemm hija kbira ekonomija. Il-kontorn skur juri l-għaxar pajjiżi l-aktar sinjuri tal-Ewropa għal kull persuna. Malta hija l-iżgħar ekonomija fl-UE, b'madwar €25 biljun, iżda diġà tipproduċi €42,925 għal kull persuna, qabel l-Italja, Spanja u l-Portugall u eżatt barra dak il-klabb.",
+    "it": "Abbiamo ridisegnato la mappa con i dati FMI 2025, dipingendo ogni paese con la sua bandiera. La dimensione dice quanto è grande un'economia, il contorno scuro segna i dieci paesi europei più ricchi pro capite. Malta è l'economia più piccola dell'UE, con circa 25 miliardi, ma produce già 42.925 € a persona, davanti a Italia, Spagna e Portogallo e appena fuori da quel club."
    },
    "figure": {
     "src": "article-img/how-malta-can-join-europes-top-10-economies/map_today.jpg",
     "alt": {
-     "en": "Hexagon map of Europe's economies in 2025, sized by GDP and coloured by GDP per person; Malta is one hexagon",
+     "en": "Hexagon map of Europe's economies in 2025 in national flag colours, sized by GDP, with the top 10 per person outlined; Malta is one hexagon",
      "mt": "Mappa b'eżagoni tal-ekonomiji tal-Ewropa fl-2025, skont il-PGD u kkulurita skont il-PGD għal kull persuna; Malta hija eżagonu wieħed",
      "it": "Mappa a esagoni delle economie europee nel 2025, per PIL e colorata per PIL pro capite; Malta è un esagono"
     }
@@ -309,6 +330,38 @@
      "url": "https://maltafreeport.gov.mt/"
     },
     {
+     "promo": true,
+     "gold": true,
+     "no_map": true,
+     "name": "wamo",
+     "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=malta-top10",
+     "image": "article-img/history-of-banking-and-money-in-malta/wamo-pos.jpg",
+     "credit": {
+      "own": true,
+      "author": "CompareMalta.ai"
+     },
+     "image_alt": {
+      "en": "Paying by phone on a wamo POS terminal at a café counter",
+      "mt": "Ħlas bil-mowbajl fuq terminal POS ta' wamo f'kafè",
+      "it": "Pagamento con il telefono su un terminale POS wamo al banco di un caffè"
+     },
+     "text": {
+      "en": "This analysis is supported by wamo. A new economy is not only built by big factories and regulators: it is built by thousands of small Maltese companies that sell abroad, pay suppliers in other currencies and take payments from visitors. wamo is made for them, with a business account opened online, multi-currency IBANs, cards for the team and a POS that takes card and phone payments at the counter or the table. According to wamo, two in every five restaurants in Malta now take payments on a wamo POS.",
+      "mt": "Din l-analiżi hija appoġġjata minn wamo. Ekonomija ġdida mhix mibnija biss minn fabbriki kbar u regolaturi: hija mibnija minn eluf ta' kumpaniji Maltin żgħar li jbigħu barra, iħallsu lil fornituri b'muniti oħra u jieħdu ħlasijiet mingħand il-viżitaturi. wamo hija magħmula għalihom, b'kont tan-negozju miftuħ online, IBANs f'diversi muniti, karti għat-tim u POS li jaċċetta ħlasijiet bil-karta u bil-mowbajl fil-kontatur jew fil-mejda. Skont wamo, żewġ ristoranti minn kull ħamsa f'Malta issa jaċċettaw ħlasijiet fuq POS ta' wamo.",
+      "it": "Questa analisi è sostenuta da wamo. Una nuova economia non si costruisce solo con grandi fabbriche e autorità: la costruiscono migliaia di piccole imprese maltesi che vendono all'estero, pagano fornitori in altre valute e incassano dai visitatori. wamo è pensata per loro, con un conto business aperto online, IBAN multivaluta, carte per il team e un POS che accetta carte e telefono al banco o al tavolo. Secondo wamo, due ristoranti su cinque a Malta oggi incassano con un POS wamo."
+     },
+     "actions": [
+      {
+       "label": {
+        "en": "Open a wamo business account",
+        "mt": "Iftaħ kont tan-negozju ma' wamo",
+        "it": "Apri un conto business wamo"
+       },
+       "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=malta-top10"
+      }
+     ]
+    },
+    {
      "name": {
       "en": "5. Future living, not just construction",
       "mt": "5. Għajxien tal-futur, mhux biss kostruzzjoni",
@@ -510,14 +563,14 @@
     "it": "La nuova mappa: l'Europa nel 2035"
    },
    "intro": {
-    "en": "Here is the same map redrawn for 2035 on the new-economy path. Malta grows to about €47 billion, two hexagons instead of one. It is still one of Europe's smallest economies, and that is fine. What changes is the colour: at about €73,300 per person, Malta sits in the top-10 band next to Austria, Sweden and Germany. Small in size, top 10 in value. That is a goal worth a national plan, and it is one the island can actually reach.",
-    "mt": "Hawn hi l-istess mappa mfassla mill-ġdid għall-2035 bil-pjan tal-ekonomija l-ġdida. Malta tikber għal madwar €47 biljun, żewġ eżagoni minflok wieħed. Xorta hija waħda mill-iżgħar ekonomiji tal-Ewropa, u dan tajjeb. Dak li jinbidel huwa l-kulur: b'madwar €73,300 għal kull persuna, Malta tinsab fil-faxxa tal-ewwel għaxra ħdejn l-Awstrija, l-Iżvezja u l-Ġermanja. Żgħira fid-daqs, fl-ewwel għaxra fil-valur. Din hija mira li tiswa pjan nazzjonali, u hija waħda li l-gżira tista' verament tilħaq.",
-    "it": "Ecco la stessa mappa ridisegnata per il 2035 con la nuova economia. Malta sale a circa 47 miliardi, due esagoni invece di uno. Resta una delle economie più piccole d'Europa, e va bene così. Cambia il colore: con circa 73.300 € a persona, Malta entra nella fascia della top 10 accanto ad Austria, Svezia e Germania. Piccola per dimensione, top 10 per valore. È un obiettivo che vale un piano nazionale, ed è uno che l'isola può davvero raggiungere."
+    "en": "Here is the same map redrawn for 2035 on the new-economy path. Malta grows to about €47 billion, two hexagons instead of one. It is still one of Europe's smallest economies, and that is fine. What changes is the outline: at about €73,300 per person, Malta joins the top 10 next to Austria and Sweden, just ahead of Germany. Small in size, top 10 in value. That is a goal worth a national plan, and it is one the island can actually reach.",
+    "mt": "Hawn hi l-istess mappa mfassla mill-ġdid għall-2035 bil-pjan tal-ekonomija l-ġdida. Malta tikber għal madwar €47 biljun, żewġ eżagoni minflok wieħed. Xorta hija waħda mill-iżgħar ekonomiji tal-Ewropa, u dan tajjeb. Dak li jinbidel huwa l-kontorn: b'madwar €73,300 għal kull persuna, Malta tidħol fl-ewwel għaxra ħdejn l-Awstrija u l-Iżvezja, eżatt qabel il-Ġermanja. Żgħira fid-daqs, fl-ewwel għaxra fil-valur. Din hija mira li tiswa pjan nazzjonali, u hija waħda li l-gżira tista' verament tilħaq.",
+    "it": "Ecco la stessa mappa ridisegnata per il 2035 con la nuova economia. Malta sale a circa 47 miliardi, due esagoni invece di uno. Resta una delle economie più piccole d'Europa, e va bene così. Cambia il contorno: con circa 73.300 € a persona, Malta entra nella top 10 accanto ad Austria e Svezia, appena davanti alla Germania. Piccola per dimensione, top 10 per valore. È un obiettivo che vale un piano nazionale, ed è uno che l'isola può davvero raggiungere."
    },
    "figure": {
     "src": "article-img/how-malta-can-join-europes-top-10-economies/map_2035.jpg",
     "alt": {
-     "en": "Hexagon map of Europe in 2035 on the new-economy scenario: Malta two hexagons, coloured in the top-10 band for GDP per person",
+     "en": "Hexagon map of Europe in 2035 on the new-economy scenario in flag colours: Malta two hexagons, outlined among the top 10 for GDP per person",
      "mt": "Mappa b'eżagoni tal-Ewropa fl-2035 fix-xenarju tal-ekonomija l-ġdida: Malta żewġ eżagoni, bil-kulur tal-ewwel għaxra",
      "it": "Mappa a esagoni dell'Europa nel 2035 nello scenario della nuova economia: Malta due esagoni, colorata nella fascia top 10"
     }
@@ -596,9 +649,9 @@
   }
  ],
  "outro": {
-  "en": "GDP and GDP per person are IMF figures for 2025 in euros, as compiled by Visual Capitalist; maps and charts are drawn by CompareMalta.ai. The 2035 figures are a scenario, not a forecast: Malta's real GDP per person grows 3.5% a year (1.6% on today's path), other countries 1%, inflation 2% everywhere and Malta's population 1% a year. Nominal values are not adjusted for living costs.",
-  "mt": "Il-PGD u l-PGD għal kull persuna huma ċifri tal-IMF għall-2025 f'euro, kif ġabarhom Visual Capitalist; il-mapep u l-graffs huma mfassla minn CompareMalta.ai. Iċ-ċifri tal-2035 huma xenarju, mhux tbassir: il-PGD reali għal kull persuna ta' Malta jikber 3.5% fis-sena (1.6% bil-pass tal-lum), il-pajjiżi l-oħra 1%, l-inflazzjoni 2% kullimkien u l-popolazzjoni ta' Malta 1% fis-sena. Il-valuri nominali mhumiex aġġustati għall-ispejjeż tal-għajxien.",
-  "it": "PIL e PIL pro capite sono dati FMI 2025 in euro, raccolti da Visual Capitalist; mappe e grafici sono di CompareMalta.ai. I valori 2035 sono uno scenario, non una previsione: PIL reale pro capite di Malta +3,5% l'anno (1,6% con il ritmo attuale), altri paesi +1%, inflazione 2% ovunque e popolazione maltese +1% l'anno. I valori nominali non tengono conto del costo della vita."
+  "en": "GDP and GDP per person are IMF figures for 2025 in euros, as compiled by Visual Capitalist; maps and charts are drawn by CompareMalta.ai. wamo supported this analysis and had no say in its content. The 2035 figures are a scenario, not a forecast: Malta's real GDP per person grows 3.5% a year (1.6% on today's path), other countries 1%, inflation 2% everywhere and Malta's population 1% a year. Nominal values are not adjusted for living costs.",
+  "mt": "Il-PGD u l-PGD għal kull persuna huma ċifri tal-IMF għall-2025 f'euro, kif ġabarhom Visual Capitalist; il-mapep u l-graffs huma mfassla minn CompareMalta.ai. wamo appoġġjat din l-analiżi u ma kellha l-ebda sehem fil-kontenut tagħha. Iċ-ċifri tal-2035 huma xenarju, mhux tbassir: il-PGD reali għal kull persuna ta' Malta jikber 3.5% fis-sena (1.6% bil-pass tal-lum), il-pajjiżi l-oħra 1%, l-inflazzjoni 2% kullimkien u l-popolazzjoni ta' Malta 1% fis-sena. Il-valuri nominali mhumiex aġġustati għall-ispejjeż tal-għajxien.",
+  "it": "PIL e PIL pro capite sono dati FMI 2025 in euro, raccolti da Visual Capitalist; mappe e grafici sono di CompareMalta.ai. wamo ha sostenuto questa analisi senza intervenire sui contenuti. I valori 2035 sono uno scenario, non una previsione: PIL reale pro capite di Malta +3,5% l'anno (1,6% con il ritmo attuale), altri paesi +1%, inflazione 2% ovunque e popolazione maltese +1% l'anno. I valori nominali non tengono conto del costo della vita."
  },
  "sources": [
   {
