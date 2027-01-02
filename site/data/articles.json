@@ -1,6 +1,58 @@
 {
- "updated": "2027-01-02T07:48:29+00:00",
+ "updated": "2027-01-02T07:52:41+00:00",
  "items": [
+  {
+   "slug": "how-malta-can-join-europes-top-10-economies",
+   "date": "2027-01-02T07:55:00+00:00",
+   "topic": {
+    "en": "Economy",
+    "mt": "Ekonomija",
+    "it": "Economia"
+   },
+   "title": {
+    "en": "How the EU's smallest economy can join Europe's top 10: Malta's new-economy plan",
+    "mt": "Kif l-iżgħar ekonomija tal-UE tista' tidħol fl-ewwel għaxra tal-Ewropa: il-pjan ta' Malta għal ekonomija ġdida",
+    "it": "Come l'economia più piccola dell'UE può entrare nella top 10 europea: il piano di Malta per una nuova economia"
+   },
+   "summary": {
+    "en": "Malta's €25 billion economy is the smallest in the EU, but it is already 15th in Europe for output per person, 26% behind the 10th. Smart factories, an AI launchpad, regulation as a product, a bigger trade gateway, future living and a longevity industry could put it in the top 10 by 2035. We mapped Europe today and after the plan.",
+    "mt": "L-ekonomija ta' Malta ta' €25 biljun hija l-iżgħar fl-UE, imma diġà hija l-15 fl-Ewropa fil-produzzjoni għal kull persuna, 26% wara l-għaxar post. Fabbriki intelliġenti, launchpad tal-IA, regolamentazzjoni bħala prodott, bieb tal-kummerċ akbar, għajxien tal-futur u industrija tal-lonġevità jistgħu jdaħħluha fl-ewwel għaxra sal-2035. Immappjajna l-Ewropa llum u wara l-pjan.",
+    "it": "L'economia maltese da 25 miliardi è la più piccola dell'UE, ma è già 15ª in Europa per produzione pro capite, il 26% dietro la decima. Fabbriche intelligenti, una rampa di lancio per l'IA, la regolamentazione come prodotto, una porta commerciale più grande, l'abitare del futuro e un'industria della longevità potrebbero portarla nella top 10 entro il 2035. Abbiamo mappato l'Europa di oggi e dopo il piano."
+   },
+   "hero_image": "article-img/how-malta-can-join-europes-top-10-economies/hero.jpg",
+   "hero_credit": {
+    "own": true,
+    "author": "CompareMalta.ai"
+   },
+   "kicker": {
+    "en": "The Big Picture",
+    "mt": "L-Istampa l-Kbira",
+    "it": "Il quadro generale"
+   },
+   "home_pin_until": null,
+   "sponsor": {
+    "name": "wamo",
+    "gold": true,
+    "card": false,
+    "url": "https://wamo.io/?utm_source=comparemalta&utm_medium=article&utm_campaign=malta-top10",
+    "label": {
+     "en": "Gold Supporter",
+     "mt": "Gold Supporter",
+     "it": "Gold Supporter"
+    },
+    "cta": {
+     "en": "Open a business account",
+     "mt": "Iftaħ kont tan-negozju",
+     "it": "Apri un conto business"
+    },
+    "text": {
+     "en": "This analysis is supported by wamo: the business account and POS for Malta's small businesses.",
+     "mt": "Din l-analiżi hija appoġġjata minn wamo: il-kont tan-negozju u l-POS għan-negozji żgħar ta' Malta.",
+     "it": "Questa analisi è sostenuta da wamo: il conto business e il POS per le piccole imprese maltesi."
+    }
+   },
+   "author": "Kevin Falzon"
+  },
   {
    "slug": "malta-2027-dream-happy-new-year",
    "date": "2026-12-31T08:30:00+00:00",

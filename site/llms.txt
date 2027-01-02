@@ -2,7 +2,7 @@
 
 > Malta's AI comparison site. Independent, daily-refreshed comparisons of bank accounts, savings, loans, mortgages, credit cards, business accounts, POS and card payments, fintech, money transfer, mobile and broadband plans, insurance, investing and restaurants in Malta, in English, Maltese and Italian. Every figure comes from the provider's own website; rankings use a published Blue score (0-10) and cannot be bought.
 
-Last updated: 2027-01-02T07:48:32+00:00
+Last updated: 2027-01-02T07:52:44+00:00
 
 Ask Blue, the site's AI assistant, answers questions from the same data at https://comparemalta.ai/#ask .
 
@@ -44,6 +44,7 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 
 ## Articles (Malta today)
 
+- [How the EU's smallest economy can join Europe's top 10: Malta's new-economy plan](https://comparemalta.ai/en/articles/how-malta-can-join-europes-top-10-economies/) (2027-01-02)
 - [Malta 2027 Dream: thank you, and happy new year](https://comparemalta.ai/en/articles/malta-2027-dream-happy-new-year/) (2026-12-31)
 - [The biggest lottery prizes ever won in Malta, and the winners of 2026](https://comparemalta.ai/en/articles/malta-biggest-lottery-prizes-ever-2026-winners/) (2026-12-31)
 - [The best mortgages in Malta: rates, fixed periods and flexibility, bank by bank](https://comparemalta.ai/en/articles/best-mortgages-malta-rates-flexibility/) (2026-12-31)
@@ -73,4 +74,3 @@ Ask Blue, the site's AI assistant, answers questions from the same data at https
 - [What if the new euro were Maltese? Six concept banknotes, from Dingli to Filfla](https://comparemalta.ai/en/articles/malta-euro-banknotes-concept/) (2026-12-17)
 - [When will Malta get its first startup unicorn? Monzo's $9.4bn round and Malta's biggest deals so far](https://comparemalta.ai/en/articles/malta-first-unicorn-monzo-biggest-deals/) (2026-12-16)
 - [Opening a bank account in Malta: what each bank does best, and the best savings, loan, mortgage and credit card](https://comparemalta.ai/en/articles/open-personal-bank-account-malta-best-rates/) (2026-12-16)
-- [Rivers and birds: the new euro banknotes, and the story of the first ones](https://comparemalta.ai/en/articles/new-euro-banknotes-rivers-and-birds/) (2026-12-15)

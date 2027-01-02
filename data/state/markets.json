@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:47:53+00:00",
+ "updated": "2027-01-02T07:52:15+00:00",
  "global": [
   {
    "name": "S&P 500",
@@ -126,20 +126,20 @@
   {
    "name": "Bitcoin",
    "symbol": "bitcoin",
-   "price": 44372,
-   "change_pct": -5.11
+   "price": 44333,
+   "change_pct": -5.27
   },
   {
    "name": "Ethereum",
    "symbol": "ethereum",
-   "price": 1442.98,
-   "change_pct": -4.73
+   "price": 1440.92,
+   "change_pct": -4.96
   },
   {
    "name": "Solana",
    "symbol": "solana",
-   "price": 54.39,
-   "change_pct": -4.53
+   "price": 54.33,
+   "change_pct": -4.74
   }
  ],
  "mse": [
