@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-02T11:56:50+00:00",
+ "updated": "2027-01-02T13:56:11+00:00",
  "items": [
+  {
+   "id": "a3401abca9c4",
+   "title": "Five years after a murder that shocked Malta, Paulina’s sister awaits justice",
+   "url": "https://timesofmalta.com/article/five-years-murder-shocked-malta-paulina-sister-awaits-justice.1139367",
+   "source": "Times of Malta",
+   "published": "2027-01-02T13:34:00+00:00",
+   "summary": "Paulina Dembska (inset) was killed at Independence Gardens five years ago. Main image: Chris Sant Fournier",
+   "image": "news-img/a3401abca9c4.jpg",
+   "topic": "Malta",
+   "image_src": "https://cdn-attachments.timesofmalta.com/1fe8243287631a6b409d68ad7cab2c77f82a20f4-1798897663-39243aed-1920x1280.png"
+  },
+  {
+   "id": "7ce859418341",
+   "title": "PN questions government’s transport vision after TCN bus charge fails to start",
+   "url": "https://newsbook.com.mt/en/pn-questions-governments-transport-vision-after-tcn-bus-charge-fails-to-start/",
+   "source": "Newsbook",
+   "published": "2027-01-02T12:38:30+00:00",
+   "summary": "The Nationalist Party has accused government of a “lack of long-term vision” after it emerged that a Budget 2027 measure requiring third-country nationals to pay for public bus services did not come into effect on 1 Janu",
+   "image": "news-img/7ce859418341.jpg",
+   "topic": "Business",
+   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2026/10/26140305/budget-2027-buses-transport-trasport-tallinja-overcrowding-bus-2.jpg"
+  },
+  {
+   "id": "82df1189b13d",
+   "title": "New Exhibition By Maltese Artist Antoine Farrugia Explores Malta’s Changing Landscape",
+   "url": "https://lovinmalta.com/lifestyle/art/new-exhibition-by-maltese-artist-antoine-farrugia-explores-maltas-changing-landscape/",
+   "source": "Lovin Malta",
+   "published": "2027-01-02T12:28:46+00:00",
+   "summary": "Maltese artist Antoine Farrugia is set to unveil his latest exhibition, MISTURA, at il-Kamra ta’ Fuq, running from 10th to 24th January 2027. Curated by Melanie Erixon, the exhibition explores the beauty and meaning ofte",
+   "image": "news-img/82df1189b13d.jpg",
+   "topic": "Malta",
+   "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-4-11-1024x536.jpg"
+  },
+  {
+   "id": "f63be7bc851e",
+   "title": "PN MP questions government over delay to TCN bus charges",
+   "url": "https://timesofmalta.com/article/pn-mp-questions-government-delay-tcn-bus-charges.1139364",
+   "source": "Times of Malta",
+   "published": "2027-01-02T12:24:00+00:00",
+   "summary": "Ivan Castillo criticised the government for failing to adequately prepare for the measures it announced. Photo: Facebook/Chris Sant Fournier",
+   "image": "news-img/f63be7bc851e.jpg",
+   "topic": "Politics",
+   "image_src": "https://cdn-attachments.timesofmalta.com/b9994a3eb76cf99fb756f84190c704e240a3becb-1798893768-cf7ed292-1920x1280.jpg"
+  },
   {
    "id": "e446fcf10321",
    "title": "Two Men Arrested After Suspected Cocaine, Heroin And €2,000 In Cash Found In Car",
@@ -332,17 +376,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2026/12/FB-COVER-CHAR-2-2-9-1024x536.jpg"
   },
   {
-   "id": "1fd5d6a5814a",
-   "title": "EU ban on Russian LNG imports comes into effect",
-   "url": "https://timesofmalta.com/article/eu-ban-russian-lng-imports-comes-effect.1139343",
-   "source": "Times of Malta",
-   "published": "2027-01-01T13:37:00+00:00",
-   "summary": "An LNG tanker in bad weather. Photo: Shutterstock",
-   "image": "news-img/1fd5d6a5814a.jpg",
-   "topic": "Lifestyle",
-   "image_src": "https://cdn-attachments.timesofmalta.com/ea04ffed19e7c2630caebc62bd9f9d9cfbf829db-1798811053-19f3060f-1920x1280.jpg"
-  },
-  {
    "id": "c10441238278",
    "title": "BOV Issues Further Updates On Banking Services And Customer Support Measures | Lovin Malta",
    "url": "https://lovinmalta.com/news/bov-issues-further-updates-on-banking-services-and-customer-support-measures/",
@@ -352,17 +385,6 @@
    "image": "news-img/c10441238278.jpg",
    "topic": "Business",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2027/01/FB-COVER-CHAR-2-9-1024x536.jpg"
-  },
-  {
-   "id": "3f7b8987fea4",
-   "title": "'The thirst for peace and freedom is growing': Pope leads NYD Mass",
-   "url": "https://timesofmalta.com/article/the-thirst-peace-freedom-growing-pope-leads-nyd-mass.1139338",
-   "source": "Times of Malta",
-   "published": "2027-01-01T12:45:00+00:00",
-   "summary": "Pope Leo XIV presides over a Holy Mass for the Solemnity of Mary Mother of God as part of the New Year's celebrations in St. Peter's Basilica, at the Vatican. Photo: AFP",
-   "image": "news-img/3f7b8987fea4.jpg",
-   "topic": "Malta",
-   "image_src": "https://cdn-attachments.timesofmalta.com/60cf4eccaf4cf754fcaa83937198084c389ffaf5-1798807278-a017976c-1920x1280.jpg"
   },
   {
    "id": "3a436bf8c8ba",
@@ -420,17 +442,6 @@
    "image_src": "https://lovinmalta.com/wp-content/uploads/2027/01/FB-COVER-CHAR-2-7-1024x536.jpg"
   },
   {
-   "id": "0f9bd6f496eb",
-   "title": "Fraudsters impersonate BOV in new SMS scam",
-   "url": "https://newsbook.com.mt/en/fraudsters-impersonate-bov-in-new-sms-scam/",
-   "source": "Newsbook",
-   "published": "2027-01-01T10:50:13+00:00",
-   "summary": "Fraudsters have been taking advantage of Bank of Valletta’s online banking issues in a new SMS scam, which urges recipients to activate a new security system to keep their bank accounts active.\nThe post Fraudsters impers",
-   "image": "news-img/0f9bd6f496eb.jpg",
-   "topic": "Business",
-   "image_src": "https://cdn.newsbook.com.mt/wp-content/uploads/2020/08/20165721/pexels-adrianna-calvo-17663-scaled.jpg"
-  },
-  {
    "id": "52c3f7b8a849",
    "title": "Police And BOV Warn Public Of Fraudulent SMS Messages | Lovin Malta",
    "url": "https://lovinmalta.com/news/police-and-bov-warn-public-of-fraudulent-sms-messages/",
@@ -451,17 +462,6 @@
    "image": "news-img/2a8da56e3946.jpg",
    "topic": "Malta",
    "image_src": "https://lovinmalta.com/wp-content/uploads/2027/01/FB-COVER-CHAR-2-5-1024x536.jpg"
-  },
-  {
-   "id": "722c80ac51e3",
-   "title": "Puttinu Cares Starts 2027 With Generous €12,750 Donation | Lovin Malta",
-   "url": "https://lovinmalta.com/news/puttinu-cares-starts-2027-with-generous-e12750-donation/",
-   "source": "Lovin Malta",
-   "published": "2027-01-01T09:11:29+00:00",
-   "summary": "Puttinu Cares has started 2027 on a heartwarming note after receiving a generous donation of €12,750. The impressive sum was raised by hunters, trappers and friends from Mġarr, Rabat and Mellieħa, coming together to supp",
-   "image": "news-img/722c80ac51e3.jpg",
-   "topic": "Malta",
-   "image_src": "https://lovinmalta.com/wp-content/uploads/2027/01/FB-COVER-CHAR-2-4-1024x536.jpg"
   },
   {
    "id": "4a4ba5640e40",

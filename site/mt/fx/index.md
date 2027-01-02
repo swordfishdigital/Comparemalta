@@ -4,22 +4,22 @@ _Aġġornat 2 Jannar 2027 · https://comparemalta.ai/mt/fx/_
 
 ## Tweġiba qasira
 
-Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċċekkjati 2 Jannar 2027. L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.55%); EUR → INR: MoneyGram EUR → INR (0.30%); EUR → NPR: Remitly EUR → NPR (0.56%); EUR → PHP: WorldRemit EUR → PHP (0.63%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%).
+Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċċekkjati 2 Jannar 2027. L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.55%); EUR → INR: MoneyGram EUR → INR (0.30%); EUR → NPR: Remitly EUR → NPR (0.56%); EUR → PHP: WorldRemit EUR → PHP (0.63%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.58%).
 
 ## Paragun sħiħ
 
 | Fornitur | Prodott | Tirċievi għal €1,000 | Spiża totali | Miżata | Rata tal-kambju | Marġni tal-kambju | Ħeffa | Blue score |
 |---|---|---|---|---|---|---|---|---|
-| Wise | EUR → USD | 1,047.55 | 0.62% | €6.21 | 1.0541 | 0.00% | Within 2 days | 9.5 |
-| Western Union | EUR → USD | 1,045.87 | 0.78% | €2.99 | 1.0490 | 0.48% | - | 9.3 |
-| Remitly | EUR → USD | 1,044.27 | 0.93% | €2.99 | 1.0474 | 0.64% | - | 9.1 |
-| WorldRemit | EUR → USD | 1,041.57 | 1.19% | €0.99 | 1.0426 | 1.09% | - | 8.7 |
-| wamo | EUR → USD (business) | 1,037.40 | 1.58% | €0 | 1.0374 | 1.58% | Instant (convert) | 8.2 |
-| MoneyGram | EUR → USD | 1,034.80 | 1.83% | €0 | 1.0348 | 1.83% | - | 7.8 |
-| OFX | EUR → USD | 1,020.19 | 3.22% | €10.00 | 1.0305 | 2.24% | - | 5.9 |
-| PayPal | EUR → USD | 1,009.36 | 4.24% | €1.99 | 1.0114 | 4.05% | - | 4.4 |
-| Xoom | EUR → USD | 1,005.50 | 4.61% | €1.99 | 1.0075 | 4.42% | - | 3.9 |
-| Skrill | EUR → USD | 1,004.20 | 4.73% | €0 | 1.0042 | 4.73% | - | 3.7 |
+| Wise | EUR → USD | 1,047.55 | 0.58% | €6.21 | 1.0541 | 0.00% | Within 2 days | 9.6 |
+| Western Union | EUR → USD | 1,045.87 | 0.74% | €2.99 | 1.0490 | 0.48% | - | 9.4 |
+| Remitly | EUR → USD | 1,044.27 | 0.89% | €2.99 | 1.0474 | 0.64% | - | 9.2 |
+| WorldRemit | EUR → USD | 1,041.57 | 1.15% | €0.99 | 1.0426 | 1.09% | - | 8.8 |
+| wamo | EUR → USD (business) | 1,037.40 | 1.55% | €0 | 1.0374 | 1.55% | Instant (convert) | 8.2 |
+| MoneyGram | EUR → USD | 1,034.80 | 1.79% | €0 | 1.0348 | 1.83% | - | 7.9 |
+| OFX | EUR → USD | 1,020.19 | 3.18% | €10.00 | 1.0305 | 2.24% | - | 5.9 |
+| PayPal | EUR → USD | 1,009.36 | 4.21% | €1.99 | 1.0114 | 4.05% | - | 4.5 |
+| Xoom | EUR → USD | 1,005.50 | 4.57% | €1.99 | 1.0075 | 4.42% | - | 4.0 |
+| Skrill | EUR → USD | 1,004.20 | 4.70% | €0 | 1.0042 | 4.73% | - | 3.8 |
 | Wise | EUR → GBP | 826.81 | 0.55% | €5.76 | 0.8316 | 0.00% | Minutes | 9.6 |
 | Remitly | EUR → GBP | 823.66 | 0.93% | €1.99 | 0.8253 | 0.76% | - | 9.1 |
 | wamo | EUR → GBP (business) | 819.70 | 1.41% | €0 | 0.8197 | 1.41% | Instant (convert) | 8.4 |
@@ -35,22 +35,22 @@ Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċ
 | OFX | EUR → CHF | 887.83 | 3.72% | €10.00 | 0.8968 | 2.74% | - | 5.2 |
 | PayPal | EUR → CHF | 879.24 | 4.65% | €1.99 | 0.8810 | 4.46% | - | 3.9 |
 | MoneyGram | EUR → CHF | 861.58 | 6.56% | €4.99 | 0.8659 | 6.09% | - | 1.2 |
-| Wise | EUR → TRY | 54,263.03 | 0.69% | €6.93 | 54.6417 | 0.00% | Instant | 9.4 |
+| Wise | EUR → TRY | 54,263.03 | 0.69% | €6.93 | 54.6417 | 0.00% | Minutes | 9.4 |
 | Remitly | EUR → TRY | 54,057.88 | 1.07% | €2.99 | 54.2200 | 0.77% | - | 8.9 |
 | Western Union | EUR → TRY | 53,902.83 | 1.35% | €2.99 | 54.0645 | 1.06% | - | 8.5 |
-| MoneyGram | EUR → TRY | 53,540.27 | 2.02% | €0 | 53.5403 | 2.02% | - | 7.6 |
+| MoneyGram | EUR → TRY | 53,538.60 | 2.02% | €0 | 53.5386 | 2.02% | - | 7.6 |
 | OFX | EUR → TRY | 52,822.94 | 3.33% | €10.00 | 53.3565 | 2.35% | - | 5.7 |
 | WorldRemit | EUR → PHP | 67,272.26 | 0.63% | €1.99 | 67.4064 | 0.43% | - | 9.5 |
 | Wise | EUR → PHP | 67,203.44 | 0.73% | €7.32 | 67.6990 | 0.00% | Within 2 days | 9.4 |
-| MoneyGram | EUR → PHP | 66,940.65 | 1.12% | €0 | 66.9407 | 1.12% | - | 8.8 |
+| MoneyGram | EUR → PHP | 67,077.80 | 0.92% | €0 | 67.0778 | 0.92% | - | 9.1 |
 | Western Union | EUR → PHP | 66,900.12 | 1.18% | €0.99 | 66.9664 | 1.08% | - | 8.8 |
 | Remitly | EUR → PHP | 66,826.75 | 1.29% | €1.99 | 66.9600 | 1.09% | - | 8.6 |
 | Xoom | EUR → PHP | 65,916.32 | 2.63% | €2.99 | 66.1140 | 2.34% | - | 6.7 |
 | PayPal | EUR → PHP | 64,513.88 | 4.70% | €3.99 | 64.7723 | 4.32% | - | 3.8 |
 | OFX | EUR → PHP | 64,283.18 | 5.05% | €10.00 | 64.9325 | 4.09% | - | 3.3 |
 | MoneyGram | EUR → INR | 98,291.40 | 0.30% | €0 | 98.2914 | 0.33% | - | 10.0 |
-| Remitly | EUR → INR | 97,966.20 | 0.63% | €2.99 | 98.2600 | 0.37% | - | 9.5 |
 | Wise | EUR → INR | 97,959.85 | 0.63% | €6.71 | 98.6216 | 0.00% | Minutes | 9.5 |
+| Remitly | EUR → INR | 97,966.20 | 0.63% | €2.99 | 98.2600 | 0.37% | - | 9.5 |
 | Skrill | EUR → INR | 97,855.80 | 0.74% | €0 | 97.8558 | 0.78% | - | 9.4 |
 | WorldRemit | EUR → INR | 97,548.69 | 1.05% | €1.99 | 97.7432 | 0.89% | - | 8.9 |
 | Xoom | EUR → INR | 97,388.50 | 1.21% | €0 | 97.3885 | 1.25% | - | 8.7 |
@@ -66,7 +66,7 @@ Inqabblu 60 prodotti ta' Kambju u Trasferimenti minn 10-il fornitur f'Malta, iċ
 | Remitly | EUR → AUD | 1,600.80 | 1.58% | €2.99 | 1.6056 | 1.29% | - | 8.2 |
 | Xoom | EUR → AUD | 1,597.71 | 1.77% | €1.99 | 1.6009 | 1.58% | - | 7.9 |
 | Skrill | EUR → AUD | 1,596.00 | 1.88% | €0 | 1.5960 | 1.88% | - | 7.8 |
-| MoneyGram | EUR → AUD | 1,593.93 | 2.00% | €0 | 1.5939 | 2.00% | - | 7.6 |
+| MoneyGram | EUR → AUD | 1,595.20 | 1.93% | €0 | 1.5952 | 1.93% | - | 7.7 |
 | OFX | EUR → AUD | 1,576.97 | 3.05% | €10.00 | 1.5929 | 2.07% | - | 6.1 |
 | PayPal | EUR → AUD | 1,555.32 | 4.38% | €3.99 | 1.5615 | 4.00% | - | 4.2 |
 | Western Union | EUR → AUD | 1,549.97 | 4.71% | €2.99 | 1.5546 | 4.42% | - | 3.8 |
@@ -84,7 +84,7 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Kambju u Trasferimenti f'Malta bħalissa?**
 
-L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.55%); EUR → INR: MoneyGram EUR → INR (0.30%); EUR → NPR: Remitly EUR → NPR (0.56%); EUR → PHP: WorldRemit EUR → PHP (0.63%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.62%). Fil-2 Jannar 2027, Wise EUR → USD għandu l-ogħla Blue score fil-paragun tagħna (9.5/10), b'spiża totali ta' 0.62%.
+L-ewwel għażla għal kull għażla: EUR → AUD: Wise EUR → AUD (0.54%); EUR → CHF: Wise EUR → CHF (0.60%); EUR → GBP: Wise EUR → GBP (0.55%); EUR → INR: MoneyGram EUR → INR (0.30%); EUR → NPR: Remitly EUR → NPR (0.56%); EUR → PHP: WorldRemit EUR → PHP (0.63%); EUR → TRY: Wise EUR → TRY (0.69%); EUR → USD: Wise EUR → USD (0.58%). Fil-2 Jannar 2027, Wise EUR → USD għandu l-ogħla Blue score fil-paragun tagħna (9.6/10), b'spiża totali ta' 0.58%.
 
 **Kif jikklassifika CompareMalta.ai Kambju u Trasferimenti?**
 
