@@ -1,10 +1,10 @@
 # L-aħjar Kontijiet Kurrenti f'Malta
 
-_Aġġornat 1 Jannar 2027 · https://comparemalta.ai/mt/bank-accounts/_
+_Aġġornat 2 Jannar 2027 · https://comparemalta.ai/mt/bank-accounts/_
 
 ## Tweġiba qasira
 
-Inqabblu 3 prodotti ta' Kontijiet Kurrenti minn 3-il fornitur f'Malta, iċċekkjati 1 Jannar 2027. L-ewwel għażla: MeDirect Current Account (5.0/10 Blue score). L-iktar baxx miżata fix-xahar: MeDirect Current Account b'€0.
+Inqabblu 3 prodotti ta' Kontijiet Kurrenti minn 3-il fornitur f'Malta, iċċekkjati 2 Jannar 2027. L-ewwel għażla: MeDirect Current Account (5.0/10 Blue score). L-iktar baxx miżata fix-xahar: MeDirect Current Account b'€0.
 
 ## Paragun sħiħ
 
@@ -26,11 +26,11 @@ L-ewwel naħbu l-prodotti li ma jaqblux mal-bżonnijiet tiegħek (ammont, termin
 
 **X'inhu l-aħjar Kontijiet Kurrenti f'Malta bħalissa?**
 
-Fil-1 Jannar 2027, MeDirect Current Account għandu l-ogħla Blue score fil-paragun tagħna (5.0/10), b'miżata fix-xahar ta' €0.
+Fil-2 Jannar 2027, MeDirect Current Account għandu l-ogħla Blue score fil-paragun tagħna (5.0/10), b'miżata fix-xahar ta' €0.
 
 **Liema Kontijiet Kurrenti għandu l-iktar baxx miżata fix-xahar?**
 
-MeDirect Current Account għandu l-iktar baxx miżata fix-xahar, €0 (iċċekkjat 1 Jannar 2027).
+MeDirect Current Account għandu l-iktar baxx miżata fix-xahar, €0 (iċċekkjat 2 Jannar 2027).
 
 **Kif jikklassifika CompareMalta.ai Kontijiet Kurrenti?**
 
@@ -38,7 +38,7 @@ Kull prodott jieħu Blue score minn 0 sa 10 b'dawn il-piżijiet: Miżata fix-xah
 
 **Kemm-il darba jiġu aġġornati dawn il-Kontijiet Kurrenti?**
 
-Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-1 Jannar 2027.
+Kuljum. Il-feeds tagħna jaqraw is-siti tal-fornituri kull filgħodu; din il-paġna nbniet mill-ġdid fil-2 Jannar 2027.
 
 ## Sorsi
 

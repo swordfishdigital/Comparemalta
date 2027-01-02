@@ -1,0 +1,652 @@
+{
+ "slug": "how-malta-can-join-europes-top-10-economies",
+ "date": "2027-01-05T08:30:00+00:00",
+ "publish_at": "2027-12-31T08:20:00+00:00",
+ "preview": true,
+ "topic": {
+  "en": "Economy",
+  "mt": "Ekonomija",
+  "it": "Economia"
+ },
+ "kicker": {
+  "en": "The Big Picture",
+  "mt": "L-Istampa l-Kbira",
+  "it": "Il quadro generale"
+ },
+ "title": {
+  "en": "How the EU's smallest economy can join Europe's top 10: Malta's new-economy plan",
+  "mt": "Kif l-iżgħar ekonomija tal-UE tista' tidħol fl-ewwel għaxra tal-Ewropa: il-pjan ta' Malta għal ekonomija ġdida",
+  "it": "Come l'economia più piccola dell'UE può entrare nella top 10 europea: il piano di Malta per una nuova economia"
+ },
+ "summary": {
+  "en": "Malta's €25 billion economy is the smallest in the EU, but it is already 15th in Europe for output per person, 26% behind the 10th. Smart factories, an AI launchpad, regulation as a product, a bigger trade gateway, future living and a longevity industry could put it in the top 10 by 2035. We mapped Europe today and after the plan.",
+  "mt": "L-ekonomija ta' Malta ta' €25 biljun hija l-iżgħar fl-UE, imma diġà hija l-15 fl-Ewropa fil-produzzjoni għal kull persuna, 26% wara l-għaxar post. Fabbriki intelliġenti, launchpad tal-IA, regolamentazzjoni bħala prodott, bieb tal-kummerċ akbar, għajxien tal-futur u industrija tal-lonġevità jistgħu jdaħħluha fl-ewwel għaxra sal-2035. Immappjajna l-Ewropa llum u wara l-pjan.",
+  "it": "L'economia maltese da 25 miliardi è la più piccola dell'UE, ma è già 15ª in Europa per produzione pro capite, il 26% dietro la decima. Fabbriche intelligenti, una rampa di lancio per l'IA, la regolamentazione come prodotto, una porta commerciale più grande, l'abitare del futuro e un'industria della longevità potrebbero portarla nella top 10 entro il 2035. Abbiamo mappato l'Europa di oggi e dopo il piano."
+ },
+ "intro": {
+  "en": "A popular map of Europe's economy by Visual Capitalist draws every country as a cluster of hexagons, one hexagon for about €25 billion of GDP. Germany is a giant of 181 hexagons. Malta, at the bottom of the map, is a single dot. It is a fair picture of size, and a misleading picture of Malta. Size is not where Malta will ever compete, and it does not need to. The question worth asking is different: how does an island of 570,000 people produce so much value per person that it sits among Europe's ten richest economies? Here is the honest arithmetic, six engines that could get Malta there, and the map redrawn for 2035.",
+  "mt": "Mappa popolari tal-ekonomija tal-Ewropa ta' Visual Capitalist tfassal kull pajjiż bħala grupp ta' eżagoni, eżagonu għal kull madwar €25 biljun PGD. Il-Ġermanja hija ġgant ta' 181 eżagonu. Malta, fil-qiegħ tal-mappa, hija tikka waħda. Hija stampa ġusta tad-daqs, u stampa qarrieqa ta' Malta. Id-daqs mhux fejn Malta qatt se tikkompeti, u m'għandhiex bżonn. Il-mistoqsija li tiswa hija oħra: kif gżira ta' 570,000 ruħ tipproduċi tant valur għal kull persuna li tpoġġi ruħha fost l-għaxar ekonomiji l-aktar sinjuri tal-Ewropa? Hawn hu l-kalkolu onest, sitt magni li jistgħu jwasslu lil Malta hemm, u l-mappa mfassla mill-ġdid għall-2035.",
+  "it": "Una mappa molto condivisa dell'economia europea di Visual Capitalist disegna ogni paese come un gruppo di esagoni, un esagono per circa 25 miliardi di PIL. La Germania è un gigante di 181 esagoni. Malta, in fondo alla mappa, è un puntino. È un ritratto onesto della dimensione e fuorviante di Malta. Malta non competerà mai sulla dimensione, e non ne ha bisogno. La domanda giusta è un'altra: come fa un'isola di 570.000 persone a produrre tanto valore pro capite da sedere tra le dieci economie più ricche d'Europa? Ecco i conti onesti, sei motori che possono portarla lì e la mappa ridisegnata per il 2035."
+ },
+ "hero_photo": "hero.jpg",
+ "hero_credit": {
+  "own": true,
+  "author": "CompareMalta.ai"
+ },
+ "faq": [
+  {
+   "q": {
+    "en": "Is Malta the smallest economy in Europe?",
+    "mt": "Malta hija l-iżgħar ekonomija fl-Ewropa?",
+    "it": "Malta è l'economia più piccola d'Europa?"
+   },
+   "a": {
+    "en": "It is the smallest in the EU, at about €25 billion of GDP in 2025. A few non-EU countries, such as Montenegro and Kosovo, are smaller.",
+    "mt": "Hija l-iżgħar fl-UE, b'madwar €25 biljun PGD fl-2025. Ftit pajjiżi barra l-UE, bħall-Montenegro u l-Kosovo, huma iżgħar.",
+    "it": "È la più piccola dell'UE, con circa 25 miliardi di euro di PIL nel 2025. Alcuni paesi extra UE, come Montenegro e Kosovo, sono più piccoli."
+   }
+  },
+  {
+   "q": {
+    "en": "How does Malta rank in Europe for GDP per person?",
+    "mt": "Kif tikklassifika Malta fl-Ewropa fil-PGD għal kull persuna?",
+    "it": "Dove si colloca Malta in Europa per PIL pro capite?"
+   },
+   "a": {
+    "en": "15th, at about €42,925 per person in 2025, just behind France. Tenth place, Germany, is at about €54,208.",
+    "mt": "Il-15-il post, b'madwar €42,925 għal kull persuna fl-2025, eżatt wara Franza. L-għaxar post, il-Ġermanja, huwa b'madwar €54,208.",
+    "it": "15ª, con circa 42.925 € a persona nel 2025, subito dopo la Francia. Il decimo posto, la Germania, è a circa 54.208 €."
+   }
+  },
+  {
+   "q": {
+    "en": "Could Malta ever be one of Europe's ten biggest economies?",
+    "mt": "Malta qatt tista' tkun waħda mill-għaxar l-akbar ekonomiji tal-Ewropa?",
+    "it": "Malta potrà mai essere tra le dieci economie più grandi d'Europa?"
+   },
+   "a": {
+    "en": "Not by size: tenth place is about €600 billion, 24 times Malta's economy. But in value per person, top 10 is within reach by the mid-2030s if productivity grows much faster than today.",
+    "mt": "Mhux fid-daqs: l-għaxar post huwa madwar €600 biljun, 24 darba l-ekonomija ta' Malta. Imma fil-valur għal kull persuna, l-ewwel għaxra tista' tintlaħaq sa nofs is-snin 2030 jekk il-produttività tikber ħafna aktar malajr milli llum.",
+    "it": "Non per dimensione: il decimo posto vale circa 600 miliardi, 24 volte l'economia maltese. Ma per valore pro capite la top 10 è a portata entro metà anni 2030, se la produttività cresce molto più in fretta di oggi."
+   }
+  }
+ ],
+ "keywords": {
+  "en": "Malta economy, Malta GDP, Malta GDP per capita, Europe top 10 economies, Europe GDP map, Malta new economy, Malta AI hub, Malta smart manufacturing, Malta Freeport, silver economy Malta, longevity Malta, Malta Vision 2050",
+  "mt": "ekonomija ta' Malta, PGD ta' Malta, PGD għal kull persuna, l-akbar ekonomiji tal-Ewropa, ekonomija ġdida, IA Malta, lonġevità",
+  "it": "economia di Malta, PIL di Malta, PIL pro capite Malta, prime 10 economie europee, mappa PIL Europa, nuova economia Malta, longevità Malta"
+ },
+ "sections": [
+  {
+   "heading": {
+    "en": "Europe today: one hexagon for Malta",
+    "mt": "L-Ewropa llum: eżagonu wieħed għal Malta",
+    "it": "L'Europa oggi: un esagono per Malta"
+   },
+   "intro": {
+    "en": "We redrew the map with IMF figures for 2025 and coloured every country by GDP per person. The size tells you how big an economy is. The colour tells you how much each resident produces. Malta is the smallest economy in the EU, at about €25 billion, yet its colour already sits among the richer half of the continent: €42,925 per person, ahead of Italy, Spain and Portugal.",
+    "mt": "Fassalna l-mappa mill-ġdid b'ċifri tal-IMF għall-2025 u kkulurajna kull pajjiż skont il-PGD għal kull persuna. Id-daqs jgħidlek kemm hija kbira ekonomija. Il-kulur jgħidlek kemm jipproduċi kull resident. Malta hija l-iżgħar ekonomija fl-UE, b'madwar €25 biljun, iżda l-kulur tagħha diġà jinsab fin-nofs l-aktar sinjur tal-kontinent: €42,925 għal kull persuna, qabel l-Italja, Spanja u l-Portugall.",
+    "it": "Abbiamo ridisegnato la mappa con i dati FMI 2025 e colorato ogni paese per PIL pro capite. La dimensione dice quanto è grande un'economia, il colore quanto produce ogni residente. Malta è l'economia più piccola dell'UE, con circa 25 miliardi, ma il suo colore sta già nella metà più ricca del continente: 42.925 € a persona, davanti a Italia, Spagna e Portogallo."
+   },
+   "figure": {
+    "src": "article-img/how-malta-can-join-europes-top-10-economies/map_today.jpg",
+    "alt": {
+     "en": "Hexagon map of Europe's economies in 2025, sized by GDP and coloured by GDP per person; Malta is one hexagon",
+     "mt": "Mappa b'eżagoni tal-ekonomiji tal-Ewropa fl-2025, skont il-PGD u kkulurita skont il-PGD għal kull persuna; Malta hija eżagonu wieħed",
+     "it": "Mappa a esagoni delle economie europee nel 2025, per PIL e colorata per PIL pro capite; Malta è un esagono"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Why size is the wrong target",
+    "mt": "Għaliex id-daqs huwa l-mira żbaljata",
+    "it": "Perché la dimensione è l'obiettivo sbagliato"
+   },
+   "intro": {
+    "en": "Tenth place by size is Ireland, at about €602 billion. To get there Malta would need an economy 24 times bigger, the output of a country of several million people. That is not a plan, it is a fantasy, and chasing it with more people and more buildings is exactly the model that has strained roads, housing and services. Luxembourg shows the alternative. With about 680,000 people, close to Malta, it has an economy of €89 billion and one of the highest GDPs per person in Europe. If Malta produced as much per person as Luxembourg does, its economy would be about €75 billion, three times today, with no extra people at all.",
+    "mt": "L-għaxar post fid-daqs huwa l-Irlanda, b'madwar €602 biljun. Biex tasal hemm Malta jkollha bżonn ekonomija 24 darba akbar, il-produzzjoni ta' pajjiż ta' diversi miljuni ta' nies. Dan mhux pjan, huwa fantasija, u li tiġrilha b'aktar nies u aktar bini huwa eżatt il-mudell li għafas it-toroq, id-djar u s-servizzi. Il-Lussemburgu juri l-alternattiva. B'madwar 680,000 ruħ, qrib Malta, għandu ekonomija ta' €89 biljun u wieħed mill-ogħla PGD għal kull persuna fl-Ewropa. Kieku Malta tipproduċi għal kull persuna daqs il-Lussemburgu, l-ekonomija tagħha tkun madwar €75 biljun, tliet darbiet illum, mingħajr l-ebda persuna żejda.",
+    "it": "Il decimo posto per dimensione è l'Irlanda, con circa 602 miliardi. Per arrivarci Malta avrebbe bisogno di un'economia 24 volte più grande, la produzione di un paese di diversi milioni di abitanti. Non è un piano, è una fantasia, e inseguirla con più persone e più edifici è esattamente il modello che ha messo sotto pressione strade, case e servizi. Il Lussemburgo mostra l'alternativa: con circa 680.000 abitanti, vicino a Malta, ha un'economia di 89 miliardi e uno dei PIL pro capite più alti d'Europa. Se Malta producesse per persona quanto il Lussemburgo, la sua economia varrebbe circa 75 miliardi, tre volte oggi, senza una persona in più."
+   },
+   "figure": {
+    "src": "article-img/how-malta-can-join-europes-top-10-economies/size.jpg",
+    "alt": {
+     "en": "Bar chart: Ireland €602B, Luxembourg €89B, Malta at Luxembourg's output per person €75B, Malta 2035 €47B, Malta today €25B",
+     "mt": "Graff: l-Irlanda €602B, il-Lussemburgu €89B, Malta bil-produzzjoni tal-Lussemburgu €75B, Malta 2035 €47B, Malta llum €25B",
+     "it": "Grafico: Irlanda 602 mld, Lussemburgo 89 mld, Malta con la produttività lussemburghese 75 mld, Malta 2035 47 mld, Malta oggi 25 mld"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Already 15th per person, 26% from the top 10",
+    "mt": "Diġà l-15 għal kull persuna, 26% 'il bogħod mill-ewwel għaxra",
+    "it": "Già 15ª pro capite, al 26% dalla top 10"
+   },
+   "intro": {
+    "en": "Ranked by GDP per person, Malta is 15th in Europe, just behind France and ahead of Italy. Tenth place is Germany, at €54,208: Malta is 26% short, not 24 times. The problem is speed. The economy grew about 4% in 2025, among the fastest in the EU, but most of it came from a bigger population; GDP per person grew only 1.6%, about the same as the euro area. On that path Malta is still around 14th in 2035. If real output per person grows 3.5% a year instead, with peers at about 1%, Malta moves into 10th place by 2035. That is ambitious, but not unknown here: according to the IMF, income per person in Malta almost doubled between 2013 and 2024.",
+    "mt": "Ikklassifikata skont il-PGD għal kull persuna, Malta hija l-15 fl-Ewropa, eżatt wara Franza u qabel l-Italja. L-għaxar post huwa l-Ġermanja, b'€54,208: lil Malta jonqosha 26%, mhux 24 darba. Il-problema hija l-pass. L-ekonomija kibret madwar 4% fl-2025, fost l-aktar malajr fl-UE, imma l-biċċa l-kbira ġiet minn popolazzjoni akbar; il-PGD għal kull persuna kiber biss 1.6%, bejn wieħed u ieħor daqs iż-żona tal-euro. B'dak il-pass Malta xorta tkun madwar l-14 fl-2035. Jekk il-produzzjoni reali għal kull persuna tikber 3.5% fis-sena minflok, u l-oħrajn madwar 1%, Malta tidħol fl-għaxar post sal-2035. Huwa ambizzjuż, imma mhux ġdid hawn: skont l-IMF, id-dħul għal kull persuna f'Malta kważi rdoppja bejn l-2013 u l-2024.",
+    "it": "Per PIL pro capite Malta è 15ª in Europa, subito dopo la Francia e davanti all'Italia. Il decimo posto è la Germania, con 54.208 €: a Malta manca il 26%, non 24 volte tanto. Il problema è il ritmo. L'economia è cresciuta di circa il 4% nel 2025, tra le più veloci dell'UE, ma in gran parte grazie a una popolazione più numerosa; il PIL pro capite è salito solo dell'1,6%, come l'area euro. Con questo passo Malta sarebbe ancora intorno al 14° posto nel 2035. Se invece la produzione reale per persona crescesse del 3,5% l'anno, con gli altri intorno all'1%, Malta entrerebbe al decimo posto entro il 2035. È ambizioso, ma non inedito: secondo l'FMI il reddito pro capite maltese è quasi raddoppiato tra il 2013 e il 2024."
+   },
+   "figure": {
+    "src": "article-img/how-malta-can-join-europes-top-10-economies/rank.jpg",
+    "alt": {
+     "en": "Ranking of European countries by GDP per person: Malta 15th in 2025 and 10th in 2035 on the new-economy path",
+     "mt": "Klassifika tal-pajjiżi Ewropej skont il-PGD għal kull persuna: Malta l-15 fl-2025 u l-għaxra fl-2035 bil-pjan il-ġdid",
+     "it": "Classifica dei paesi europei per PIL pro capite: Malta 15ª nel 2025 e 10ª nel 2035 con la nuova economia"
+    }
+   }
+  },
+  {
+   "heading": {
+    "en": "Six engines of the new economy",
+    "mt": "Sitt magni tal-ekonomija l-ġdida",
+    "it": "Sei motori della nuova economia"
+   },
+   "intro": {
+    "en": "None of these is about more tourists, more offices or more concrete. Each one raises the value produced by a worker, a square metre or a kilowatt, and each one starts from something Malta already does well.",
+    "mt": "L-ebda waħda minn dawn mhi dwar aktar turisti, aktar uffiċċji jew aktar konkrit. Kull waħda tgħolli l-valur li jipproduċi ħaddiem, metru kwadru jew kilowatt, u kull waħda tibda minn xi ħaġa li Malta diġà tagħmel tajjeb.",
+    "it": "Nessuno riguarda più turisti, più uffici o più cemento. Ognuno alza il valore prodotto da un lavoratore, un metro quadro o un kilowatt, e ognuno parte da qualcosa che Malta già fa bene."
+   },
+   "figure": {
+    "src": "article-img/how-malta-can-join-europes-top-10-economies/pillars.jpg",
+    "alt": {
+     "en": "Six engines: smart factories, AI launchpad, regulation as a product, trade gateway, future living, longevity island",
+     "mt": "Sitt magni: fabbriki intelliġenti, launchpad tal-IA, regolamentazzjoni bħala prodott, bieb tal-kummerċ, għajxien tal-futur, gżira tal-lonġevità",
+     "it": "Sei motori: fabbriche intelligenti, rampa di lancio IA, regole come prodotto, porta commerciale, abitare del futuro, isola della longevità"
+    }
+   },
+   "items": [
+    {
+     "name": {
+      "en": "1. Smart factories, not big factories",
+      "mt": "1. Fabbriki intelliġenti, mhux fabbriki kbar",
+      "it": "1. Fabbriche intelligenti, non fabbriche grandi"
+     },
+     "cuisine": {
+      "en": "Automation, chips, medical devices, pharma and aircraft maintenance",
+      "mt": "Awtomazzjoni, ċipep, apparat mediku, farmaċewtika u manutenzjoni tal-ajruplani",
+      "it": "Automazione, chip, dispositivi medici, farmaceutica e manutenzione aerei"
+     },
+     "badge": {
+      "en": "Proof it works",
+      "mt": "Prova li jaħdem",
+      "it": "La prova che funziona"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Malta has no room for giant plants, and it does not need them. Its best-known factory shows the model: STMicroelectronics in Kirkop, which almost closed seven years ago, was rebuilt with automation and is now recognised as the EU's first advanced manufacturing backend plant, one of the most productive sites in the group, with around 1,800 people. Manufacturing is only about 6% of Malta's GDP today. Each new robot-heavy line in chips, medical devices, pharma or aircraft maintenance adds output per worker far above a hotel or a call centre.",
+      "mt": "Malta m'għandhiex spazju għal impjanti enormi, u m'għandhiex bżonnhom. L-iktar fabbrika magħrufa turi l-mudell: STMicroelectronics f'Ħal Kirkop, li kważi għalqet seba' snin ilu, inbniet mill-ġdid bl-awtomazzjoni u llum hija rikonoxxuta bħala l-ewwel impjant backend ta' manifattura avvanzata fl-UE, wieħed mill-iktar siti produttivi tal-grupp, b'madwar 1,800 ruħ. Il-manifattura hija biss madwar 6% tal-PGD ta' Malta llum. Kull linja ġdida mimlija robots fiċ-ċipep, apparat mediku, farmaċewtika jew manutenzjoni tal-ajruplani żżid il-produzzjoni għal kull ħaddiem ferm aktar minn lukanda jew call centre.",
+      "it": "Malta non ha spazio per impianti giganti, e non ne ha bisogno. La sua fabbrica più nota mostra il modello: STMicroelectronics a Kirkop, quasi chiusa sette anni fa, è stata ricostruita con l'automazione ed è oggi riconosciuta come il primo impianto backend di manifattura avanzata dell'UE, uno dei siti più produttivi del gruppo, con circa 1.800 persone. La manifattura pesa solo il 6% circa del PIL maltese. Ogni nuova linea robotizzata in chip, dispositivi medici, farmaci o manutenzione aerei aggiunge produzione per lavoratore molto più di un hotel o di un call center."
+     },
+     "points": [
+      {
+       "en": "Target: double manufacturing's share with automated, export lines",
+       "mt": "Mira: irdoppja s-sehem tal-manifattura b'linji awtomatizzati għall-esportazzjoni",
+       "it": "Obiettivo: raddoppiare il peso della manifattura con linee automatizzate da export"
+      },
+      {
+       "en": "Use land once: build up industrial estates, not out",
+       "mt": "Uża l-art darba: ibni l-estati industrijali 'l fuq, mhux 'il barra",
+       "it": "Usare il suolo una volta: estendere le zone industriali in altezza, non in larghezza"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true,
+     "url": "https://www.st.com/content/st_com/en/about/manufacturing-at-st/our-facilities/kirkop-st-site.html"
+    },
+    {
+     "name": {
+      "en": "2. Europe's AI launchpad",
+      "mt": "2. Il-launchpad tal-IA tal-Ewropa",
+      "it": "2. La rampa di lancio europea dell'IA"
+     },
+     "cuisine": {
+      "en": "Where AI is tested, certified and scaled under EU rules",
+      "mt": "Fejn l-IA tiġi ttestjata, ċċertifikata u mkabbra taħt ir-regoli tal-UE",
+      "it": "Dove l'IA si testa, si certifica e cresce con le regole UE"
+     },
+     "badge": {
+      "en": "Head start",
+      "mt": "Vantaġġ",
+      "it": "Partenza avvantaggiata"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Malta was among the first countries with a national AI strategy, in 2019, and the Malta Digital Innovation Authority now runs the national AI regulatory sandbox under the EU AI Act. That is a real opening: every company selling AI into Europe needs to prove its systems comply. A country that can test, certify and approve AI quickly, in English, inside the EU, can attract the teams that build it, not just the paperwork.",
+      "mt": "Malta kienet fost l-ewwel pajjiżi bi strateġija nazzjonali dwar l-IA, fl-2019, u l-Awtorità Maltija għall-Innovazzjoni Diġitali llum tmexxi s-sandbox regolatorju nazzjonali tal-IA taħt l-Att tal-UE dwar l-IA. Din hija opportunità vera: kull kumpanija li tbigħ l-IA fl-Ewropa trid turi li s-sistemi tagħha huma konformi. Pajjiż li jista' jittestja, jiċċertifika u japprova l-IA malajr, bl-Ingliż, ġewwa l-UE, jista' jattira t-timijiet li jibnuha, mhux biss il-karti.",
+      "it": "Malta è stata tra i primi paesi con una strategia nazionale sull'IA, nel 2019, e la Malta Digital Innovation Authority gestisce oggi la sandbox regolatoria nazionale prevista dall'AI Act europeo. È un'apertura concreta: ogni azienda che vende IA in Europa deve dimostrare la conformità dei suoi sistemi. Un paese che sa testare, certificare e approvare l'IA in fretta, in inglese e dentro l'UE, può attirare i team che la costruiscono, non solo le pratiche."
+     },
+     "points": [
+      {
+       "en": "Fast-track AI sandbox with EU-wide recognition",
+       "mt": "Sandbox tal-IA b'ħin qasir u b'rikonoxximent madwar l-UE",
+       "it": "Sandbox IA rapida con riconoscimento in tutta l'UE"
+      },
+      {
+       "en": "Green data centres powered by offshore wind and solar",
+       "mt": "Data centres ekoloġiċi b'enerġija mir-riħ offshore u mix-xemx",
+       "it": "Data center verdi alimentati da eolico offshore e solare"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true,
+     "url": "https://mdia.gov.mt/services/artificial-intelligence/"
+    },
+    {
+     "name": {
+      "en": "3. Regulation as a product",
+      "mt": "3. Ir-regolamentazzjoni bħala prodott",
+      "it": "3. La regolamentazione come prodotto"
+     },
+     "cuisine": {
+      "en": "Rules that are clear, quick and trusted become an export",
+      "mt": "Regoli ċari, malajr u fdati jsiru esportazzjoni",
+      "it": "Regole chiare, rapide e affidabili diventano un export"
+     },
+     "badge": {
+      "en": "Malta's edge",
+      "mt": "Il-vantaġġ ta' Malta",
+      "it": "Il vantaggio di Malta"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Malta already earns a living from being good at rules: financial services, gaming, shipping and aviation registers all grew because the country wrote frameworks early and answered the phone. The next step is regulatory progression: the same speed and predictability for AI, digital assets, medtech, space and longevity medicine, with regulators judged on how fast they say a clear yes or a clear no. Reputation is the raw material, so enforcement has to be as strong as the welcome.",
+      "mt": "Malta diġà taqla' l-għajxien milli hija tajba fir-regoli: is-servizzi finanzjarji, il-logħob u r-reġistri tat-tbaħħir u tal-avjazzjoni kollha kibru għax il-pajjiż kiteb oqfsa kmieni u wieġeb it-telefon. Il-pass li jmiss huwa progressjoni regolatorja: l-istess veloċità u prevedibbiltà għall-IA, l-assi diġitali, il-medtech, l-ispazju u l-mediċina tal-lonġevità, b'regolaturi ġġudikati fuq kemm malajr jgħidu iva ċara jew le ċara. Ir-reputazzjoni hija l-materja prima, għalhekk l-infurzar irid ikun b'saħħtu daqs il-merħba.",
+      "it": "Malta vive già del saper fare regole: servizi finanziari, gioco e registri navali e aeronautici sono cresciuti perché il paese ha scritto le norme presto e ha risposto al telefono. Il passo successivo è la progressione regolatoria: la stessa rapidità e prevedibilità per IA, asset digitali, medtech, spazio e medicina della longevità, con autorità giudicate su quanto in fretta dicono un sì chiaro o un no chiaro. La reputazione è la materia prima, quindi i controlli devono essere forti quanto l'accoglienza."
+     },
+     "points": [
+      {
+       "en": "Publish decision times for every licence",
+       "mt": "Ippubblika kemm jieħu żmien kull liċenzja",
+       "it": "Pubblicare i tempi di decisione di ogni licenza"
+      },
+      {
+       "en": "One front door for companies that need several regulators",
+       "mt": "Bieb wieħed għall-kumpaniji li għandhom bżonn diversi regolaturi",
+       "it": "Un solo sportello per le aziende che hanno bisogno di più autorità"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "4. A bigger trade gateway",
+      "mt": "4. Bieb tal-kummerċ akbar",
+      "it": "4. Una porta commerciale più grande"
+     },
+     "cuisine": {
+      "en": "From moving boxes to adding value to them",
+      "mt": "Minn ċaqliq ta' kontejners għal żieda ta' valur fihom",
+      "it": "Dallo spostare container all'aggiungere valore"
+     },
+     "badge": {
+      "en": "Europe's No. 1 flag",
+      "mt": "L-ewwel bandiera fl-Ewropa",
+      "it": "Prima bandiera d'Europa"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Malta Freeport was the Mediterranean's first transshipment hub and handled about 2.87 million containers (TEU) in 2025, almost all of them passing through. Malta also has the largest ship register in Europe. The value is in what happens around the boxes: light assembly and logistics in a free zone, green fuels for ships, maritime finance, insurance and data. A port that only moves containers from one ship to another earns fees; a port economy earns margins.",
+      "mt": "Il-Port Ħieles ta' Malta kien l-ewwel ċentru ta' transshipment fil-Mediterran u ġarr madwar 2.87 miljun kontejner (TEU) fl-2025, kważi kollha għaddejjin minn hawn. Malta għandha wkoll l-akbar reġistru tal-vapuri fl-Ewropa. Il-valur jinsab f'dak li jiġri madwar il-kontejners: assemblaġġ ħafif u loġistika f'żona ħielsa, fjuwils ekoloġiċi għall-vapuri, finanzi marittimi, assigurazzjoni u data. Port li jgħaddi biss kontejners minn vapur għal ieħor jaqla' tariffi; ekonomija tal-port taqla' marġni.",
+      "it": "Il Malta Freeport è stato il primo hub di transhipment del Mediterraneo e ha movimentato circa 2,87 milioni di container (TEU) nel 2025, quasi tutti in transito. Malta ha anche il registro navale più grande d'Europa. Il valore sta in ciò che accade attorno ai container: assemblaggio leggero e logistica in zona franca, carburanti verdi per le navi, finanza marittima, assicurazioni e dati. Un porto che sposta solo container da una nave all'altra incassa tariffe; un'economia portuale incassa margini."
+     },
+     "points": [
+      {
+       "en": "Green bunkering hub for methanol and ammonia ships",
+       "mt": "Ċentru ta' bunkering ekoloġiku għal vapuri tal-methanol u l-ammonja",
+       "it": "Hub di bunkeraggio verde per navi a metanolo e ammoniaca"
+      },
+      {
+       "en": "Free-zone assembly next to the quay",
+       "mt": "Assemblaġġ f'żona ħielsa ħdejn il-moll",
+       "it": "Assemblaggio in zona franca accanto alla banchina"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true,
+     "url": "https://maltafreeport.gov.mt/"
+    },
+    {
+     "name": {
+      "en": "5. Future living, not just construction",
+      "mt": "5. Għajxien tal-futur, mhux biss kostruzzjoni",
+      "it": "5. Abitare del futuro, non solo edilizia"
+     },
+     "cuisine": {
+      "en": "Fewer, better buildings that are worth more",
+      "mt": "Inqas bini, aħjar, li jiswa aktar",
+      "it": "Meno edifici, migliori, che valgono di più"
+     },
+     "badge": {
+      "en": "Value over volume",
+      "mt": "Valur fuq volum",
+      "it": "Valore sul volume"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Malta is about fifteen times as densely populated as the EU average, so more concrete is not a growth plan. Value-added construction is: retrofitting old stock, energy-positive buildings, water reuse, quiet, green and walkable districts, and design good enough to sell abroad. That creates skilled jobs, lowers running costs and makes the island a place that high-value people want to live in, which matters more for the economy than another apartment block.",
+      "mt": "Malta hija madwar ħmistax-il darba iktar iffullata mill-medja tal-UE, għalhekk aktar konkrit mhuwiex pjan ta' tkabbir. Il-kostruzzjoni b'valur miżjud hija: rinnovazzjoni tal-bini l-qadim, bini li jipproduċi aktar enerġija milli juża, użu mill-ġdid tal-ilma, distretti kwieti, ħodor u tajbin biex timxi fihom, u disinn tajjeb biżżejjed biex jinbiegħ barra. Dan joħloq impjiegi b'ħiliet, ibaxxi l-ispejjeż u jagħmel il-gżira post fejn nies ta' valur għoli jridu jgħixu, li jgħodd aktar għall-ekonomija minn blokk ieħor ta' appartamenti.",
+      "it": "Malta è circa quindici volte più densamente popolata della media UE, quindi più cemento non è un piano di crescita. Lo è l'edilizia a valore aggiunto: riqualificare il patrimonio esistente, edifici a energia positiva, riuso dell'acqua, quartieri tranquilli, verdi e pedonali, e un design abbastanza buono da vendersi all'estero. Crea lavoro qualificato, abbassa i costi di gestione e rende l'isola un posto dove le persone ad alto valore vogliono vivere, cosa che pesa più di un altro condominio."
+     },
+     "points": [
+      {
+       "en": "Retrofit before new build",
+       "mt": "Irrinova qabel tibni ġdid",
+       "it": "Riqualificare prima di costruire"
+      },
+      {
+       "en": "Smart, walkable districts with green space",
+       "mt": "Distretti intelliġenti b'ħafna mixi u spazji ħodor",
+       "it": "Quartieri smart e pedonali con spazi verdi"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "6. Europe's longevity island",
+      "mt": "6. Il-gżira tal-lonġevità tal-Ewropa",
+      "it": "6. L'isola europea della longevità"
+     },
+     "cuisine": {
+      "en": "Healthy ageing as an industry, not a cost",
+      "mt": "Tixjiħ f'saħħtu bħala industrija, mhux spiża",
+      "it": "L'invecchiamento in salute come industria, non come costo"
+     },
+     "badge": {
+      "en": "No. 1 in the EU",
+      "mt": "L-ewwel fl-UE",
+      "it": "Prima nell'UE"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "People in Malta can expect more healthy life years than anywhere else in the EU, according to Eurostat. Europe is ageing fast, and the European Commission has estimated its silver economy at around €5.7 trillion. Malta can turn its climate, English, healthcare and health data into an industry: longevity clinics and research, clinical trials, care technology, medtech, retirement living with real services, and the finance and insurance that go with them.",
+      "mt": "Skont il-Eurostat, in-nies f'Malta jistgħu jistennew iktar snin ta' ħajja f'saħħithom minn kullimkien ieħor fl-UE. L-Ewropa qed tixjieħ malajr, u l-Kummissjoni Ewropea stmat l-ekonomija tal-fidda tagħha għal madwar €5.7 triljun. Malta tista' tibdel il-klima, l-Ingliż, il-kura tas-saħħa u d-data tas-saħħa tagħha f'industrija: kliniċi u riċerka tal-lonġevità, provi kliniċi, teknoloġija tal-kura, medtech, djar għall-irtirar b'servizzi veri, u l-finanzi u l-assigurazzjoni li jmorru magħhom.",
+      "it": "Secondo Eurostat, a Malta si possono attendere più anni di vita in salute che in qualsiasi altro paese dell'UE. L'Europa invecchia in fretta e la Commissione europea ha stimato la sua silver economy in circa 5.700 miliardi di euro. Malta può trasformare clima, inglese, sanità e dati sanitari in un'industria: cliniche e ricerca sulla longevità, sperimentazioni cliniche, tecnologie per la cura, medtech, residenze per la terza età con servizi veri, e la finanza e le assicurazioni collegate."
+     },
+     "points": [
+      {
+       "en": "Longevity research and clinical-trial hub",
+       "mt": "Ċentru għar-riċerka tal-lonġevità u l-provi kliniċi",
+       "it": "Hub per ricerca sulla longevità e sperimentazioni cliniche"
+      },
+      {
+       "en": "Silver-economy services for Europe's retirees",
+       "mt": "Servizzi tal-ekonomija tal-fidda għall-pensjonanti tal-Ewropa",
+       "it": "Servizi della silver economy per i pensionati europei"
+      }
+     ],
+     "no_photo": true,
+     "no_map": true,
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250808-1"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "What has to be true",
+    "mt": "X'irid ikun minnu",
+    "it": "Cosa deve essere vero"
+   },
+   "intro": {
+    "en": "Engines need fuel. Four conditions decide whether the plan works, and all four are choices, not luck.",
+    "mt": "Il-magni għandhom bżonn fjuwil. Erba' kundizzjonijiet jiddeċiedu jekk il-pjan jaħdimx, u l-erbgħa huma għażliet, mhux xorti.",
+    "it": "I motori hanno bisogno di carburante. Quattro condizioni decidono se il piano funziona, e tutte e quattro sono scelte, non fortuna."
+   },
+   "items": [
+    {
+     "name": {
+      "en": "Productivity first",
+      "mt": "L-ewwel il-produttività",
+      "it": "Prima la produttività"
+     },
+     "cuisine": {
+      "en": "The number that decides everything",
+      "mt": "In-numru li jiddeċiedi kollox",
+      "it": "Il numero che decide tutto"
+     },
+     "badge": {
+      "en": "The gap",
+      "mt": "Id-distakk",
+      "it": "Il divario"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Output per worker in Malta is about €67,000, against about €83,000 in the euro area, according to PwC Malta. Growth in the last decade came mostly from more people, not more output per person: in 2025 GDP per person grew only 1.6%. Closing that gap is the whole plan.",
+      "mt": "Il-produzzjoni għal kull ħaddiem f'Malta hija madwar €67,000, meta mqabbla ma' madwar €83,000 fiż-żona tal-euro, skont PwC Malta. It-tkabbir tal-aħħar għaxar snin ġie l-iktar minn aktar nies, mhux minn aktar produzzjoni għal kull persuna: fl-2025 il-PGD għal kull persuna kiber biss 1.6%. L-għeluq ta' dan id-distakk huwa l-pjan kollu.",
+      "it": "La produzione per lavoratore a Malta è di circa 67.000 €, contro circa 83.000 € nell'area euro, secondo PwC Malta. La crescita dell'ultimo decennio è venuta soprattutto da più persone, non da più produzione per persona: nel 2025 il PIL pro capite è cresciuto solo dell'1,6%. Colmare questo divario è tutto il piano."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "Talent, not just workers",
+      "mt": "Talent, mhux biss ħaddiema",
+      "it": "Talenti, non solo lavoratori"
+     },
+     "cuisine": {
+      "en": "Skills, universities and returning Maltese",
+      "mt": "Ħiliet, universitajiet u Maltin li jirritornaw",
+      "it": "Competenze, università e maltesi che rientrano"
+     },
+     "badge": {
+      "en": "People",
+      "mt": "Nies",
+      "it": "Persone"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Engineers, data scientists, technicians and clinicians, trained at home and attracted from abroad, including Maltese professionals coming back. Fewer low-wage jobs in volume sectors, more high-skill jobs in the six engines.",
+      "mt": "Inġiniera, xjentisti tad-data, tekniċi u kliniċi, imħarrġa hawn u attirati minn barra, inklużi professjonisti Maltin li jirritornaw. Inqas xogħlijiet b'pagi baxxi f'setturi ta' volum, aktar xogħlijiet b'ħiliet għolja fis-sitt magni.",
+      "it": "Ingegneri, data scientist, tecnici e clinici, formati in patria e attratti dall'estero, compresi i professionisti maltesi che rientrano. Meno lavori a basso salario nei settori di volume, più lavori qualificati nei sei motori."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "Energy, water and land",
+      "mt": "Enerġija, ilma u art",
+      "it": "Energia, acqua e suolo"
+     },
+     "cuisine": {
+      "en": "The physical limits of an island",
+      "mt": "Il-limiti fiżiċi ta' gżira",
+      "it": "I limiti fisici di un'isola"
+     },
+     "badge": {
+      "en": "Limits",
+      "mt": "Limiti",
+      "it": "Limiti"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "Every engine needs clean power, water and space. Offshore wind, solar on every roof, water reuse and industrial land used twice as well are not side projects: they are the ceiling on how far the plan can go.",
+      "mt": "Kull magna għandha bżonn enerġija nadifa, ilma u spazju. Ir-riħ offshore, ix-xemx fuq kull saqaf, l-użu mill-ġdid tal-ilma u art industrijali użata darbtejn aħjar mhumiex proġetti sekondarji: huma s-saqaf ta' kemm il-pjan jista' jasal.",
+      "it": "Ogni motore ha bisogno di energia pulita, acqua e spazio. Eolico offshore, solare su ogni tetto, riuso dell'acqua e terreni industriali usati il doppio meglio non sono progetti secondari: sono il tetto di quanto il piano può andare lontano."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "Capital that stays",
+      "mt": "Kapital li jibqa'",
+      "it": "Capitale che resta"
+     },
+     "cuisine": {
+      "en": "Savings that fund local growth",
+      "mt": "Tfaddil li jiffinanzja t-tkabbir lokali",
+      "it": "Risparmi che finanziano la crescita locale"
+     },
+     "badge": {
+      "en": "Money",
+      "mt": "Flus",
+      "it": "Denaro"
+     },
+     "badge_kind": "best",
+     "text": {
+      "en": "A deeper stock exchange, private pensions and venture funds so that Maltese savings back Maltese companies, instead of sitting in deposits or going into another flat.",
+      "mt": "Borża aktar profonda, pensjonijiet privati u fondi ta' venture biex it-tfaddil Malti jappoġġja l-kumpaniji Maltin, minflok ma jibqa' fid-depożiti jew imur f'appartament ieħor.",
+      "it": "Una borsa più profonda, pensioni private e fondi di venture capital, perché i risparmi maltesi sostengano le imprese maltesi invece di restare in deposito o finire in un altro appartamento."
+     },
+     "points": [],
+     "no_photo": true,
+     "no_map": true
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "The new map: Europe in 2035",
+    "mt": "Il-mappa l-ġdida: l-Ewropa fl-2035",
+    "it": "La nuova mappa: l'Europa nel 2035"
+   },
+   "intro": {
+    "en": "Here is the same map redrawn for 2035 on the new-economy path. Malta grows to about €47 billion, two hexagons instead of one. It is still one of Europe's smallest economies, and that is fine. What changes is the colour: at about €73,300 per person, Malta sits in the top-10 band next to Austria, Sweden and Germany. Small in size, top 10 in value. That is a goal worth a national plan, and it is one the island can actually reach.",
+    "mt": "Hawn hi l-istess mappa mfassla mill-ġdid għall-2035 bil-pjan tal-ekonomija l-ġdida. Malta tikber għal madwar €47 biljun, żewġ eżagoni minflok wieħed. Xorta hija waħda mill-iżgħar ekonomiji tal-Ewropa, u dan tajjeb. Dak li jinbidel huwa l-kulur: b'madwar €73,300 għal kull persuna, Malta tinsab fil-faxxa tal-ewwel għaxra ħdejn l-Awstrija, l-Iżvezja u l-Ġermanja. Żgħira fid-daqs, fl-ewwel għaxra fil-valur. Din hija mira li tiswa pjan nazzjonali, u hija waħda li l-gżira tista' verament tilħaq.",
+    "it": "Ecco la stessa mappa ridisegnata per il 2035 con la nuova economia. Malta sale a circa 47 miliardi, due esagoni invece di uno. Resta una delle economie più piccole d'Europa, e va bene così. Cambia il colore: con circa 73.300 € a persona, Malta entra nella fascia della top 10 accanto ad Austria, Svezia e Germania. Piccola per dimensione, top 10 per valore. È un obiettivo che vale un piano nazionale, ed è uno che l'isola può davvero raggiungere."
+   },
+   "figure": {
+    "src": "article-img/how-malta-can-join-europes-top-10-economies/map_2035.jpg",
+    "alt": {
+     "en": "Hexagon map of Europe in 2035 on the new-economy scenario: Malta two hexagons, coloured in the top-10 band for GDP per person",
+     "mt": "Mappa b'eżagoni tal-Ewropa fl-2035 fix-xenarju tal-ekonomija l-ġdida: Malta żewġ eżagoni, bil-kulur tal-ewwel għaxra",
+     "it": "Mappa a esagoni dell'Europa nel 2035 nello scenario della nuova economia: Malta due esagoni, colorata nella fascia top 10"
+    }
+   },
+   "links": [
+    {
+     "label": {
+      "en": "Malta's biggest deals and its first unicorn",
+      "mt": "L-akbar ftehimiet ta' Malta u l-ewwel unicorn",
+      "it": "I più grandi affari di Malta e il primo unicorno"
+     },
+     "href": "#article/malta-first-unicorn-monzo-biggest-deals",
+     "url": "https://comparemalta.ai/en/articles/malta-first-unicorn-monzo-biggest-deals/"
+    },
+    {
+     "label": {
+      "en": "Malta Stock Exchange: 2026's best performers",
+      "mt": "Il-Borża ta' Malta: l-aħjar ishma tal-2026",
+      "it": "Borsa di Malta: i migliori titoli del 2026"
+     },
+     "href": "#article/malta-stock-exchange-best-performing-shares-2026",
+     "url": "https://comparemalta.ai/en/articles/malta-stock-exchange-best-performing-shares-2026/"
+    }
+   ]
+  },
+  {
+   "heading": {
+    "en": "Questions people are asking",
+    "mt": "Mistoqsijiet li qed isiru",
+    "it": "Le domande più frequenti"
+   },
+   "items": [
+    {
+     "name": {
+      "en": "Is Malta the smallest economy in Europe?",
+      "mt": "Malta hija l-iżgħar ekonomija fl-Ewropa?",
+      "it": "Malta è l'economia più piccola d'Europa?"
+     },
+     "text": {
+      "en": "It is the smallest in the EU, at about €25 billion of GDP in 2025. A few non-EU countries, such as Montenegro and Kosovo, are smaller.",
+      "mt": "Hija l-iżgħar fl-UE, b'madwar €25 biljun PGD fl-2025. Ftit pajjiżi barra l-UE, bħall-Montenegro u l-Kosovo, huma iżgħar.",
+      "it": "È la più piccola dell'UE, con circa 25 miliardi di euro di PIL nel 2025. Alcuni paesi extra UE, come Montenegro e Kosovo, sono più piccoli."
+     },
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "How does Malta rank in Europe for GDP per person?",
+      "mt": "Kif tikklassifika Malta fl-Ewropa fil-PGD għal kull persuna?",
+      "it": "Dove si colloca Malta in Europa per PIL pro capite?"
+     },
+     "text": {
+      "en": "15th, at about €42,925 per person in 2025, just behind France. Tenth place, Germany, is at about €54,208.",
+      "mt": "Il-15-il post, b'madwar €42,925 għal kull persuna fl-2025, eżatt wara Franza. L-għaxar post, il-Ġermanja, huwa b'madwar €54,208.",
+      "it": "15ª, con circa 42.925 € a persona nel 2025, subito dopo la Francia. Il decimo posto, la Germania, è a circa 54.208 €."
+     },
+     "no_photo": true,
+     "no_map": true
+    },
+    {
+     "name": {
+      "en": "Could Malta ever be one of Europe's ten biggest economies?",
+      "mt": "Malta qatt tista' tkun waħda mill-għaxar l-akbar ekonomiji tal-Ewropa?",
+      "it": "Malta potrà mai essere tra le dieci economie più grandi d'Europa?"
+     },
+     "text": {
+      "en": "Not by size: tenth place is about €600 billion, 24 times Malta's economy. But in value per person, top 10 is within reach by the mid-2030s if productivity grows much faster than today.",
+      "mt": "Mhux fid-daqs: l-għaxar post huwa madwar €600 biljun, 24 darba l-ekonomija ta' Malta. Imma fil-valur għal kull persuna, l-ewwel għaxra tista' tintlaħaq sa nofs is-snin 2030 jekk il-produttività tikber ħafna aktar malajr milli llum.",
+      "it": "Non per dimensione: il decimo posto vale circa 600 miliardi, 24 volte l'economia maltese. Ma per valore pro capite la top 10 è a portata entro metà anni 2030, se la produttività cresce molto più in fretta di oggi."
+     },
+     "no_photo": true,
+     "no_map": true
+    }
+   ]
+  }
+ ],
+ "outro": {
+  "en": "GDP and GDP per person are IMF figures for 2025 in euros, as compiled by Visual Capitalist; maps and charts are drawn by CompareMalta.ai. The 2035 figures are a scenario, not a forecast: Malta's real GDP per person grows 3.5% a year (1.6% on today's path), other countries 1%, inflation 2% everywhere and Malta's population 1% a year. Nominal values are not adjusted for living costs.",
+  "mt": "Il-PGD u l-PGD għal kull persuna huma ċifri tal-IMF għall-2025 f'euro, kif ġabarhom Visual Capitalist; il-mapep u l-graffs huma mfassla minn CompareMalta.ai. Iċ-ċifri tal-2035 huma xenarju, mhux tbassir: il-PGD reali għal kull persuna ta' Malta jikber 3.5% fis-sena (1.6% bil-pass tal-lum), il-pajjiżi l-oħra 1%, l-inflazzjoni 2% kullimkien u l-popolazzjoni ta' Malta 1% fis-sena. Il-valuri nominali mhumiex aġġustati għall-ispejjeż tal-għajxien.",
+  "it": "PIL e PIL pro capite sono dati FMI 2025 in euro, raccolti da Visual Capitalist; mappe e grafici sono di CompareMalta.ai. I valori 2035 sono uno scenario, non una previsione: PIL reale pro capite di Malta +3,5% l'anno (1,6% con il ritmo attuale), altri paesi +1%, inflazione 2% ovunque e popolazione maltese +1% l'anno. I valori nominali non tengono conto del costo della vita."
+ },
+ "sources": [
+  {
+   "name": "Visual Capitalist / Yahoo Finance: Mapped, Europe's biggest economies and richest countries (IMF 2025)",
+   "url": "https://finance.yahoo.com/economy/articles/mapped-europe-biggest-economies-richest-034950966.html"
+  },
+  {
+   "name": "IMF: Malta 2025 Article IV consultation",
+   "url": "https://www.imf.org/en/news/articles/2026/02/06/pr26034-malta-imf-executive-board-concludes-2025-article-iv-consultation"
+  },
+  {
+   "name": "PwC Malta: growth eases in 2025 as productivity slows",
+   "url": "https://www.pwc.com/mt/en/pwc-malta-press-room/malta-growth-eases-in-2025-as-productivity-slows-pwc-malta-most-recent-economic-update-reveals.html"
+  },
+  {
+   "name": "European Commission: economic forecast for Malta",
+   "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/malta/economic-forecast-malta_en"
+  },
+  {
+   "name": "STMicroelectronics: Kirkop site",
+   "url": "https://www.st.com/content/st_com/en/about/manufacturing-at-st/our-facilities/kirkop-st-site.html"
+  },
+  {
+   "name": "The Malta Independent: ST Malta becomes the EU's first advanced manufacturing backend plant",
+   "url": "https://www.independent.com.mt/articles/2025-05-08/local-news/STMicroelectronics-Facility-becomes-EU-s-first-advanced-manufacturing-backend-plant-6736269926"
+  },
+  {
+   "name": "MDIA: artificial intelligence and the EU AI Act",
+   "url": "https://mdia.gov.mt/services/artificial-intelligence/"
+  },
+  {
+   "name": "Lloyd's List: Marsaxlokk throughput 2025",
+   "url": "https://www.lloydslist.com/LL1157760/76-Marsaxlokk-Malta"
+  },
+  {
+   "name": "PwC Malta: shipping, Europe's largest ship registry",
+   "url": "https://www.pwc.com/mt/en/services/shipping.html"
+  },
+  {
+   "name": "Eurostat: healthy life years in the EU",
+   "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250808-1"
+  },
+  {
+   "name": "European Commission: Silver Economy study",
+   "url": "https://digital-strategy.ec.europa.eu/hr/node/3116"
+  }
+ ],
+ "_preview": true,
+ "author": "Kevin Falzon",
+ "hero_image": "article-img/how-malta-can-join-europes-top-10-economies/hero.jpg"
+}

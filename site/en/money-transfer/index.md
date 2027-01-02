@@ -1,10 +1,10 @@
 # Best Money Transfer in Malta
 
-_Updated 1 January 2027 · https://comparemalta.ai/en/money-transfer/_
+_Updated 2 January 2027 · https://comparemalta.ai/en/money-transfer/_
 
 ## Quick answer
 
-We compare 2 money transfer from 2 providers in Malta, checked 1 January 2027. Top pick: Wise Bank transfer (5.0/10 Blue score). Lowest FX margin: Wise Bank transfer at 0.00%.
+We compare 2 money transfer from 2 providers in Malta, checked 2 January 2027. Top pick: Wise Bank transfer (5.0/10 Blue score). Lowest FX margin: Wise Bank transfer at 0.00%.
 
 ## Full comparison
 
@@ -24,11 +24,11 @@ First we hide products that do not fit your needs (amount, term, deposit, curren
 
 **What is the best money transfer in Malta right now?**
 
-On 1 January 2027, Wise Bank transfer has the highest Blue score in our comparison (5.0/10), with FX margin of 0.00%.
+On 2 January 2027, Wise Bank transfer has the highest Blue score in our comparison (5.0/10), with FX margin of 0.00%.
 
 **Which money transfer has the lowest FX margin?**
 
-Wise Bank transfer has the lowest FX margin at 0.00% (checked 1 January 2027).
+Wise Bank transfer has the lowest FX margin at 0.00% (checked 2 January 2027).
 
 **How does CompareMalta.ai rank money transfer?**
 
@@ -36,7 +36,7 @@ Every product gets a Blue score from 0 to 10 from these weights: FX margin 100%.
 
 **How often are these money transfer updated?**
 
-Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 1 January 2027.
+Every day. Our feeds read the providers' websites each morning; this page was last rebuilt on 2 January 2027.
 
 ## Sources
 

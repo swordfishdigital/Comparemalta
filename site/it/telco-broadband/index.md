@@ -1,10 +1,10 @@
 # Internet Casa e TV a Malta: confronto e migliori offerte
 
-_Aggiornato il 1 gennaio 2027 · https://comparemalta.ai/it/telco-broadband/_
+_Aggiornato il 2 gennaio 2027 · https://comparemalta.ai/it/telco-broadband/_
 
 ## Risposta rapida
 
-Confrontiamo 9 offerte di internet casa e TV di 3 fornitori a Malta, verificate il 1 gennaio 2027. Prima scelta: Epic Fibre 3Gbps (5,0/10 Blue score). Al mese più basso: Melita Internet Fibre Power 100Mbps con €19,95.
+Confrontiamo 9 offerte di internet casa e TV di 3 fornitori a Malta, verificate il 2 gennaio 2027. Prima scelta: Epic Fibre 3Gbps (5,0/10 Blue score). Al mese più basso: Melita Internet Fibre Power 100Mbps con €19,95.
 
 ## Confronto completo
 
@@ -38,11 +38,11 @@ Prima nascondiamo i prodotti non adatti alle tue esigenze (importo, durata, anti
 
 **Qual è la migliore offerta di internet casa e TV a Malta in questo momento?**
 
-Il 1 gennaio 2027, Epic Fibre 3Gbps ha il Blue score più alto del nostro confronto (5,0/10), con al mese pari a €45,99.
+Il 2 gennaio 2027, Epic Fibre 3Gbps ha il Blue score più alto del nostro confronto (5,0/10), con al mese pari a €45,99.
 
 **Quale offerta di internet casa e TV ha il valore più basso di al mese?**
 
-Melita Internet Fibre Power 100Mbps ha il valore più basso di al mese: €19,95 (verificato il 1 gennaio 2027).
+Melita Internet Fibre Power 100Mbps ha il valore più basso di al mese: €19,95 (verificato il 2 gennaio 2027).
 
 **Come classifica CompareMalta.ai le offerte di internet casa e TV?**
 
@@ -50,7 +50,7 @@ Ogni prodotto riceve un Blue score da 0 a 10 con questi pesi: Al mese 50%, Veloc
 
 **Ogni quanto vengono aggiornati questi dati?**
 
-Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 1 gennaio 2027.
+Ogni giorno. I nostri feed leggono i siti dei fornitori ogni mattina; questa pagina è stata rigenerata il 2 gennaio 2027.
 
 ## Fonti
 
